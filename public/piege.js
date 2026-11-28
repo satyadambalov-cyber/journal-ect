@@ -100,7 +100,9 @@ function lire(txt) {
 
 // ---------- Raccourcis : passe et pauses ----------
 function lancerRaccourci(minutes, url) {
-  location.href = `shortcuts://run-shortcut?name=${encodeURIComponent(SHORTCUT)}&input=text&text=${encodeURIComponent(`${Math.round(minutes)}|${url}`)}`;
+  // x-callback-url : Raccourcis exécute « ECT Passe » avec le nombre de minutes, puis ouvre x-success
+  const err = `${location.origin}${location.pathname}?mode=setup&test=err`;
+  location.href = `shortcuts://x-callback-url/run-shortcut?name=${encodeURIComponent(SHORTCUT)}&input=text&text=${Math.round(minutes)}&x-success=${encodeURIComponent(url)}&x-error=${encodeURIComponent(err)}`;
 }
 function minutesJusquA6h() {
   const n = new Date(), t = new Date(n); t.setHours(6, 0, 0, 0); if (t <= n) t.setDate(t.getDate() + 1);
@@ -207,26 +209,24 @@ function setupView() {
   const url = location.origin + location.pathname;
   const A = (t) => `<span class="act">${t}</span>`;
   const testOk = params.get("test") === "ok";
-  return `${testOk ? `<div class="card ok"><h2>✓ Le raccourci marche</h2><p class="sub">Le passe est bien enregistré. Passe à l'étape 2.</p></div>` : ""}
+  const testErr = params.get("test") === "err";
+  return `${testOk ? `<div class="card ok"><h2>✓ Le raccourci marche</h2><p class="sub">Le passe est bien enregistré. Passe à l'étape 2.</p></div>` : ""}${testErr ? `<div class="card ko"><h2>✗ Le raccourci a planté</h2><p class="sub">Raccourcis a renvoyé une erreur. Vérifie l'étape 1 action par action, surtout « Entrée du raccourci » et la feuille de partage.</p></div>` : ""}
   <div class="card"><h2>Installer le piège</h2>
-    <p class="sub">Une seule fois, environ 6 minutes. Il faut iOS 17 ou plus. Garde cette page ouverte et fais les étapes dans l'app <b>Raccourcis</b> à côté.</p>
+    <p class="sub">Une seule fois, environ 5 minutes. Il faut iOS 17 ou plus. Garde cette page ouverte et fais les étapes dans l'app <b>Raccourcis</b> à côté.</p>
     <p class="sub">Les mots <b>en gras</b> sont ce qu'il faut taper dans la barre de recherche des actions, puis toucher.</p></div>
 
-  <div class="card"><h2>Étape 1 · Le raccourci (3 min)</h2>
+  <div class="card"><h2>Étape 1 · Le raccourci (2 min)</h2>
     <ol class="steps">
       <li>Ouvre <b>Raccourcis</b> → onglet <b>Raccourcis</b> → <b>+</b> en haut à droite.</li>
       <li>Touche le nom en haut (« Nouveau raccourci ») → <b>Renommer</b> → tape exactement :
         <div class="copy"><code id="nom">${SHORTCUT}</code><button class="btn small" data-copy="nom">Copier</button></div></li>
-      <li>Ajoute ces 7 actions <b>dans cet ordre</b>. Elles s'empilent toutes seules, rien à déplacer :
+      <li>Ajoute ces 3 actions <b>dans cet ordre</b> :
         <ol class="acts">
-          <li>${A("Diviser le texte")}<br>Touche le texte bleu après « Diviser » → <b>Entrée du raccourci</b>. Touche « Nouvelles lignes » → <b>Personnalisé</b> → tape <code>|</code> (la barre verticale, dans les symboles du clavier <b>#+=</b>).</li>
-          <li>${A("Obtenir l'élément de la liste")}<br>Laisse <b>Premier élément</b>.</li>
-          <li>${A("Ajuster la date")}<br>« Ajouter » ✓. Touche le chiffre → choisis la variable <b>Élément de la liste</b>. Touche « jours » → <b>minutes</b>. Touche « Date » → <b>Date actuelle</b>.</li>
-          <li>${A("Formater la date")}<br>Touche « Court » → <b>Personnalisé</b> → tape <code>yyyy-MM-dd HH:mm:ss</code></li>
-          <li>${A("Enregistrer le fichier")}<br>Touche la flèche ▸ : <b>désactive</b> « Demander où enregistrer ». Sous-chemin : tape <code>ect-passe.txt</code>. <b>Active</b> « Remplacer si le fichier existe ».</li>
-          <li>${A("Obtenir l'élément de la liste")}<br>Touche « Premier élément » → <b>Dernier élément</b>. Touche « Date formatée » (ou la variable proposée) → choisis <b>Texte divisé</b>.</li>
-          <li>${A("Ouvrir les URL")}<br>Il doit afficher « Ouvrir <b>Élément de la liste</b> ». Sinon touche-le et choisis-le.</li>
+          <li>${A("Ajuster la date")}<br>Elle se lit « Ajouter 0 jours à Date ». Touche <b>0</b> → choisis la variable <b>Entrée du raccourci</b>. Touche « jours » → <b>minutes</b>. Touche « Date » → <b>Date actuelle</b>.</li>
+          <li>${A("Formater la date")}<br>Touche la flèche › → Format de date : <b>Personnalisé</b> → Formater la chaîne : <code>yyyy-MM-dd HH:mm:ss</code></li>
+          <li>${A("Enregistrer le fichier")}<br>Il doit dire « Enregistrer <b>Date formatée</b> dans <b>Shortcuts</b> ». Touche la flèche › : <b>désactive</b> « Demander où enregistrer », Sous-chemin : <code>ect-passe.txt</code>, <b>active</b> « Écraser si un fichier existe ».</li>
         </ol></li>
+      <li>En bas, touche <b>ⓘ</b> → active <b>Afficher dans la feuille de partage</b> → OK. (Sinon le raccourci ne reçoit rien de Safari.)</li>
       <li>Touche <b>OK</b>.</li>
     </ol>
     <p class="sub">Teste-le :</p>

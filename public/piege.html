@@ -83,14 +83,21 @@ textarea:focus { outline: none; border-color: var(--accent); }
 ol.steps { padding-left: 22px; margin: 6px 0; }
 ol.steps li { margin: 6px 0; }
 ol.steps ol { padding-left: 20px; }
-code { background: var(--fill); padding: 1px 6px; border-radius: 6px; font-size: 15px; word-break: break-all; }
+code { background: var(--fill); padding: 1px 6px; border-radius: 6px; font-size: 15px; overflow-wrap: anywhere; }
 .copy { display: flex; gap: 8px; align-items: center; margin: 6px 0; }
-.copy code { flex: 1; padding: 8px 10px; }
+.copy code { flex: 1; padding: 8px 10px; word-break: break-all; }
 .bar { height: 6px; background: var(--fill); border-radius: 99px; overflow: hidden; margin: 10px 0 2px; }
 .bar i { display: block; height: 100%; background: var(--accent); transition: width .3s; }
 table.hist { width: 100%; border-collapse: collapse; font-size: 15px; }
 table.hist td { padding: 6px 0; border-top: .5px solid var(--line); }
 table.hist td:last-child { text-align: right; font-weight: 600; }
+ol.acts { padding-left: 22px; margin: 8px 0; }
+ol.acts > li { margin: 10px 0; padding: 10px 12px; background: var(--bg); border-radius: 12px; font-size: 15px; }
+ol.acts > li::marker { font-weight: 700; color: var(--accent); }
+.act { display: inline-block; font-weight: 700; background: var(--accent); color: #fff; padding: 2px 9px; border-radius: 7px; margin-bottom: 4px; }
+.card.ok { background: var(--good-soft); color: var(--good); }
+.card.ok .sub { color: var(--good); }
+.okmsg { background: var(--good-soft); color: var(--good); border-radius: 12px; padding: 10px 12px; font-weight: 600; margin: 10px 0 0; }
 h2 { font-size: 20px; margin: 0 0 6px; letter-spacing: -.02em; }
 p { margin: 6px 0; }
 </style>

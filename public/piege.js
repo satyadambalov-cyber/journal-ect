@@ -100,7 +100,7 @@ function lire(txt) {
 
 // ---------- Raccourcis : passe et pauses ----------
 function lancerRaccourci(minutes, url) {
-  location.href = `shortcuts://run-shortcut?name=${encodeURIComponent(SHORTCUT)}&input=text&text=${encodeURIComponent(`${Math.round(minutes)}|${url || "rien"}`)}`;
+  location.href = `shortcuts://run-shortcut?name=${encodeURIComponent(SHORTCUT)}&input=text&text=${encodeURIComponent(`${Math.round(minutes)}|${url}`)}`;
 }
 function minutesJusquA6h() {
   const n = new Date(), t = new Date(n); t.setHours(6, 0, 0, 0); if (t <= n) t.setDate(t.getDate() + 1);
@@ -164,6 +164,10 @@ function passeView(g, wait) {
   </div>`;
 }
 
+function confirmPause() {
+  const ok = params.get("ok"); if (ok == null) return "";
+  return ok === "0" ? "✓ Piège réactivé." : ok === "off" ? "✓ Piège coupé. Reviens quand tu veux." : ok === "demain" ? "✓ Pause jusqu'à demain 6 h." : `✓ Pause de ${ok} min activée.`;
+}
 function pauseView(msg) {
   const p = pausesSemaine().length;
   return `<div class="card">
@@ -178,8 +182,8 @@ function pauseView(msg) {
     </div>
     <div class="btns"><button class="btn good" data-pause="0">Réactiver le piège maintenant</button></div>
     <p class="${p >= 4 ? "warn" : "hint"}">${p === 0 ? "Aucune pause cette semaine. Respect." : `${p} pause${p > 1 ? "s" : ""} ces 7 derniers jours.${p >= 4 ? " Tu sais très bien ce que tu fais là." : ""}`}</p>
-    ${msg ? `<p class="hint">${esc(msg)}</p>` : ""}
-    <p class="hint">Pour le couper pour de bon : app Raccourcis → Automatisation → désactive « Piège à scroll ».</p>
+    ${msg ? `<p class="okmsg">${esc(msg)}</p>` : ""}
+    <p class="hint">Pour le couper pour de bon : app Raccourcis → onglet Automatisation → désactive l\'automatisation Instagram/TikTok/YouTube.</p>
   </div>`;
 }
 
@@ -201,45 +205,60 @@ function statsView() {
 
 function setupView() {
   const url = location.origin + location.pathname;
-  return `<div class="card"><h2>Installer le piège (10 min, une seule fois)</h2>
-    <p class="sub">Il faut iOS 17 ou plus et l'app <b>Raccourcis</b> (installée d'office). Deux raccourcis + une automatisation.</p></div>
-  <div class="card"><h2>1. Raccourci « ${SHORTCUT} »</h2>
-    <p class="sub">C'est lui qui donne le passe de 10 min et gère les pauses.</p>
+  const A = (t) => `<span class="act">${t}</span>`;
+  const testOk = params.get("test") === "ok";
+  return `${testOk ? `<div class="card ok"><h2>✓ Le raccourci marche</h2><p class="sub">Le passe est bien enregistré. Passe à l'étape 2.</p></div>` : ""}
+  <div class="card"><h2>Installer le piège</h2>
+    <p class="sub">Une seule fois, environ 6 minutes. Il faut iOS 17 ou plus. Garde cette page ouverte et fais les étapes dans l'app <b>Raccourcis</b> à côté.</p>
+    <p class="sub">Les mots <b>en gras</b> sont ce qu'il faut taper dans la barre de recherche des actions, puis toucher.</p></div>
+
+  <div class="card"><h2>Étape 1 · Le raccourci (3 min)</h2>
     <ol class="steps">
-      <li>Raccourcis → <b>+</b> → renomme-le exactement <code>${SHORTCUT}</code>.</li>
-      <li>Ajoute <b>Diviser le texte</b> : entrée = <i>Entrée du raccourci</i>, séparateur <b>Personnalisé</b> = <code>|</code>.</li>
-      <li>Ajoute <b>Obtenir l'élément de la liste</b> → <b>Premier élément</b>.</li>
-      <li>Ajoute <b>Ajuster la date</b> : <b>Ajouter</b> [Élément de la liste] <b>minutes</b> à <b>Date actuelle</b>.</li>
-      <li>Ajoute <b>Formater la date</b> → format <b>ISO 8601</b>.</li>
-      <li>Ajoute <b>Enregistrer le fichier</b> : touche « Demander où enregistrer » pour le désactiver, dossier <b>Shortcuts</b>, sous-chemin <code>ect-passe.txt</code>, active <b>Remplacer si le fichier existe</b>.</li>
-      <li>Ajoute <b>Obtenir l'élément de la liste</b> → <b>Dernier élément</b> de [Texte divisé].</li>
-      <li>Ajoute <b>Si</b> [Élément de la liste] <b>contient</b> <code>://</code> → dedans <b>Ouvrir les URL</b> [Élément de la liste].</li>
-      <li>Réglages du raccourci (ⓘ) : active <b>Recevoir ce que l'on partage : Texte</b> si demandé.</li>
+      <li>Ouvre <b>Raccourcis</b> → onglet <b>Raccourcis</b> → <b>+</b> en haut à droite.</li>
+      <li>Touche le nom en haut (« Nouveau raccourci ») → <b>Renommer</b> → tape exactement :
+        <div class="copy"><code id="nom">${SHORTCUT}</code><button class="btn small" data-copy="nom">Copier</button></div></li>
+      <li>Ajoute ces 7 actions <b>dans cet ordre</b>. Elles s'empilent toutes seules, rien à déplacer :
+        <ol class="acts">
+          <li>${A("Diviser le texte")}<br>Touche le texte bleu après « Diviser » → <b>Entrée du raccourci</b>. Touche « Nouvelles lignes » → <b>Personnalisé</b> → tape <code>|</code> (la barre verticale, dans les symboles du clavier <b>#+=</b>).</li>
+          <li>${A("Obtenir l'élément de la liste")}<br>Laisse <b>Premier élément</b>.</li>
+          <li>${A("Ajuster la date")}<br>« Ajouter » ✓. Touche le chiffre → choisis la variable <b>Élément de la liste</b>. Touche « jours » → <b>minutes</b>. Touche « Date » → <b>Date actuelle</b>.</li>
+          <li>${A("Formater la date")}<br>Touche « Court » → <b>Personnalisé</b> → tape <code>yyyy-MM-dd HH:mm:ss</code></li>
+          <li>${A("Enregistrer le fichier")}<br>Touche la flèche ▸ : <b>désactive</b> « Demander où enregistrer ». Sous-chemin : tape <code>ect-passe.txt</code>. <b>Active</b> « Remplacer si le fichier existe ».</li>
+          <li>${A("Obtenir l'élément de la liste")}<br>Touche « Premier élément » → <b>Dernier élément</b>. Touche « Date formatée » (ou la variable proposée) → choisis <b>Texte divisé</b>.</li>
+          <li>${A("Ouvrir les URL")}<br>Il doit afficher « Ouvrir <b>Élément de la liste</b> ». Sinon touche-le et choisis-le.</li>
+        </ol></li>
+      <li>Touche <b>OK</b>.</li>
     </ol>
-    <div class="btns"><button class="btn small" data-pause="1">Tester (passe d'1 min)</button></div>
-    <p class="hint">Safari te demandera « Ouvrir dans Raccourcis ? » : oui. Après le test, le fichier <code>ect-passe.txt</code> doit apparaître dans Fichiers → iCloud Drive → Shortcuts.</p></div>
-  <div class="card"><h2>2. Raccourci « Piège à scroll »</h2>
-    <ol class="steps">
-      <li>Nouveau raccourci, nom <code>Piège à scroll</code>.</li>
-      <li><b>Obtenir le fichier du dossier</b> : dossier <b>Shortcuts</b>, chemin <code>ect-passe.txt</code>, <b>désactive</b> « Erreur si introuvable ».</li>
-      <li><b>Obtenir les dates de l'entrée</b> [Fichier].</li>
-      <li><b>Si</b> [Dates] <b>est après</b> [Date actuelle] → dedans <b>Arrêter ce raccourci</b>.</li>
-      <li>Après le « Fin du si » : <b>Ouvrir les URL</b> avec cette adresse :</li>
-    </ol>
-    <div class="copy"><code id="u">${esc(url)}</code><button class="btn small" data-copy="u">Copier</button></div></div>
-  <div class="card"><h2>3. L'automatisation</h2>
+    <p class="sub">Teste-le :</p>
+    <div class="btns"><button class="btn primary" data-pause="test">Tester le raccourci</button></div>
+    <p class="hint">Safari demande « Ouvrir dans Raccourcis ? » → <b>Ouvrir</b>. Si Raccourcis demande une autorisation (fichiers, Safari) → <b>Toujours autoriser</b>. Tu dois revenir ici avec « ✓ Le raccourci marche » en haut.</p></div>
+
+  <div class="card"><h2>Étape 2 · L'automatisation (3 min)</h2>
     <ol class="steps">
       <li>Raccourcis → onglet <b>Automatisation</b> → <b>+</b> → <b>App</b>.</li>
-      <li>Choisis <b>TikTok, Instagram, YouTube</b> (et ce que tu veux d'autre), coche <b>Est ouverte</b>.</li>
-      <li>Sélectionne <b>Exécuter immédiatement</b> et désactive « Avertir lors de l'exécution ».</li>
-      <li>Action : <b>Exécuter le raccourci</b> → <code>Piège à scroll</code>.</li>
+      <li><b>Choisir</b> → coche <b>Instagram, TikTok, YouTube</b> (et ce que tu veux d'autre) → <b>OK</b>. Laisse « Est ouverte » coché.</li>
+      <li>Coche <b>Exécuter immédiatement</b> (pas « Après confirmation »), désactive « Avertir lors de l'exécution » → <b>Suivant</b> → <b>Nouvelle automatisation vide</b>.</li>
+      <li>Ajoute ces 4 actions dans l'ordre :
+        <ol class="acts">
+          <li>${A("Obtenir le fichier du dossier")}<br>Touche « Dossier » → <b>Shortcuts</b>. Touche la flèche ▸ : chemin <code>ect-passe.txt</code>, <b>désactive</b> « Erreur si introuvable ».</li>
+          <li>${A("Obtenir les dates de l'entrée")}<br>Il prend tout seul <b>Fichier</b>.</li>
+          <li>${A("Si")}<br>Touche « Condition » → <b>est après</b>. Touche « Date » → choisis <b>Date actuelle</b>. Tu as maintenant un bloc <b>Si / Sinon / Fin du si</b>.</li>
+          <li>${A("Ouvrir les URL")}<br>Touche « URL » et colle cette adresse :
+            <div class="copy"><code id="u">${esc(url)}</code><button class="btn small" data-copy="u">Copier</button></div>
+            Puis <b>le seul déplacement</b> : appuie longuement sur « Ouvrir les URL » et fais-le glisser <b>sous « Sinon »</b>, au-dessus de « Fin du si ».</li>
+        </ol></li>
+      <li>Touche <b>OK</b>. C'est fini.</li>
     </ol>
-    <p class="hint">Teste : ouvre Insta. Tu dois tomber ici. Réponds, touche « Ouvrir Instagram » : Insta s'ouvre, et pendant 10 min le piège te lâche.</p></div>
+    <p class="hint">Le bloc doit se lire : <i>Si [Dates] est après [Date actuelle] · Sinon · Ouvrir [l'adresse] · Fin du si</i>. Autrement dit : passe encore valable, rien ne se passe ; sinon, question.</p></div>
+
+  <div class="card"><h2>Étape 3 · Test final</h2>
+    <p>Ouvre Insta. Tu dois tomber sur une question. Réponds, touche « Ouvrir Instagram · 10 min » → Insta s'ouvre et te laisse tranquille 10 min.</p></div>
+
   <div class="card"><h2>Si ça déconne</h2>
-    <p>• Tu retombes sur la question en boucle : le raccourci « ${SHORTCUT} » n'enregistre pas le fichier. Vérifie le nom exact et le dossier Shortcuts.</p>
-    <p>• Rien ne se passe à l'ouverture d'Insta : l'automatisation doit être en « Exécuter immédiatement ».</p>
-    <p>• Boucle alors que le fichier existe : dans « ${SHORTCUT} », remplace le format ISO 8601 par <b>Personnalisé</b> <code>yyyy-MM-dd HH:mm:ss</code>.</p>
-    <p>• Ton avancée du piège est stockée dans Safari, séparée de l'app Prépa ECT.</p></div>`;
+    <p>• <b>Le test n'affiche pas « ✓ »</b> : le nom du raccourci doit être exactement <code>${SHORTCUT}</code>, avec la majuscule et l'espace.</p>
+    <p>• <b>Rien ne se passe en ouvrant Insta</b> : l'automatisation doit être en « Exécuter immédiatement ». Vérifie aussi qu'elle est activée (interrupteur dans la liste).</p>
+    <p>• <b>Tu retombes sur la question en boucle</b> : vérifie que « Ouvrir les URL » est bien sous <b>Sinon</b> et pas sous « Si ». Si c'est bon, envoie-moi une capture du raccourci.</p>
+    <p>• <b>Pour le couper</b> : bouton ⏸ Pause dans le piège, ou l'interrupteur de l'automatisation.</p></div>`;
 }
 
 function khMenuView() {
@@ -272,7 +291,7 @@ function render(extra) {
   clearInterval(timer);
   let body = "";
   if (S.mode === "setup") body = entete(`<button class="btn small" data-go="piege">← Retour</button>`) + setupView();
-  else if (S.mode === "pause") body = entete(`<button class="btn small" data-go="piege">← Retour</button>`) + pauseView(extra);
+  else if (S.mode === "pause") body = entete(`<button class="btn small" data-go="piege">← Retour</button>`) + pauseView(extra ?? confirmPause());
   else if (S.mode === "stats") body = entete(`<button class="btn small" data-go="piege">← Retour</button>`) + statsView();
   else if (S.mode === "kholle") {
     const right = KH && KH.i < KH.list.length ? `<span class="pill">${KH.i + 1}/${KH.list.length}</span>` : `<button class="btn small" data-go="piege">← Retour</button>`;
@@ -347,9 +366,9 @@ document.addEventListener("click", (e) => {
   else if (d.pause !== undefined) {
     const v = d.pause;
     const min = v === "demain" ? minutesJusquA6h() : v === "off" ? 525600 : Number(v);
+    if (v === "test") { lancerRaccourci(0, `${location.origin}${location.pathname}?mode=setup&test=ok`); return; }
     if (min > 1) { const p = pausesSemaine(); p.push(Date.now()); store.set("pauses", p); }
-    lancerRaccourci(min, "");
-    render(min === 0 ? "Piège réactivé." : v === "off" ? "Piège coupé pour un an. Reviens quand tu veux." : `Pause envoyée à Raccourcis (${min} min).`);
+    lancerRaccourci(min, `${location.origin}${location.pathname}?mode=pause&ok=${encodeURIComponent(v)}`);
   } else if (d.copy) {
     const t = document.getElementById(d.copy)?.textContent || "";
     navigator.clipboard?.writeText(t).then(() => { b.textContent = "Copié ✓"; }, () => { b.textContent = "Copie impossible"; });

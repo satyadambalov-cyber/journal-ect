@@ -171,6 +171,7 @@ main { padding: 16px 16px 24px; max-width: 680px; margin: 0 auto; outline: none;
 .chip { flex: none; background: var(--surface); border: 0; box-shadow: var(--shadow); border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 500; white-space: nowrap; }
 .chip small { color: var(--muted); }
 .chip.on { background: var(--ink); color: var(--bg); }
+a.chip { text-decoration: none; color: var(--ink); }
 .chip.on small { color: inherit; opacity: .7; }
 .chips.seg { display: flex; flex-wrap: wrap; gap: 2px; padding: 2px; margin-bottom: 16px;
   background: color-mix(in srgb, var(--muted) 18%, transparent); border-radius: 10px; overflow: visible; }

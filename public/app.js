@@ -836,6 +836,7 @@ function kholle() {
     ${title("Chapitres", `${dispo} questions`)}
     <div class="chips wrap">${keys.map((k) => `<button class="chip ${sel.includes(k) ? "on" : ""}" data-khc="${k}">${k}</button>`).join("")}</div>
     <div style="margin-top:14px">${dispo ? bigBtn(`Lancer une série de ${Math.min(10, dispo)} questions`, "data-kh-start") : `<p class="lead">Choisis au moins un chapitre.</p>`}</div>
+    ${title("À l'oral")}<div class="chips wrap"><a class="chip" href="piege.html?mode=kholle">🎙️ Khôlle orale (voix + relances)</a><a class="chip" href="piege.html?mode=setup">🪤 Piège à scroll : installer</a></div>
     ${(store.get("kholleHist", []) || []).filter((x) => x.m === m).length ? title("Tes séries") + `<table class="hist">${store.get("kholleHist", []).filter((x) => x.m === m).slice(0, 6).map((x) => `<tr><td>${fmtDate(x.d + "T12:00", { day: "numeric", month: "short" })}</td><td>${x.ok}/${x.n}</td></tr>`).join("")}</table>` : ""}`;
 }
 function khStart() {

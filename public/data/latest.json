@@ -1,193 +1,220 @@
 {
  "quiz_version": 2,
- "date": "2026-11-28",
- "genere_le": "2026-11-28T05:30:33.776Z",
+ "date": "2026-11-29",
+ "genere_le": "2026-11-29T05:32:56.190Z",
  "modele": "claude-sonnet-5-5",
  "notion_du_jour": {
-  "titre": "La valeur ajoutée et le PIB",
-  "definition": "La valeur ajoutée d'une entreprise est la richesse qu'elle crée : production moins consommations intermédiaires (matières, énergie, services achetés et entièrement utilisés pour produire). Le PIB (produit intérieur brut) additionne les valeurs ajoutées de tous les producteurs résidant sur le territoire, plus les impôts sur les produits moins les subventions sur les produits. Il mesure la richesse produite sur une période, en général un trimestre ou une année. Le PIB a des limites : il ignore le travail domestique et bénévole, les dégâts écologiques et les inégalités.",
-  "exemple": "Une boulangerie achète pour 40 € de farine et vend pour 100 € de pain : sa valeur ajoutée est de 100 − 40 = 60 €. Compter aussi la farine dans le PIB reviendrait à la compter deux fois.",
-  "matiere": "Économie"
+  "titre": "La diversification et la matrice d'Ansoff",
+  "definition": "La diversification consiste, pour une entreprise, à se développer dans de nouvelles activités qui ne relèvent pas de son métier d'origine. La matrice d'Ansoff croise deux axes, produits (actuels ou nouveaux) et marchés (actuels ou nouveaux). Elle distingue la pénétration de marché, le développement de marché, le développement de produit et la diversification. La diversification est la case la plus risquée, car l'entreprise ne maîtrise ni le produit ni le marché.",
+  "exemple": "Une plateforme de VTC qui vend aussi des billets de train propose un produit nouveau sur un marché en partie nouveau pour elle : c'est de la diversification.",
+  "matiere": "Management"
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a73",
-    "theme": "Croissance et conjoncture",
-    "titre": "La France en récession : que signifie la baisse du PIB sur trois trimestres ?",
-    "resume": "L'Insee a indiqué que le PIB de la France a reculé sur les trois premiers trimestres de l'année, après avoir révisé à la baisse son évolution du deuxième trimestre. L'annonce de l'entrée en récession est présentée comme un calcul « technique » qui illustre un « décrochage » économique. La récession se repère habituellement par des baisses du PIB sur au moins deux trimestres consécutifs.",
-    "contexte": "Le PIB est l'indicateur central de la croissance : sa baisse affecte les revenus, l'emploi et les recettes de l'État. Cette annonce pèse sur le débat sur le pouvoir d'achat et la confiance des investisseurs.",
+    "id": "a39",
+    "theme": "Inflation et monnaie",
+    "titre": "Alimentation : le ministre du Commerce juge une hausse des prix « inévitable »",
+    "resume": "Selon l'Insee, les prix alimentaires ont progressé de 1,3 % sur un an en novembre. Les produits frais ont fortement augmenté, de 9,4 % par rapport à novembre 2025. Le ministre du Commerce estime qu'une nouvelle hausse est inévitable.",
+    "contexte": "L'alimentation est un poste de dépense incontournable. Quand ses prix montent, le pouvoir d'achat des ménages se réduit, surtout celui des plus modestes. Le sujet permet d'illustrer des notions de cours sur la consommation.",
     "notions": [
-     "PIB",
-     "Valeur ajoutée",
-     "Limites du PIB",
-     "Niveau de vie, pouvoir d'achat"
+     "Pouvoir d'achat",
+     "Lois d'Engel",
+     "Élasticités",
+     "Effet revenu / effet de substitution"
     ],
-    "copie": "En QRA, utilise-la comme accroche pour définir le PIB (somme des valeurs ajoutées) et distinguer croissance et récession. Tu peux ensuite rappeler que le PIB ne mesure ni le bien-être ni les inégalités, avec le PIB vert ou l'IDH comme compléments.",
-    "niveau": 1,
-    "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/economie/croissance/un-calcul-technique-qui-illustre-un-decrochage-economique-que-signifie-l-annonce-de-l-entree-en-recession-de-la-france_8303169.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-11-27T17:27:16.000Z",
-    "titre_original": "Un calcul \"technique\" qui illustre un \"d&#xE9;crochage\" &#xE9;conomique&#xA0;: que signifie l'annonce de l'entr&#xE9;e en r&#xE9;cession de la France&#xA0;?"
+    "copie": "En QRA, utilise-le en accroche pour montrer que la hausse du prix d'un bien de première nécessité pèse plus lourd chez les ménages modestes. Appuie-toi sur la loi d'Engel : la part de l'alimentation dans le budget diminue quand le revenu augmente. Tu peux aussi mentionner l'élasticité-prix faible de la demande alimentaire.",
+    "niveau": 2,
+    "source": "Le Monde",
+    "lien": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html",
+    "date": "2026-11-28T22:52:29.000Z",
+    "titre_original": "Le ministre du commerce, Serge Papin, juge « inévitable » une hausse des prix des produits alimentaires"
    }
   ],
   "droit": [
    {
-    "id": "a64",
+    "id": "a4",
     "theme": "Sources et institutions du droit",
-    "titre": "Journalistes et secret de l'instruction : ce que dit le droit après les propos de Marine Le Pen",
-    "resume": "La candidate du RN à la présidentielle veut « aggraver les peines qui existent » quand un journaliste est condamné pour recel de violation du secret de l'instruction. L'article du Monde rappelle ce que prévoit le droit actuel. Il s'agit d'une proposition politique, non d'une loi adoptée.",
-    "contexte": "Les infractions et les peines relèvent de la loi, votée par le Parlement. Toute modification doit respecter la hiérarchie des normes, notamment la Constitution et les engagements européens qui protègent la liberté de la presse.",
+    "titre": "Affaire libyenne : la cour d'appel rendra son arrêt lundi 30 novembre",
+    "resume": "L'ancien chef de l'État avait été condamné pour « association de malfaiteurs » dans l'affaire du financement libyen de la campagne de 2007. Il a fait appel. Un second procès s'est tenu au printemps. La cour d'appel rend son arrêt lundi.",
+    "contexte": "L'affaire illustre l'organisation de la justice en degrés de juridiction. L'appel permet de rejuger l'affaire en fait et en droit. Après l'arrêt d'appel, il reste la possibilité d'un pourvoi en cassation.",
     "notions": [
-     "Loi ou règlement : qui est compétent ? (art. 34 Constitution)",
-     "Hiérarchie des normes (Kelsen)",
-     "Contrôle de constitutionnalité",
-     "Loi pénale plus douce (art. 112-1 C. pén.)"
+     "Appel",
+     "Trois degrés de juridiction",
+     "Cour de cassation",
+     "Effets du jugement"
     ],
-    "copie": "En veille juridique, utilise-la pour montrer que seule la loi fixe les crimes, délits et peines (art. 34). Tu peux aussi rappeler que la loi doit respecter le bloc de constitutionnalité et la CESDH. Pour une loi plus sévère, la non-rétroactivité s'applique : art. 112-1 C. pén., et in mitius pour la loi plus douce.",
+    "copie": "Utilise-la comme exemple concret du double degré de juridiction. Elle montre que l'appel rejuge les faits comme le droit. Tu peux la citer pour distinguer l'appel du pourvoi en cassation, qui ne juge que l'application du droit.",
     "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/societe/article/2026/11/27/journalistes-et-secret-de-l-instruction-comprendre-ce-que-dit-le-droit-apres-les-declarations-de-marine-le-pen_6815927_3224.html",
-    "date": "2026-11-27T19:14:46.000Z",
-    "titre_original": "Journalistes et secret de l’instruction : comprendre ce que dit le droit après les déclarations de Marine Le Pen"
+    "lien": "https://www.lemonde.fr/societe/article/2026/11/29/nicolas-sarkozy-apres-deux-proces-et-vingt-jours-de-prison-sera-t-il-de-nouveau-condamne-dans-l-affaire-libyenne_6816236_3224.html",
+    "date": "2026-11-29T05:00:26.000Z",
+    "titre_original": "Nicolas Sarkozy, après deux procès et vingt jours de prison, sera-t-il de nouveau condamné dans l’affaire libyenne ?"
    }
   ],
   "mgmt": [
    {
-    "id": "a66",
+    "id": "a55",
     "theme": "Stratégie d'entreprise",
-    "titre": "BYD l'emporte pour racheter l'usine Ineos de Hambach, en Moselle",
-    "resume": "BYD a remporté la bataille entre constructeurs chinois pour racheter l'usine d'Ineos Automotive en Moselle. Le groupe prévoit de produire dès 2027 un SUV hybride sur le site d'Hambach et de multiplier ses volumes par dix d'ici 2030. Il a annoncé aux salariés d'importants investissements et des recrutements.",
-    "contexte": "Le rachat d'un site de production est une décision stratégique lourde, qui engage des ressources sur le long terme. Elle illustre aussi l'internationalisation des constructeurs chinois en Europe.",
+    "titre": "Uber vend des billets de train : une stratégie d'écosystème",
+    "resume": "À partir du lundi 30 novembre, les utilisateurs d'Uber pourront réserver leurs billets de train dans l'application. Le groupe américain veut diversifier ses activités. Il cherche aussi à construire un écosystème de services dont les consommateurs auraient de plus en plus de mal à se passer.",
+    "contexte": "L'entreprise étend son offre au-delà de son métier d'origine. Elle vise à rendre ses clients plus fidèles en leur proposant de nombreux services au même endroit. C'est un cas typique de stratégie globale.",
     "notions": [
-     "Stratégie (A. Chandler)",
-     "Corporate / business strategy",
-     "Ressources tangibles et intangibles",
-     "Approche par les ressources (RBV)"
+     "Diversification",
+     "Matrice d'Ansoff",
+     "Écosystème d'affaires",
+     "Corporate strategy"
     ],
-    "copie": "En étude de cas (méthode TAC), présente cette acquisition comme un choix de stratégie qui mobilise des ressources tangibles (usine) et des compétences. Interroge-la avec la RBV : l'usine est-elle une ressource de valeur, rare et difficile à imiter ? Elle sert aussi d'exemple d'objectif chiffré : volumes × 10 d'ici 2030.",
+    "copie": "En étude de cas, mobilise-la pour justifier un choix de diversification. Place-la dans la matrice d'Ansoff et discute le risque associé. Rattache-la à la notion d'écosystème d'affaires de J. Moore : l'entreprise s'entoure de partenaires et de services complémentaires.",
     "niveau": 2,
-    "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/11/27/comment-byd-a-remporte-la-bataille-entre-constructeurs-chinois-pour-racheter-l-usine-d-ineos-automotive-en-moselle_6815921_3234.html",
-    "date": "2026-11-27T18:22:02.000Z",
-    "titre_original": "Comment BYD a remporté la bataille entre constructeurs chinois pour racheter l’usine d’Ineos Automotive en Moselle"
+    "source": "franceinfo",
+    "lien": "https://www.franceinfo.fr/replay-radio/nouveau-monde/vente-de-billets-de-train-la-strategie-d-uber-pour-devenir-incontournable_8281853.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-11-28T17:00:01.000Z",
+    "titre_original": "Vente de billets de train&#xA0;: la strat&#xE9;gie d'Uber pour devenir incontournable"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "outlook",
+    "mot": "data centre",
     "langue": "en",
-    "traduction": "perspective (d'une note, d'une économie)",
-    "exemple": "The agency cut France's outlook to negative."
+    "traduction": "centre de données",
+    "exemple": "The data centre uses a lot of electricity."
    },
    {
-    "mot": "deficit",
+    "mot": "backlash",
     "langue": "en",
-    "traduction": "déficit",
-    "exemple": "The government must reduce the public deficit."
+    "traduction": "réaction hostile, contrecoup",
+    "exemple": "There is a growing backlash against the project."
    },
    {
-    "mot": "to tackle",
+    "mot": "deadlock",
     "langue": "en",
-    "traduction": "s'attaquer à, traiter",
-    "exemple": "Ministers want to tackle unemployment."
+    "traduction": "impasse",
+    "exemple": "The talks aim to break the political deadlock."
    },
    {
-    "mot": "outage",
+    "mot": "turnout",
     "langue": "en",
-    "traduction": "panne, interruption de service",
-    "exemple": "A cyber incident caused outages in online services."
+    "traduction": "taux de participation",
+    "exemple": "A high turnout is expected on Sunday."
+   },
+   {
+    "mot": "las urnas",
+    "langue": "es",
+    "traduction": "les urnes",
+    "exemple": "Los ciudadanos acuden hoy a las urnas."
+   },
+   {
+    "mot": "el recuento",
+    "langue": "es",
+    "traduction": "le décompte des voix",
+    "exemple": "El recuento provisional empieza a las 20.00."
    },
    {
     "mot": "la vivienda",
     "langue": "es",
     "traduction": "le logement",
-    "exemple": "La vivienda es una de las principales preocupaciones de los votantes."
+    "exemple": "La crisis de la vivienda preocupa a muchos jóvenes."
    },
    {
-    "mot": "la encuesta",
+    "mot": "la matrícula",
     "langue": "es",
-    "traduction": "le sondage",
-    "exemple": "Las encuestas dan ventaja a la oposición."
-   },
-   {
-    "mot": "el alquiler",
-    "langue": "es",
-    "traduction": "le loyer, la location",
-    "exemple": "El precio del alquiler ha subido mucho."
-   },
-   {
-    "mot": "la mayoría",
-    "langue": "es",
-    "traduction": "la majorité",
-    "exemple": "Ningún partido logró la mayoría absoluta."
+    "traduction": "les effectifs inscrits, l'inscription",
+    "exemple": "La caída de la matrícula provoca el cierre de colegios."
    }
   ],
   "trous": {
    "en": {
-    "texte": "Standard & Poor's has cut France's outlook {1} negative, warning that political instability will make it harder {2} tackle the public deficit. The agency said it {3} closely monitor the budget, {4} investors are worried about rising borrowing costs. {5} the economy shrank in recent quarters, ministers insist that growth will recover {6} next year.",
+    "texte": "Google has {1} building a data centre in Belgium, after a court ruled that the construction was illegal. The row comes {2} a global backlash against such sites, {3} to environmental concerns. Critics argue that they consume {4} energy and water than traditional offices. {5}, the company says it will cooperate {6} the authorities. Local residents, who say they were never properly consulted, welcome the ruling.",
     "blancs": [
      {
       "choix": [
+       "halted",
+       "halt",
+       "halting"
+      ],
+      "bonne": 0,
+      "explication": "Present perfect : has + participe passé (halted)."
+     },
+     {
+      "choix": [
+       "amid",
+       "among",
+       "between"
+      ],
+      "bonne": 0,
+      "explication": "« Amid » signifie « dans un contexte de » ; among et between ne conviennent pas."
+     },
+     {
+      "choix": [
+       "due",
+       "because",
+       "thanks"
+      ],
+      "bonne": 0,
+      "explication": "« Due to » = en raison de ; because exigerait « of »."
+     },
+     {
+      "choix": [
+       "more",
+       "most",
+       "many"
+      ],
+      "bonne": 0,
+      "explication": "Comparatif avec « than » : more energy than."
+     },
+     {
+      "choix": [
+       "However",
+       "Therefore",
+       "Moreover"
+      ],
+      "bonne": 0,
+      "explication": "Connecteur d'opposition : « However » (cependant)."
+     },
+     {
+      "choix": [
+       "with",
        "to",
-       "in",
        "at"
       ],
       "bonne": 0,
-      "explication": "On dit « cut something to » pour indiquer le niveau atteint."
-     },
-     {
-      "choix": [
-       "to",
-       "for",
-       "of"
-      ],
-      "bonne": 0,
-      "explication": "« harder to + verbe » : infinitif après un adjectif."
-     },
-     {
-      "choix": [
-       "would",
-       "will",
-       "is"
-      ],
-      "bonne": 0,
-      "explication": "Discours rapporté au passé (said) : concordance, donc would."
-     },
-     {
-      "choix": [
-       "as",
-       "despite",
-       "unless"
-      ],
-      "bonne": 0,
-      "explication": "« as » introduit la cause ; despite est suivi d'un nom, unless exprime une condition."
-     },
-     {
-      "choix": [
-       "Although",
-       "Despite",
-       "However"
-      ],
-      "bonne": 0,
-      "explication": "Although introduit une concession suivie d'un sujet et d'un verbe."
-     },
-     {
-      "choix": [
-       "by",
-       "since",
-       "during"
-      ],
-      "bonne": 0,
-      "explication": "« by next year » : au plus tard, avec un futur."
+      "explication": "On dit « cooperate with »."
      }
     ]
    },
    "es": {
-    "texte": "Los españoles están llamados {1} las urnas este domingo tras una campaña muy {2}. Las encuestas {3} que el PP y Vox podrían sumar mayoría, aunque dentro {4} margen de error cabe otro resultado. La vivienda es {5} de los temas que más preocupan, {6} los precios del alquiler han subido mucho.",
+    "texte": "Los españoles {1} hoy a las urnas en unas elecciones {2} se espera una alta participación. La campaña ha estado {3} por un duro choque ideológico entre los dos bloques. El recuento provisional empezará {4} las 20.00 horas, {5} se cierren los colegios electorales. Los analistas creen {6} el resultado será muy ajustado en varias provincias.",
     "blancs": [
+     {
+      "choix": [
+       "acuden",
+       "acudan",
+       "acudieron"
+      ],
+      "bonne": 0,
+      "explication": "Présent de l'indicatif pour une action du jour : acuden."
+     },
+     {
+      "choix": [
+       "en las que",
+       "que",
+       "donde"
+      ],
+      "bonne": 0,
+      "explication": "Relatif avec préposition et antécédent féminin pluriel : en las que."
+     },
+     {
+      "choix": [
+       "marcada",
+       "marcado",
+       "marcando"
+      ],
+      "bonne": 0,
+      "explication": "Participe accordé avec « la campaña » : marcada."
+     },
      {
       "choix": [
        "a",
@@ -195,52 +222,25 @@
        "por"
       ],
       "bonne": 0,
-      "explication": "« Llamar a las urnas » : préposition a."
+      "explication": "Pour l'heure : « a las 20.00 »."
      },
      {
       "choix": [
-       "reñida",
-       "reñido",
-       "reñidas"
+       "en cuanto",
+       "mientras",
+       "aunque"
       ],
       "bonne": 0,
-      "explication": "Accord avec campaña (féminin singulier)."
+      "explication": "« En cuanto » (dès que) + subjonctif pour un événement futur."
      },
      {
       "choix": [
-       "señalan",
-       "señala",
-       "señalaba"
+       "que",
+       "de que",
+       "lo que"
       ],
       "bonne": 0,
-      "explication": "Sujet pluriel (las encuestas) au présent."
-     },
-     {
-      "choix": [
-       "del",
-       "de",
-       "en el"
-      ],
-      "bonne": 0,
-      "explication": "« dentro de + el » se contracte en « dentro del »."
-     },
-     {
-      "choix": [
-       "uno",
-       "una",
-       "unos"
-      ],
-      "bonne": 0,
-      "explication": "« uno de los temas » : masculin singulier."
-     },
-     {
-      "choix": [
-       "puesto que",
-       "aunque",
-       "para que"
-      ],
-      "bonne": 0,
-      "explication": "« puesto que » exprime la cause, ici avec l'indicatif."
+      "explication": "« Creer que » + indicatif, sans préposition."
      }
     ]
    }
@@ -248,188 +248,187 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Choisis la phrase correcte : « La France est en récession depuis trois trimestres. »",
+    "question": "Quelle forme est correcte : « The company has been in Brussels ... 2019 » ?",
     "choix": [
-     "France has been in recession for three quarters.",
-     "France is in recession since three quarters.",
-     "France was in recession for three quarters now.",
-     "France has been in recession since three quarters."
+     "since",
+     "for",
+     "from since",
+     "during"
     ],
     "bonne": 0,
-    "explication": "Durée avec le present perfect : « has been … for + durée ». « Since » s'emploie avec un point de départ."
+    "explication": "« Since » introduit un point de départ (2019) ; « for » introduit une durée."
    },
    {
     "langue": "en",
-    "question": "« Actually, the deficit is rising. » Que signifie « actually » ?",
+    "question": "Que signifie « eventually » ?",
     "choix": [
-     "Actuellement",
-     "En fait",
-     "Finalement",
-     "Récemment"
+     "éventuellement",
+     "finalement, à terme",
+     "évidemment",
+     "actuellement"
     ],
     "bonne": 1,
-    "explication": "« Actually » est un faux-ami : il signifie « en fait ». « Actuellement » se dit currently."
+    "explication": "Faux-ami : « eventually » = finalement ; éventuellement se dit « possibly »."
    },
    {
     "langue": "en",
-    "question": "Quelle forme est correcte ? « Les salaires ont moins augmenté que prévu. »",
+    "question": "Choisis la bonne phrase :",
     "choix": [
-     "Wages have risen less than expected.",
-     "Wages have risen fewer than expected.",
-     "Wages has risen less than expected.",
-     "Wages have rose less than expected."
-    ],
-    "bonne": 0,
-    "explication": "Wages est pluriel, et le participe de rise est risen. « Less » convient ici (quantité non dénombrée)."
-   },
-   {
-    "langue": "es",
-    "question": "« El alquiler ___ muy caro en Madrid. » (caractéristique actuelle d'un prix)",
-    "choix": [
-     "es",
-     "está",
-     "hay",
-     "tiene"
+     "The prices has risen",
+     "The prices have risen",
+     "The prices is risen",
+     "The prices have rose"
     ],
     "bonne": 1,
-    "explication": "Pour un état ou une situation constatée à un moment donné, on emploie estar."
+    "explication": "Sujet pluriel : have + participe passé (risen)."
    },
    {
     "langue": "es",
-    "question": "« Trabajo ___ ganar más dinero. » (but)",
+    "question": "Quelle phrase est correcte ?",
     "choix": [
-     "por",
-     "para",
+     "Espero que gana",
+     "Espero que gane",
+     "Espero que ganará",
+     "Espero que ganó"
+    ],
+    "bonne": 1,
+    "explication": "Après « esperar que » exprimant un souhait, on emploie le subjonctif présent : gane."
+   },
+   {
+    "langue": "es",
+    "question": "Que signifie « actualmente » ?",
+    "choix": [
+     "actuellement",
+     "réellement",
+     "finalement",
+     "autrefois"
+    ],
+    "bonne": 0,
+    "explication": "« Actualmente » = actuellement ; réellement se dit « realmente »."
+   },
+   {
+    "langue": "es",
+    "question": "Choisis la bonne préposition : « Voy ... votar ».",
+    "choix": [
      "de",
-     "a"
+     "a",
+     "en",
+     "por"
     ],
     "bonne": 1,
-    "explication": "Para exprime le but ou la finalité. Por exprime la cause."
-   },
-   {
-    "langue": "es",
-    "question": "« Aunque ___ difícil, votaremos. » (hypothèse, incertain)",
-    "choix": [
-     "es",
-     "sea",
-     "fue",
-     "será"
-    ],
-    "bonne": 1,
-    "explication": "Aunque + subjonctif exprime une hypothèse ou une concession non assurée."
+    "explication": "Verbe de mouvement + a + infinitif : voy a votar."
    }
   ],
   "traduction": []
  },
  "plan": {
   "matiere": "Droit (veille juridique)",
-  "sujet": "Vie privée du salarié et pouvoirs de contrôle de l'employeur à l'ère des objets connectés",
-  "analyse": "La vie privée est un droit extrapatrimonial protégé par l'art. 9 du Code civil et l'art. 8 de la CESDH. L'employeur dispose d'un pouvoir de contrôle sur l'activité de ses salariés (caméras, GPS, messagerie). La tension oppose la liberté d'organiser l'activité de l'entreprise au droit du salarié à l'intimité, y compris dans le cadre professionnel.",
-  "problematique": "Dans quelle mesure l'employeur peut-il contrôler ses salariés au moyen d'outils numériques sans porter atteinte à leur vie privée, et quelles conséquences en tire le juge sur la preuve ?",
+  "sujet": "Surveillance des salariés et respect de la vie privée : jusqu'où l'employeur peut-il contrôler ?",
+  "analyse": "La surveillance désigne les moyens de contrôle de l'employeur (caméras, GPS, messagerie). La vie privée est protégée par l'article 9 du Code civil et l'article 8 de la CESDH. La tension oppose le pouvoir de contrôle nécessaire à l'activité de l'entreprise aux libertés individuelles du salarié.",
+  "problematique": "Dans quelle mesure l'intérêt de l'entreprise peut-il justifier une atteinte à la vie privée du salarié ?",
   "parties": [
    {
-    "titre": "Un droit au respect de la vie privée opposable à l'employeur",
+    "titre": "Une vie privée protégée contre les intrusions de l'employeur",
     "sous": [
-     "Le fondement : art. 9 C. civ. et art. 8 CESDH, droit extrapatrimonial",
-     "Les limites du contrôle : finalité légitime, proportionnalité et information du salarié"
+     "Le fondement : article 9 du Code civil et article 8 de la CESDH",
+     "Le contenu protégé : messages personnels, géolocalisation, vie hors du travail"
     ]
    },
    {
-    "titre": "Les sanctions d'un contrôle excessif",
+    "titre": "Des atteintes tolérées sous conditions",
     "sous": [
-     "Le licenciement fondé sur la vie privée est en principe injustifié",
-     "La preuve obtenue à l'insu du salarié : de Cass. soc. 1991 à Ass. plén. 2023"
+     "Un contrôle justifié et proportionné au but poursuivi",
+     "Les conséquences sur la preuve et sur le licenciement"
     ]
    }
   ],
   "exemples": [
-   "Art. 9 C. civ. et art. 8 CESDH (respect de la vie privée)",
-   "Cass. soc. 1991 : preuve par un procédé clandestin jugée illicite",
-   "Ass. plén. 2023 : recevabilité éventuelle d'une preuve déloyale si elle est indispensable et proportionnée"
+   "Article 9 du Code civil et article 8 de la CESDH (respect de la vie privée)",
+   "Preuve déloyale : Cass. soc. 1991 puis Assemblée plénière 2023",
+   "Licenciement fondé sur la vie privée du salarié (article 9 du Code civil)"
   ]
  },
  "cas_pratique": {
-  "faits": "La société Boisfrance, commerçante, a vendu un canapé de 3 200 € à M. Lemoine, un particulier. M. Lemoine refuse de payer et affirme n'avoir jamais commandé. La société produit un bon de commande qu'elle a elle-même rédigé et que M. Lemoine n'a pas signé. Elle verse aussi un courriel de ce dernier, écrit après sa visite du magasin : « Le canapé gris me plaît beaucoup, je vous confirme mon intérêt ». Elle propose enfin le témoignage d'un vendeur du magasin. M. Lemoine soutient que ces éléments ne prouvent pas l'existence d'une commande.",
-  "question": "La société Boisfrance peut-elle prouver la vente par ces éléments ?",
-  "qualification": "Il s'agit d'un acte mixte (commerçant contre particulier) portant sur une vente de plus de 1 500 € que le commerçant doit prouver contre le particulier. Les éléments produits sont un document émanant de la société elle-même, un courriel de M. Lemoine et un témoignage.",
-  "probleme": "Comment un commerçant peut-il prouver contre un non-commerçant un acte juridique d'un montant supérieur à 1 500 € ? Un écrit établi par soi-même, un courriel de l'adversaire et un témoignage suffisent-ils ?",
-  "majeure": "Dans un acte mixte, la liberté de la preuve de l'art. L. 110-3 du Code de commerce ne joue que contre le commerçant. Contre le non-commerçant, le commerçant est soumis au droit commun (art. 1359 C. civ.) : l'acte juridique de plus de 1 500 € se prouve par écrit. Nul ne peut se constituer une preuve à soi-même : le document rédigé par une partie n'a pas de valeur probante contre l'autre. Le témoignage ne peut pas prouver seul. Toutefois, un écrit qui émane de la partie adverse et rend vraisemblable le fait allégué constitue un commencement de preuve par écrit, qui peut être complété par d'autres moyens, dont le témoignage (art. 1362 C. civ.).",
-  "conclusion": "Le bon de commande est un document établi par la société seule : il ne prouve rien contre M. Lemoine. Le témoignage du vendeur est insuffisant seul pour un montant de 3 200 €. Le courriel émane de M. Lemoine, mais il exprime seulement un « intérêt » : il rend la commande vraisemblable sans la prouver certainement. Il peut donc constituer un commencement de preuve par écrit, que le juge pourra compléter par le témoignage et apprécier librement. La société peut ainsi prouver la vente, mais son succès dépend de ce courriel."
+  "faits": "La société Rapidex, spécialisée dans la livraison, installe sans en informer ses chauffeurs un GPS dans chaque camion. Elle suit ainsi les déplacements de Léa même pendant ses pauses et le week-end, lorsqu'elle utilise le véhicule à titre personnel. En consultant les données, le gérant découvre que Léa a rendu visite à un syndicat et à un médecin. Il la licencie en invoquant ces visites, jugées contraires à l'image de l'entreprise. Léa conteste le licenciement et la surveillance.",
+  "question": "La surveillance de Léa et son licenciement sont-ils réguliers ?",
+  "qualification": "Une employeur-société met en place un dispositif de géolocalisation occulte sur une salariée. Elle collecte des données sur des déplacements hors temps de travail. Elle licencie la salariée sur la base d'éléments tirés de sa vie privée.",
+  "probleme": "L'employeur peut-il, au nom de son pouvoir de contrôle, porter atteinte à la vie privée du salarié et fonder un licenciement sur des éléments de sa vie privée ?",
+  "majeure": "Article 9 du Code civil : chacun a droit au respect de sa vie privée. Article 8 de la CESDH : toute ingérence dans la vie privée doit être prévue par la loi, justifiée et proportionnée. Un licenciement fondé sur un fait de la vie privée du salarié porte atteinte à l'article 9 du Code civil.",
+  "conclusion": "La surveillance est occulte et suit Léa hors du temps de travail. Elle est donc disproportionnée et porte atteinte à sa vie privée, en violation de l'article 9 du Code civil et de l'article 8 de la CESDH. Le licenciement fondé sur des visites relevant de sa vie privée est lui aussi irrégulier. Léa peut le contester, et les données ainsi recueillies seront difficilement admises comme preuve."
  },
  "maths": [
   {
-   "titre": "Suite arithmético-géométrique et somme",
-   "niveau": 2,
-   "enonce": "Soit (u_n) définie par u_0 = 10 et, pour tout n ≥ 0, u_(n+1) = (1/2)u_n + 4. 1) Déterminer le point fixe ℓ. 2) Donner u_n en fonction de n. 3) Calculer S_n = u_0 + u_1 + … + u_n en fonction de n.",
+   "titre": "Suite arithmétique et somme de termes consécutifs",
+   "niveau": 1,
+   "enonce": "Soit (u_n) une suite arithmétique avec u_3 = 11 et u_7 = 23. 1) Déterminer la raison r et u_0. 2) Calculer S = u_3 + u_4 + ... + u_20.",
    "etapes": [
-    "Formule : ℓ = b/(1−a) pour u_(n+1) = a u_n + b. Ici a = 1/2 et b = 4, donc ℓ = 4/(1 − 1/2) = 4/(1/2) = 8. Vérification : (1/2)×8 + 4 = 8.",
-    "Formule : u_n = ℓ + (u_0 − ℓ)a^n. Application : u_n = 8 + (10 − 8)(1/2)^n = 8 + 2(1/2)^n.",
-    "Linéarité : S_n = Σ(k=0 à n) 8 + 2 Σ(k=0 à n) (1/2)^k.",
-    "Somme de constantes : (n−p+1)a avec p = 0 et a = 8, donc Σ 8 = 8(n+1).",
-    "Somme géométrique : u_p(1−q^(n−p+1))/(1−q) avec premier terme 1 et q = 1/2, donc Σ (1/2)^k = (1 − (1/2)^(n+1))/(1/2) = 2(1 − (1/2)^(n+1)).",
-    "Donc S_n = 8(n+1) + 4(1 − (1/2)^(n+1)) = 8n + 12 − 4(1/2)^(n+1). Contrôle : n = 0 donne 12 − 2 = 10 = u_0, et n = 1 donne 20 − 1 = 19 = 10 + 9."
+    "Formule : u_n = u_p + (n−p)r. Application : u_7 = u_3 + (7−3)r, donc 23 = 11 + 4r.",
+    "On en déduit 4r = 12, donc r = 3.",
+    "Formule : u_0 = u_3 − 3r. Application : u_0 = 11 − 9 = 2.",
+    "Formule : u_20 = u_3 + (20−3)r. Application : u_20 = 11 + 17×3 = 62.",
+    "Formule de la somme arithmétique : (n−p+1)(u_p+u_n)/2. Application : (20−3+1)(11+62)/2 = 18×73/2 = 9×73 = 657."
    ],
-   "resultat": "ℓ = 8 ; u_n = 8 + 2(1/2)^n ; S_n = 8n + 12 − 4(1/2)^(n+1).",
-   "piege": "Oublier que la somme de k = 0 à n contient n+1 termes (et non n) : c'est le facteur (n−p+1) des formules."
+   "resultat": "r = 3, u_0 = 2 et S = 657.",
+   "piege": "Compter 17 termes au lieu de 18 : il y a n−p+1 termes, pas n−p."
   },
   {
-   "titre": "Sommes arithmétique, géométrique et récurrence",
+   "titre": "Suite arithmético-géométrique et somme",
    "niveau": 3,
-   "enonce": "(u_n) est arithmétique avec u_3 = 11 et u_7 = 23. (v_n) est géométrique avec v_0 = 3 et de raison 2. 1) Déterminer r et u_n. 2) Calculer u_3 + u_4 + … + u_10. 3) Calculer v_2 + … + v_6. 4) Montrer par récurrence que Σ(k=0 à n) u_k = (n+1)(3n+4)/2.",
+   "enonce": "On pose u_0 = 10 et u_{n+1} = (1/2)u_n + 3. 1) Trouver le point fixe ℓ. 2) Donner u_n en fonction de n. 3) Calculer S_n = u_0 + u_1 + ... + u_n.",
    "etapes": [
-    "Formule : u_n = u_p + (n−p)r. Avec p = 3 et n = 7 : 23 = 11 + 4r, donc r = 3. Puis u_0 = u_3 − 3r = 11 − 9 = 2, donc u_n = 2 + 3n.",
-    "Somme arithmétique : (n−p+1)(u_p+u_n)/2. Ici p = 3, n = 10, u_10 = 2 + 30 = 32, donc 8 × (11 + 32)/2 = 8 × 43/2 = 172.",
-    "v_n = v_0 q^n = 3×2^n, donc v_2 = 12. Somme géométrique : u_p(1−q^(n−p+1))/(1−q) avec p = 2, n = 6, q = 2 : 12(1 − 2^5)/(1 − 2) = 12 × (−31)/(−1) = 372.",
-    "Initialisation (n = 0) : la somme vaut u_0 = 2 et la formule donne 1×4/2 = 2. Vrai.",
-    "Hérédité : on suppose Σ(k=0 à n) u_k = (n+1)(3n+4)/2. Alors Σ(k=0 à n+1) u_k = (n+1)(3n+4)/2 + 3(n+1) + 2 = [(n+1)(3n+4) + 6n + 10]/2 = (3n² + 13n + 14)/2.",
-    "Or (n+2)(3(n+1)+4)/2 = (n+2)(3n+7)/2 = (3n² + 13n + 14)/2. La propriété est héréditaire, donc vraie pour tout n."
+    "Formule : ℓ = b/(1−a) avec a = 1/2 et b = 3. Application : ℓ = 3/(1−1/2) = 3/(1/2) = 6.",
+    "Formule : u_n = ℓ + (u_0−ℓ)a^n. Application : u_n = 6 + (10−6)(1/2)^n = 6 + 4(1/2)^n.",
+    "Vérification : u_1 = 6 + 4×1/2 = 8 et directement u_1 = 10/2 + 3 = 8. ✓",
+    "Linéarité : S_n = Σ 6 + 4 Σ (1/2)^k.",
+    "Somme de constantes : (n−p+1)a, ici (n+1)×6. Somme géométrique : u_p(1−q^(n−p+1))/(1−q), ici (1−(1/2)^(n+1))/(1/2) = 2(1−(1/2)^(n+1)).",
+    "Application : S_n = 6(n+1) + 4×2(1−(1/2)^(n+1)) = 6(n+1) + 8(1−(1/2)^(n+1)). Test avec n = 1 : 12 + 8×3/4 = 18 = 10 + 8. ✓"
    ],
-   "resultat": "r = 3, u_n = 2 + 3n ; Σ(k=3 à 10) u_k = 172 ; Σ(k=2 à 6) v_k = 372 ; la formule de récurrence est démontrée.",
-   "piege": "Utiliser (n−p) au lieu de (n−p+1) comme nombre de termes dans une somme de p à n, ou oublier de justifier l'initialisation en récurrence."
+   "resultat": "ℓ = 6, u_n = 6 + 4(1/2)^n et S_n = 6(n+1) + 8(1−(1/2)^(n+1)).",
+   "piege": "Oublier que u_0 − ℓ (et non u_0) multiplie a^n, ou prendre le mauvais nombre de termes (n+1) dans les sommes."
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "question": "Le PIB de la France a reculé sur trois trimestres. Que mesure le PIB ?",
+   "question": "Selon la loi d'Engel, quand le revenu d'un ménage augmente, que devient la part de l'alimentation dans son budget ?",
    "choix": [
-    "La somme des valeurs ajoutées produites sur le territoire, plus impôts moins subventions sur les produits",
-    "Le total des ventes de toutes les entreprises, consommations intermédiaires comprises",
-    "Le patrimoine total des ménages et des entreprises",
-    "Le niveau de bien-être de la population"
+    "Elle diminue",
+    "Elle augmente",
+    "Elle reste identique",
+    "Elle devient nulle"
    ],
    "bonne": 0,
-   "explication": "Le PIB additionne les valeurs ajoutées (production moins consommations intermédiaires), pour éviter les doubles comptes. Il ne mesure ni le patrimoine ni le bien-être.",
-   "id": "a73",
-   "lien": "https://www.franceinfo.fr/economie/croissance/un-calcul-technique-qui-illustre-un-decrochage-economique-que-signifie-l-annonce-de-l-entree-en-recession-de-la-france_8303169.html#xtor=RSS-3-%5Beconomie%5D"
+   "explication": "Engel (1857) a observé que la part des dépenses alimentaires diminue quand le revenu augmente. Une hausse des prix alimentaires pèse donc davantage sur les ménages modestes.",
+   "id": "a39",
+   "lien": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html"
   },
   {
    "matiere": "droit",
-   "question": "Marine Le Pen propose d'aggraver les peines pour recel de violation du secret de l'instruction. Qui est compétent pour fixer les peines des délits ?",
+   "question": "Dans l'affaire libyenne, la condamnation a fait l'objet d'un appel. Quel est l'effet de l'appel ?",
    "choix": [
-    "La loi, selon l'art. 34 de la Constitution",
-    "Le pouvoir réglementaire seul, par décret",
-    "Le juge, par la jurisprudence",
-    "Le Conseil d'État, par un avis"
+    "L'affaire est rejugée en fait et en droit par la cour d'appel",
+    "Seule l'application du droit est vérifiée",
+    "L'affaire est portée devant la CEDH",
+    "Le jugement de première instance est définitif"
    ],
    "bonne": 0,
-   "explication": "L'art. 34 de la Constitution réserve à la loi la détermination des crimes, des délits et des peines. Un règlement ne peut donc pas les créer.",
-   "id": "a64",
-   "lien": "https://www.lemonde.fr/societe/article/2026/11/27/journalistes-et-secret-de-l-instruction-comprendre-ce-que-dit-le-droit-apres-les-declarations-de-marine-le-pen_6815927_3224.html"
+   "explication": "La cour d'appel, deuxième degré de juridiction, rejuge l'affaire en fait et en droit. La Cour de cassation, elle, ne contrôle que l'application du droit.",
+   "id": "a4",
+   "lien": "https://www.lemonde.fr/societe/article/2026/11/29/nicolas-sarkozy-apres-deux-proces-et-vingt-jours-de-prison-sera-t-il-de-nouveau-condamne-dans-l-affaire-libyenne_6816236_3224.html"
   },
   {
    "matiere": "mgmt",
-   "question": "BYD rachète une usine pour produire en Europe. Avec la RBV (E. Penrose), comment qualifier cette usine ?",
+   "question": "En proposant des billets de train dans son application, Uber s'engage dans quelle logique de la matrice d'Ansoff ?",
    "choix": [
-    "Une ressource tangible, potentiellement source d'avantage concurrentiel selon VRIO",
-    "Une ressource intangible comme la réputation",
-    "Une capacité dynamique au sens de Teece",
-    "Une barrière à la sortie de la matrice BCG"
+    "Diversification",
+    "Pénétration de marché",
+    "Recentrage",
+    "Externalisation"
    ],
    "bonne": 0,
-   "explication": "Une usine est une ressource matérielle donc tangible. Selon VRIO (Barney), elle crée un avantage si elle est de valeur, rare, difficile à imiter et bien exploitée par l'organisation.",
-   "id": "a66",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/27/comment-byd-a-remporte-la-bataille-entre-constructeurs-chinois-pour-racheter-l-usine-d-ineos-automotive-en-moselle_6815921_3234.html"
+   "explication": "Il s'agit d'une extension vers de nouvelles activités, éloignées du métier d'origine : c'est une diversification. Elle s'inscrit dans la construction d'un écosystème de services.",
+   "id": "a55",
+   "lien": "https://www.franceinfo.fr/replay-radio/nouveau-monde/vente-de-billets-de-train-la-strategie-d-uber-pour-devenir-incontournable_8281853.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ]
 }

@@ -13,6 +13,12 @@ const APPS = {
   youtube: { n: "YouTube", u: "youtube://" },
 };
 const MATS = { eco: "Éco", droit: "Droit", mgmt: "Mgmt" };
+const CHAP = {
+  "eco|Intro": "Qu'est-ce que l'éco ?", "eco|T1 C1": "Créer de la richesse", "eco|T1 C2": "Système productif", "eco|T1 C3": "Relations entre agents",
+  "droit|T1 C1": "Droit et entreprise", "droit|T1 C2": "Sources du droit", "droit|T1 C3": "Justice et preuve",
+  "mgmt|C1": "Cadre stratégique", "mgmt|C2": "RSE et gouvernance", "mgmt|C3": "Diagnostic externe", "mgmt|C4": "Diagnostic interne", "mgmt|C5": "Stratégies globales",
+};
+const chKey = (q) => q.m + "|" + q.ch;
 
 // ---------- stockage local (protégé : marche aussi en navigation privée) ----------
 const store = {
@@ -111,7 +117,11 @@ function minutesJusquA6h() {
 function pausesSemaine() { const lim = Date.now() - 7 * 864e5; return store.get("pauses", []).filter((t) => t > lim); }
 
 // ---------- rendu ----------
-const S = { mode: params.get("mode") || (location.hash === "#setup" ? "setup" : "piege"), app: APPS[params.get("app")] ? params.get("app") : null };
+const S = { mode: params.get("mode") || (location.hash === "#setup" ? "setup" : "piege"), app: APPS[params.get("app")] ? params.get("app") : null,
+  khMat: store.get("khMat", ""), khCh: store.get("khCh", []) };
+function chapitres() { const out = []; for (const q of Q) { const k = chKey(q); if ((!S.khMat || q.m === S.khMat) && !out.includes(k)) out.push(k); } return out; }
+function poolKholle() { const sel = S.khCh.filter((k) => chapitres().includes(k)); return Q.filter((q) => (!S.khMat || q.m === S.khMat) && (!sel.length || sel.includes(chKey(q)))); }
+function libelleKholle() { const sel = S.khCh.filter((k) => chapitres().includes(k)); return sel.length ? sel.map((k) => `${MATS[k.split("|")[0]]} ${k.split("|")[1]}`).join(", ") : (MATS[S.khMat] || "Tout") ; }
 
 function entete(right) {
   const j = store.get("jour", {}); const n = j.d === today() ? j.ok : 0;
@@ -201,7 +211,7 @@ function statsView() {
     <p class="sub">${vus}/${Q.length} questions vues · ${maitr} bien ancrées</p>
     <div class="bar"><i style="width:${Q.length ? (maitr / Q.length) * 100 : 0}%"></i></div>
     <table class="hist">${parMat}</table></div>
-    ${kh.length ? `<div class="card"><h2>Tes khôlles</h2><table class="hist">${kh.slice(0, 8).map((k) => `<tr><td>${esc(k.d)} · ${esc(MATS[k.m] || "Tout")}</td><td>${esc(k.note)}/20</td></tr>`).join("")}</table></div>` : ""}
+    ${kh.length ? `<div class="card"><h2>Tes khôlles</h2><table class="hist">${kh.slice(0, 8).map((k) => `<tr><td>${esc(k.d)} · ${esc(k.lib || MATS[k.m] || "Tout")}</td><td>${esc(k.note)}/20</td></tr>`).join("")}</table></div>` : ""}
     <div class="card"><h2>Ce que tu rates</h2>${e.length ? e.slice(0, 12).map((x) => `<p><b>${esc(x.q)}</b><br><span class="mine">${esc(x.rep)}</span></p>`).join("") : `<p class="sub">Rien pour l'instant.</p>`}</div>`;
 }
 
@@ -263,11 +273,16 @@ function setupView() {
 
 function khMenuView() {
   const hist = store.get("kholles", []);
+  const chs = chapitres(), n = poolKholle().length;
   return `<div class="card"><h2>🎙️ Khôlle orale</h2>
     <p class="sub">5 questions lues à voix haute. Tu réponds en dictant, le colleur relance quand il manque une notion, note sur 20 à la fin.</p>
+    <div class="label">Matière</div>
     <div class="chips">${[["", "Tout"], ...Object.entries(MATS)].map(([k, n]) => `<button class="chip ${S.khMat === k ? "on" : ""}" data-khmat="${k}">${n}</button>`).join("")}</div>
-    <div class="btns"><button class="btn primary" data-act="khgo">Lancer la khôlle</button></div>
-    ${hist.length ? `<p class="hint">Dernière : ${esc(hist[0].note)}/20 (${esc(MATS[hist[0].m] || "Tout")}, ${esc(hist[0].d)})</p>` : ""}</div>`;
+    <div class="label">Chapitres ${S.khCh.some((k) => chs.includes(k)) ? "" : "· tous"}</div>
+    <div class="chips">${chs.map((k) => { const [m, ch] = k.split("|"); return `<button class="chip ${S.khCh.includes(k) ? "on" : ""}" data-khch="${esc(k)}">${S.khMat ? "" : MATS[m] + " "}${esc(ch)} <small>· ${esc(CHAP[k] || "")}</small></button>`; }).join("")}</div>
+    <p class="hint">Touche un ou plusieurs chapitres. Aucun touché = tout le programme de la matière. ${n} question${n > 1 ? "s" : ""} disponible${n > 1 ? "s" : ""}.</p>
+    <div class="btns"><button class="btn primary" data-act="khgo" ${n ? "" : "disabled"}>Lancer la khôlle${n && n < 5 ? ` (${n} questions)` : ""}</button></div>
+    ${hist.length ? `<p class="hint">Dernière : ${esc(hist[0].note)}/20 (${esc(hist[0].lib || MATS[hist[0].m] || "Tout")}, ${esc(hist[0].d)})</p>` : ""}</div>`;
 }
 
 function khFinView(k) {
@@ -327,7 +342,7 @@ function juger(g) {
     KH.res.push({ q: C.q, g }); KH.i++;
     if (KH.i >= KH.list.length) {
       const pts = KH.res.reduce((a, r) => a + (r.g === "juste" ? 1 : r.g === "moitie" ? 0.5 : 0), 0);
-      const h = store.get("kholles", []); h.unshift({ d: today(), m: KH.m, note: Math.round((pts / KH.res.length) * 40) / 2 }); store.set("kholles", h.slice(0, 40));
+      const h = store.get("kholles", []); h.unshift({ d: today(), m: KH.m, lib: KH.lib, note: Math.round((pts / KH.res.length) * 40) / 2 }); store.set("kholles", h.slice(0, 40));
     } else { C = { q: KH.list[KH.i], answers: [], relance: null, used: 0, res: null }; }
     render(); if (KH.i < KH.list.length) lire(C.q.q); return;
   }
@@ -339,14 +354,15 @@ function juger(g) {
 function lancerKholle() {
   const list = []; const used = new Set();
   for (let i = 0; i < 5; i++) {
-    const pool = Q.filter((q) => (!S.khMat || q.m === S.khMat) && !used.has(q.id));
+    const pool = poolKholle().filter((q) => !used.has(q.id));
     if (!pool.length) break;
     const srs = store.get("srs", {}), now = Date.now();
     const due = pool.filter((q) => srs[q.id] && srs[q.id].due <= now);
     const src = due.length && Math.random() < 0.6 ? due : pool;
     const q = src[Math.floor(Math.random() * src.length)]; used.add(q.id); list.push(q);
   }
-  KH = { m: S.khMat || "", list, i: 0, res: [] };
+  if (!list.length) return;
+  KH = { m: S.khMat || "", lib: libelleKholle(), list, i: 0, res: [] };
   C = { q: list[0], answers: [], relance: null, used: 0, res: null };
   render(); lire(C.q.q);
 }
@@ -361,7 +377,8 @@ document.addEventListener("click", (e) => {
   else if (d.act === "encore") { nouvelleQuestion(); render(); }
   else if (d.open) { lancerRaccourci(PASS_MIN, APPS[d.open].u); }
   else if (d.go) { S.mode = d.go; if (d.go === "kholle") KH = null; if (d.go === "piege" && (!C || C.passe || KH)) { KH = null; nouvelleQuestion(); } history.replaceState(null, "", location.pathname + (d.go === "piege" ? (S.app ? `?app=${S.app}` : "") : `?mode=${d.go}`)); render(); scrollTo(0, 0); }
-  else if (d.khmat !== undefined) { S.khMat = d.khmat; render(); }
+  else if (d.khmat !== undefined) { S.khMat = d.khmat; S.khCh = []; store.set("khMat", S.khMat); store.set("khCh", S.khCh); render(); }
+  else if (d.khch) { const k = d.khch; S.khCh = S.khCh.includes(k) ? S.khCh.filter((x) => x !== k) : [...S.khCh, k]; store.set("khCh", S.khCh); render(); }
   else if (d.act === "khgo") lancerKholle();
   else if (d.pause !== undefined) {
     const v = d.pause;

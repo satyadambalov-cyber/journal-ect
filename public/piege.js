@@ -12,11 +12,12 @@ const APPS = {
   tiktok: { n: "TikTok", u: "snssdk1233://" },
   youtube: { n: "YouTube", u: "youtube://" },
 };
-const MATS = { eco: "Éco", droit: "Droit", mgmt: "Mgmt" };
+const MATS = { eco: "Éco", droit: "Droit", mgmt: "Mgmt", maths: "Maths" };
 const CHAP = {
   "eco|Intro": "Qu'est-ce que l'éco ?", "eco|T1 C1": "Créer de la richesse", "eco|T1 C2": "Système productif", "eco|T1 C3": "Relations entre agents",
   "droit|T1 C1": "Droit et entreprise", "droit|T1 C2": "Sources du droit", "droit|T1 C3": "Justice et preuve",
   "mgmt|C1": "Cadre stratégique", "mgmt|C2": "RSE et gouvernance", "mgmt|C3": "Diagnostic externe", "mgmt|C4": "Diagnostic interne", "mgmt|C5": "Stratégies globales",
+  "maths|C5": "Modéliser et dénombrer", "maths|C6": "Probas conditionnelles",
 };
 const chKey = (q) => q.m + "|" + q.ch;
 
@@ -274,7 +275,7 @@ function setupView() {
 function khMenuView() {
   const hist = store.get("kholles", []);
   const chs = chapitres(), n = poolKholle().length;
-  return `<div class="card"><h2>🎙️ Khôlle orale</h2>
+  return `<div class="card"><h2>🎙️ Colleur ECT</h2>
     <p class="sub">5 questions lues à voix haute. Tu réponds en dictant, le colleur relance quand il manque une notion, note sur 20 à la fin.</p>
     <div class="label">Matière</div>
     <div class="chips">${[["", "Tout"], ...Object.entries(MATS)].map(([k, n]) => `<button class="chip ${S.khMat === k ? "on" : ""}" data-khmat="${k}">${n}</button>`).join("")}</div>

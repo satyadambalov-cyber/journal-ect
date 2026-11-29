@@ -721,24 +721,33 @@ function cours() {
   if (m === "methodes") return chips + methodes();
   if (!fichesReady()) return chips + loading("Chargement des fiches…");
   const d = state.fiches[m], q = norm(state.coursQ || ""), rev = store.get("coursRev", false), open = store.get("coursOpen", {}), th = m !== "maths" && store.get("coursTh", false);
+  // Droit : deux blocs séparés. « Majeures » = le cours (article : règle en une ligne + définitions) ; « Cas pratiques » = les situations type.
+  const dv = m === "droit" ? store.get("droitVue", "maj") : null, cas = dv === "cas";
+  const isCas = (g) => /^Cas pratiques/.test(g.h);
   let html = "", hits = 0;
   d.chapters.forEach((ch, ci) => {
     let inner = "";
+    if (dv === "maj" && !th) (ch.maj || []).forEach((g) => {
+      const items = g.items.filter((it) => !q || norm(it.k + " " + it.r).includes(q));
+      if (items.length) { hits += items.length; inner += `<h4 class="gh">${g.h}</h4>` + items.map((it) => `<div class="it mj" data-it><div class="k"><span class="ref">${it.k}</span></div><p class="t">${it.r}</p></div>`).join(""); }
+    });
     ch.groups.forEach((g) => {
+      if (dv && isCas(g) !== cas) return;
       const items = g.items.filter((it) => (!th || it.th) && (!q || norm([it.k, it.s, it.a, it.th, it.pd, it.t, it.u, it.n, it.f, it.c, it.ex].join(" ")).includes(q)));
       if (items.length) { hits += items.length; inner += `<h4 class="gh">${g.h}</h4>` + items.map((it) => ficheItem(it, d.uLabel, m, th)).join(""); }
     });
     if (q && !inner) return;
-    if (!q && !th && ch.box) inner += `<div class="box"><div class="bt">${ch.box.title}</div>${ch.box.lines ? `<ol>${ch.box.lines.map((l) => `<li>${l}</li>`).join("")}</ol>` : ""}${ch.box.table ? tableHTML(ch.box.table) : ""}</div>`;
+    if (!q && !th && !cas && ch.box) inner += `<div class="box"><div class="bt">${ch.box.title}</div>${ch.box.lines ? `<ol>${ch.box.lines.map((l) => `<li>${l}</li>`).join("")}</ol>` : ""}${ch.box.table ? tableHTML(ch.box.table) : ""}</div>`;
     if (!q && !th && ch.qra) inner += `<div class="box"><div class="bt">Sujet de QRA type</div><p><b>${ch.qra.sujet}</b></p><ol>${ch.qra.plan.map((p) => `<li>${p}</li>`).join("")}</ol></div>`;
     const id = `${m}-${ci}`;
     html += `<details class="card fch" data-fch="${id}" ${q || (open[id] ?? ci === 0) ? "open" : ""} style="--c:${RUB[m]?.c || "var(--maths)"}"><summary><span class="chk">${ch.k}</span><h3>${ch.title}</h3><p class="resume trad">${ch.sub}</p></summary><div class="body">${inner}</div></details>`;
   });
-  if (!q && !th && d.extra) html += `<details class="card fch" data-fch="${m}-x" ${open[m + "-x"] ? "open" : ""}><summary><span class="chk">Mémo</span><h3>${d.extra.title}</h3></summary><div class="body">${tableHTML(d.extra.table)}</div></details>`;
+  if (!q && !th && !cas && d.extra) html += `<details class="card fch" data-fch="${m}-x" ${open[m + "-x"] ? "open" : ""}><summary><span class="chk">Mémo</span><h3>${d.extra.title}</h3></summary><div class="body">${tableHTML(d.extra.table)}</div></details>`;
   if (q && !hits) html += `<div class="empty"><p>Rien pour « ${esc(state.coursQ)} » ici. Essaie une autre matière.</p></div>`;
-  return chips + `<p class="lead">${d.lead}</p>
+  const vue = dv ? `<div class="chips seg">${[["maj", "Majeures"], ["cas", "Cas pratiques"]].map(([k, v]) => `<button class="chip ${k === dv ? "on" : ""}" data-dvue="${k}">${v}</button>`).join("")}</div>` : "";
+  return chips + vue + `<p class="lead">${cas ? d.leadCas : d.lead}</p>
     <input id="coursq" class="search" type="search" placeholder="Chercher (ex. 55, QPC, Porter, PIB, somme)" value="${esc(state.coursQ || "")}">
-    <div class="chips">${m !== "maths" ? `<button class="chip ${th ? "on" : ""}" data-cth>${th ? "✓ " : ""}Théorisations seules</button>` : ""}<button class="chip ${rev ? "on" : ""}" data-crev>${rev ? "✓ " : ""}Mode révision : touche pour révéler</button></div>
+    <div class="chips">${m !== "maths" && !cas ? `<button class="chip ${th ? "on" : ""}" data-cth>${th ? "✓ " : ""}Théorisations seules</button>` : ""}<button class="chip ${rev ? "on" : ""}" data-crev>${rev ? "✓ " : ""}Mode révision : touche pour révéler</button></div>
     <div class="fiches ${rev ? "rev" : ""}">${html}</div>`;
 }
 
@@ -1178,6 +1187,7 @@ $("#view").addEventListener("click", (e) => {
   // fiches de cours
   if ((el = at("data-cmat"))) { state.coursMat = el.dataset.cmat; store.set("coursMat", state.coursMat); state.coursQ = ""; return render(); }
   if (at("data-cth")) { store.set("coursTh", !store.get("coursTh", false)); return keep(); }
+  if ((el = at("data-dvue"))) { store.set("droitVue", el.dataset.dvue); state.coursQ = ""; return render(); }
   if (at("data-crev")) { store.set("coursRev", !store.get("coursRev", false)); return keep(); }
   if ((el = at("data-it")) && el.closest(".fiches.rev") && !t.closest("summary")) { el.classList.toggle("shown"); return; }
   // carnet d'erreurs
@@ -1266,7 +1276,7 @@ $("#view").addEventListener("click", (e) => {
 
   if (t.id === "export") {
     const data = {};
-    for (const k of ["answers", "stats", "history", "read", "leitner", "newDay", "agenda", "actif", "vus", "pieges", "concours", "qcmHist", ...Object.keys(QCMS).map((k) => `qcm:${k}`), "erreurs", "todo", "kholleHist", "relu", "jeuRec", "coursMat", "coursRev", "lang"]) data[k] = store.get(k, null);
+    for (const k of ["answers", "stats", "history", "read", "leitner", "newDay", "agenda", "actif", "vus", "pieges", "concours", "qcmHist", ...Object.keys(QCMS).map((k) => `qcm:${k}`), "erreurs", "todo", "kholleHist", "relu", "jeuRec", "coursMat", "coursRev", "droitVue", "lang"]) data[k] = store.get(k, null);
     for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith("ect:trous:")) data[k.slice(4)] = store.get(k.slice(4)); }
     const txt = JSON.stringify(data);
     navigator.clipboard?.writeText(txt).then(() => alert("Progression copiée. Colle-la dans une note pour la sauvegarder."), () => prompt("Copie ce texte :", txt));

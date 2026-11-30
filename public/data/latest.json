@@ -1,246 +1,243 @@
 {
  "quiz_version": 2,
- "date": "2026-11-29",
- "genere_le": "2026-11-29T05:32:56.190Z",
+ "date": "2026-11-30",
+ "genere_le": "2026-11-30T05:48:09.928Z",
  "modele": "claude-sonnet-5-5",
  "notion_du_jour": {
-  "titre": "La diversification et la matrice d'Ansoff",
-  "definition": "La diversification consiste, pour une entreprise, à se développer dans de nouvelles activités qui ne relèvent pas de son métier d'origine. La matrice d'Ansoff croise deux axes, produits (actuels ou nouveaux) et marchés (actuels ou nouveaux). Elle distingue la pénétration de marché, le développement de marché, le développement de produit et la diversification. La diversification est la case la plus risquée, car l'entreprise ne maîtrise ni le produit ni le marché.",
-  "exemple": "Une plateforme de VTC qui vend aussi des billets de train propose un produit nouveau sur un marché en partie nouveau pour elle : c'est de la diversification.",
-  "matiere": "Management"
+  "titre": "Pouvoir d'achat",
+  "definition": "Le pouvoir d'achat désigne la quantité de biens et services qu'un ménage peut acheter avec son revenu. Il augmente quand le revenu progresse plus vite que les prix, et il baisse dans le cas inverse. Ne pas le confondre avec le niveau de vie, qui compare les revenus disponibles après avoir tenu compte de la taille du ménage. Pour un salarié, on suit donc l'évolution du revenu nominal (en euros) et celle des prix.",
+  "exemple": "Si le smic augmente de 1,6 % alors que les prix augmentent d'environ 1 %, le pouvoir d'achat des salariés au smic progresse d'environ 0,6 point. La hausse de 1 % ne fait que compenser l'inflation.",
+  "matiere": "Économie"
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a39",
+    "id": "a92",
     "theme": "Inflation et monnaie",
-    "titre": "Alimentation : le ministre du Commerce juge une hausse des prix « inévitable »",
-    "resume": "Selon l'Insee, les prix alimentaires ont progressé de 1,3 % sur un an en novembre. Les produits frais ont fortement augmenté, de 9,4 % par rapport à novembre 2025. Le ministre du Commerce estime qu'une nouvelle hausse est inévitable.",
-    "contexte": "L'alimentation est un poste de dépense incontournable. Quand ses prix montent, le pouvoir d'achat des ménages se réduit, surtout celui des plus modestes. Le sujet permet d'illustrer des notions de cours sur la consommation.",
+    "titre": "Smic : un coup de pouce d'au moins 0,6 % au 1er décembre",
+    "resume": "Le gouvernement a annoncé le 9 novembre une hausse de 1,6 % du salaire minimum au 1er décembre. Elle se décompose en environ 1 % de hausse automatique liée à l'inflation et 0,6 % de coup de pouce. Le ministre du Travail confirme que le coup de pouce sera d'« au moins 0,6 % ».",
+    "contexte": "Le smic est indexé sur l'inflation : sa revalorisation automatique protège le pouvoir d'achat des salariés les moins payés. Le coup de pouce est une hausse supplémentaire décidée par le gouvernement, qui améliore ce pouvoir d'achat. Ces hausses se discutent en même temps que les mobilisations sur les salaires.",
     "notions": [
      "Pouvoir d'achat",
-     "Lois d'Engel",
-     "Élasticités",
-     "Effet revenu / effet de substitution"
+     "Niveau de vie",
+     "Revenu disponible"
     ],
-    "copie": "En QRA, utilise-le en accroche pour montrer que la hausse du prix d'un bien de première nécessité pèse plus lourd chez les ménages modestes. Appuie-toi sur la loi d'Engel : la part de l'alimentation dans le budget diminue quand le revenu augmente. Tu peux aussi mentionner l'élasticité-prix faible de la demande alimentaire.",
-    "niveau": 2,
-    "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html",
-    "date": "2026-11-28T22:52:29.000Z",
-    "titre_original": "Le ministre du commerce, Serge Papin, juge « inévitable » une hausse des prix des produits alimentaires"
+    "copie": "Pour une QRA sur le pouvoir d'achat, utilise la distinction entre hausse nominale et hausse réelle. Une partie de la hausse compense l'inflation et l'autre crée un gain réel. Tu peux l'employer comme exemple d'accroche pour expliquer pourquoi revenu nominal et pouvoir d'achat ne se confondent pas.",
+    "niveau": 1,
+    "source": "franceinfo",
+    "lien": "https://www.franceinfo.fr/economie/le-coup-de-pouce-au-smic-sera-d-au-moins-0-6-confirme-le-ministre-du-travail_8305569.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-11-29T10:02:13.000Z",
+    "titre_original": "Le coup de pouce au smic sera d'\"au moins 0,6 %\", confirme le ministre du Travail"
    }
   ],
   "droit": [
    {
-    "id": "a4",
+    "id": "a100",
     "theme": "Sources et institutions du droit",
-    "titre": "Affaire libyenne : la cour d'appel rendra son arrêt lundi 30 novembre",
-    "resume": "L'ancien chef de l'État avait été condamné pour « association de malfaiteurs » dans l'affaire du financement libyen de la campagne de 2007. Il a fait appel. Un second procès s'est tenu au printemps. La cour d'appel rend son arrêt lundi.",
-    "contexte": "L'affaire illustre l'organisation de la justice en degrés de juridiction. L'appel permet de rejuger l'affaire en fait et en droit. Après l'arrêt d'appel, il reste la possibilité d'un pourvoi en cassation.",
+    "titre": "Arnaques bancaires : à quelles conditions les victimes sont-elles remboursées ?",
+    "resume": "Les fraudes au président ou aux faux investissements se multiplient. Les juges tentent d'adapter leurs solutions à ces nouveaux modes opératoires des escrocs. Le remboursement de la victime dépend du statut de l'opération en cause.",
+    "contexte": "Quand la loi ne prévoit pas toutes les situations nouvelles, ce sont les décisions des juges qui précisent comment appliquer les règles. C'est la jurisprudence. Elle est une source du droit à côté de la loi, et elle évolue avec la société.",
     "notions": [
-     "Appel",
-     "Trois degrés de juridiction",
-     "Cour de cassation",
-     "Effets du jugement"
+     "Jurisprudence",
+     "Règle de droit",
+     "Sécurité juridique"
     ],
-    "copie": "Utilise-la comme exemple concret du double degré de juridiction. Elle montre que l'appel rejuge les faits comme le droit. Tu peux la citer pour distinguer l'appel du pourvoi en cassation, qui ne juge que l'application du droit.",
+    "copie": "En veille juridique ou en cas pratique, cet exemple montre le rôle de la jurisprudence dans l'adaptation du droit aux pratiques nouvelles. Tu peux en faire un exemple pour expliquer qu'une règle peut être précisée par les juges. Reste prudent : l'article ne donne pas le détail des décisions, donc ne cite aucune solution précise.",
     "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/societe/article/2026/11/29/nicolas-sarkozy-apres-deux-proces-et-vingt-jours-de-prison-sera-t-il-de-nouveau-condamne-dans-l-affaire-libyenne_6816236_3224.html",
-    "date": "2026-11-29T05:00:26.000Z",
-    "titre_original": "Nicolas Sarkozy, après deux procès et vingt jours de prison, sera-t-il de nouveau condamné dans l’affaire libyenne ?"
+    "lien": "https://www.lemonde.fr/argent/article/2026/11/29/arnaques-bancaires-a-quelles-conditions-les-victimes-sont-elles-remboursees_6816238_1657007.html",
+    "date": "2026-11-29T05:00:32.000Z",
+    "titre_original": "Arnaques bancaires : à quelles conditions les victimes sont-elles remboursées ?"
    }
   ],
   "mgmt": [
    {
-    "id": "a55",
-    "theme": "Stratégie d'entreprise",
-    "titre": "Uber vend des billets de train : une stratégie d'écosystème",
-    "resume": "À partir du lundi 30 novembre, les utilisateurs d'Uber pourront réserver leurs billets de train dans l'application. Le groupe américain veut diversifier ses activités. Il cherche aussi à construire un écosystème de services dont les consommateurs auraient de plus en plus de mal à se passer.",
-    "contexte": "L'entreprise étend son offre au-delà de son métier d'origine. Elle vise à rendre ses clients plus fidèles en leur proposant de nombreux services au même endroit. C'est un cas typique de stratégie globale.",
+    "id": "a22",
+    "theme": "Concurrence et marchés",
+    "titre": "Les négociations commerciales sur les prix alimentaires s'ouvrent dans un climat tendu",
+    "resume": "Les négociations annuelles entre industriels de l'agroalimentaire et distributeurs démarrent mardi et se termineront fin février 2027. Elles s'annoncent tendues, en pleine crise du pouvoir d'achat et du monde agricole. Elles doivent se traduire par une hausse des prix à partir du 1er mars 2027.",
+    "contexte": "Les distributeurs achètent aux industriels, qui achètent eux-mêmes aux agriculteurs. Chaque acteur essaie de faire valoir ses coûts et sa marge dans la négociation. Le rapport de force détermine le prix final payé par le consommateur.",
     "notions": [
-     "Diversification",
-     "Matrice d'Ansoff",
-     "Écosystème d'affaires",
-     "Corporate strategy"
+     "Pouvoir de négociation",
+     "5 (+1) forces (M. Porter)",
+     "Accroître son pouvoir de marché"
     ],
-    "copie": "En étude de cas, mobilise-la pour justifier un choix de diversification. Place-la dans la matrice d'Ansoff et discute le risque associé. Rattache-la à la notion d'écosystème d'affaires de J. Moore : l'entreprise s'entoure de partenaires et de services complémentaires.",
+    "copie": "En étude de cas, applique le pouvoir de négociation des clients et des fournisseurs de Porter. Les distributeurs sont des clients puissants pour les industriels, et les industriels sont les fournisseurs des distributeurs. Conclus sur l'effet de ce rapport de force sur l'attractivité du secteur pour les industriels.",
     "niveau": 2,
-    "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/replay-radio/nouveau-monde/vente-de-billets-de-train-la-strategie-d-uber-pour-devenir-incontournable_8281853.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-11-28T17:00:01.000Z",
-    "titre_original": "Vente de billets de train&#xA0;: la strat&#xE9;gie d'Uber pour devenir incontournable"
+    "source": "Le Monde",
+    "lien": "https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html",
+    "date": "2026-11-30T04:30:06.000Z",
+    "titre_original": "Les négociations commerciales sur les prix alimentaires s’ouvrent en pleines crises du pouvoir d’achat et du monde agricole"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "data centre",
+    "mot": "price cap",
     "langue": "en",
-    "traduction": "centre de données",
-    "exemple": "The data centre uses a lot of electricity."
+    "traduction": "plafonnement des prix",
+    "exemple": "The price cap will rise in January."
    },
    {
-    "mot": "backlash",
+    "mot": "household",
     "langue": "en",
-    "traduction": "réaction hostile, contrecoup",
-    "exemple": "There is a growing backlash against the project."
+    "traduction": "ménage",
+    "exemple": "Households are worried about energy bills."
    },
    {
-    "mot": "deadlock",
+    "mot": "pay penalty",
     "langue": "en",
-    "traduction": "impasse",
-    "exemple": "The talks aim to break the political deadlock."
+    "traduction": "écart de salaire défavorable",
+    "exemple": "Graduates from poor backgrounds face a pay penalty."
    },
    {
-    "mot": "turnout",
+    "mot": "to widen",
     "langue": "en",
-    "traduction": "taux de participation",
-    "exemple": "A high turnout is expected on Sunday."
+    "traduction": "s'élargir, creuser",
+    "exemple": "The gap between rich and poor is widening."
    },
    {
-    "mot": "las urnas",
+    "mot": "la tarifa",
     "langue": "es",
-    "traduction": "les urnes",
-    "exemple": "Los ciudadanos acuden hoy a las urnas."
+    "traduction": "le tarif",
+    "exemple": "Telefónica subirá sus tarifas en enero."
    },
    {
-    "mot": "el recuento",
+    "mot": "la inflación",
     "langue": "es",
-    "traduction": "le décompte des voix",
-    "exemple": "El recuento provisional empieza a las 20.00."
+    "traduction": "l'inflation",
+    "exemple": "La subida es inferior a la inflación."
+   },
+   {
+    "mot": "los comicios",
+    "langue": "es",
+    "traduction": "les élections",
+    "exemple": "Los comicios generales se celebraron el domingo."
    },
    {
     "mot": "la vivienda",
     "langue": "es",
     "traduction": "le logement",
-    "exemple": "La crisis de la vivienda preocupa a muchos jóvenes."
-   },
-   {
-    "mot": "la matrícula",
-    "langue": "es",
-    "traduction": "les effectifs inscrits, l'inscription",
-    "exemple": "La caída de la matrícula provoca el cierre de colegios."
+    "exemple": "La vivienda es inaccesible para muchos jóvenes."
    }
   ],
   "trous": {
    "en": {
-    "texte": "Google has {1} building a data centre in Belgium, after a court ruled that the construction was illegal. The row comes {2} a global backlash against such sites, {3} to environmental concerns. Critics argue that they consume {4} energy and water than traditional offices. {5}, the company says it will cooperate {6} the authorities. Local residents, who say they were never properly consulted, welcome the ruling.",
+    "texte": "The Chancellor is expected to advise households to fix their energy prices {1} a substantial increase in the price cap {2} January. The intervention is rare, {3} governments usually avoid telling consumers what to do. Critics say that fixing a tariff could cost more if prices {4} next year, {5} supporters argue it brings certainty. Whatever households decide, they should compare offers carefully {6} signing any contract.",
     "blancs": [
      {
       "choix": [
-       "halted",
-       "halt",
-       "halting"
+       "ahead of",
+       "behind",
+       "during"
       ],
       "bonne": 0,
-      "explication": "Present perfect : has + participe passé (halted)."
+      "explication": "« Ahead of » signifie « avant », ce qui convient pour une hausse à venir."
      },
      {
       "choix": [
-       "amid",
-       "among",
-       "between"
-      ],
-      "bonne": 0,
-      "explication": "« Amid » signifie « dans un contexte de » ; among et between ne conviennent pas."
-     },
-     {
-      "choix": [
-       "due",
-       "because",
-       "thanks"
-      ],
-      "bonne": 0,
-      "explication": "« Due to » = en raison de ; because exigerait « of »."
-     },
-     {
-      "choix": [
-       "more",
-       "most",
-       "many"
-      ],
-      "bonne": 0,
-      "explication": "Comparatif avec « than » : more energy than."
-     },
-     {
-      "choix": [
-       "However",
-       "Therefore",
-       "Moreover"
-      ],
-      "bonne": 0,
-      "explication": "Connecteur d'opposition : « However » (cependant)."
-     },
-     {
-      "choix": [
-       "with",
-       "to",
+       "on",
+       "in",
        "at"
       ],
+      "bonne": 1,
+      "explication": "On emploie « in » devant un mois."
+     },
+     {
+      "choix": [
+       "as",
+       "despite",
+       "unless"
+      ],
       "bonne": 0,
-      "explication": "On dit « cooperate with »."
+      "explication": "« As » introduit la cause : « car »."
+     },
+     {
+      "choix": [
+       "fall",
+       "will fall",
+       "fell"
+      ],
+      "bonne": 0,
+      "explication": "Après « if », on utilise le présent simple pour parler du futur."
+     },
+     {
+      "choix": [
+       "while",
+       "because",
+       "therefore"
+      ],
+      "bonne": 0,
+      "explication": "« While » exprime l'opposition entre les critiques et les partisans."
+     },
+     {
+      "choix": [
+       "before",
+       "since",
+       "until to"
+      ],
+      "bonne": 0,
+      "explication": "« Before » + forme en -ing : « avant de signer »."
      }
     ]
    },
    "es": {
-    "texte": "Los españoles {1} hoy a las urnas en unas elecciones {2} se espera una alta participación. La campaña ha estado {3} por un duro choque ideológico entre los dos bloques. El recuento provisional empezará {4} las 20.00 horas, {5} se cierren los colegios electorales. Los analistas creen {6} el resultado será muy ajustado en varias provincias.",
+    "texte": "Telefónica subirá sus tarifas un 3,2 % {1} enero, una subida inferior {2} la inflación. El aumento será {3} 3,9 euros mensuales de media. La compañía {4} que el incremento es menor que el del año anterior, {5} muchos consumidores {6} quejan de la subida constante de precios.",
     "blancs": [
      {
       "choix": [
-       "acuden",
-       "acudan",
-       "acudieron"
+       "en",
+       "a",
+       "por"
       ],
       "bonne": 0,
-      "explication": "Présent de l'indicatif pour une action du jour : acuden."
-     },
-     {
-      "choix": [
-       "en las que",
-       "que",
-       "donde"
-      ],
-      "bonne": 0,
-      "explication": "Relatif avec préposition et antécédent féminin pluriel : en las que."
-     },
-     {
-      "choix": [
-       "marcada",
-       "marcado",
-       "marcando"
-      ],
-      "bonne": 0,
-      "explication": "Participe accordé avec « la campaña » : marcada."
+      "explication": "On dit « en enero » pour un mois."
      },
      {
       "choix": [
        "a",
-       "en",
-       "por"
-      ],
-      "bonne": 0,
-      "explication": "Pour l'heure : « a las 20.00 »."
-     },
-     {
-      "choix": [
-       "en cuanto",
-       "mientras",
-       "aunque"
-      ],
-      "bonne": 0,
-      "explication": "« En cuanto » (dès que) + subjonctif pour un événement futur."
-     },
-     {
-      "choix": [
        "que",
-       "de que",
-       "lo que"
+       "de"
       ],
       "bonne": 0,
-      "explication": "« Creer que » + indicatif, sans préposition."
+      "explication": "« Inferior a » est la construction correcte."
+     },
+     {
+      "choix": [
+       "de",
+       "por",
+       "con"
+      ],
+      "bonne": 0,
+      "explication": "« Será de 3,9 euros » exprime le montant."
+     },
+     {
+      "choix": [
+       "señala",
+       "señalan",
+       "señalo"
+      ],
+      "bonne": 0,
+      "explication": "Le sujet « la compañía » est à la 3e personne du singulier."
+     },
+     {
+      "choix": [
+       "aunque",
+       "porque",
+       "sino"
+      ],
+      "bonne": 0,
+      "explication": "« Aunque » exprime la concession : « bien que »."
+     },
+     {
+      "choix": [
+       "se",
+       "les",
+       "nos"
+      ],
+      "bonne": 0,
+      "explication": "Le verbe « quejarse » est pronominal : « se quejan »."
      }
     ]
    }
@@ -248,187 +245,185 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Quelle forme est correcte : « The company has been in Brussels ... 2019 » ?",
+    "question": "Choisis la phrase correcte : « Les prix augmentent depuis janvier. »",
     "choix": [
-     "since",
-     "for",
-     "from since",
-     "during"
+     "Prices have been rising since January.",
+     "Prices are rising since January.",
+     "Prices rise for January.",
+     "Prices have been rising for January."
     ],
     "bonne": 0,
-    "explication": "« Since » introduit un point de départ (2019) ; « for » introduit une durée."
+    "explication": "Pour une action commencée dans le passé et toujours en cours, on emploie le present perfect avec « since » devant un point de départ."
    },
    {
     "langue": "en",
-    "question": "Que signifie « eventually » ?",
+    "question": "Choisis la bonne forme : « Il y a moins de chômeurs qu'avant. »",
     "choix": [
-     "éventuellement",
-     "finalement, à terme",
-     "évidemment",
-     "actuellement"
+     "There are less unemployed people.",
+     "There are fewer unemployed people.",
+     "There is fewer unemployed people.",
+     "There are fewest unemployed people."
     ],
     "bonne": 1,
-    "explication": "Faux-ami : « eventually » = finalement ; éventuellement se dit « possibly »."
+    "explication": "« Fewer » s'emploie avec un nom dénombrable pluriel, « less » avec un indénombrable."
    },
    {
     "langue": "en",
-    "question": "Choisis la bonne phrase :",
-    "choix": [
-     "The prices has risen",
-     "The prices have risen",
-     "The prices is risen",
-     "The prices have rose"
-    ],
-    "bonne": 1,
-    "explication": "Sujet pluriel : have + participe passé (risen)."
-   },
-   {
-    "langue": "es",
-    "question": "Quelle phrase est correcte ?",
-    "choix": [
-     "Espero que gana",
-     "Espero que gane",
-     "Espero que ganará",
-     "Espero que ganó"
-    ],
-    "bonne": 1,
-    "explication": "Après « esperar que » exprimant un souhait, on emploie le subjonctif présent : gane."
-   },
-   {
-    "langue": "es",
-    "question": "Que signifie « actualmente » ?",
+    "question": "Faux-ami : « actually » en anglais signifie…",
     "choix": [
      "actuellement",
-     "réellement",
-     "finalement",
-     "autrefois"
+     "en fait",
+     "autrefois",
+     "bientôt"
     ],
-    "bonne": 0,
-    "explication": "« Actualmente » = actuellement ; réellement se dit « realmente »."
+    "bonne": 1,
+    "explication": "« Actually » veut dire « en fait ». Pour « actuellement », on dit « currently » ou « nowadays »."
    },
    {
     "langue": "es",
-    "question": "Choisis la bonne préposition : « Voy ... votar ».",
+    "question": "Faux-ami : « actualmente » en espagnol signifie…",
     "choix": [
-     "de",
-     "a",
-     "en",
-     "por"
+     "en réalité",
+     "actuellement",
+     "autrefois",
+     "finalement"
     ],
     "bonne": 1,
-    "explication": "Verbe de mouvement + a + infinitif : voy a votar."
+    "explication": "« Actualmente » veut bien dire « actuellement ». « En realidad » signifie « en réalité »."
+   },
+   {
+    "langue": "es",
+    "question": "Choisis la bonne forme : « Il est probable que la droite gouverne. »",
+    "choix": [
+     "Es probable que la derecha gobierna.",
+     "Es probable que la derecha gobierne.",
+     "Es probable que la derecha gobernará.",
+     "Es probable que la derecha gobernó."
+    ],
+    "bonne": 1,
+    "explication": "Après « es probable que », on emploie le subjonctif présent : « gobierne »."
+   },
+   {
+    "langue": "es",
+    "question": "Choisis la bonne préposition : « Je pars pour Madrid demain. »",
+    "choix": [
+     "Salgo por Madrid mañana.",
+     "Salgo para Madrid mañana.",
+     "Salgo en Madrid mañana.",
+     "Salgo de Madrid mañana."
+    ],
+    "bonne": 1,
+    "explication": "« Para » exprime la destination. « Por » indiquerait plutôt la cause ou le passage."
    }
   ],
   "traduction": []
  },
  "plan": {
   "matiere": "Droit (veille juridique)",
-  "sujet": "Surveillance des salariés et respect de la vie privée : jusqu'où l'employeur peut-il contrôler ?",
-  "analyse": "La surveillance désigne les moyens de contrôle de l'employeur (caméras, GPS, messagerie). La vie privée est protégée par l'article 9 du Code civil et l'article 8 de la CESDH. La tension oppose le pouvoir de contrôle nécessaire à l'activité de l'entreprise aux libertés individuelles du salarié.",
-  "problematique": "Dans quelle mesure l'intérêt de l'entreprise peut-il justifier une atteinte à la vie privée du salarié ?",
+  "sujet": "La surveillance des salariés par l'employeur : jusqu'où le droit à la vie privée limite-t-il le pouvoir de contrôle de l'entreprise ?",
+  "analyse": "La surveillance regroupe les moyens de contrôle de l'activité du salarié (caméras, GPS, messagerie). La vie privée est protégée par l'article 9 du Code civil et l'article 8 de la CESDH, y compris sur le lieu de travail. La tension oppose la liberté de l'employeur de contrôler son entreprise au droit du salarié à l'intimité.",
+  "problematique": "Comment le droit concilie-t-il le pouvoir de contrôle de l'employeur et le respect de la vie privée du salarié ?",
   "parties": [
    {
-    "titre": "Une vie privée protégée contre les intrusions de l'employeur",
+    "titre": "Une protection de la vie privée qui encadre le pouvoir de l'employeur",
     "sous": [
      "Le fondement : article 9 du Code civil et article 8 de la CESDH",
-     "Le contenu protégé : messages personnels, géolocalisation, vie hors du travail"
+     "Le contenu de la vie privée que le salarié conserve au travail"
     ]
    },
    {
-    "titre": "Des atteintes tolérées sous conditions",
+    "titre": "Un contrôle admis sous conditions et une preuve strictement encadrée",
     "sous": [
-     "Un contrôle justifié et proportionné au but poursuivi",
-     "Les conséquences sur la preuve et sur le licenciement"
+     "Une surveillance justifiée et proportionnée",
+     "La recevabilité de la preuve obtenue à l'insu du salarié"
     ]
    }
   ],
   "exemples": [
    "Article 9 du Code civil et article 8 de la CESDH (respect de la vie privée)",
-   "Preuve déloyale : Cass. soc. 1991 puis Assemblée plénière 2023",
-   "Licenciement fondé sur la vie privée du salarié (article 9 du Code civil)"
+   "Article 9 du Code de procédure civile (charge de la preuve)",
+   "Assemblée plénière de la Cour de cassation, 2023 : la preuve déloyale peut être admise sous conditions"
   ]
  },
  "cas_pratique": {
-  "faits": "La société Rapidex, spécialisée dans la livraison, installe sans en informer ses chauffeurs un GPS dans chaque camion. Elle suit ainsi les déplacements de Léa même pendant ses pauses et le week-end, lorsqu'elle utilise le véhicule à titre personnel. En consultant les données, le gérant découvre que Léa a rendu visite à un syndicat et à un médecin. Il la licencie en invoquant ces visites, jugées contraires à l'image de l'entreprise. Léa conteste le licenciement et la surveillance.",
-  "question": "La surveillance de Léa et son licenciement sont-ils réguliers ?",
-  "qualification": "Une employeur-société met en place un dispositif de géolocalisation occulte sur une salariée. Elle collecte des données sur des déplacements hors temps de travail. Elle licencie la salariée sur la base d'éléments tirés de sa vie privée.",
-  "probleme": "L'employeur peut-il, au nom de son pouvoir de contrôle, porter atteinte à la vie privée du salarié et fonder un licenciement sur des éléments de sa vie privée ?",
-  "majeure": "Article 9 du Code civil : chacun a droit au respect de sa vie privée. Article 8 de la CESDH : toute ingérence dans la vie privée doit être prévue par la loi, justifiée et proportionnée. Un licenciement fondé sur un fait de la vie privée du salarié porte atteinte à l'article 9 du Code civil.",
-  "conclusion": "La surveillance est occulte et suit Léa hors du temps de travail. Elle est donc disproportionnée et porte atteinte à sa vie privée, en violation de l'article 9 du Code civil et de l'article 8 de la CESDH. Le licenciement fondé sur des visites relevant de sa vie privée est lui aussi irrégulier. Léa peut le contester, et les données ainsi recueillies seront difficilement admises comme preuve."
+  "faits": "Léa remet 3 000 € en espèces à son voisin Hugo, de manière purement orale, pour l'aider à acheter un véhicule. Hugo devait rembourser en janvier. Aucun écrit n'a été signé. En décembre, Hugo refuse de payer et prétend n'avoir rien reçu. Léa possède un SMS d'Hugo, envoyé de son téléphone, qui dit : « Je te rends bientôt ce que tu m'as avancé ». Léa a aussi un ami qui a assisté à la remise de l'argent. Elle souhaite saisir le tribunal pour obtenir le paiement.",
+  "question": "Léa peut-elle prouver la remise des 3 000 € et obtenir le remboursement ?",
+  "qualification": "Deux particuliers ont conclu une convention portant sur une somme de 3 000 €. La remise orale est un acte juridique. Léa dispose d'un SMS émanant de la personne contre qui elle agit, et d'un témoin.",
+  "probleme": "Comment prouve-t-on, entre particuliers, un acte juridique portant sur une somme supérieure à 1 500 € lorsqu'aucun écrit n'a été établi ?",
+  "majeure": "- Article 1353 du Code civil : celui qui réclame l'exécution d'une obligation doit la prouver.\n- Article 1359 du Code civil : l'acte juridique portant sur une somme supérieure à 1 500 € se prouve par écrit sous signature privée ou authentique.\n- Article 1362 du Code civil : le commencement de preuve par écrit est un écrit émanant de celui à qui on l'oppose et qui rend vraisemblable le fait allégué ; il peut être complété par un témoignage.",
+  "conclusion": "Léa doit prouver l'existence de la convention, et la somme dépasse 1 500 €, donc elle devrait avoir un écrit. Elle n'en a pas, mais le SMS émane d'Hugo et rend vraisemblable l'avance d'argent : c'est un commencement de preuve par écrit. Elle peut le compléter par le témoignage de son ami. Elle peut donc prouver la remise et obtenir le remboursement, sous réserve de l'appréciation du juge."
  },
  "maths": [
   {
-   "titre": "Suite arithmétique et somme de termes consécutifs",
-   "niveau": 1,
-   "enonce": "Soit (u_n) une suite arithmétique avec u_3 = 11 et u_7 = 23. 1) Déterminer la raison r et u_0. 2) Calculer S = u_3 + u_4 + ... + u_20.",
+   "titre": "Suite arithmétique et somme de termes",
+   "niveau": 2,
+   "enonce": "Soit (u_n) une suite arithmétique telle que u_3 = 11 et u_8 = 26. 1) Déterminer la raison r et u_0. 2) Calculer S = u_0 + u_1 + ... + u_20.",
    "etapes": [
-    "Formule : u_n = u_p + (n−p)r. Application : u_7 = u_3 + (7−3)r, donc 23 = 11 + 4r.",
-    "On en déduit 4r = 12, donc r = 3.",
-    "Formule : u_0 = u_3 − 3r. Application : u_0 = 11 − 9 = 2.",
-    "Formule : u_20 = u_3 + (20−3)r. Application : u_20 = 11 + 17×3 = 62.",
-    "Formule de la somme arithmétique : (n−p+1)(u_p+u_n)/2. Application : (20−3+1)(11+62)/2 = 18×73/2 = 9×73 = 657."
+    "Formule : u_n = u_p + (n−p)r. Application : u_8 = u_3 + 5r, donc 26 = 11 + 5r, d'où r = 15/5 = 3.",
+    "Formule : u_n = u_p + (n−p)r. Application avec p = 3 et n = 0 : u_0 = u_3 + (0−3)×3 = 11 − 9 = 2.",
+    "Calcul de u_20 avec u_n = u_0 + n r : u_20 = 2 + 20×3 = 62.",
+    "Formule : somme arithmétique = (n−p+1)(u_p+u_n)/2. Application avec p = 0 et n = 20 : S = (20−0+1)(u_0+u_20)/2 = 21×(2+62)/2 = 21×32 = 672."
    ],
-   "resultat": "r = 3, u_0 = 2 et S = 657.",
-   "piege": "Compter 17 termes au lieu de 18 : il y a n−p+1 termes, pas n−p."
+   "resultat": "r = 3, u_0 = 2 et S = 672.",
+   "piege": "Compter 20 termes au lieu de 21 : de u_0 à u_20 il y a n−p+1 = 21 termes."
   },
   {
    "titre": "Suite arithmético-géométrique et somme",
    "niveau": 3,
-   "enonce": "On pose u_0 = 10 et u_{n+1} = (1/2)u_n + 3. 1) Trouver le point fixe ℓ. 2) Donner u_n en fonction de n. 3) Calculer S_n = u_0 + u_1 + ... + u_n.",
+   "enonce": "On pose u_0 = 2 et, pour tout n ≥ 0, u_{n+1} = (1/2)u_n + 3. 1) Déterminer le point fixe ℓ puis exprimer u_n en fonction de n. 2) Calculer S = u_0 + u_1 + u_2 + u_3 + u_4.",
    "etapes": [
-    "Formule : ℓ = b/(1−a) avec a = 1/2 et b = 3. Application : ℓ = 3/(1−1/2) = 3/(1/2) = 6.",
-    "Formule : u_n = ℓ + (u_0−ℓ)a^n. Application : u_n = 6 + (10−6)(1/2)^n = 6 + 4(1/2)^n.",
-    "Vérification : u_1 = 6 + 4×1/2 = 8 et directement u_1 = 10/2 + 3 = 8. ✓",
-    "Linéarité : S_n = Σ 6 + 4 Σ (1/2)^k.",
-    "Somme de constantes : (n−p+1)a, ici (n+1)×6. Somme géométrique : u_p(1−q^(n−p+1))/(1−q), ici (1−(1/2)^(n+1))/(1/2) = 2(1−(1/2)^(n+1)).",
-    "Application : S_n = 6(n+1) + 4×2(1−(1/2)^(n+1)) = 6(n+1) + 8(1−(1/2)^(n+1)). Test avec n = 1 : 12 + 8×3/4 = 18 = 10 + 8. ✓"
+    "Formule : pour u_{n+1} = a u_n + b, le point fixe est ℓ = b/(1−a). Application avec a = 1/2 et b = 3 : ℓ = 3/(1−1/2) = 3/(1/2) = 6.",
+    "Formule : u_n = ℓ + (u_0−ℓ)a^n. Application : u_n = 6 + (2−6)(1/2)^n = 6 − 4(1/2)^n.",
+    "Formule : linéarité de Σ avec constante et somme géométrique. S = Σ_{k=0}^{4} 6 − 4 Σ_{k=0}^{4} (1/2)^k, avec Σ de constantes = (n−p+1)a.",
+    "Constantes : (4−0+1)×6 = 30. Somme géométrique u_p(1−q^(n−p+1))/(1−q) avec p = 0, n = 4, q = 1/2 : Σ_{k=0}^{4}(1/2)^k = 1×(1−(1/2)^5)/(1−1/2) = (31/32)/(1/2) = 31/16.",
+    "Application : S = 30 − 4×31/16 = 30 − 31/4 = 89/4 = 22,25. Vérification : 2 + 4 + 5 + 5,5 + 5,75 = 22,25."
    ],
-   "resultat": "ℓ = 6, u_n = 6 + 4(1/2)^n et S_n = 6(n+1) + 8(1−(1/2)^(n+1)).",
-   "piege": "Oublier que u_0 − ℓ (et non u_0) multiplie a^n, ou prendre le mauvais nombre de termes (n+1) dans les sommes."
+   "resultat": "ℓ = 6, u_n = 6 − 4(1/2)^n et S = 89/4 = 22,25.",
+   "piege": "Écrire u_n = ℓ + u_0 a^n en oubliant de retrancher ℓ : c'est (u_0−ℓ) qui multiplie a^n."
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "question": "Selon la loi d'Engel, quand le revenu d'un ménage augmente, que devient la part de l'alimentation dans son budget ?",
+   "question": "Le smic augmente de 1,6 % au 1er décembre : environ 1 % de hausse automatique liée à l'inflation et 0,6 % de coup de pouce. Que peut-on dire du pouvoir d'achat des salariés au smic ?",
    "choix": [
-    "Elle diminue",
-    "Elle augmente",
-    "Elle reste identique",
-    "Elle devient nulle"
+    "Le 1 % compense la hausse des prix et le coup de pouce peut l'augmenter",
+    "Les 1,6 % réduisent forcément le pouvoir d'achat",
+    "Le pouvoir d'achat ne dépend jamais des prix",
+    "Le coup de pouce n'a aucun effet sur le revenu"
    ],
    "bonne": 0,
-   "explication": "Engel (1857) a observé que la part des dépenses alimentaires diminue quand le revenu augmente. Une hausse des prix alimentaires pèse donc davantage sur les ménages modestes.",
-   "id": "a39",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html"
+   "explication": "Le pouvoir d'achat dépend du revenu nominal et des prix. La hausse automatique compense l'inflation, alors que le coup de pouce est un gain supplémentaire.",
+   "id": "a92",
+   "lien": "https://www.franceinfo.fr/economie/le-coup-de-pouce-au-smic-sera-d-au-moins-0-6-confirme-le-ministre-du-travail_8305569.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "droit",
-   "question": "Dans l'affaire libyenne, la condamnation a fait l'objet d'un appel. Quel est l'effet de l'appel ?",
+   "question": "Les juges adaptent leurs solutions aux nouvelles fraudes bancaires (fraude au président, faux investissements). De quelle source du droit s'agit-il ?",
    "choix": [
-    "L'affaire est rejugée en fait et en droit par la cour d'appel",
-    "Seule l'application du droit est vérifiée",
-    "L'affaire est portée devant la CEDH",
-    "Le jugement de première instance est définitif"
+    "La jurisprudence",
+    "La loi organique",
+    "Le bloc de constitutionnalité",
+    "Le droit dérivé de l'UE"
    ],
    "bonne": 0,
-   "explication": "La cour d'appel, deuxième degré de juridiction, rejuge l'affaire en fait et en droit. La Cour de cassation, elle, ne contrôle que l'application du droit.",
-   "id": "a4",
-   "lien": "https://www.lemonde.fr/societe/article/2026/11/29/nicolas-sarkozy-apres-deux-proces-et-vingt-jours-de-prison-sera-t-il-de-nouveau-condamne-dans-l-affaire-libyenne_6816236_3224.html"
+   "explication": "La jurisprudence est l'ensemble des décisions rendues par les juges. Elle précise et adapte les règles à des situations nouvelles.",
+   "id": "a100",
+   "lien": "https://www.lemonde.fr/argent/article/2026/11/29/arnaques-bancaires-a-quelles-conditions-les-victimes-sont-elles-remboursees_6816238_1657007.html"
   },
   {
    "matiere": "mgmt",
-   "question": "En proposant des billets de train dans son application, Uber s'engage dans quelle logique de la matrice d'Ansoff ?",
+   "question": "Les négociations annuelles entre industriels et distributeurs sont tendues. Quelle notion du diagnostic externe de Porter permet d'analyser ce rapport de force ?",
    "choix": [
-    "Diversification",
-    "Pénétration de marché",
-    "Recentrage",
-    "Externalisation"
+    "Le pouvoir de négociation des clients et des fournisseurs",
+    "La matrice BCG",
+    "Le modèle VRIO",
+    "La pyramide de la RSE"
    ],
    "bonne": 0,
-   "explication": "Il s'agit d'une extension vers de nouvelles activités, éloignées du métier d'origine : c'est une diversification. Elle s'inscrit dans la construction d'un écosystème de services.",
-   "id": "a55",
-   "lien": "https://www.franceinfo.fr/replay-radio/nouveau-monde/vente-de-billets-de-train-la-strategie-d-uber-pour-devenir-incontournable_8281853.html#xtor=RSS-3-%5Beconomie%5D"
+   "explication": "Dans les 5 forces de Porter, les distributeurs sont des clients puissants face aux industriels. Leur pouvoir de négociation influence les prix et les marges.",
+   "id": "a22",
+   "lien": "https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html"
   }
  ]
 }

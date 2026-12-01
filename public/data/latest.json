@@ -1,243 +1,246 @@
 {
  "quiz_version": 2,
- "date": "2026-11-30",
- "genere_le": "2026-11-30T05:48:09.928Z",
+ "date": "2026-12-01",
+ "genere_le": "2026-12-01T06:48:42.041Z",
  "modele": "claude-sonnet-5-5",
  "notion_du_jour": {
-  "titre": "Pouvoir d'achat",
-  "definition": "Le pouvoir d'achat désigne la quantité de biens et services qu'un ménage peut acheter avec son revenu. Il augmente quand le revenu progresse plus vite que les prix, et il baisse dans le cas inverse. Ne pas le confondre avec le niveau de vie, qui compare les revenus disponibles après avoir tenu compte de la taille du ménage. Pour un salarié, on suit donc l'évolution du revenu nominal (en euros) et celle des prix.",
-  "exemple": "Si le smic augmente de 1,6 % alors que les prix augmentent d'environ 1 %, le pouvoir d'achat des salariés au smic progresse d'environ 0,6 point. La hausse de 1 % ne fait que compenser l'inflation.",
-  "matiere": "Économie"
+  "titre": "Intérêt d'un pourvoi en cassation",
+  "definition": "Le pourvoi en cassation est un recours formé devant la Cour de cassation contre une décision rendue en dernier ressort, par exemple un arrêt de cour d'appel. La Cour ne rejuge pas l'affaire : elle vérifie seulement que le droit a été correctement appliqué, sans réexaminer les faits ni les preuves. Elle peut rejeter le pourvoi, ou casser l'arrêt et renvoyer l'affaire devant une autre juridiction. Le pourvoi n'est enfermé que dans des délais stricts, qui varient selon la matière.",
+  "exemple": "Une entreprise condamnée en appel soutient que les juges ont mal interprété un article du Code de commerce : elle forme un pourvoi. Si elle conteste seulement l'appréciation des faits, ce moyen sera écarté.",
+  "matiere": "Droit"
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a92",
+    "id": "a7",
     "theme": "Inflation et monnaie",
-    "titre": "Smic : un coup de pouce d'au moins 0,6 % au 1er décembre",
-    "resume": "Le gouvernement a annoncé le 9 novembre une hausse de 1,6 % du salaire minimum au 1er décembre. Elle se décompose en environ 1 % de hausse automatique liée à l'inflation et 0,6 % de coup de pouce. Le ministre du Travail confirme que le coup de pouce sera d'« au moins 0,6 % ».",
-    "contexte": "Le smic est indexé sur l'inflation : sa revalorisation automatique protège le pouvoir d'achat des salariés les moins payés. Le coup de pouce est une hausse supplémentaire décidée par le gouvernement, qui améliore ce pouvoir d'achat. Ces hausses se discutent en même temps que les mobilisations sur les salaires.",
+    "titre": "Hausse du smic à 1 502 € net : quel effet sur le pouvoir d'achat ?",
+    "resume": "Le smic augmente au 1er décembre et dépasse 1 500 € net par mois. Le gouvernement s'en félicite. Les syndicats et une partie des salariés jugent la hausse dérisoire. Environ 2,1 millions de personnes sont concernées, et beaucoup racontent des arbitrages permanents sur leurs dépenses.",
+    "contexte": "Une hausse du revenu nominal ne garantit pas une hausse du pouvoir d'achat : tout dépend de l'évolution des prix. Ce sujet est un classique de QRA, car il lie revenu, prix, consommation et niveau de vie.",
     "notions": [
-     "Pouvoir d'achat",
-     "Niveau de vie",
-     "Revenu disponible"
+     "Niveau de vie, pouvoir d'achat",
+     "Effet revenu / effet de substitution",
+     "Lois d'Engel (E. Engel, 1857)",
+     "Loi psychologique fondamentale (J. M. Keynes)"
     ],
-    "copie": "Pour une QRA sur le pouvoir d'achat, utilise la distinction entre hausse nominale et hausse réelle. Une partie de la hausse compense l'inflation et l'autre crée un gain réel. Tu peux l'employer comme exemple d'accroche pour expliquer pourquoi revenu nominal et pouvoir d'achat ne se confondent pas.",
+    "copie": "Accroche pour une QRA sur le pouvoir d'achat : une hausse de 24 € par mois ne règle pas la question si les prix des dépenses contraintes montent aussi. Mobilise la loi d'Engel (part de l'alimentation dans le budget) et Keynes (la consommation croît avec le revenu, mais moins vite que lui).",
     "niveau": 1,
     "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/economie/le-coup-de-pouce-au-smic-sera-d-au-moins-0-6-confirme-le-ministre-du-travail_8305569.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-11-29T10:02:13.000Z",
-    "titre_original": "Le coup de pouce au smic sera d'\"au moins 0,6 %\", confirme le ministre du Travail"
+    "lien": "https://www.franceinfo.fr/economie/tous-les-mois-on-se-prive-de-plus-en-plus-que-change-l-augmentation-du-smic_8308086.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-01T06:15:06.000Z",
+    "titre_original": "\"Tous les mois, on se prive de plus en plus\" : que change l'augmentation du smic ?"
    }
   ],
   "droit": [
    {
-    "id": "a100",
+    "id": "a70",
     "theme": "Sources et institutions du droit",
-    "titre": "Arnaques bancaires : à quelles conditions les victimes sont-elles remboursées ?",
-    "resume": "Les fraudes au président ou aux faux investissements se multiplient. Les juges tentent d'adapter leurs solutions à ces nouveaux modes opératoires des escrocs. Le remboursement de la victime dépend du statut de l'opération en cause.",
-    "contexte": "Quand la loi ne prévoit pas toutes les situations nouvelles, ce sont les décisions des juges qui précisent comment appliquer les règles. C'est la jurisprudence. Elle est une source du droit à côté de la loi, et elle évolue avec la société.",
+    "titre": "Affaire du financement libyen : Nicolas Sarkozy se pourvoit en cassation",
+    "resume": "La cour d'appel de Paris a condamné Nicolas Sarkozy à cinq ans d'emprisonnement ferme pour association de malfaiteurs, comme en première instance. Claude Guéant et Brice Hortefeux sont aussi condamnés à des peines de prison. L'ancien président a annoncé qu'il se pourvoirait en cassation.",
+    "contexte": "L'affaire illustre l'organisation de la justice en trois degrés : première instance, appel, cassation. Elle rappelle que la Cour de cassation ne juge que le droit et ne rejuge pas les faits.",
     "notions": [
-     "Jurisprudence",
-     "Règle de droit",
-     "Sécurité juridique"
+     "Intérêt d'un pourvoi en cassation",
+     "Faire rejuger l'affaire (appel)",
+     "Cour de cassation",
+     "Effets du jugement"
     ],
-    "copie": "En veille juridique ou en cas pratique, cet exemple montre le rôle de la jurisprudence dans l'adaptation du droit aux pratiques nouvelles. Tu peux en faire un exemple pour expliquer qu'une règle peut être précisée par les juges. Reste prudent : l'article ne donne pas le détail des décisions, donc ne cite aucune solution précise.",
+    "copie": "Exemple d'actualité pour une veille ou un cas pratique sur les voies de recours : l'appel permet un nouvel examen des faits, le pourvoi seulement un contrôle de l'application du droit. Évite de commenter le fond de l'affaire : seul le mécanisme procédural est au programme.",
     "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/argent/article/2026/11/29/arnaques-bancaires-a-quelles-conditions-les-victimes-sont-elles-remboursees_6816238_1657007.html",
-    "date": "2026-11-29T05:00:32.000Z",
-    "titre_original": "Arnaques bancaires : à quelles conditions les victimes sont-elles remboursées ?"
+    "lien": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-affaire-du-financement-libyen-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-d-emprisonnement-ferme-souhaite-se-pourvoir-en-cassation-selon-ses-avocats_6816615_3224.html",
+    "date": "2026-11-30T19:38:37.000Z",
+    "titre_original": "Affaire du financement libyen : Nicolas Sarkozy, condamné en appel à cinq ans d’emprisonnement ferme, va se pourvoir en cassation"
    }
   ],
   "mgmt": [
    {
-    "id": "a22",
+    "id": "a3",
     "theme": "Concurrence et marchés",
-    "titre": "Les négociations commerciales sur les prix alimentaires s'ouvrent dans un climat tendu",
-    "resume": "Les négociations annuelles entre industriels de l'agroalimentaire et distributeurs démarrent mardi et se termineront fin février 2027. Elles s'annoncent tendues, en pleine crise du pouvoir d'achat et du monde agricole. Elles doivent se traduire par une hausse des prix à partir du 1er mars 2027.",
-    "contexte": "Les distributeurs achètent aux industriels, qui achètent eux-mêmes aux agriculteurs. Chaque acteur essaie de faire valoir ses coûts et sa marge dans la négociation. Le rapport de force détermine le prix final payé par le consommateur.",
+    "titre": "Industriels et grandes enseignes ouvrent les négociations annuelles de prix",
+    "resume": "Depuis le 1er décembre, les industriels et la grande distribution négocient les prix auxquels les supermarchés achètent leurs produits. Ces discussions devraient aboutir à une hausse des prix à partir de mars 2027. Les intérêts des deux camps sont parfois contradictoires, et les PME y vont avec inquiétude.",
+    "contexte": "Ces négociations montrent un rapport de force entre fournisseurs et clients. C'est le terrain d'application de la méthode TAC (Texte, Application, Conclusion) sur le diagnostic externe : le pouvoir de négociation est l'une des forces du modèle de Porter.",
     "notions": [
+     "5 (+1) forces (M. Porter (1979))",
      "Pouvoir de négociation",
-     "5 (+1) forces (M. Porter)",
+     "Coûts de transfert",
      "Accroître son pouvoir de marché"
     ],
-    "copie": "En étude de cas, applique le pouvoir de négociation des clients et des fournisseurs de Porter. Les distributeurs sont des clients puissants pour les industriels, et les industriels sont les fournisseurs des distributeurs. Conclus sur l'effet de ce rapport de force sur l'attractivité du secteur pour les industriels.",
+    "copie": "Application TAC : une PME fournisseur face à quelques grandes enseignes subit un fort pouvoir de négociation des clients, surtout si elle dépend d'eux et si les coûts de transfert sont faibles pour la distribution. Conclusion possible : la PME peut réduire cette dépendance en se différenciant ou en diversifiant ses clients.",
     "niveau": 2,
-    "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html",
-    "date": "2026-11-30T04:30:06.000Z",
-    "titre_original": "Les négociations commerciales sur les prix alimentaires s’ouvrent en pleines crises du pouvoir d’achat et du monde agricole"
+    "source": "franceinfo",
+    "lien": "https://www.franceinfo.fr/economie/commerce/les-negociations-debutent-entre-industriels-et-grandes-enseignes-et-elles-risquent-d-etre-intenses_8308110.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-01T06:34:32.000Z",
+    "titre_original": "Les n&#xE9;gociations d&#xE9;butent entre industriels et grandes enseignes et elles risquent d'&#xEA;tre intenses"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "price cap",
+    "mot": "tariff",
     "langue": "en",
-    "traduction": "plafonnement des prix",
-    "exemple": "The price cap will rise in January."
+    "traduction": "droit de douane",
+    "exemple": "The new tariff raised the price of imported steel."
    },
    {
-    "mot": "household",
+    "mot": "bargaining power",
     "langue": "en",
-    "traduction": "ménage",
-    "exemple": "Households are worried about energy bills."
+    "traduction": "pouvoir de négociation",
+    "exemple": "Large retailers have strong bargaining power over suppliers."
    },
    {
-    "mot": "pay penalty",
+    "mot": "wage",
     "langue": "en",
-    "traduction": "écart de salaire défavorable",
-    "exemple": "Graduates from poor backgrounds face a pay penalty."
+    "traduction": "salaire",
+    "exemple": "The minimum wage rose by 24 euros a month."
    },
    {
-    "mot": "to widen",
+    "mot": "hardship",
     "langue": "en",
-    "traduction": "s'élargir, creuser",
-    "exemple": "The gap between rich and poor is widening."
+    "traduction": "difficulté, précarité",
+    "exemple": "More families are going through financial hardship."
    },
    {
-    "mot": "la tarifa",
+    "mot": "el salario mínimo",
     "langue": "es",
-    "traduction": "le tarif",
-    "exemple": "Telefónica subirá sus tarifas en enero."
+    "traduction": "le salaire minimum",
+    "exemple": "El salario mínimo sube a partir de diciembre."
    },
    {
-    "mot": "la inflación",
+    "mot": "la rebaja de impuestos",
     "langue": "es",
-    "traduction": "l'inflation",
-    "exemple": "La subida es inferior a la inflación."
+    "traduction": "la baisse d'impôts",
+    "exemple": "El programa propone una rebaja de impuestos."
    },
    {
-    "mot": "los comicios",
+    "mot": "desregular",
     "langue": "es",
-    "traduction": "les élections",
-    "exemple": "Los comicios generales se celebraron el domingo."
+    "traduction": "déréglementer",
+    "exemple": "Los partidos de derecha quieren desregular la economía."
    },
    {
-    "mot": "la vivienda",
+    "mot": "la desigualdad",
     "langue": "es",
-    "traduction": "le logement",
-    "exemple": "La vivienda es inaccesible para muchos jóvenes."
+    "traduction": "l'inégalité",
+    "exemple": "El informe alerta de que el mundo avanza con más desigualdad."
    }
   ],
   "trous": {
    "en": {
-    "texte": "The Chancellor is expected to advise households to fix their energy prices {1} a substantial increase in the price cap {2} January. The intervention is rare, {3} governments usually avoid telling consumers what to do. Critics say that fixing a tariff could cost more if prices {4} next year, {5} supporters argue it brings certainty. Whatever households decide, they should compare offers carefully {6} signing any contract.",
+    "texte": "Since the tariffs were introduced, many firms {1} to depend on them. Once a trade barrier is {2} place, it is hard to remove, {3} protected industries lobby to keep it. Consumers pay higher prices, {4} the government says jobs are saved. Economists warn that the policy could {5} up costs for companies that buy foreign inputs, {6} in the long run it may weaken growth.",
     "blancs": [
      {
       "choix": [
-       "ahead of",
-       "behind",
-       "during"
+       "have come",
+       "came",
+       "are coming"
       ],
       "bonne": 0,
-      "explication": "« Ahead of » signifie « avant », ce qui convient pour une hausse à venir."
+      "explication": "'Since' appelle le present perfect : « have come to depend »."
      },
      {
       "choix": [
-       "on",
        "in",
+       "on",
        "at"
       ],
-      "bonne": 1,
-      "explication": "On emploie « in » devant un mois."
+      "bonne": 0,
+      "explication": "On dit « in place » (en place)."
      },
      {
       "choix": [
-       "as",
-       "despite",
+       "because",
+       "although",
        "unless"
       ],
       "bonne": 0,
-      "explication": "« As » introduit la cause : « car »."
-     },
-     {
-      "choix": [
-       "fall",
-       "will fall",
-       "fell"
-      ],
-      "bonne": 0,
-      "explication": "Après « if », on utilise le présent simple pour parler du futur."
+      "explication": "La cause : « because » explique pourquoi la barrière est difficile à lever."
      },
      {
       "choix": [
        "while",
-       "because",
-       "therefore"
+       "therefore",
+       "because"
       ],
       "bonne": 0,
-      "explication": "« While » exprime l'opposition entre les critiques et les partisans."
+      "explication": "« while » exprime l'opposition (alors que)."
      },
      {
       "choix": [
-       "before",
-       "since",
-       "until to"
+       "push",
+       "pushing",
+       "pushed"
       ],
       "bonne": 0,
-      "explication": "« Before » + forme en -ing : « avant de signer »."
+      "explication": "Après un modal (could), on met l'infinitif sans « to »."
+     },
+     {
+      "choix": [
+       "and",
+       "otherwise",
+       "despite"
+      ],
+      "bonne": 0,
+      "explication": "« and » ajoute une idée ; « despite » exigerait un nom, « otherwise » n'a pas le sens voulu."
      }
     ]
    },
    "es": {
-    "texte": "Telefónica subirá sus tarifas un 3,2 % {1} enero, una subida inferior {2} la inflación. El aumento será {3} 3,9 euros mensuales de media. La compañía {4} que el incremento es menor que el del año anterior, {5} muchos consumidores {6} quejan de la subida constante de precios.",
+    "texte": "El PP y Vox proyectan rebajar los impuestos y dar más poder a la empresa. Los dos partidos defienden desregular {1} principio, pero no han aclarado {2} abordarán las pensiones. Si la medida {3} aprobada, el Estado ingresaría menos. Los sindicatos temen que los salarios {4} perdiendo poder adquisitivo, {5} el gobierno asegura que crecerá el {6}.",
     "blancs": [
      {
       "choix": [
-       "en",
-       "a",
-       "por"
-      ],
-      "bonne": 0,
-      "explication": "On dit « en enero » pour un mois."
-     },
-     {
-      "choix": [
-       "a",
-       "que",
-       "de"
-      ],
-      "bonne": 0,
-      "explication": "« Inferior a » est la construction correcte."
-     },
-     {
-      "choix": [
-       "de",
+       "como",
        "por",
-       "con"
+       "en"
       ],
       "bonne": 0,
-      "explication": "« Será de 3,9 euros » exprime le montant."
+      "explication": "« como principio » signifie « en tant que principe »."
      },
      {
       "choix": [
-       "señala",
-       "señalan",
-       "señalo"
+       "como",
+       "cómo",
+       "que"
       ],
-      "bonne": 0,
-      "explication": "Le sujet « la compañía » est à la 3e personne du singulier."
+      "bonne": 1,
+      "explication": "Interrogative indirecte : « cómo » avec accent."
      },
      {
       "choix": [
-       "aunque",
-       "porque",
-       "sino"
+       "se aprueba",
+       "se aprobara",
+       "se aprobará"
       ],
-      "bonne": 0,
-      "explication": "« Aunque » exprime la concession : « bien que »."
+      "bonne": 1,
+      "explication": "Hypothèse irréelle : si + imparfait du subjonctif, puis conditionnel."
      },
      {
       "choix": [
-       "se",
-       "les",
-       "nos"
+       "sigan",
+       "siguen",
+       "seguirán"
       ],
       "bonne": 0,
-      "explication": "Le verbe « quejarse » est pronominal : « se quejan »."
+      "explication": "« temer que » demande le subjonctif."
+     },
+     {
+      "choix": [
+       "mientras",
+       "sino",
+       "porque"
+      ],
+      "bonne": 0,
+      "explication": "« mientras » exprime ici l'opposition (alors que)."
+     },
+     {
+      "choix": [
+       "empleo",
+       "empleado",
+       "emplear"
+      ],
+      "bonne": 0,
+      "explication": "Après l'article « el », il faut le nom « empleo » (emploi)."
      }
     ]
    }
@@ -245,185 +248,188 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Choisis la phrase correcte : « Les prix augmentent depuis janvier. »",
+    "question": "Quelle phrase est correcte pour dire « Je travaille ici depuis 2020 » ?",
     "choix": [
-     "Prices have been rising since January.",
-     "Prices are rising since January.",
-     "Prices rise for January.",
-     "Prices have been rising for January."
+     "I work here since 2020.",
+     "I have worked here since 2020.",
+     "I am working here since 2020.",
+     "I worked here since 2020."
+    ],
+    "bonne": 1,
+    "explication": "Avec « since », on emploie le present perfect (ou sa forme progressive)."
+   },
+   {
+    "langue": "en",
+    "question": "Faux-ami : « The company actually lost money » signifie…",
+    "choix": [
+     "L'entreprise a actuellement perdu de l'argent",
+     "L'entreprise a en fait perdu de l'argent",
+     "L'entreprise va perdre de l'argent",
+     "L'entreprise perd toujours de l'argent"
+    ],
+    "bonne": 1,
+    "explication": "« actually » signifie « en fait, réellement ». « Actuellement » se dit « currently »."
+   },
+   {
+    "langue": "en",
+    "question": "Choisir la forme correcte : « Fewer / Less people are struggling financially. »",
+    "choix": [
+     "Less, car c'est plus court",
+     "Fewer, car « people » est dénombrable",
+     "Les deux, sans différence",
+     "Aucune des deux"
+    ],
+    "bonne": 1,
+    "explication": "« Fewer » s'emploie avec les dénombrables, « less » avec les indénombrables."
+   },
+   {
+    "langue": "es",
+    "question": "« Trabajo aquí ___ 2020 » : quelle forme exprime « depuis » une date précise ?",
+    "choix": [
+     "hace",
+     "desde",
+     "por",
+     "para"
+    ],
+    "bonne": 1,
+    "explication": "« desde » introduit un point de départ ; « hace » exprime une durée écoulée (hace tres años)."
+   },
+   {
+    "langue": "es",
+    "question": "Faux-ami : « Está embarazada » signifie…",
+    "choix": [
+     "Elle est embarrassée",
+     "Elle est enceinte",
+     "Elle est fatiguée",
+     "Elle est gênée"
+    ],
+    "bonne": 1,
+    "explication": "« Embarazada » veut dire « enceinte ». Pour « embarrassée », on dit « avergonzada »."
+   },
+   {
+    "langue": "es",
+    "question": "« La hausse ___ salaires est insuffisante » : que choisir pour « des » ?",
+    "choix": [
+     "de los salarios",
+     "de las salarios",
+     "del salarios",
+     "en los salarios"
     ],
     "bonne": 0,
-    "explication": "Pour une action commencée dans le passé et toujours en cours, on emploie le present perfect avec « since » devant un point de départ."
-   },
-   {
-    "langue": "en",
-    "question": "Choisis la bonne forme : « Il y a moins de chômeurs qu'avant. »",
-    "choix": [
-     "There are less unemployed people.",
-     "There are fewer unemployed people.",
-     "There is fewer unemployed people.",
-     "There are fewest unemployed people."
-    ],
-    "bonne": 1,
-    "explication": "« Fewer » s'emploie avec un nom dénombrable pluriel, « less » avec un indénombrable."
-   },
-   {
-    "langue": "en",
-    "question": "Faux-ami : « actually » en anglais signifie…",
-    "choix": [
-     "actuellement",
-     "en fait",
-     "autrefois",
-     "bientôt"
-    ],
-    "bonne": 1,
-    "explication": "« Actually » veut dire « en fait ». Pour « actuellement », on dit « currently » ou « nowadays »."
-   },
-   {
-    "langue": "es",
-    "question": "Faux-ami : « actualmente » en espagnol signifie…",
-    "choix": [
-     "en réalité",
-     "actuellement",
-     "autrefois",
-     "finalement"
-    ],
-    "bonne": 1,
-    "explication": "« Actualmente » veut bien dire « actuellement ». « En realidad » signifie « en réalité »."
-   },
-   {
-    "langue": "es",
-    "question": "Choisis la bonne forme : « Il est probable que la droite gouverne. »",
-    "choix": [
-     "Es probable que la derecha gobierna.",
-     "Es probable que la derecha gobierne.",
-     "Es probable que la derecha gobernará.",
-     "Es probable que la derecha gobernó."
-    ],
-    "bonne": 1,
-    "explication": "Après « es probable que », on emploie le subjonctif présent : « gobierne »."
-   },
-   {
-    "langue": "es",
-    "question": "Choisis la bonne préposition : « Je pars pour Madrid demain. »",
-    "choix": [
-     "Salgo por Madrid mañana.",
-     "Salgo para Madrid mañana.",
-     "Salgo en Madrid mañana.",
-     "Salgo de Madrid mañana."
-    ],
-    "bonne": 1,
-    "explication": "« Para » exprime la destination. « Por » indiquerait plutôt la cause ou le passage."
+    "explication": "« salario » est masculin : « de los salarios »."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Droit (veille juridique)",
-  "sujet": "La surveillance des salariés par l'employeur : jusqu'où le droit à la vie privée limite-t-il le pouvoir de contrôle de l'entreprise ?",
-  "analyse": "La surveillance regroupe les moyens de contrôle de l'activité du salarié (caméras, GPS, messagerie). La vie privée est protégée par l'article 9 du Code civil et l'article 8 de la CESDH, y compris sur le lieu de travail. La tension oppose la liberté de l'employeur de contrôler son entreprise au droit du salarié à l'intimité.",
-  "problematique": "Comment le droit concilie-t-il le pouvoir de contrôle de l'employeur et le respect de la vie privée du salarié ?",
+  "matiere": "Économie (QRA)",
+  "sujet": "Une hausse du salaire minimum suffit-elle à améliorer le pouvoir d'achat des salariés ?",
+  "analyse": "Le pouvoir d'achat est la quantité de biens et services qu'un revenu permet d'acheter : il dépend du revenu nominal et du niveau des prix. Le smic est le salaire minimum légal. La tension oppose une hausse nominale du revenu à son effet réel, qui peut être effacé par la hausse des prix, surtout des dépenses contraintes.",
+  "problematique": "Dans quelle mesure l'augmentation du revenu nominal des salariés au smic se traduit-elle réellement par une hausse de leur pouvoir d'achat et de leur niveau de vie ?",
   "parties": [
    {
-    "titre": "Une protection de la vie privée qui encadre le pouvoir de l'employeur",
+    "titre": "Une hausse du smic soutient le revenu et la consommation",
     "sous": [
-     "Le fondement : article 9 du Code civil et article 8 de la CESDH",
-     "Le contenu de la vie privée que le salarié conserve au travail"
+     "Le revenu nominal augmente : l'effet revenu permet d'acheter davantage",
+     "La consommation des bas revenus progresse, selon Keynes, car leur propension à consommer est forte"
     ]
    },
    {
-    "titre": "Un contrôle admis sous conditions et une preuve strictement encadrée",
+    "titre": "Mais cet effet peut être limité par les prix et la structure du budget",
     "sous": [
-     "Une surveillance justifiée et proportionnée",
-     "La recevabilité de la preuve obtenue à l'insu du salarié"
+     "La hausse des prix peut annuler le gain, et les ménages modestes subissent surtout les dépenses contraintes (loi d'Engel)",
+     "Les ménages arbitrent et se privent : effet de substitution et revenu permanent (Friedman)"
     ]
    }
   ],
   "exemples": [
-   "Article 9 du Code civil et article 8 de la CESDH (respect de la vie privée)",
-   "Article 9 du Code de procédure civile (charge de la preuve)",
-   "Assemblée plénière de la Cour de cassation, 2023 : la preuve déloyale peut être admise sous conditions"
+   "E. Engel (1857) : plus le revenu est faible, plus la part de l'alimentation dans le budget est élevée",
+   "J. M. Keynes : loi psychologique fondamentale, la consommation augmente avec le revenu mais moins que proportionnellement",
+   "M. Friedman : revenu permanent, la consommation dépend du revenu anticipé durable"
   ]
  },
  "cas_pratique": {
-  "faits": "Léa remet 3 000 € en espèces à son voisin Hugo, de manière purement orale, pour l'aider à acheter un véhicule. Hugo devait rembourser en janvier. Aucun écrit n'a été signé. En décembre, Hugo refuse de payer et prétend n'avoir rien reçu. Léa possède un SMS d'Hugo, envoyé de son téléphone, qui dit : « Je te rends bientôt ce que tu m'as avancé ». Léa a aussi un ami qui a assisté à la remise de l'argent. Elle souhaite saisir le tribunal pour obtenir le paiement.",
-  "question": "Léa peut-elle prouver la remise des 3 000 € et obtenir le remboursement ?",
-  "qualification": "Deux particuliers ont conclu une convention portant sur une somme de 3 000 €. La remise orale est un acte juridique. Léa dispose d'un SMS émanant de la personne contre qui elle agit, et d'un témoin.",
-  "probleme": "Comment prouve-t-on, entre particuliers, un acte juridique portant sur une somme supérieure à 1 500 € lorsqu'aucun écrit n'a été établi ?",
-  "majeure": "- Article 1353 du Code civil : celui qui réclame l'exécution d'une obligation doit la prouver.\n- Article 1359 du Code civil : l'acte juridique portant sur une somme supérieure à 1 500 € se prouve par écrit sous signature privée ou authentique.\n- Article 1362 du Code civil : le commencement de preuve par écrit est un écrit émanant de celui à qui on l'oppose et qui rend vraisemblable le fait allégué ; il peut être complété par un témoignage.",
-  "conclusion": "Léa doit prouver l'existence de la convention, et la somme dépasse 1 500 €, donc elle devrait avoir un écrit. Elle n'en a pas, mais le SMS émane d'Hugo et rend vraisemblable l'avance d'argent : c'est un commencement de preuve par écrit. Elle peut le compléter par le témoignage de son ami. Elle peut donc prouver la remise et obtenir le remboursement, sous réserve de l'appréciation du juge."
+  "faits": "La société Délice, qui vend des produits d'épicerie, a installé sans prévenir un logiciel lisant les courriels personnels de M. Daret, salarié, sur son ordinateur professionnel. Elle y découvre des messages privés sur sa vie sentimentale, étrangers à son travail. Sa gérante, Mme Roux, le licencie en invoquant uniquement le contenu de ces messages. M. Daret conteste son licenciement devant le conseil de prud'hommes. L'employeur produit les courriels comme preuve, alors que le salarié n'avait jamais été informé de cette surveillance.",
+  "question": "Le licenciement est-il justifié et les courriels peuvent-ils servir de preuve ?",
+  "qualification": "Un employeur surveille secrètement les messages privés d'un salarié, puis le licencie pour un motif tiré de sa vie privée, en produisant ces messages en justice.",
+  "probleme": "Un employeur peut-il licencier un salarié pour un motif tiré de sa vie privée et prouver ce motif par une surveillance mise en place à son insu ?",
+  "majeure": "Art. 9 du Code civil : chacun a droit au respect de sa vie privée, protégée aussi par l'art. 8 CESDH. Un licenciement fondé sur la vie privée du salarié, étrangère à son travail, est en principe injustifié. Assemblée plénière 2023 : une preuve déloyale n'est recevable que si elle est indispensable à l'exercice du droit à la preuve et si l'atteinte portée aux droits de l'autre partie est strictement proportionnée.",
+  "conclusion": "En lisant en secret des courriels privés et en licenciant M. Daret pour sa vie sentimentale, Mme Roux porte atteinte à l'art. 9 du Code civil. Le motif relève de la vie privée et n'est pas lié à son travail : le licenciement est en principe injustifié. La preuve, obtenue à son insu, est déloyale. Elle ne serait admise que si elle était indispensable et proportionnée, ce qui paraît improbable ici. M. Daret peut donc obtenir gain de cause."
  },
  "maths": [
   {
    "titre": "Suite arithmétique et somme de termes",
    "niveau": 2,
-   "enonce": "Soit (u_n) une suite arithmétique telle que u_3 = 11 et u_8 = 26. 1) Déterminer la raison r et u_0. 2) Calculer S = u_0 + u_1 + ... + u_20.",
+   "enonce": "Soit (u_n) une suite arithmétique telle que u_3 = 14 et u_8 = 29. 1) Déterminer la raison r puis u_0. 2) Calculer u_20. 3) Calculer S = u_0 + u_1 + ... + u_20.",
    "etapes": [
-    "Formule : u_n = u_p + (n−p)r. Application : u_8 = u_3 + 5r, donc 26 = 11 + 5r, d'où r = 15/5 = 3.",
-    "Formule : u_n = u_p + (n−p)r. Application avec p = 3 et n = 0 : u_0 = u_3 + (0−3)×3 = 11 − 9 = 2.",
-    "Calcul de u_20 avec u_n = u_0 + n r : u_20 = 2 + 20×3 = 62.",
-    "Formule : somme arithmétique = (n−p+1)(u_p+u_n)/2. Application avec p = 0 et n = 20 : S = (20−0+1)(u_0+u_20)/2 = 21×(2+62)/2 = 21×32 = 672."
+    "Formule : u_n = u_p + (n−p)r. Avec n = 8 et p = 3 : u_8 = u_3 + 5r, donc 29 = 14 + 5r.",
+    "Donc r = (29−14)/5 = 15/5 = 3.",
+    "Formule : u_n = u_p + (n−p)r. Avec p = 3 et n = 0 : u_0 = u_3 + (0−3)×3 = 14 − 9 = 5.",
+    "Formule : u_n = u_0 + n r. Donc u_20 = 5 + 20×3 = 65.",
+    "Formule : somme arithmétique = (n−p+1)(u_p+u_n)/2. Avec p = 0 et n = 20 : S = (20−0+1)(u_0+u_20)/2 = 21×(5+65)/2.",
+    "S = 21×70/2 = 21×35 = 735."
    ],
-   "resultat": "r = 3, u_0 = 2 et S = 672.",
-   "piege": "Compter 20 termes au lieu de 21 : de u_0 à u_20 il y a n−p+1 = 21 termes."
+   "resultat": "r = 3, u_0 = 5, u_20 = 65 et S = 735.",
+   "piege": "Compter 20 termes au lieu de 21 : de u_0 à u_20, il y a n−p+1 = 21 termes."
   },
   {
    "titre": "Suite arithmético-géométrique et somme",
    "niveau": 3,
-   "enonce": "On pose u_0 = 2 et, pour tout n ≥ 0, u_{n+1} = (1/2)u_n + 3. 1) Déterminer le point fixe ℓ puis exprimer u_n en fonction de n. 2) Calculer S = u_0 + u_1 + u_2 + u_3 + u_4.",
+   "enonce": "Soit (u_n) définie par u_0 = 10 et u_{n+1} = (1/2)u_n + 3. 1) Déterminer le point fixe ℓ. 2) Exprimer u_n en fonction de n. 3) Calculer S = u_0 + u_1 + ... + u_9.",
    "etapes": [
-    "Formule : pour u_{n+1} = a u_n + b, le point fixe est ℓ = b/(1−a). Application avec a = 1/2 et b = 3 : ℓ = 3/(1−1/2) = 3/(1/2) = 6.",
-    "Formule : u_n = ℓ + (u_0−ℓ)a^n. Application : u_n = 6 + (2−6)(1/2)^n = 6 − 4(1/2)^n.",
-    "Formule : linéarité de Σ avec constante et somme géométrique. S = Σ_{k=0}^{4} 6 − 4 Σ_{k=0}^{4} (1/2)^k, avec Σ de constantes = (n−p+1)a.",
-    "Constantes : (4−0+1)×6 = 30. Somme géométrique u_p(1−q^(n−p+1))/(1−q) avec p = 0, n = 4, q = 1/2 : Σ_{k=0}^{4}(1/2)^k = 1×(1−(1/2)^5)/(1−1/2) = (31/32)/(1/2) = 31/16.",
-    "Application : S = 30 − 4×31/16 = 30 − 31/4 = 89/4 = 22,25. Vérification : 2 + 4 + 5 + 5,5 + 5,75 = 22,25."
+    "Formule : pour u_{n+1} = a u_n + b, le point fixe est ℓ = b/(1−a). Ici a = 1/2 et b = 3 : ℓ = 3/(1−1/2) = 3/(1/2) = 6.",
+    "Formule : u_n = ℓ + (u_0−ℓ)a^n. Ici u_n = 6 + (10−6)(1/2)^n = 6 + 4(1/2)^n.",
+    "Vérification : u_1 = (1/2)×10 + 3 = 8 et la formule donne 6 + 4×(1/2) = 8. Correct.",
+    "Linéarité : S = Σ_{k=0}^{9} 6 + 4 Σ_{k=0}^{9} (1/2)^k.",
+    "Somme de constantes = (n−p+1)a. Ici (9−0+1)×6 = 10×6 = 60.",
+    "Somme géométrique = u_p(1−q^(n−p+1))/(1−q). Avec u_0 = 1, q = 1/2 : (1−(1/2)^10)/(1/2) = 2(1−1/1024) = 1023/512. Donc S = 60 + 4×1023/512 = 60 + 1023/128 = 8703/128."
    ],
-   "resultat": "ℓ = 6, u_n = 6 − 4(1/2)^n et S = 89/4 = 22,25.",
-   "piege": "Écrire u_n = ℓ + u_0 a^n en oubliant de retrancher ℓ : c'est (u_0−ℓ) qui multiplie a^n."
+   "resultat": "ℓ = 6, u_n = 6 + 4(1/2)^n et S = 8703/128 (environ 67,99).",
+   "piege": "Oublier le point fixe en écrivant u_n = 10×(1/2)^n, ou utiliser l'exposant 9 au lieu de n−p+1 = 10 dans la somme géométrique."
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "question": "Le smic augmente de 1,6 % au 1er décembre : environ 1 % de hausse automatique liée à l'inflation et 0,6 % de coup de pouce. Que peut-on dire du pouvoir d'achat des salariés au smic ?",
+   "question": "Le smic passe à environ 1 502 € net, mais les prix des dépenses contraintes montent aussi. Que peut-on dire du pouvoir d'achat des salariés concernés ?",
    "choix": [
-    "Le 1 % compense la hausse des prix et le coup de pouce peut l'augmenter",
-    "Les 1,6 % réduisent forcément le pouvoir d'achat",
-    "Le pouvoir d'achat ne dépend jamais des prix",
-    "Le coup de pouce n'a aucun effet sur le revenu"
+    "Il augmente forcément, car le revenu nominal augmente",
+    "Il dépend du revenu nominal et du niveau des prix : il peut stagner malgré la hausse",
+    "Il est sans rapport avec les prix",
+    "Il diminue forcément, car le smic est un minimum"
    ],
-   "bonne": 0,
-   "explication": "Le pouvoir d'achat dépend du revenu nominal et des prix. La hausse automatique compense l'inflation, alors que le coup de pouce est un gain supplémentaire.",
-   "id": "a92",
-   "lien": "https://www.franceinfo.fr/economie/le-coup-de-pouce-au-smic-sera-d-au-moins-0-6-confirme-le-ministre-du-travail_8305569.html#xtor=RSS-3-%5Beconomie%5D"
+   "bonne": 1,
+   "explication": "Le pouvoir d'achat compare l'évolution du revenu à celle des prix. Si les prix augmentent aussi vite que le smic, le gain nominal est annulé.",
+   "id": "a7",
+   "lien": "https://www.franceinfo.fr/economie/tous-les-mois-on-se-prive-de-plus-en-plus-que-change-l-augmentation-du-smic_8308086.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "droit",
-   "question": "Les juges adaptent leurs solutions aux nouvelles fraudes bancaires (fraude au président, faux investissements). De quelle source du droit s'agit-il ?",
+   "question": "Nicolas Sarkozy s'est pourvu en cassation après sa condamnation en appel. Que peut contrôler la Cour de cassation ?",
    "choix": [
-    "La jurisprudence",
-    "La loi organique",
-    "Le bloc de constitutionnalité",
-    "Le droit dérivé de l'UE"
+    "Elle rejuge entièrement les faits et les preuves",
+    "Elle vérifie la bonne application du droit, sans réexaminer les faits",
+    "Elle remplace systématiquement la peine par une autre",
+    "Elle ne peut être saisie qu'avant l'appel"
    ],
-   "bonne": 0,
-   "explication": "La jurisprudence est l'ensemble des décisions rendues par les juges. Elle précise et adapte les règles à des situations nouvelles.",
-   "id": "a100",
-   "lien": "https://www.lemonde.fr/argent/article/2026/11/29/arnaques-bancaires-a-quelles-conditions-les-victimes-sont-elles-remboursees_6816238_1657007.html"
+   "bonne": 1,
+   "explication": "La Cour de cassation est juge du droit et non du fait. Elle peut rejeter le pourvoi ou casser l'arrêt et renvoyer l'affaire devant une autre juridiction.",
+   "id": "a70",
+   "lien": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-affaire-du-financement-libyen-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-d-emprisonnement-ferme-souhaite-se-pourvoir-en-cassation-selon-ses-avocats_6816615_3224.html"
   },
   {
    "matiere": "mgmt",
-   "question": "Les négociations annuelles entre industriels et distributeurs sont tendues. Quelle notion du diagnostic externe de Porter permet d'analyser ce rapport de force ?",
+   "question": "Une PME de fruits secs négocie ses prix avec quelques grandes enseignes dont elle dépend fortement. Quelle force de Porter est surtout en jeu ?",
    "choix": [
-    "Le pouvoir de négociation des clients et des fournisseurs",
-    "La matrice BCG",
-    "Le modèle VRIO",
-    "La pyramide de la RSE"
+    "Le pouvoir de négociation des clients",
+    "La menace de produits substituts uniquement",
+    "Les barrières à l'entrée du secteur de la grande distribution",
+    "La rivalité entre les clients"
    ],
    "bonne": 0,
-   "explication": "Dans les 5 forces de Porter, les distributeurs sont des clients puissants face aux industriels. Leur pouvoir de négociation influence les prix et les marges.",
-   "id": "a22",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html"
+   "explication": "Quand peu de clients concentrent les achats d'un fournisseur, ils peuvent imposer leurs conditions de prix. C'est le pouvoir de négociation des clients dans le modèle de Porter.",
+   "id": "a3",
+   "lien": "https://www.franceinfo.fr/economie/commerce/les-negociations-debutent-entre-industriels-et-grandes-enseignes-et-elles-risquent-d-etre-intenses_8308110.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ]
 }

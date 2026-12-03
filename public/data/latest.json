@@ -1,246 +1,246 @@
 {
  "quiz_version": 2,
- "date": "2026-12-02",
- "genere_le": "2026-12-02T06:44:00.241Z",
+ "date": "2026-12-03",
+ "genere_le": "2026-12-03T07:01:26.238Z",
  "modele": "claude-sonnet-5-5",
  "notion_du_jour": {
-  "titre": "Désindustrialisation",
-  "definition": "La désindustrialisation désigne le recul durable de la place de l'industrie dans l'économie d'un pays, mesuré par la part de l'industrie dans l'emploi total ou dans la valeur ajoutée. Elle s'explique par plusieurs facteurs : la tertiarisation, les gains de productivité de l'industrie, l'externalisation de certaines activités vers les services et les délocalisations liées à l'ouverture aux échanges. Elle peut être relative (l'industrie pèse moins dans l'économie) ou absolue (la production industrielle diminue).",
-  "exemple": "Quand un constructeur automobile ferme une usine historique en Europe en jugeant les coûts de production trop élevés, il contribue à la désindustrialisation du pays concerné : des emplois industriels disparaissent et le tissu productif local se fragilise.",
+  "titre": "Les trois rôles du prix (F. Hayek)",
+  "definition": "Pour Hayek, le prix d'un bien remplit trois fonctions sur un marché. Il informe : il résume en un chiffre la rareté du bien et les coûts de production. Il incite : un prix élevé pousse les producteurs à offrir plus et les consommateurs à demander moins. Il répartit : il détermine qui obtient le bien et qui produit. Quand les coûts montent et que le prix ne suit pas, le signal est faussé, et des producteurs peuvent cesser de produire.",
+  "exemple": "Si le coût de production du lait augmente de 10 % alors que le prix payé à l'éleveur reste inchangé, la marge baisse. Certains éleveurs réduisent leur production : le prix a mal joué son rôle d'information.",
   "matiere": "Économie"
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a17",
-    "theme": "Mondialisation et commerce international",
-    "titre": "Ford ferme son usine historique de Cologne",
-    "resume": "Le constructeur américain Ford cessera de produire des véhicules à Cologne, en Allemagne, en juin 2028. Il estime que l'Allemagne est devenue le pays « le plus cher du monde » pour la production automobile. Cette décision illustre les difficultés du secteur automobile européen.",
-    "contexte": "L'automobile est un secteur industriel majeur en Europe, riche en emplois et en sous-traitants. La fermeture d'un site historique pose la question de la compétitivité-coût et de la place de l'industrie dans l'économie européenne.",
+    "id": "a100",
+    "theme": "Concurrence et marchés",
+    "titre": "Des agriculteurs bloquent l'A20 pour obtenir des prix rémunérateurs",
+    "resume": "Une trentaine d'agriculteurs du Lot ont passé la nuit du 1er au 2 décembre sur l'autoroute A20. Alors que les négociations commerciales viennent de débuter, ils dénoncent la hausse de leurs coûts de production. Ils réclament une meilleure rémunération, c'est-à-dire des prix qui couvrent ces coûts.",
+    "contexte": "L'affaire pose une question centrale du cours : le prix de marché garantit-il un revenu suffisant aux producteurs ? Quand les coûts montent, l'offre peut se contracter si le prix ne suit pas. Ce thème est classique pour une QRA sur le fonctionnement du marché.",
     "notions": [
-     "Désindustrialisation",
-     "Système productif",
-     "Ouverture",
-     "Coûts et économies d'échelle"
+     "Déterminants de l'offre",
+     "Loi de l'offre et de la demande",
+     "3 rôles du prix (F. Hayek)",
+     "Limites : prix rigides"
     ],
-    "copie": "Utilisez-la en accroche ou en exemple dans une QRA sur la désindustrialisation ou l'ouverture. Elle montre qu'une entreprise compare les coûts de production entre pays pour décider où produire. Prudence : ne tirez pas de chiffres qui ne figurent pas dans l'article.",
+    "copie": "Utilisez-la en accroche d'une QRA sur le rôle du prix : le prix informe sur les coûts, mais il ne s'ajuste pas toujours. Elle illustre aussi les limites du marché, avec des prix jugés insuffisants par les producteurs. Pour le plan, appuyez-vous sur Hayek puis sur Smith et la main invisible.",
     "niveau": 2,
-    "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/02/ford-ferme-son-usine-historique-de-cologne-en-allemagne_6817494_3234.html",
-    "date": "2026-12-02T05:30:04.000Z",
-    "titre_original": "Ford ferme son usine historique de Cologne, en Allemagne"
+    "source": "franceinfo",
+    "lien": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/on-demande-juste-des-prix-remunerateurs-des-agriculteurs-bloquent-l-autoroute-a20-dans-le-lot_8311068.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-02T13:05:46.000Z",
+    "titre_original": "\"On demande juste des prix r&#xE9;mun&#xE9;rateurs\"&#xA0;: des agriculteurs bloquent l'autoroute A20 dans le Lot"
    }
   ],
   "droit": [
    {
-    "id": "a68",
-    "theme": "Responsabilité",
-    "titre": "Restaurants : publier les images de vidéosurveillance des clients qui partent sans payer",
-    "resume": "Face aux clients qui quittent le restaurant sans régler l'addition, certains restaurateurs diffusent sur les réseaux sociaux les images de leur vidéosurveillance. Ils prennent le risque d'être eux-mêmes poursuivis.",
-    "contexte": "Cette pratique oppose le droit de l'entreprise de se défendre contre un impayé et les droits de la personnalité des personnes filmées (vie privée, image). Elle illustre la limite que le droit pose aux initiatives de l'entrepreneur.",
+    "id": "a43",
+    "theme": "Sources et institutions du droit",
+    "titre": "Financement libyen : Sarkozy condamné en appel, le dossier peut aller en cassation",
+    "resume": "Un policier publie un livre sur les coulisses des neuf ans d'enquête dans l'affaire du financement libyen de la campagne de 2007. L'ancien président a été condamné en appel le 30 novembre pour association de malfaiteurs. L'article ne détaille pas la suite de la procédure, mais une décision d'appel peut en principe être contestée devant la Cour de cassation.",
+    "contexte": "L'affaire illustre l'organisation de la justice en trois degrés : première instance, appel, cassation. L'appel permet de rejuger les faits et le droit. La Cour de cassation ne rejuge pas les faits : elle vérifie que la règle de droit a été correctement appliquée.",
     "notions": [
-     "Vie privée (contenu)",
-     "Art. 9 C. civ.",
-     "Droits extrapatrimoniaux",
-     "Preuve déloyale"
+     "3 degrés de juridiction",
+     "Appel",
+     "Pourvoi en cassation (Cour de cassation)",
+     "Effets du jugement"
     ],
-    "copie": "Elle sert de majeure de cas pratique ou d'exemple de veille juridique : l'article 9 du Code civil protège la vie privée et l'image, et le restaurateur ne peut pas se faire justice lui-même en diffusant les images. On peut aussi la relier à la preuve : filmer pour prouver un fait n'autorise pas à diffuser.",
+    "copie": "En veille juridique, citez l'affaire pour montrer la différence entre juge du fond (appel) et juge du droit (cassation). Elle peut aussi servir d'exemple pour l'article 6 § 1 CESDH, le droit à un procès équitable. Restez prudent : la procédure est en cours.",
     "niveau": 2,
-    "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/restaurants-ils-partent-sans-payer_8310129.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-12-01T22:01:42.000Z",
-    "titre_original": "Restaurants : ils partent sans payer"
+    "source": "Le Monde",
+    "lien": "https://www.lemonde.fr/societe/article/2026/12/03/frederic-vidal-l-enqueteur-ordinaire-au-c-ur-de-l-affaire-du-financement-libyen-de-la-campagne-de-nicolas-sarkozy-en-2007_6817805_3224.html",
+    "date": "2026-12-03T04:00:04.000Z",
+    "titre_original": "Frédéric Vidal, « l’enquêteur ordinaire » au cœur de l’affaire du financement libyen de la campagne de Nicolas Sarkozy en 2007"
    }
   ],
   "mgmt": [
    {
-    "id": "a93",
+    "id": "a21",
     "theme": "Stratégie d'entreprise",
-    "titre": "ASML menacé par la guerre des puces entre les États-Unis et la Chine",
-    "resume": "Le fleuron néerlandais des semi-conducteurs est confronté au risque d'un durcissement des restrictions américaines. Celles-ci l'empêcheraient de vendre ses machines de fabrication de puces en Chine.",
-    "contexte": "Les décisions politiques d'un État peuvent modifier brutalement les débouchés d'une entreprise. C'est un cas typique d'analyse de l'environnement dans un diagnostic externe.",
+    "titre": "Stellantis prêt à partager son usine Opel d'Eisenach avec un constructeur chinois",
+    "resume": "Le site Opel d'Eisenach, en Allemagne, a une production parmi les plus basses du groupe en Europe. Plusieurs constructeurs chinois l'ont visité, dont GAC, basé à Canton. Stellantis serait prêt à partager cette usine en difficulté avec l'un d'eux.",
+    "contexte": "Une usine sous-utilisée pèse sur les coûts. La partager peut permettre de mieux utiliser une ressource tangible. En contrepartie, l'entreprise accueille un concurrent potentiel sur son marché.",
     "notions": [
-     "Diagnostic externe",
-     "PESTEL",
-     "Opportunités et menaces",
-     "Macro-environnement"
+     "Ressources tangibles",
+     "Synergie",
+     "Nouveaux entrants",
+     "Barrières à l'entrée"
     ],
-    "copie": "Dans une étude de cas (méthode TAC), classez cette restriction comme facteur politique du PESTEL et comme menace pour l'entreprise. Proposez ensuite une recommandation prudente, par exemple diversifier les marchés. Ne chiffrez rien sans donnée dans le dossier.",
+    "copie": "En étude de cas (méthode TAC), mobilisez-la dans le diagnostic externe pour la menace des nouveaux entrants chinois. Utilisez-la aussi dans le diagnostic interne pour une ressource tangible sous-utilisée. Le partage d'usine peut être présenté comme une recherche de synergie, avec un risque : renforcer un rival.",
     "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
-    "date": "2026-12-01T17:02:28.000Z",
-    "titre_original": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine"
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/03/stellantis-pret-a-partager-une-usine-allemande-en-difficulte-avec-un-constructeur-chinois_6817825_3234.html",
+    "date": "2026-12-03T05:00:51.000Z",
+    "titre_original": "Stellantis prêt à partager une usine allemande en difficulté avec un constructeur chinois"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "workforce",
+    "mot": "black hole",
     "langue": "en",
-    "traduction": "main-d'œuvre, population active",
-    "exemple": "The company employs a skilled workforce."
+    "traduction": "trou budgétaire (littéralement : trou noir)",
+    "exemple": "The government faces a black hole in its public finances."
    },
    {
-    "mot": "soaring",
+    "mot": "low income",
     "langue": "en",
-    "traduction": "en forte hausse",
-    "exemple": "Soaring costs forced the garage to close."
+    "traduction": "faible revenu",
+    "exemple": "Families on a low income are hit hardest by rising prices."
    },
    {
-    "mot": "to lay off",
+    "mot": "shortage",
     "langue": "en",
-    "traduction": "licencier (pour raison économique)",
-    "exemple": "The firm had to lay off 200 workers."
+    "traduction": "pénurie",
+    "exemple": "There is a shortage of physics teachers in Wales."
    },
    {
-    "mot": "running costs",
+    "mot": "to strip (a name)",
     "langue": "en",
-    "traduction": "frais de fonctionnement",
-    "exemple": "Small shops struggle to cover their running costs."
+    "traduction": "retirer, priver de",
+    "exemple": "The county voted to strip the actor's name from the airport."
    },
    {
-    "mot": "la huelga",
+    "mot": "la previsión",
     "langue": "es",
-    "traduction": "la grève",
-    "exemple": "Los sindicatos convocan una huelga en diciembre."
+    "traduction": "la prévision",
+    "exemple": "El Gobierno revisó a la baja la previsión de crecimiento para 2027."
    },
    {
-    "mot": "el desempleo",
+    "mot": "el PIB",
     "langue": "es",
-    "traduction": "le chômage",
-    "exemple": "El desempleo ha bajado en algunas regiones."
+    "traduction": "le PIB",
+    "exemple": "El PIB de Brasil cayó un 0,4% en el tercer trimestre."
    },
    {
-    "mot": "la plantilla",
+    "mot": "la mano de obra",
     "langue": "es",
-    "traduction": "les effectifs, le personnel",
-    "exemple": "La empresa reduce su plantilla."
+    "traduction": "la main-d'œuvre",
+    "exemple": "Los empresarios defienden reclutar más mano de obra extranjera."
    },
    {
-    "mot": "el gasto público",
+    "mot": "los tipos de interés",
     "langue": "es",
-    "traduction": "la dépense publique",
-    "exemple": "El gasto público en vivienda varía según la comunidad."
+    "traduction": "les taux d'intérêt",
+    "exemple": "El banco central mantiene altos los tipos de interés."
    }
   ],
   "trous": {
    "en": {
-    "texte": "Garage owners in a small village say they can {1} longer cover their running costs. The price of fuel has been {2} for months, and sales have fallen {3} the summer. Some owners have decided to stop selling petrol, {4} others hope to keep going. 'We cannot compete {5} the big supermarkets,' one said. {6} the closure, residents must now drive several miles to fill up.",
+    "texte": "The Scottish government must {1} its budget on Thursday. Ministers warn of a black hole in public finances, so they will have to choose {2} raising taxes and cutting spending. Households on low incomes worry {3} the cost of living, {4} businesses ask for support. The decision will also depend {5} the economy, because prices have {6} sharply since last year.",
     "blancs": [
      {
       "choix": [
-       "no",
-       "not",
-       "none"
+       "present",
+       "presents",
+       "presenting"
       ],
       "bonne": 0,
-      "explication": "« no longer » signifie « ne plus »."
+      "explication": "Après un modal (must), on utilise l'infinitif sans « to »."
      },
      {
       "choix": [
-       "rising",
-       "rised",
-       "rose"
+       "between",
+       "among",
+       "from"
       ],
       "bonne": 0,
-      "explication": "Present perfect continu : has been + participe présent."
+      "explication": "On choisit « between » deux options."
      },
      {
       "choix": [
-       "since",
+       "about",
        "for",
-       "ago"
+       "of"
       ],
       "bonne": 0,
-      "explication": "« since » + point de départ dans le temps (the summer)."
+      "explication": "« To worry about » = s'inquiéter de."
      },
      {
       "choix": [
-       "whereas",
+       "while",
        "because",
-       "unless"
+       "so"
       ],
       "bonne": 0,
-      "explication": "« whereas » exprime l'opposition (alors que)."
+      "explication": "« While » exprime une opposition ou une simultanéité entre les deux propositions."
      },
      {
       "choix": [
-       "with",
-       "to",
-       "for"
+       "on",
+       "of",
+       "in"
       ],
       "bonne": 0,
-      "explication": "On dit « compete with » quelqu'un."
+      "explication": "« To depend on » = dépendre de."
      },
      {
       "choix": [
-       "Because of",
-       "Because",
-       "Despite"
+       "risen",
+       "rose",
+       "rising"
       ],
       "bonne": 0,
-      "explication": "« Because of » est suivi d'un groupe nominal et marque la cause."
+      "explication": "Present perfect (have + participe passé) avec « since last year » : « risen »."
      }
     ]
    },
    "es": {
-    "texte": "La naviera MSC {1} un barco desde Le Havre que navegará {2} Barcelona desde el 4 de diciembre. La decisión reabre el debate {3} el turismo masivo, ya que muchos vecinos creen que los cruceros {4} la ciudad. Los defensores de la empresa recuerdan que genera empleo, {5} los críticos exigen limitar las escalas. El futuro del puerto dependerá {6} lo que decidan las autoridades.",
+    "texte": "El PIB de Brasil {1} un 0,4% en el tercer trimestre, por primera vez {2} cinco años. El Gobierno ha revisado a la baja la previsión {3} 2027, {4} los tipos de interés siguen altos. Los economistas temen que el consumo {5} más débil si la inflación no {6}.",
     "blancs": [
      {
       "choix": [
-       "envió",
-       "envía",
-       "enviará"
+       "cayó",
+       "caído",
+       "caer"
       ],
       "bonne": 0,
-      "explication": "Action passée datée (el domingo) : prétérit."
+      "explication": "Il faut un verbe conjugué au passé simple : « cayó » (a reculé)."
      },
      {
       "choix": [
        "en",
+       "desde",
+       "hace"
+      ],
+      "bonne": 0,
+      "explication": "« Por primera vez en cinco años » : on utilise « en » pour la durée écoulée."
+     },
+     {
+      "choix": [
+       "para",
        "por",
        "de"
       ],
       "bonne": 0,
-      "explication": "« navegar en » un lieu : la ville de Barcelone."
+      "explication": "« Previsión para 2027 » : « para » indique l'échéance visée."
      },
      {
       "choix": [
-       "sobre",
-       "por",
-       "entre"
+       "mientras",
+       "durante",
+       "entonces"
       ],
       "bonne": 0,
-      "explication": "« debate sobre » signifie « débat sur »."
+      "explication": "« Mientras » introduit une proposition simultanée avec un verbe conjugué."
      },
      {
       "choix": [
-       "saturan",
-       "saturen",
-       "saturar"
+       "sea",
+       "es",
+       "será"
       ],
       "bonne": 0,
-      "explication": "« creer que » à la forme affirmative est suivi de l'indicatif."
+      "explication": "Après « temer que », on utilise le subjonctif : « sea »."
      },
      {
       "choix": [
-       "mientras que",
-       "aunque",
-       "porque"
+       "baja",
+       "bajara",
+       "bajaría"
       ],
       "bonne": 0,
-      "explication": "« mientras que » marque l'opposition."
-     },
-     {
-      "choix": [
-       "de",
-       "a",
-       "con"
-      ],
-      "bonne": 0,
-      "explication": "« depender de » : le verbe se construit avec « de »."
+      "explication": "Après « si » avec une hypothèse réalisable, on emploie le présent de l'indicatif."
      }
     ]
    }
@@ -248,185 +248,187 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Choisissez la bonne phrase.",
+    "question": "Choisissez la phrase correcte pour dire « Les prix augmentent depuis 2024 ».",
     "choix": [
-     "There are fewer jobs than last year.",
-     "There are less jobs than last year.",
-     "There is fewer jobs than last year.",
-     "There are lesser jobs than last year."
+     "Prices rise since 2024.",
+     "Prices have been rising since 2024.",
+     "Prices are rising since 2024.",
+     "Prices rose since 2024."
     ],
-    "bonne": 0,
-    "explication": "« Fewer » s'emploie avec un nom dénombrable pluriel (jobs)."
+    "bonne": 1,
+    "explication": "Avec « since » et une action qui se poursuit, on emploie le present perfect (continu) : have been rising."
    },
    {
     "langue": "en",
-    "question": "Faux-ami : « actually » en anglais signifie…",
+    "question": "Quel est le sens de « actually » dans « The deficit is actually smaller » ?",
     "choix": [
-     "en fait, en réalité",
-     "actuellement",
-     "autrefois",
-     "activement"
+     "Actuellement",
+     "En fait, en réalité",
+     "Finalement",
+     "Récemment"
     ],
-    "bonne": 0,
-    "explication": "« Actuellement » se traduit par « currently » ou « at present »."
+    "bonne": 1,
+    "explication": "« Actually » est un faux-ami : il signifie « en réalité ». « Actuellement » se dit « currently »."
    },
    {
     "langue": "en",
-    "question": "Choisissez la bonne forme : « Prices ___ rising since January. »",
+    "question": "Choisissez la bonne préposition : « The budget depends ___ tax revenue. »",
     "choix": [
-     "have been",
-     "are",
-     "were",
-     "had"
+     "of",
+     "from",
+     "on",
+     "at"
     ],
-    "bonne": 0,
-    "explication": "« Since » + action qui continue : present perfect (continu)."
+    "bonne": 2,
+    "explication": "On dit « to depend on »."
    },
    {
     "langue": "es",
-    "question": "Choisissez la bonne phrase.",
+    "question": "Choisissez la bonne forme : « Espero que el Gobierno ___ el presupuesto. »",
     "choix": [
-     "La fábrica está cerrada hoy.",
-     "La fábrica es cerrada hoy.",
-     "La fábrica está cerrar hoy.",
-     "La fábrica son cerrada hoy."
+     "aprueba",
+     "apruebe",
+     "aprobará",
+     "aprobó"
     ],
-    "bonne": 0,
-    "explication": "On emploie « estar » pour un état résultant (cerrada)."
+    "bonne": 1,
+    "explication": "« Esperar que » + subjonctif : apruebe."
    },
    {
     "langue": "es",
-    "question": "« Trabaja ___ una empresa española. » Quelle préposition choisir ?",
+    "question": "« Estoy esperando el resultado » : que signifie « esperar » ici ?",
     "choix": [
-     "en",
-     "para en",
-     "de a",
-     "por a"
+     "Espérer uniquement",
+     "Attendre",
+     "Entendre",
+     "Espionner"
     ],
-    "bonne": 0,
-    "explication": "« Trabajar en » une entreprise (lieu), tandis que « trabajar para » indique pour qui on travaille ; ici seule « en » convient seule."
+    "bonne": 1,
+    "explication": "« Esperar » signifie à la fois attendre et espérer ; ici, le sens est « attendre »."
    },
    {
     "langue": "es",
-    "question": "Faux-ami : « actualmente » signifie…",
+    "question": "Choisissez la bonne forme : « Hace dos años que ___ en esta empresa. »",
     "choix": [
-     "en ce moment",
-     "en réalité",
-     "autrefois",
-     "bientôt"
+     "trabajo",
+     "trabajé",
+     "trabajaba",
+     "trabajaré"
     ],
     "bonne": 0,
-    "explication": "« En réalité » se dit « en realidad » ou « de hecho »."
+    "explication": "« Hace + durée + que » + présent pour une action qui continue."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Droit (veille juridique)",
-  "sujet": "Vidéosurveillance et libertés individuelles : jusqu'où l'entreprise peut-elle filmer et diffuser des images ?",
-  "analyse": "La vidéosurveillance est l'usage de caméras pour protéger les biens et les personnes ; elle touche les droits extrapatrimoniaux (vie privée, image) des salariés et des clients, protégés par l'article 9 du Code civil et l'article 8 de la CESDH. La tension oppose le droit de l'entreprise de protéger ses biens et de prouver des faits à la protection des libertés individuelles.",
-  "problematique": "Dans quelle mesure l'entreprise peut-elle recourir aux images de vidéosurveillance sans porter une atteinte excessive à la vie privée et à l'image des personnes filmées ?",
+  "matiere": "Économie (QRA)",
+  "sujet": "Pourquoi le prix de marché peut-il apparaître insuffisant pour rémunérer les producteurs ?",
+  "analyse": "Le prix de marché résulte de la rencontre de l'offre et de la demande. Il joue trois rôles (information, incitation, répartition) selon Hayek. Un prix « rémunérateur » est un prix qui couvre les coûts de production et laisse un revenu. La tension : le marché ajuste les prix à la rareté, pas nécessairement à ce que les producteurs jugent suffisant.",
+  "problematique": "Dans quelle mesure le mécanisme des prix garantit-il une rémunération suffisante aux producteurs lorsque leurs coûts augmentent ?",
   "parties": [
    {
-    "titre": "Un recours légitime mais encadré à la vidéosurveillance",
+    "titre": "Le prix de marché, signal qui coordonne offre et demande",
     "sous": [
-     "La protection de l'entreprise : sécurité des biens et moyen de preuve",
-     "Le respect de la vie privée des personnes filmées, salariés ou clients, comme limite"
+     "Les déterminants de l'offre (coûts de production) et de la demande, et l'équilibre par la loi de l'offre et de la demande",
+     "Les trois rôles du prix : information, incitation, répartition (Hayek), et la main invisible (Smith)"
     ]
    },
    {
-    "titre": "Des sanctions et un contrôle du juge face aux dérives",
+    "titre": "Des prix qui peuvent s'écarter d'une rémunération jugée suffisante",
     "sous": [
-     "La diffusion des images publiquement : une atteinte à l'image et à la vie privée",
-     "La preuve obtenue à l'insu : un contrôle de proportionnalité par le juge"
+     "Quand les coûts montent, la marge se réduit si le prix est rigide, et l'offre peut baisser",
+     "L'intervention des acteurs et de l'État (libéralisme/interventionnisme) face à ces limites du marché"
     ]
    }
   ],
   "exemples": [
-   "Art. 9 du Code civil et art. 8 CESDH : respect de la vie privée",
-   "Ass. plén. 2023 : la preuve déloyale n'est pas automatiquement écartée, le juge met en balance droit à la preuve et vie privée",
-   "Cas récent : des restaurateurs publient les images de clients partis sans payer"
+   "F. Hayek : les trois rôles du prix",
+   "A. Smith : la main invisible (1776)",
+   "L. Walras : le tâtonnement et l'équilibre général"
   ]
  },
  "cas_pratique": {
-  "faits": "Chloé, gérante du restaurant « Le Quai », constate qu'un client est parti sans régler une addition de 85 €. Elle récupère les images de sa caméra de salle et les publie sur les réseaux sociaux de l'établissement avec la légende « Voleur, reconnaissez-le ». Le client, Hugo, reconnu par ses voisins, subit des moqueries et demande le retrait de la publication. Parallèlement, Chloé soupçonne un serveur de prendre de l'argent en caisse et installe, sans l'en informer, une caméra cachée au-dessus de la caisse pour le prouver.",
-  "question": "Chloé a-t-elle pu diffuser les images d'Hugo ? Peut-elle utiliser l'enregistrement caché contre son serveur ?",
-  "qualification": "Une commerçante diffuse publiquement l'image d'un client identifiable, sans son accord. Elle filme un salarié à son insu pour établir un fait à lui reprocher.",
-  "probleme": "La diffusion publique de l'image d'une personne identifiable constitue-t-elle une atteinte à la vie privée et à l'image, même en cas d'impayé ? Une preuve obtenue à l'insu d'une personne est-elle recevable devant le juge ?",
-  "majeure": "Art. 9 C. civ. : chacun a droit au respect de sa vie privée, et l'image fait partie des droits de la personnalité ; la diffusion sans consentement est en principe fautive. Art. 9 CPC : il incombe à chaque partie de prouver les faits nécessaires au succès de sa prétention. Ass. plén. 2023 : une preuve déloyale n'est pas automatiquement irrecevable ; le juge apprécie si l'atteinte à la vie privée est proportionnée au droit à la preuve.",
-  "conclusion": "Chloé a porté atteinte à l'image et à la vie privée d'Hugo en diffusant ses images : sa publication est illicite et il peut en obtenir le retrait. Elle doit agir en justice pour obtenir le paiement de l'addition. Pour la caméra cachée, le juge ne rejettera pas automatiquement la preuve : il contrôlera si l'atteinte à la vie privée du serveur est indispensable à l'exercice du droit à la preuve et proportionnée au but poursuivi."
+  "faits": "Mme Lefort, particulier, commande en mars à M. Roche, commerçant qui tient un magasin de cuisines, une cuisine équipée pour 8 000 €. Elle affirme avoir versé 2 000 € d'acompte en espèces, sans reçu. M. Roche le nie et exige le paiement intégral du prix. Mme Lefort n'a aucun écrit, mais elle dispose d'un retrait bancaire de 2 000 € effectué le même jour et du témoignage de sa sœur, présente lors du paiement. M. Roche soutient que seuls un écrit ou un aveu peuvent prouver ce versement.",
+  "question": "Mme Lefort peut-elle prouver le versement de l'acompte par témoignage et par le relevé bancaire ?",
+  "qualification": "Le contrat de vente conclu entre un commerçant et un particulier est un acte mixte. Le paiement d'un acompte de 2 000 € est un acte juridique d'un montant supérieur à 1 500 €. La partie qui doit prouver ce paiement est le particulier, contre un commerçant. Les preuves invoquées sont un témoignage et un relevé bancaire.",
+  "probleme": "Dans un acte mixte, quel mode de preuve peut utiliser le non-commerçant à l'encontre du commerçant lorsque l'acte juridique dépasse 1 500 € ?",
+  "majeure": "Entre particuliers, un acte juridique de plus de 1 500 € doit être prouvé par écrit (art. 1359 C. civ.). Entre commerçants, les actes de commerce se prouvent par tous moyens (art. L. 110-3 C. com.). Dans un acte mixte, le non-commerçant peut prouver par tous moyens contre le commerçant, alors que le commerçant doit respecter les règles du droit civil contre le non-commerçant.",
+  "conclusion": "Le contrat est un acte mixte et Mme Lefort est la partie non commerçante. Elle peut donc prouver par tous moyens contre M. Roche, malgré le montant de 2 000 € supérieur à 1 500 €. Le témoignage de sa sœur et le relevé bancaire sont recevables ; le juge apprécie leur valeur. L'argument de M. Roche, qui réclame un écrit, doit être écarté."
  },
  "maths": [
   {
    "titre": "Suite arithmétique et somme",
    "niveau": 2,
-   "enonce": "(u_n) est une suite arithmétique avec u_3 = 11 et u_8 = 26. 1) Déterminer la raison r. 2) Exprimer u_n en fonction de n. 3) Calculer S = u_0 + u_1 + … + u_20.",
+   "enonce": "(u_n) est une suite arithmétique avec u_3 = 11 et u_8 = 31. 1) Déterminer la raison r et u_0. 2) Exprimer u_n en fonction de n. 3) Calculer S = u_0 + u_1 + … + u_20.",
    "etapes": [
-    "Formule : u_n = u_p + (n−p)r. Avec n = 8 et p = 3 : u_8 = u_3 + 5r, donc 26 = 11 + 5r, soit r = 15/5 = 3.",
-    "Formule : u_n = u_p + (n−p)r. Avec p = 3, u_3 = 11 et r = 3 : u_n = 11 + 3(n−3) = 3n + 2.",
-    "On calcule les termes extrêmes : u_0 = 3×0 + 2 = 2 et u_20 = 3×20 + 2 = 62.",
-    "Formule : somme arithmétique = (n−p+1)(u_p+u_n)/2. Ici p = 0 et n = 20 : S = (20−0+1)(u_0+u_20)/2 = 21 × (2+62)/2 = 21 × 32 = 672."
+    "Formule : u_n = u_p + (n−p)r. Appliquée avec n = 8 et p = 3 : 31 = 11 + 5r, donc r = 20/5 = 4.",
+    "Formule : u_n = u_p + (n−p)r. Avec p = 3 et n = 0 : u_0 = 11 + (0−3)×4 = 11 − 12 = −1.",
+    "Formule : u_n = u_0 + nr. On obtient u_n = −1 + 4n.",
+    "Calcul de u_20 : u_20 = −1 + 4×20 = 79.",
+    "Formule : somme arithmétique = (n−p+1)(u_p+u_n)/2. Ici p = 0 et n = 20, donc S = (20−0+1)(u_0+u_20)/2 = 21×(−1+79)/2 = 21×39 = 819."
    ],
-   "resultat": "r = 3 ; u_n = 3n + 2 ; S = 672.",
-   "piege": "Compter 20 termes au lieu de 21 : de u_0 à u_20 il y a n−p+1 = 21 termes."
+   "resultat": "r = 4, u_0 = −1, u_n = 4n − 1, S = 819.",
+   "piege": "Compter 20 termes au lieu de 21 : de u_0 à u_20, il y a n − p + 1 = 21 termes."
   },
   {
-   "titre": "Suite arithmético-géométrique",
+   "titre": "Suite arithmético-géométrique et somme",
    "niveau": 3,
-   "enonce": "(u_n) est définie par u_0 = 10 et u_{n+1} = (1/2)u_n + 3. 1) Trouver le point fixe ℓ. 2) Montrer par récurrence que u_n = 6 + 4(1/2)^n. 3) Calculer S_n = u_0 + … + u_n.",
+   "enonce": "On pose u_0 = 2 et, pour tout n, u_{n+1} = (1/2)u_n + 3. 1) Déterminer le point fixe ℓ. 2) Exprimer u_n en fonction de n. 3) Calculer S = u_0 + u_1 + … + u_9.",
    "etapes": [
     "Formule : ℓ = b/(1−a). Avec a = 1/2 et b = 3 : ℓ = 3/(1−1/2) = 3/(1/2) = 6.",
-    "Formule : u_n = ℓ + (u_0−ℓ)a^n. Avec ℓ = 6, u_0 = 10, a = 1/2 : u_n = 6 + (10−6)(1/2)^n = 6 + 4(1/2)^n. Vérification par récurrence : initialisation, u_0 = 6 + 4 = 10, vrai.",
-    "Hérédité : si u_n = 6 + 4(1/2)^n, alors u_{n+1} = (1/2)(6 + 4(1/2)^n) + 3 = 3 + 4(1/2)^{n+1} + 3 = 6 + 4(1/2)^{n+1}. La propriété est héréditaire, donc vraie pour tout n.",
-    "Linéarité : S_n = Σ_{k=0}^{n} 6 + 4 Σ_{k=0}^{n} (1/2)^k. Somme de constantes : (n−p+1)a = (n+1)×6 = 6(n+1).",
-    "Formule : somme géométrique = u_p(1−q^(n−p+1))/(1−q). Pour (1/2)^k avec p = 0, u_0 = 1, q = 1/2 : Σ = (1−(1/2)^{n+1})/(1−1/2) = 2(1−(1/2)^{n+1}). Donc S_n = 6(n+1) + 8(1−(1/2)^{n+1}). Test pour n = 0 : 6 + 8×(1/2) = 10 = u_0, correct."
+    "Formule : u_n = ℓ + (u_0−ℓ)a^n. Avec ℓ = 6, u_0 = 2 et a = 1/2 : u_n = 6 + (2−6)(1/2)^n = 6 − 4(1/2)^n.",
+    "Pour S, on utilise la linéarité : S = Σ_{k=0}^{9} 6 − 4 Σ_{k=0}^{9} (1/2)^k.",
+    "Formule : somme de constantes = (n−p+1)a. Ici (9−0+1)×6 = 10×6 = 60.",
+    "Formule : somme géométrique = u_p(1−q^(n−p+1))/(1−q). Avec u_p = 1, q = 1/2 : Σ_{k=0}^{9}(1/2)^k = (1−(1/2)^10)/(1−1/2) = 2(1−1/1024) = 2 − 1/512.",
+    "Donc S = 60 − 4(2 − 1/512) = 60 − 8 + 1/128 = 52 + 1/128 = 6657/128."
    ],
-   "resultat": "ℓ = 6 ; u_n = 6 + 4(1/2)^n ; S_n = 6(n+1) + 8(1 − (1/2)^{n+1}).",
-   "piege": "Oublier que la somme de la constante 6 vaut 6(n+1) et non 6n, ou utiliser l'exposant n au lieu de n+1 dans la somme géométrique."
+   "resultat": "ℓ = 6, u_n = 6 − 4(1/2)^n, S = 6657/128 (≈ 52,008).",
+   "piege": "Oublier que la somme géométrique commence à k = 0 : elle contient 10 termes, donc l'exposant est 10 et non 9."
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "question": "La fermeture d'une usine historique de Ford à Cologne, motivée par le coût de production jugé trop élevé en Allemagne, illustre surtout :",
+   "question": "Des agriculteurs dénoncent la hausse de leurs coûts de production et réclament des prix rémunérateurs. Quelle notion du cours décrit ce que le prix devrait signaler aux producteurs sur le marché ?",
    "choix": [
-    "Un phénomène de désindustrialisation",
-    "Un effet de la tertiarisation de la demande",
-    "Une application du PIB vert",
-    "Une neutralité de la monnaie"
+    "Le rôle d'information du prix (Hayek)",
+    "Le revenu permanent (Friedman)",
+    "Le cycle de vie (Modigliani)",
+    "La loi psychologique fondamentale (Keynes)"
    ],
    "bonne": 0,
-   "explication": "La désindustrialisation désigne le recul de l'industrie dans l'économie : ici l'arrêt d'une production industrielle entraîne la perte d'emplois industriels. Les autres notions ne décrivent pas cette situation.",
-   "id": "a17",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/02/ford-ferme-son-usine-historique-de-cologne-en-allemagne_6817494_3234.html"
+   "explication": "Pour Hayek, le prix informe sur la rareté et les coûts, incite et répartit. Si le prix ne suit pas les coûts, le signal est faussé.",
+   "id": "a100",
+   "lien": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/on-demande-juste-des-prix-remunerateurs-des-agriculteurs-bloquent-l-autoroute-a20-dans-le-lot_8311068.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "droit",
-   "question": "Un restaurateur publie sur les réseaux sociaux les images de vidéosurveillance d'un client parti sans payer. Quel fondement protège principalement le client ?",
+   "question": "Une condamnation prononcée en appel dans l'affaire du financement libyen peut être contestée en cassation. Quel est le rôle de la Cour de cassation ?",
    "choix": [
-    "L'article 9 du Code civil sur le respect de la vie privée et de l'image",
-    "L'article 55 de la Constitution sur les traités",
-    "La règle Specialia generalibus derogant",
-    "L'article L. 110-3 du Code de commerce sur la preuve entre commerçants"
+    "Rejuger entièrement les faits comme en appel",
+    "Vérifier la bonne application de la règle de droit",
+    "Contrôler la conformité d'une loi à la Constitution",
+    "Réaliser une médiation entre les parties"
    ],
-   "bonne": 0,
-   "explication": "L'article 9 du Code civil protège la vie privée et l'image, droits extrapatrimoniaux. Les autres textes portent sur la hiérarchie des normes, le conflit de règles ou la preuve commerciale.",
-   "id": "a68",
-   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/restaurants-ils-partent-sans-payer_8310129.html#xtor=RSS-3-%5Beconomie%5D"
+   "bonne": 1,
+   "explication": "La Cour de cassation est le juge du droit : elle ne rejuge pas les faits. Le contrôle de constitutionnalité relève d'un autre organe.",
+   "id": "a43",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/03/frederic-vidal-l-enqueteur-ordinaire-au-c-ur-de-l-affaire-du-financement-libyen-de-la-campagne-de-nicolas-sarkozy-en-2007_6817805_3224.html"
   },
   {
    "matiere": "mgmt",
-   "question": "Dans un diagnostic externe, le risque de durcissement des restrictions américaines sur les ventes d'ASML en Chine relève de :",
+   "question": "Stellantis envisage de partager une usine sous-utilisée avec un constructeur chinois. Quelle notion du diagnostic externe correspond au risque de voir arriver des constructeurs chinois sur le marché européen ?",
    "choix": [
-    "Un facteur politique du PESTEL, constituant une menace",
-    "Un facteur social du PESTEL, constituant une opportunité",
-    "Une ressource tangible de l'entreprise",
-    "Une compétence distinctive de l'entreprise"
+    "Vache à lait de la matrice BCG",
+    "Menace des nouveaux entrants",
+    "Pouvoir de négociation des clients",
+    "Pivot technologique"
    ],
-   "bonne": 0,
-   "explication": "Une décision d'un État qui limite les débouchés relève de l'environnement politique du PESTEL. Elle constitue une menace dans le diagnostic externe.",
-   "id": "a93",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html"
+   "bonne": 1,
+   "explication": "Les constructeurs chinois qui visitent le site peuvent s'implanter en Europe : c'est la menace des nouveaux entrants de Porter. Les barrières à l'entrée déterminent l'ampleur de cette menace.",
+   "id": "a21",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/03/stellantis-pret-a-partager-une-usine-allemande-en-difficulte-avec-un-constructeur-chinois_6817825_3234.html"
   }
  ]
 }

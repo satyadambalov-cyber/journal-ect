@@ -17,7 +17,7 @@ const CHAP = {
   "eco|Intro": "Qu'est-ce que l'éco ?", "eco|T1 C1": "Créer de la richesse", "eco|T1 C2": "Système productif", "eco|T1 C3": "Relations entre agents", "eco|T2 C1": "Marché et capitalisme",
   "droit|T1 C1": "Droit et entreprise", "droit|T1 C2": "Sources du droit", "droit|T1 C3": "Justice et preuve", "droit|T2 C1": "Libertés économiques", "droit|T2 C2": "Comment entreprendre",
   "mgmt|C1": "Cadre stratégique", "mgmt|C2": "RSE et gouvernance", "mgmt|C3": "Diagnostic externe", "mgmt|C4": "Diagnostic interne", "mgmt|C5": "Stratégies globales",
-  "maths|C5": "Modéliser et dénombrer", "maths|C6": "Probas conditionnelles",
+  "maths|C5": "Modéliser et dénombrer", "maths|C6": "Probabilités finies",
 };
 const chKey = (q) => q.m + "|" + q.ch;
 

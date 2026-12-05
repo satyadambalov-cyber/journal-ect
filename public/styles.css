@@ -369,6 +369,7 @@ textarea.search { resize: vertical; min-height: 64px; line-height: 1.4; }
 .week-nav .read-btn { font-size: 18px; padding: 2px 14px; }
 
 /* ---------- Machine à exos (maths) ---------- */
+.mx-chips { padding-bottom: 14px; }
 .mx-top { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: 14px; color: var(--muted); margin: -4px 4px 12px; }
 .mx-top b { color: var(--ink); }
 .mx-en { font-size: 16px; line-height: 1.55; margin: 10px 0 2px; }

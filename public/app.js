@@ -1,4 +1,5 @@
 // ============ Prépa ECT — application ============
+import { mxInit, mxView, mxClick, mxSubmit, mxAfter, mxJour, mxDraft } from "./machine.js";
 const $ = (s) => document.querySelector(s);
 const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const RUB = {
@@ -37,6 +38,7 @@ if (!["jour", "exemples"].includes(state.sub.actu)) state.sub.actu = "jour";
 if (["classement", "methodes"].includes(state.sub.reviser)) state.sub.reviser = "cours";
 if (!["vocab", "trous", "pieges"].includes(state.sub.langues)) state.sub.langues = "vocab";
 const actif = () => { const a = store.get("actif", {}); a[today()] = true; store.set("actif", a); };
+mxInit({ store, esc, today, actif, addErreur: (e) => addErreur(e), title: (...a) => title(...a) });
 
 // ---------- thème ----------
 const applyTheme = (t) => t ? document.documentElement.setAttribute("data-theme", t) : document.documentElement.removeAttribute("data-theme");
@@ -259,6 +261,7 @@ function seance(iso) {
   if (!vac && J.matin === "maths") {
     man("cours", "Réciter le cours de maths", "formules", "reviser:cours:maths");
     if (ed?.maths?.length) auto("Exercices de maths du jour", `${ed.maths.length} exos`, ed.maths.every((m, i) => vus[`maths:${ed.date}:${i}`]), "reviser:entrainement:maths");
+    auto("Machine à exos", `${Math.min(mxJour(), 5)}/5 exos`, mxJour() >= 5, "reviser:entrainement:machine");
     flash("maths", "maths");
   } else if (!vac && J.matin === "de") {
     man("cours", "Fiches droit et éco du cours de la veille", "articles, notions", "reviser:cours:droit");
@@ -557,12 +560,13 @@ function mathsCard(m, k) {
 }
 
 function entrainement() {
-  const ed = state.ed, s = state.trainSub || "maths";
-  const chips = `<div class="chips">${Object.entries({ qcm: "QCM", maths: "Maths", cas: "Cas pratique", sujet: "QRA / veille" }).map(([k, v]) =>
+  const ed = state.ed, s = state.trainSub || "machine";
+  const chips = `<div class="chips">${Object.entries({ machine: "Machine à exos", maths: "Maths du jour", qcm: "QCM", cas: "Cas pratique", sujet: "QRA / veille" }).map(([k, v]) =>
     `<button class="chip ${k === s ? "on" : ""}" data-train="${k}">${v}</button>`).join("")}</div>`;
   const vide = `<p class="lead">Rien aujourd'hui : ça arrive avec la prochaine édition du matin.</p>`;
   let html = "", older = "";
   const eds = bankReady() ? state.eds.filter((e) => e.date !== ed?.date) : [];
+  if (s === "machine") return chips + mxView();
   if (s === "qcm") return chips + qcmCours(state.qcmId);
   if (s === "maths") {
     html = `<p class="lead">Deux exercices par jour sur le chapitre en cours, corrigés pas à pas. Fais-les sur papier avant de regarder.</p>` +
@@ -1136,6 +1140,7 @@ function render() {
   if (needsEd && !ed) { v.innerHTML = `<div class="empty"><h2>Pas encore d'édition</h2><p>La prochaine édition sera publiée vers 6 h.</p></div>`; return; }
   v.innerHTML = { auj: aujourdhui, actu, reviser, langues, moi }[state.tab]();
   renderTex();
+  mxAfter();
 }
 // Formules de maths « comme sur un poly » (KaTeX, chargé seulement quand il y a des formules)
 let katexP = null;
@@ -1178,6 +1183,7 @@ $("#view").addEventListener("click", (e) => {
     d[k] = !d[k]; Object.keys(all).sort().slice(0, -30).forEach((x) => delete all[x]); store.set("todo", all); actif(); return keep();
   }
   if ((el = at("data-goto"))) { e.preventDefault(); const [tab, sub, x] = el.dataset.goto.split(":"); return goTo(tab, sub, x); }
+  if ((el = at("data-mx"))) { e.preventDefault(); if (mxClick(el) === "top") { render(); scrollTo(0, 0); } else keep(); return; }
   if ((el = at("data-sub"))) { const [tab, sub] = el.dataset.sub.split(":"); state.sub[tab] = sub; store.set("subs", state.sub); if (sub === "erreurs") state.errMode = ""; state.showBack = false; return render(); }
   if ((el = at("data-pday"))) { state.planDay = +el.dataset.pday; return keep(); }
   if ((el = at("data-pweek"))) { // le dimanche, « › » ouvre directement le lundi suivant
@@ -1288,8 +1294,14 @@ $("#view").addEventListener("click", (e) => {
   }
 });
 
+// machine à exos : chaque étape est un petit formulaire
+$("#view").addEventListener("submit", (e) => {
+  const f = e.target.closest("[data-mx-step]"); if (!f) return;
+  e.preventDefault(); mxSubmit(f); keep();
+});
 $("#view").addEventListener("change", (e) => {
   const t = e.target;
+  if (t.closest("[data-mx-step]")) return mxDraft(t);
   if (t.dataset.note) {
     const ev = store.get("agenda", []), x = ev.find((y) => y.id === t.dataset.note);
     if (x) { const v = t.value === "" ? undefined : Math.max(0, Math.min(20, +t.value)); if (v === undefined) delete x.note; else x.note = v; store.set("agenda", ev); }
@@ -1298,6 +1310,7 @@ $("#view").addEventListener("change", (e) => {
 });
 
 $("#view").addEventListener("input", (e) => {
+  if (e.target.closest("[data-mx-step]")) return mxDraft(e.target);
   const id = e.target.id;
   if (id !== "bankq" && id !== "coursq") return;
   state[id === "bankq" ? "bankQ" : "coursQ"] = e.target.value; render();

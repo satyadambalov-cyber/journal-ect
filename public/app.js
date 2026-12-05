@@ -561,7 +561,7 @@ function mathsCard(m, k) {
 
 function entrainement() {
   const ed = state.ed, s = state.trainSub || "machine";
-  const chips = `<div class="chips">${Object.entries({ machine: "Machine à exos", maths: "Maths du jour", qcm: "QCM", cas: "Cas pratique", sujet: "QRA / veille" }).map(([k, v]) =>
+  const chips = `<div class="chips wrap" style="padding-bottom:12px">${Object.entries({ machine: "Machine à exos", maths: "Maths du jour", qcm: "QCM", cas: "Cas pratique", sujet: "QRA / veille" }).map(([k, v]) =>
     `<button class="chip ${k === s ? "on" : ""}" data-train="${k}">${v}</button>`).join("")}</div>`;
   const vide = `<p class="lead">Rien aujourd'hui : ça arrive avec la prochaine édition du matin.</p>`;
   let html = "", older = "";

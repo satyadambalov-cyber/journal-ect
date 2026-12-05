@@ -104,6 +104,24 @@ const TAGS = {
   uni_proba: ["Union : oubli de P(A ∩ B)", "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)."],
   cond_inv: ["Probabilité conditionnelle : inversée", "P_B(A) = P(A ∩ B)/P(B) : on divise par la probabilité de ce que l'on sait."],
   cond_calc: ["Probabilité conditionnelle : calcul", "P_B(A) = P(A ∩ B)/P(B)."],
+  droite_pente: ["Droite : coefficient directeur", "m = (y_B − y_A)/(x_B − x_A) : la différence des ordonnées sur la différence des abscisses, dans le même ordre."],
+  droite_p: ["Droite : ordonnée à l'origine", "y = mx + p passe par A, donc p = y_A − m·x_A."],
+  lin_racine: ["Droite : intersection avec l'axe des abscisses", "mx + p = 0 ⇔ x = −p/m."],
+  som_alpha: ["Trinôme : abscisse du sommet", "Le sommet est en α = −b/(2a)."],
+  som_beta: ["Trinôme : valeur au sommet", "β = P(α) : on remplace x par α dans P."],
+  som_type: ["Trinôme : minimum ou maximum", "a > 0 : parabole tournée vers le haut, β est un minimum. a < 0 : β est un maximum."],
+  abs_ineq: ["Inéquation avec valeur absolue", "|x − m| ≤ d ⇔ m − d ≤ x ≤ m + d (un intervalle). |x − m| ≥ d : à l'extérieur, réunion de deux intervalles."],
+  rac_simpl: ["Racine carrée : simplification", "√(k²·b) = k√b : on sort le plus grand carré possible, il doit rester un nombre sans facteur carré sous la racine."],
+  rac_somme: ["Racine carrée : somme", "√a + √b ≠ √(a + b). On simplifie chaque racine, puis on additionne les coefficients devant la même racine."],
+  seuil: ["Seuil d'une suite", "Le seuil est le premier rang n tel que uₙ dépasse la valeur : on vérifie uₙ₋₁ ≤ S < uₙ."],
+  card_int: ["Cardinal d'un intervalle d'entiers", "Card ⟦a ; b⟧ = b − a + 1 : on compte les deux bornes."],
+  parties: ["Ensemble des parties", "Un ensemble à n éléments a 2ⁿ parties (chaque élément est pris ou non)."],
+  prod_cart: ["Produit cartésien", "Card(E × F) = Card(E) × Card(F) : chaque élément de E est associé à chaque élément de F."],
+  morgan: ["Lois de Morgan", "Le contraire de A ∪ B est Ā ∩ B̄ ; le contraire de A ∩ B est Ā ∪ B̄."],
+  equip_univers: ["Équiprobabilité : univers", "Avec deux dés, les issues équiprobables sont les couples (d₁, d₂) : 6 × 6 = 36, pas les 11 sommes possibles."],
+  equip_cas: ["Équiprobabilité : cas favorables", "On liste les couples qui donnent le résultat voulu, sans en oublier ni en compter deux fois."],
+  aumoins_contr: ["« Au moins un » : passer par le contraire", "Le contraire de « au moins un » est « aucun » : P = 1 − P(aucun) = 1 − (1 − p)ⁿ."],
+  aumoins_np: ["« Au moins un » : n·p est faux", "n × p n'est pas une probabilité (ça peut dépasser 1). On passe par le contraire : 1 − (1 − p)ⁿ."],
 };
 const E = (msg, tag) => [msg, tag];
 
@@ -374,21 +392,162 @@ function indep(R) {
   ] };
 }
 
+function droite(R) {
+  const m = R.pick([-3, -2, -1, 1, 2, 3]), p = R.int(-5, 5); let xa = R.int(-4, 4), xb; do xb = R.int(-4, 5); while (xb === xa);
+  const ya = m * xa + p, yb = m * xb + p, x0 = -p / m;
+  return { enonce: `Soit $\\mathcal D$ la droite passant par $A(${xa}\\,;\\,${ya})$ et $B(${xb}\\,;\\,${yb})$. Déterminer son équation $y = mx + p$, puis le point où elle coupe l'axe des abscisses.`, steps: [
+    { q: "Calcule le coefficient directeur $m$.", f: [{ k: "m", l: "$m =$" }], ans: { m },
+      hint: "$m = \\dfrac{y_B - y_A}{x_B - x_A}$.", sol: `$m = \\dfrac{${yb} - ${par(ya)}}{${xb} - ${par(xa)}} = \\dfrac{${yb - ya}}{${xb - xa}} = ${m}$.`,
+      check: (v) => eq(v.m, m) ? null : eq(v.m, 1 / m) ? E("Tu as inversé : c'est la différence des y sur la différence des x.", "droite_pente") : eq(v.m, -m) ? E("Erreur de signe : garde le même ordre (B moins A) en haut et en bas.", "droite_pente") : E("Faux. (y_B − y_A)/(x_B − x_A).", "droite_pente") },
+    { q: "Calcule l'ordonnée à l'origine $p$.", f: [{ k: "p", l: "$p =$" }], ans: { p },
+      hint: "$A$ est sur la droite : $y_A = m\\,x_A + p$, donc $p = y_A - m\\,x_A$.", sol: `$p = ${ya} - ${par(m)}\\times${par(xa)} = ${p}$, donc $\\mathcal D : y = ${poly([m, p])}$.`,
+      check: (v) => eq(v.p, p) ? null : eq(v.p, ya + m * xa) ? E("Erreur de signe : p = y_A − m·x_A.", "droite_p") : E("Faux. Remplace les coordonnées de A dans y = mx + p.", "droite_p") },
+    { q: "En quelle abscisse la droite coupe-t-elle l'axe des abscisses ? Fraction acceptée.", f: [{ k: "x", l: "$x_0 =$" }], ans: { x: x0 },
+      hint: "Sur l'axe des abscisses, $y = 0$ : résous $mx + p = 0$.", sol: `$${poly([m, p])} = 0 \\iff x = ${frac(-p, m)}$.`,
+      check: (v) => near(v.x, x0) ? null : near(v.x, -x0) ? E("Erreur de signe : mx + p = 0 donne x = −p/m.", "lin_racine") : E("Faux. Résous mx + p = 0.", "lin_racine") },
+  ] };
+}
+
+function sommet(R) {
+  const a = R.pick([1, 2, -1, -2, 3, -3]), al = R.int(-4, 4), be = R.int(-6, 6), b = -2 * a * al, c = a * al * al + be, typ = a > 0 ? "min" : "max";
+  return { enonce: `Soit $P(x) = ${poly([a, b, c])}$. Étudier son extremum.`, steps: [
+    { q: "Abscisse du sommet de la parabole ?", f: [{ k: "a", l: "$\\alpha =$" }], ans: { a: al },
+      hint: "$\\alpha = -\\dfrac{b}{2a}$.", sol: `$\\alpha = -\\dfrac{${b}}{${2 * a}} = ${al}$.`,
+      check: (v) => eq(v.a, al) ? null : eq(v.a, -al) ? E("Erreur de signe : α = −b/(2a).", "som_alpha") : eq(v.a, 2 * al) ? E("On divise par 2a, pas seulement par a.", "som_alpha") : E("Faux. α = −b/(2a).", "som_alpha") },
+    { q: "Valeur de $P$ au sommet ?", f: [{ k: "b", l: "$\\beta = P(\\alpha) =$" }], ans: { b: be },
+      hint: "Remplace $x$ par $\\alpha$ dans $P(x)$.", sol: `$P(${al}) = ${T(a)}\\times${par(al)}^2 ${sg(b)}\\times${par(al)} ${sg(c)} = ${be}$.`,
+      check: (v) => eq(v.b, be) ? null : E(`Faux. Calcule P(${al}) en mettant ${al} entre parenthèses.`, "som_beta") },
+    { q: "Cette valeur est-elle un minimum ou un maximum de $P$ ?", f: [{ k: "t", l: "", opts: [["min", "Un minimum"], ["max", "Un maximum"]] }], ans: { t: typ },
+      hint: "Regarde le signe de $a$ : la parabole est-elle tournée vers le haut ou vers le bas ?",
+      sol: `$a = ${T(a)} ${a > 0 ? "> 0" : "< 0"}$ : $P$ admet un ${typ === "min" ? "minimum" : "maximum"} égal à $${be}$, atteint en $x = ${al}$.`,
+      check: (v) => v.t === typ ? null : E(`a ${a > 0 ? "> 0" : "< 0"} : la parabole est tournée vers ${a > 0 ? "le haut, le sommet est un minimum" : "le bas, le sommet est un maximum"}.`, "som_type") },
+  ] };
+}
+
+function absIneq(R) {
+  const m = R.int(-5, 5), d = R.int(1, 6), [sym, inside, strict] = R.pick([["\\le", true, false], ["<", true, true], ["\\ge", false, false], [">", false, true]]);
+  const o = strict ? "]" : "[", c = strict ? "[" : "]";
+  const S = inside ? `${o}${m - d}\\,;\\,${m + d}${c}` : `]-\\infty\\,;\\,${m - d}${c} \\cup ${o}${m + d}\\,;\\,+\\infty[`;
+  return { enonce: `Résoudre dans $\\mathbb R$ l'inéquation $|${lin(m)}| ${sym} ${d}$.`, steps: [
+    { q: "L'ensemble des solutions est :", f: [{ k: "z", l: "", opts: [["in", "Un intervalle autour du centre"], ["out", "À l'extérieur, deux intervalles"]] }], ans: { z: inside ? "in" : "out" },
+      hint: `$|${lin(m)}|$ est la distance entre $x$ et $${m}$. Les points à distance ${inside ? "au plus" : "au moins"} $${d}$ de $${m}$, c'est où ?`,
+      sol: inside ? `Distance à $${m}$ inférieure à $${d}$ : un intervalle centré en $${m}$.` : `Distance à $${m}$ supérieure à $${d}$ : on est loin du centre, des deux côtés.`,
+      check: (v) => v.z === (inside ? "in" : "out") ? null : E(inside ? "|X| ≤ d : X reste près de 0, entre −d et d. C'est un seul intervalle." : "|X| ≥ d : X est loin de 0, au-delà de d ou en deçà de −d.", "abs_ineq") },
+    { q: "Donne les deux bornes.", f: [{ k: "x", l: "$x_1 =$" }, { k: "y", l: "$x_2 =$" }], ans: { x: m - d, y: m + d },
+      hint: `Les bornes sont $${m} - ${d}$ et $${m} + ${d}$.`, sol: `$\\mathcal S = ${S}$${strict ? " (inégalité stricte : bornes exclues)" : " (bornes incluses)"}.`,
+      check: (v) => same(v.x, v.y, m - d, m + d) ? null : same(v.x, v.y, -m - d, -m + d) ? E("Tu as lu le centre à l'envers : |x + 3| est la distance à −3.", "abs_lect") : E("Faux. Les bornes sont centre − d et centre + d.", "abs_calc") },
+  ] };
+}
+
+function racine(R) {
+  const b = R.pick([2, 3, 5, 6, 7]); let k1 = R.int(2, 6), k2; do k2 = R.int(2, 6); while (k2 === k1);
+  const N = k1 * k1 * b, M = k2 * k2 * b;
+  return { enonce: `Simplifier $\\sqrt{${N}}$, puis calculer $\\sqrt{${N}} + \\sqrt{${M}}$ sous la forme $c\\sqrt{${b}}$.`, steps: [
+    { q: `Écris $\\sqrt{${N}}$ sous la forme $a\\sqrt{b}$, avec $b$ le plus petit possible.`, f: [{ k: "a", l: "$a =$" }, { k: "b", l: "$b =$" }], ans: { a: k1, b },
+      hint: `Cherche le plus grand carré qui divise $${N}$ : $${N} = ${k1 * k1}\\times${b}$.`, sol: `$\\sqrt{${N}} = \\sqrt{${k1 * k1}\\times${b}} = ${k1}\\sqrt{${b}}$.`,
+      check: (v) => eq(v.a, k1) && eq(v.b, b) ? null : eq(v.a * v.a * v.b, N) ? E(`C'est juste mais pas fini : ${P(v.b)} contient encore un carré.`, "rac_simpl") : E(`Faux. Décompose ${N} en (carré) × (reste).`, "rac_simpl") },
+    { q: `Calcule $\\sqrt{${N}} + \\sqrt{${M}}$.`, f: [{ k: "c", l: "$=$", after: `$\\sqrt{${b}}$` }], ans: { c: k1 + k2 },
+      hint: `Simplifie aussi $\\sqrt{${M}}$, puis additionne les coefficients devant $\\sqrt{${b}}$.`, sol: `$${k1}\\sqrt{${b}} + ${k2}\\sqrt{${b}} = ${k1 + k2}\\sqrt{${b}}$.`,
+      check: (v) => eq(v.c, k1 + k2) ? null : near(v.c * Math.sqrt(b), Math.sqrt(N + M)) ? E("√a + √b n'est pas √(a + b).", "rac_somme") : E(`Faux. Simplifie √${M}, puis additionne.`, "rac_somme") },
+  ] };
+}
+
+function seuil(R) {
+  const u0 = R.pick([1, 2, 3, 5]), q = R.pick([2, 3]), S = R.pick([100, 500, 1000, 5000, 10000]);
+  let n0 = 0; while (u0 * q ** n0 <= S) n0++;
+  return { enonce: `Soit $(u_n)$ définie par $u_0 = ${u0}$ et $u_{n+1} = ${q}\\,u_n$. À partir de quel rang a-t-on $u_n > ${S}$ ?`, steps: [
+    { q: "On a $u_n = u_0 \\times q^n$. Calcule $u_5$.", f: [{ k: "u", l: "$u_5 =$" }], ans: { u: u0 * q ** 5 },
+      hint: `$u_5 = ${u0}\\times ${q}^5$.`, sol: `$u_n = ${u0}\\times${q}^n$, donc $u_5 = ${u0 * q ** 5}$.`,
+      check: (v) => eq(v.u, u0 * q ** 5) ? null : eq(v.u, u0 * q ** 4) || eq(v.u, u0 * q ** 6) ? E("Décalage d'indice : depuis u₀, l'exposant de u₅ est 5.", "geo_terme") : E("Faux. uₙ = u₀·qⁿ.", "geo_terme") },
+    { q: `Premier rang $n_0$ tel que $u_{n} > ${S}$ ?`, f: [{ k: "n", l: "$n_0 =$" }], ans: { n: n0 },
+      hint: "La suite est croissante : calcule les termes un par un jusqu'à dépasser.", sol: `$u_{${n0 - 1}} = ${u0 * q ** (n0 - 1)} \\le ${S}$ et $u_{${n0}} = ${u0 * q ** n0} > ${S}$, donc $n_0 = ${n0}$.`,
+      check: (v) => eq(v.n, n0) ? null : eq(v.n, n0 - 1) ? E(`u${n0 - 1} = ${u0 * q ** (n0 - 1)} ne dépasse pas encore ${S}.`, "seuil") : eq(v.n, n0 + 1) ? E(`u${n0} = ${u0 * q ** n0} dépasse déjà ${S} : c'est le rang d'avant.`, "seuil") : E("Faux. Cherche le premier n où uₙ dépasse.", "seuil") },
+  ] };
+}
+
+function ensembles(R) {
+  const a = R.int(-3, 4), b = a + R.int(4, 9), n = b - a + 1, letters = ["a", "b", "c", "d", "e"].slice(0, R.int(2, 4)), k = R.int(3, 6);
+  return { enonce: `Soit $E = \\llbracket ${a}\\,;\\,${b} \\rrbracket$, $F = \\{${letters.join(",\\,")}\\}$ et $G$ un ensemble à $${k}$ éléments.`, steps: [
+    { q: "Cardinal de $E$ ?", f: [{ k: "e", l: "$\\text{Card}(E) =$" }], ans: { e: n },
+      hint: "$\\text{Card}\\,\\llbracket a\\,;\\,b \\rrbracket = b - a + 1$.", sol: `$${b} - ${par(a)} + 1 = ${n}$.`,
+      check: (v) => eq(v.e, n) ? null : eq(v.e, n - 1) ? E("Tu as oublié une borne : on compte a ET b, donc b − a + 1.", "card_int") : E("Faux. b − a + 1.", "card_int") },
+    { q: "Cardinal de $E \\times F$ ?", f: [{ k: "p", l: "$\\text{Card}(E \\times F) =$" }], ans: { p: n * letters.length },
+      hint: "$\\text{Card}(E \\times F) = \\text{Card}(E)\\times\\text{Card}(F)$.", sol: `$${n}\\times${letters.length} = ${n * letters.length}$.`,
+      check: (v) => eq(v.p, n * letters.length) ? null : eq(v.p, n + letters.length) ? E("Un couple associe un élément de E ET un de F : on multiplie, on n'additionne pas.", "prod_cart") : E("Faux. Card(E) × Card(F).", "prod_cart") },
+    { q: "Combien $G$ a-t-il de parties (sous-ensembles), en comptant $\\varnothing$ et $G$ ?", f: [{ k: "g", l: "$\\text{Card}(\\mathcal P(G)) =$" }], ans: { g: 2 ** k },
+      hint: "Chaque élément est dans la partie ou non : 2 choix par élément.", sol: `$2^{${k}} = ${2 ** k}$.`,
+      check: (v) => eq(v.g, 2 ** k) ? null : eq(v.g, k * k) || eq(v.g, 2 * k) ? E(`C'est 2 puissance ${k} : 2 choix pour chacun des ${k} éléments.`, "parties") : eq(v.g, 2 ** k - 1) || eq(v.g, 2 ** k - 2) ? E("Tu as oublié l'ensemble vide ou G lui-même.", "parties") : E(`Faux. 2^${k}.`, "parties") },
+  ] };
+}
+
+const MORG = [
+  ["Ni A ni B ne se réalise.", "nn"], ["A et B ne se réalisent pas tous les deux.", "nu"], ["Au moins un des deux se réalise.", "u"], ["A et B se réalisent tous les deux.", "i"], ["Le contraire de « A ou B ».", "nn"], ["Le contraire de « A et B ».", "nu"],
+];
+const MORG_OPTS = [["u", "A ∪ B"], ["i", "A ∩ B"], ["nn", "Ā ∩ B̄"], ["nu", "Ā ∪ B̄"]];
+function morgan(R) {
+  const [x, y] = R.pick([["le client achète un téléphone", "le client achète une coque"], ["il pleut samedi", "il pleut dimanche"], ["Léa a la moyenne en maths", "Léa a la moyenne en éco"]]);
+  let i = R.int(0, MORG.length - 1), j; do j = R.int(0, MORG.length - 1); while (MORG[j][1] === MORG[i][1]);
+  const mk = ([t, rep]) => ({ q: `Traduis : « ${t} »`, f: [{ k: "r", l: "", opts: MORG_OPTS }], ans: { r: rep },
+    hint: "« Ou » se traduit par $\\cup$, « et » par $\\cap$, « ne … pas » par la barre du contraire. Lois de Morgan : $\\overline{A \\cup B} = \\overline A \\cap \\overline B$.",
+    sol: `$${{ u: "A \\cup B", i: "A \\cap B", nn: "\\overline{A \\cup B} = \\overline A \\cap \\overline B", nu: "\\overline{A \\cap B} = \\overline A \\cup \\overline B" }[rep]}$.`,
+    check: (v) => v.r === rep ? null : E(rep === "nn" || rep === "nu" ? "Lois de Morgan : le contraire d'une union est l'intersection des contraires, et inversement." : "« Ou » c'est l'union, « et » c'est l'intersection.", "morgan") });
+  return { enonce: `On note $A$ : « ${x} » et $B$ : « ${y} ».`, steps: [mk(MORG[i]), mk(MORG[j])] };
+}
+
+function des(R) {
+  const s = R.int(3, 11), w = 6 - Math.abs(s - 7);
+  const list = []; for (let a = 1; a <= 6; a++) { const b = s - a; if (b >= 1 && b <= 6) list.push(`(${a},${b})`); }
+  return { enonce: `On lance deux dés équilibrés à 6 faces, un rouge et un bleu. On s'intéresse à l'événement $S$ : « la somme vaut $${s}$ ».`, sim: { kind: "des", s, p: w / 36 }, steps: [
+    { q: "Combien d'issues équiprobables compte l'univers ?", f: [{ k: "o", l: "$\\text{Card}(\\Omega) =$" }], ans: { o: 36 },
+      hint: "Une issue, c'est un couple (dé rouge, dé bleu).", sol: "$\\Omega = \\llbracket 1\\,;\\,6\\rrbracket^2$, donc $\\text{Card}(\\Omega) = 6\\times 6 = 36$.",
+      check: (v) => eq(v.o, 36) ? null : eq(v.o, 11) || eq(v.o, 12) ? E("Les sommes ne sont pas équiprobables : les issues sont les 36 couples.", "equip_univers") : E("Faux. 6 résultats pour chaque dé.", "equip_univers") },
+    { q: "Combien d'issues réalisent $S$ ?", f: [{ k: "f", l: "$\\text{Card}(S) =$" }], ans: { f: w },
+      hint: "Liste les couples $(a, b)$ avec $a + b = " + s + "$.", sol: `$S = \\{${list.join(",\\,")}\\}$ : $${w}$ issues.`,
+      check: (v) => eq(v.f, w) ? null : eq(v.f, Math.ceil(w / 2)) ? E("(1,2) et (2,1) sont deux issues différentes : les dés sont distincts.", "equip_cas") : E("Faux. Liste tous les couples.", "equip_cas") },
+    { q: "Calcule $P(S)$. Fraction ou décimal.", f: [{ k: "p", l: "$P(S) =$" }], ans: { p: w / 36 },
+      hint: "Équiprobabilité : $P(S) = \\dfrac{\\text{Card}(S)}{\\text{Card}(\\Omega)}$.", sol: `$P(S) = \\dfrac{${w}}{36} = ${frac(w, 36)}$.`,
+      check: (v) => near(v.p, w / 36) ? null : near(v.p, 1 / 11) ? E("Les 11 sommes n'ont pas la même probabilité.", "equip_univers") : E("Faux. Card(S)/Card(Ω).", "equip_cas") },
+  ] };
+}
+
+function aumoins(R) {
+  const [ctx, p, ev] = R.pick([["On lance un dé équilibré", 1 / 6, "obtenir au moins un 6"], ["Chaque ampoule d'un lot est défectueuse avec probabilité 0,05, indépendamment des autres. On en teste", 0.05, "trouver au moins une ampoule défectueuse"], ["Un joueur réussit chaque tir avec probabilité 0,3, indépendamment. Il tire", 0.3, "réussir au moins un tir"]]);
+  const n = R.pick([3, 4, 5, 8, 10]), q = 1 - p, P0 = q ** n, P1 = 1 - P0;
+  const pT = p === 1 / 6 ? "\\frac16" : T(p), qT = p === 1 / 6 ? "\\frac56" : T(+q.toFixed(2));
+  return { enonce: `${ctx} ${n} fois. Probabilité de ${ev} ?`, sim: { kind: "aumoins", p, n, P1 }, steps: [
+    { q: "Probabilité qu'aucune épreuve ne réussisse ? Arrondi à $10^{-3}$ accepté.", f: [{ k: "a", l: "$P(\\text{aucun}) =$" }], ans: { a: +P0.toFixed(4) },
+      hint: `Les épreuves sont indépendantes : on multiplie $${n}$ fois la probabilité d'échec $${qT}$.`, sol: `$P(\\text{aucun}) = \\left(${qT}\\right)^{${n}} \\approx ${T(+P0.toFixed(4))}$.`,
+      check: (v) => near(v.a, P0) ? null : near(v.a, q * n) || near(v.a, 1 - p * n) ? E("Indépendance : on multiplie les probabilités, on ne les additionne pas.", "aumoins_contr") : near(v.a, 1 - p ** n) ? E(`« Aucun succès » : chaque épreuve échoue, probabilité ${P(q, 3)} à chaque fois.`, "aumoins_contr") : E(`Faux. (1 − p)^${n}.`, "aumoins_contr") },
+    { q: `Probabilité de ${ev} ?`, f: [{ k: "b", l: "$P =$" }], ans: { b: +P1.toFixed(4) },
+      hint: "« Au moins un » est le contraire de « aucun ».", sol: `$P = 1 - \\left(${qT}\\right)^{${n}} \\approx ${T(+P1.toFixed(4))}$.`,
+      check: (v) => near(v.b, P1) ? null : near(v.b, n * p) ? E("n × p n'est pas une probabilité : passe par le contraire.", "aumoins_np") : near(v.b, p ** n) ? E("pⁿ, c'est « tous réussis », pas « au moins un ».", "aumoins_contr") : E("Faux. 1 − P(aucun).", "aumoins_contr") },
+  ] };
+}
+
 export const TYPES = [
   { id: "deg2", ch: 2, nom: "Équation du second degré", gen: deg2 },
   { id: "signe2", ch: 2, nom: "Signe d'un trinôme", gen: signe2 },
   { id: "deg3", ch: 2, nom: "Degré 3 : racine évidente", gen: deg3 },
+  { id: "dro", ch: 2, nom: "Équation d'une droite", gen: droite },
+  { id: "som2", ch: 2, nom: "Sommet d'une parabole", gen: sommet },
   { id: "abs", ch: 3, nom: "Équation avec valeur absolue", gen: absval },
   { id: "conj", ch: 3, nom: "Quantité conjuguée", gen: conj },
+  { id: "absi", ch: 3, nom: "Inéquation avec valeur absolue", gen: absIneq },
+  { id: "rac", ch: 3, nom: "Simplifier des racines", gen: racine },
   { id: "ag", ch: 4, nom: "Suite arithmético-géométrique", gen: ag },
   { id: "geo", ch: 4, nom: "Suite et somme géométriques", gen: geoSomme },
   { id: "ari", ch: 4, nom: "Suite et somme arithmétiques", gen: ariSomme },
   { id: "som", ch: 4, nom: "Sommes usuelles et linéarité", gen: sommes },
+  { id: "seu", ch: 4, nom: "Seuil d'une suite géométrique", gen: seuil },
   { id: "den", ch: 5, nom: "Choisir le bon dénombrement", gen: denombr },
   { id: "uni", ch: 5, nom: "Cardinal d'une union", gen: union },
+  { id: "ens", ch: 5, nom: "Intervalles d'entiers, produit, parties", gen: ensembles },
+  { id: "mor", ch: 5, nom: "Traduire avec des événements", gen: morgan },
   { id: "bay", ch: 6, nom: "Probabilités totales et Bayes", gen: bayes },
   { id: "urn", ch: 6, nom: "Tirages dans une urne", gen: urne },
   { id: "ind", ch: 6, nom: "Indépendance et conditionnement", gen: indep },
+  { id: "des", ch: 6, nom: "Équiprobabilité : deux dés", gen: des },
+  { id: "aum", ch: 6, nom: "« Au moins un » : passer par le contraire", gen: aumoins },
 ];
 const TY = Object.fromEntries(TYPES.map((t) => [t.id, t]));
 
@@ -468,9 +627,11 @@ export function mxClick(el) {
 function simuler(s) {
   const N = 10000;
   if (s.kind === "bayes") { let d = 0, da = 0; const list = []; for (let i = 0; i < N; i++) { const a = Math.random() < s.pA; if (Math.random() < (a ? s.dA : s.dB)) { d++; if (a) da++; list.push(a ? 0 : 1); } } return { N, d, da, list }; }
+  if (s.kind === "des") { let k = 0; for (let i = 0; i < N; i++) if (1 + Math.floor(Math.random() * 6) + 1 + Math.floor(Math.random() * 6) === s.s) k++; return { N, rows: [[`Somme égale à ${s.s}`, k, 2, "p"]] }; }
+  if (s.kind === "aumoins") { let k = 0; for (let i = 0; i < N; i++) { let ok = false; for (let j = 0; j < s.n; j++) if (Math.random() < s.p) ok = true; if (ok) k++; } return { N, rows: [["Au moins un succès", k, 1, "b"]] }; }
   let rr = 0, dif = 0;
   for (let i = 0; i < N; i++) { const n = s.r + s.b, c1 = Math.random() < s.r / n; const r2 = s.avec ? s.r : s.r - (c1 ? 1 : 0), n2 = s.avec ? n : n - 1, c2 = Math.random() < r2 / n2; if (c1 && c2) rr++; if (c1 !== c2) dif++; }
-  return { N, rr, dif };
+  return { N, rows: [["Deux rouges", rr, 0, "p"], ["Couleurs différentes", dif, 1, "d"]] };
 }
 function simHTML(ex) {
   if (!ex.sim) return ""; const s = cur.sim, st = cur.st;
@@ -479,8 +640,7 @@ function simHTML(ex) {
   if (s && ex.sim.kind === "bayes") body = `<div class="mx-stats"><div><span>Pièces défectueuses</span><b>${s.d} / 10 000</b><em>${pct(s.d / s.N)} · ${mine(1, "p")}</em></div>
     <div><span>Parmi elles, venant de A</span><b>${pct(s.da / s.d)}</b><em>${mine(2, "x")}</em></div></div>
     <div class="mx-fig"><canvas id="mx-cv"></canvas></div><div class="mx-leg"><span><i style="background:var(--accent)"></i>défectueuse venant de A (${s.da})</span><span><i style="background:var(--eco)"></i>venant de B (${s.d - s.da})</span></div>`;
-  else if (s) body = `<div class="mx-stats"><div><span>Deux rouges</span><b>${pct(s.rr / s.N)}</b><em>${s.rr} tirages sur 10 000 · ${mine(0, "p")}</em></div>
-    <div><span>Couleurs différentes</span><b>${pct(s.dif / s.N)}</b><em>${s.dif} tirages sur 10 000 · ${mine(1, "d")}</em></div></div>`;
+  else if (s && s.rows) body = `<div class="mx-stats">${s.rows.map(([l, k, st, f]) => `<div><span>${l}</span><b>${pct(k / s.N)}</b><em>${k} fois sur 10 000 · ${mine(st, f)}</em></div>`).join("")}</div>`;
   return `<div class="mx-sim"><button class="mx-btn alt" data-mx="sim">${s ? "Relancer la simulation" : "Simuler 10 000 fois"}</button><span>Compare ta réponse à ce qui se passe vraiment.</span>${body}</div>`;
 }
 export function mxAfter() {
@@ -524,7 +684,7 @@ function verif(ex) {
 export function mxView() {
   load(); const ex = exo(), ty = TY[cur.tid], st = cur.st, esc = H.esc, ch = H.store.get("mx:ch", ""), S = tStats(), fini = st.i >= ex.steps.length;
   const tot = Object.values(S).reduce((a, s) => a + s.n, 0), sf = Object.values(S).reduce((a, s) => a + s.sf, 0);
-  const chips = `<div class="chips">${[["", "Mix"], ...Object.entries(CH).map(([k, v]) => [k, `Ch. ${k}`])].map(([k, v]) => `<button class="chip ${String(ch) === k ? "on" : ""}" data-mx="ch" data-v="${k}">${v}</button>`).join("")}</div>`;
+  const chips = `<div class="chips wrap mx-chips">${[["", "Mix : tout"], ...Object.entries(CH).map(([k, v]) => [k, `Ch. ${k} · ${v}`])].map(([k, v]) => `<button class="chip ${String(ch) === k ? "on" : ""}" data-mx="ch" data-v="${k}">${v}</button>`).join("")}</div>`;
   const tg = Object.entries(H.store.get("mx:tags", {})).sort((a, b) => b[1].n - a[1].n).slice(0, 6), mx = tg.length ? tg[0][1].n : 1;
   const faibles = tg.length ? H.title("Tes erreurs les plus fréquentes") + `<div class="card mx-weak">${tg.map(([t, o]) => `<div class="mx-w"><div><b>${esc(TAGS[t]?.[0] || t)}</b><small>${esc(TAGS[t]?.[1] || "")}</small><div class="mx-bar"><i style="width:${(o.n / mx) * 100}%"></i></div></div><span>${o.n}×</span>${TY[o.tid] ? `<button class="mx-btn alt" data-mx="type" data-v="${o.tid}">Refaire</button>` : ""}</div>`).join("")}
     <button class="mx-link" data-mx="rz">Remettre les statistiques à zéro</button></div>` : "";

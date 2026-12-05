@@ -1,246 +1,246 @@
 {
  "quiz_version": 2,
- "date": "2026-12-04",
- "genere_le": "2026-12-04T05:41:49.357Z",
+ "date": "2026-12-05",
+ "genere_le": "2026-12-05T05:31:35.529Z",
  "modele": "claude-sonnet-5-5",
  "notion_du_jour": {
-  "titre": "Désindustrialisation",
-  "definition": "La désindustrialisation désigne la baisse durable du poids de l'industrie dans l'économie, mesurée par sa part dans la valeur ajoutée ou dans l'emploi total. Elle va souvent de pair avec la tertiarisation, c'est-à-dire la hausse du poids des services. Elle s'explique par les gains de productivité de l'industrie, par l'évolution de la demande (lois d'Engel) et par l'ouverture aux échanges (délocalisations, concurrence étrangère). Elle ne signifie pas que l'industrie disparaît : sa production peut augmenter alors que son emploi baisse.",
-  "exemple": "Une usine qui ferme et dont la production est transférée à l'étranger fait baisser l'emploi industriel d'un pays. Les services (commerce, santé, numérique) représentent alors une part plus grande de l'emploi total.",
+  "titre": "Le PIB et le taux de croissance",
+  "definition": "Le PIB (produit intérieur brut) mesure la richesse produite sur un territoire pendant une période : c'est la somme des valeurs ajoutées créées par les unités qui y produisent. La valeur ajoutée est la valeur de la production moins les consommations intermédiaires. Le taux de croissance est la variation du PIB en volume, c'est-à-dire corrigée de l'inflation, entre deux périodes. Le PIB a des limites : il ignore le travail non marchand et les dégâts environnementaux, ce que cherchent à corriger l'IDH ou le PIB vert.",
+  "exemple": "Quand l'OCDE prévoit une croissance mondiale de 3,2 % en 2026, elle annonce que la production mondiale de richesse, mesurée en volume, devrait augmenter de 3,2 % par rapport à 2025.",
   "matiere": "Économie"
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a6",
-    "theme": "Finances publiques et rôle de l'État",
-    "titre": "Jean Tirole et Karine Van der Straeten : la réindustrialisation n'est pas un objectif en soi",
-    "resume": "Deux économistes plaident dans une tribune pour que l'Europe change de méthode en matière de politique industrielle. Ils veulent donner la priorité aux innovations de rupture. Les autres formes de soutien public devraient être soumises à des règles de gouvernance plus exigeantes. L'objectif affiché est de préserver la prospérité et la souveraineté de l'Europe.",
-    "contexte": "Le débat sur la réindustrialisation est constant en France, car la part de l'industrie dans l'économie a reculé depuis des décennies. La tribune pose la question de savoir ce que l'État doit soutenir, et selon quels critères.",
+    "id": "a92",
+    "theme": "Croissance et conjoncture",
+    "titre": "L'OCDE relève sa prévision de croissance mondiale pour 2026 mais abaisse celle de la France",
+    "resume": "L'OCDE prévoit une croissance mondiale de 3,2 % en 2026, contre 2,9 % dans son rapport de septembre. Elle attend ensuite un renforcement à 3,3 % en 2027 et en 2028. La prévision est en revanche revue à la baisse pour la France.",
+    "contexte": "Les prévisions de croissance orientent les décisions des États, des entreprises et des ménages, et elles servent à comparer les économies. La révision à la baisse pour la France ne peut pas s'expliquer avec les seuls éléments fournis par l'article. Il faut donc rester prudent sur ses causes.",
     "notions": [
-     "Désindustrialisation",
-     "Système productif",
-     "Tertiarisation",
-     "Courants contemporains (Tirole, institutionnalistes)"
+     "PIB",
+     "Taux de croissance",
+     "Valeur ajoutée",
+     "Limites du PIB"
     ],
-    "copie": "Utilise cet article en accroche d'une QRA sur la désindustrialisation : la part de l'industrie baisse, mais l'enjeu est de savoir quoi soutenir et comment. Tu peux citer Tirole comme économiste contemporain de l'approche institutionnaliste, attentif aux règles et à la gouvernance. Tu peux ensuite opposer l'objectif « avoir plus d'usines » à l'objectif « avoir une économie innovante ».",
-    "niveau": 2,
-    "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/idees/article/2026/12/04/jean-tirole-et-karine-van-der-straeten-la-reindustrialisation-n-est-pas-un-objectif-en-soi_6818184_3232.html",
-    "date": "2026-12-04T05:00:22.000Z",
-    "titre_original": "Jean Tirole et Karine Van der Straeten : « La réindustrialisation n’est pas un objectif en soi »"
+    "copie": "En QRA sur la croissance, utilisez cette actualité en accroche : le PIB est l'indicateur de référence des prévisions. Précisez ensuite qu'il mesure la somme des valeurs ajoutées en volume. Rappelez enfin qu'il ne dit rien des inégalités ni de l'environnement, ce qui renvoie à l'IDH ou au PIB vert.",
+    "niveau": 1,
+    "source": "franceinfo",
+    "lien": "https://www.franceinfo.fr/economie/croissance/l-ocde-releve-sa-prevision-de-croissance-mondiale-pour-2026-mais-l-abaisse-pour-la-france_8314209.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-04T11:54:51.000Z",
+    "titre_original": "L'OCDE rel&#xE8;ve sa pr&#xE9;vision de croissance mondiale pour 2026, mais l'abaisse pour la France"
    }
   ],
   "droit": [
    {
-    "id": "a94",
-    "theme": "Sources et institutions du droit",
-    "titre": "Péages : une action collective devant le Conseil d'État contre les hausses de tarifs",
-    "resume": "Des centaines d'usagers d'autoroutes lancent une action collective devant le Conseil d'État pour dénoncer les hausses de tarifs de péage. Ils demandent l'annulation des hausses des cinq dernières années et des remboursements. Tous les automobilistes équipés d'un badge de péage peuvent rejoindre le mouvement.",
-    "contexte": "Cette affaire illustre le contrôle exercé par le juge administratif sur les actes de l'administration. Elle montre aussi qu'un particulier peut contester un acte qu'il juge illégal.",
+    "id": "a81",
+    "theme": "Concurrence et marchés",
+    "titre": "Matelas chinois à bas prix : les fabricants européens dénoncent une concurrence déloyale",
+    "resume": "Des matelas chinois, parfois vendus moins de 100 euros sur des sites d'enseignes françaises, séduisent les consommateurs au budget serré. Les fabricants européens dénoncent une concurrence déloyale et réclament des mesures de protection. L'article n'indique pas si des pratiques illégales sont établies.",
+    "contexte": "Le terme « concurrence déloyale » est employé dans le débat public, alors que juridiquement un prix bas n'est pas une faute en soi. La liberté d'entreprendre autorise à vendre moins cher. Seuls certains comportements fautifs sont sanctionnés, comme l'imitation ou le dénigrement.",
     "notions": [
-     "Contrôle de légalité",
-     "Recours pour excès de pouvoir (REP)",
-     "Hiérarchie des normes",
-     "Exception d'illégalité"
+     "Liberté d'entreprendre",
+     "Concurrence déloyale",
+     "Art. 1240 C. civ.",
+     "Entente illicite"
     ],
-    "copie": "Pour une veille juridique ou en majeure de cas pratique, rappelle que le recours pour excès de pouvoir permet de demander au juge administratif d'annuler un acte réglementaire illégal. Le juge vérifie la conformité de l'acte à la norme qui lui est supérieure, selon la hiérarchie des normes de Kelsen. Tu peux aussi citer l'exception d'illégalité, qui permet de contester un acte à l'occasion d'un litige.",
+    "copie": "En veille juridique sur les libertés économiques, cette actualité sert d'exemple de tension entre liberté d'entreprendre et protection des concurrents. Distinguez le simple prix bas, licite, de la faute de concurrence déloyale (art. 1240 C. civ.). Mentionnez aussi les règles sur les ententes et les abus de position dominante.",
     "niveau": 2,
     "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/economie/prix-des-peages-des-automobilistes-lancent-une-action-devant-le-conseil-d-etat-pour-denoncer-les-hausses-de-tarifs_8312787.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-12-03T14:12:56.000Z",
-    "titre_original": "Prix des p&#xE9;ages : des automobilistes lancent une action devant le Conseil d'&#xC9;tat pour d&#xE9;noncer les hausses de tarifs"
+    "lien": "https://www.franceinfo.fr/economie/il-y-a-quelque-chose-qui-ne-va-pas-des-matelas-chinois-vendus-a-des-prix-imbattables-font-polemique_8314890.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-04T14:53:00.000Z",
+    "titre_original": "\"Il y a quelque chose qui ne va pas\"&#xA0;: des matelas chinois vendus &#xE0; des prix imbattables font pol&#xE9;mique"
    }
   ],
   "mgmt": [
    {
-    "id": "a58",
-    "theme": "Stratégie d'entreprise",
-    "titre": "Air France-KLM devient Aravel Group",
-    "resume": "La holding de tête du groupe franco-néerlandais change de nom et devient Aravel Group. Les marques Air France, KLM et Transavia restent inchangées. Selon la presse, ce changement doit accompagner la croissance du groupe et l'intégration de nouveaux transporteurs, comme le scandinave SAS.",
-    "contexte": "Le nom de la holding est celui du niveau qui pilote l'ensemble des activités. Ce choix relève de la stratégie globale, qui décide du portefeuille d'activités et des voies de croissance.",
+    "id": "a37",
+    "theme": "Gouvernance et parties prenantes",
+    "titre": "Affaire Nvidia : des « faiblesses importantes » dans les contrôles internes",
+    "resume": "Nvidia reconnaît des faiblesses importantes dans ses contrôles internes, tandis que Donald Trump continue de soutenir son patron, Jensen Huang. Ce dernier doit de nouveau être entendu par des parlementaires américains le 10 décembre, à huis clos. Les détails de l'affaire ne sont pas précisés dans le résumé.",
+    "contexte": "Un contrôle interne fiable protège les actionnaires et les autres parties prenantes contre l'opacité des dirigeants. L'affaire montre que la qualité de la gouvernance peut peser sur la confiance des investisseurs. Elle illustre aussi le lien entre une entreprise et son environnement politique.",
     "notions": [
-     "Croissance",
-     "Stratégie globale (corporate)",
-     "Spécialisation",
-     "Métier"
+     "Gouvernance",
+     "Théorie de l'agence",
+     "Partie prenante",
+     "Normes et reporting"
     ],
-    "copie": "Dans une étude de cas avec la méthode TAC, tu peux utiliser cet exemple pour illustrer une stratégie de croissance au niveau corporate. Il montre aussi que le groupe garde son métier, le transport aérien, avec des marques distinctes. Tu pourras alors discuter les avantages et les limites d'une spécialisation sur un seul métier.",
-    "niveau": 1,
+    "copie": "En étude de cas, mobilisez la théorie de l'agence (Jensen et Meckling) : le dirigeant, qui est l'agent, peut s'écarter de l'intérêt des actionnaires, qui sont les principaux. Les contrôles internes et le reporting réduisent ce risque. Reliez ensuite au cadre des parties prenantes (Freeman) : investisseurs, salariés et pouvoirs publics sont concernés.",
+    "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/03/pourquoi-air-france-klm-change-de-nom-et-devient-aravel-group_6817945_3234.html",
-    "date": "2026-12-03T19:45:07.000Z",
-    "titre_original": "Pourquoi Air France-KLM change de nom et devient Aravel Group"
+    "lien": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+    "date": "2026-12-05T00:42:11.000Z",
+    "titre_original": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "price gouging",
+    "mot": "growth forecast",
     "langue": "en",
-    "traduction": "hausse abusive des prix, prix exorbitants",
-    "exemple": "Regulators investigate price gouging by supermarkets."
+    "traduction": "prévision de croissance",
+    "exemple": "The OECD raised its global growth forecast for 2026."
    },
    {
-    "mot": "duopoly",
+    "mot": "to downgrade",
     "langue": "en",
-    "traduction": "duopole (deux entreprises dominent le marché)",
-    "exemple": "The supermarket duopoly controls most of the market."
+    "traduction": "revoir à la baisse",
+    "exemple": "The institute downgraded its forecast for France."
    },
    {
-    "mot": "to mislead",
+    "mot": "internal controls",
     "langue": "en",
-    "traduction": "tromper, induire en erreur",
-    "exemple": "The firm was found to have misled its customers."
+    "traduction": "contrôles internes",
+    "exemple": "The company admitted weaknesses in its internal controls."
    },
    {
-    "mot": "wealth",
+    "mot": "licence fee",
     "langue": "en",
-    "traduction": "richesse, patrimoine",
-    "exemple": "The wealth of billionaires keeps growing."
+    "traduction": "redevance audiovisuelle",
+    "exemple": "The BBC licence fee may be extended to streaming services."
    },
    {
-    "mot": "las rebajas",
+    "mot": "el poder adquisitivo",
     "langue": "es",
-    "traduction": "les soldes",
-    "exemple": "Las rebajas empiezan después de Navidad."
+    "traduction": "le pouvoir d'achat",
+    "exemple": "El crecimiento permite mejorar el poder adquisitivo."
    },
    {
-    "mot": "el gobierno en funciones",
+    "mot": "los recortes de gasto",
     "langue": "es",
-    "traduction": "le gouvernement chargé des affaires courantes",
-    "exemple": "El gobierno en funciones no puede aprobar grandes reformas."
+    "traduction": "les coupes dans les dépenses",
+    "exemple": "Los recortes de gasto son difíciles sin tocar las pensiones."
    },
    {
-    "mot": "suspender",
+    "mot": "el escaño",
     "langue": "es",
-    "traduction": "suspendre",
-    "exemple": "La compañía suspendió la venta de billetes."
+    "traduction": "le siège (de député)",
+    "exemple": "El grupo tiene 197 de los 720 escaños."
    },
    {
-    "mot": "el contrabando",
+    "mot": "el Estado de bienestar",
     "langue": "es",
-    "traduction": "la contrebande, le trafic",
-    "exemple": "El contrabando de chips preocupa al Senado."
+    "traduction": "l'État-providence",
+    "exemple": "El Estado de bienestar depende del crecimiento económico."
    }
   ],
   "trous": {
    "en": {
-    "texte": "Australia's largest supermarket chain {1} accused of {2} customers with fake discounts. Shoppers believed they were saving money, {3} the discounts were not genuine. Regulators have been watching the sector closely {4} concerns about price gouging, and the ruling could lead {5} heavy fines {6} other retailers repeat the practice.",
+    "texte": "The Conservatives {1} that teenagers under 16 should be allowed to work {2} 21:00 during the Christmas period. They say the current rules make it harder {3} shops to hire staff. Critics, {4}, argue that young people {5} be protected from long hours. The government has not yet decided whether it {6} change the law.",
     "blancs": [
      {
       "choix": [
-       "has been",
-       "have been",
-       "having been"
+       "argue",
+       "argues",
+       "arguing"
       ],
       "bonne": 0,
-      "explication": "Sujet singulier (chain) : present perfect « has been »."
+      "explication": "Sujet pluriel (The Conservatives) : présent simple sans -s."
      },
      {
       "choix": [
-       "mislead",
-       "misleading",
-       "to mislead"
-      ],
-      "bonne": 1,
-      "explication": "Après une préposition (of), on utilise la forme en -ing."
-     },
-     {
-      "choix": [
-       "although",
-       "despite",
-       "however"
-      ],
-      "bonne": 0,
-      "explication": "« although » introduit une proposition (sujet + verbe) ; « despite » exige un nom."
-     },
-     {
-      "choix": [
-       "amid",
-       "among",
+       "since",
+       "until",
        "during"
       ],
-      "bonne": 0,
-      "explication": "« amid concerns » signifie « dans un contexte de préoccupations »."
+      "bonne": 1,
+      "explication": "« Jusqu'à 21 h » se dit « until »."
      },
      {
       "choix": [
-       "to",
+       "of",
        "at",
-       "in"
+       "for"
+      ],
+      "bonne": 2,
+      "explication": "« Harder for someone to do » : la construction utilise « for »."
+     },
+     {
+      "choix": [
+       "however",
+       "because",
+       "so"
       ],
       "bonne": 0,
-      "explication": "« to lead to » signifie « conduire à »."
+      "explication": "« However » marque l'opposition entre les deux positions."
      },
      {
       "choix": [
-       "unless",
-       "if",
-       "whereas"
+       "should",
+       "should to",
+       "shall to"
+      ],
+      "bonne": 0,
+      "explication": "Les modaux sont suivis de l'infinitif sans « to »."
+     },
+     {
+      "choix": [
+       "is",
+       "will",
+       "has"
       ],
       "bonne": 1,
-      "explication": "« if » exprime la condition (si d'autres distributeurs répètent la pratique)."
+      "explication": "« Whether it will change » exprime un futur."
      }
     ]
    },
    "es": {
-    "texte": "La compañía Fly2Galicia ha suspendido {1} vuelos y la venta de billetes por falta {2} aviones. Unas 15.000 reservas {3} en el aire, y la empresa busca otro socio, {4} admite que no sabe cuándo lo encontrará. Los pasajeros piden que les devuelvan el dinero lo más pronto posible, {5} la compañía todavía aspira {6} despegar.",
+    "texte": "Si el PIB español no {1} aumentando por encima del 2 %, será difícil mejorar el poder adquisitivo {2} el Estado de bienestar. El crecimiento ha sido superior {3} lo previsto, pero algunos economistas {4} que la economía depende demasiado {5} consumo. Es importante que el Gobierno {6} reformas.",
     "blancs": [
      {
       "choix": [
-       "sus",
-       "su",
-       "suyos"
+       "continúe",
+       "continúa",
+       "continuará"
       ],
-      "bonne": 0,
-      "explication": "« vuelos » est un pluriel : on utilise « sus »."
-     },
-     {
-      "choix": [
-       "de",
-       "en",
-       "con"
-      ],
-      "bonne": 0,
-      "explication": "On dit « por falta de » + nom."
-     },
-     {
-      "choix": [
-       "están",
-       "son",
-       "hay"
-      ],
-      "bonne": 0,
-      "explication": "« estar en el aire » : situation transitoire, donc estar au pluriel."
+      "bonne": 1,
+      "explication": "Après « si » exprimant une condition réelle, on emploie l'indicatif présent."
      },
      {
       "choix": [
        "pero",
-       "sino",
-       "ni"
+       "ni",
+       "nunca"
       ],
-      "bonne": 0,
-      "explication": "« pero » exprime l'opposition ici (cherche un partenaire mais ne sait pas quand)."
+      "bonne": 1,
+      "explication": "La construction négative « no… ni… » coordonne deux éléments niés."
      },
      {
       "choix": [
-       "aunque",
-       "porque",
-       "sino"
-      ],
-      "bonne": 0,
-      "explication": "« aunque » introduit une concession (bien que) avec l'indicatif."
-     },
-     {
-      "choix": [
-       "a",
        "de",
-       "en"
+       "que",
+       "a"
+      ],
+      "bonne": 2,
+      "explication": "« Superior a » : la préposition est « a »."
+     },
+     {
+      "choix": [
+       "advierten",
+       "advertan",
+       "advertirán"
       ],
       "bonne": 0,
-      "explication": "Le verbe « aspirar » se construit avec « a » : aspirar a + infinitif."
+      "explication": "Indicatif présent pour constater un fait."
+     },
+     {
+      "choix": [
+       "del",
+       "de el",
+       "en el"
+      ],
+      "bonne": 0,
+      "explication": "« De » + « el » se contractent en « del »."
+     },
+     {
+      "choix": [
+       "aprueba",
+       "apruebe",
+       "aprobará"
+      ],
+      "bonne": 1,
+      "explication": "« Es importante que » est suivi du subjonctif."
      }
     ]
    }
@@ -248,187 +248,200 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Quelle phrase est correcte pour dire « Finalement, le tribunal a tranché » ?",
+    "question": "Quelle phrase est correcte pour dire « Il travaille ici depuis 2020 » ?",
     "choix": [
-     "Actually, the court ruled.",
-     "Eventually, the court ruled.",
-     "Finally, the court was ruling.",
-     "Currently, the court ruled."
+     "He works here since 2020.",
+     "He has been working here since 2020.",
+     "He is working here for 2020.",
+     "He worked here since 2020."
     ],
     "bonne": 1,
-    "explication": "« Actually » signifie « en fait » (faux-ami). « Eventually » signifie « finalement, au bout du compte »."
+    "explication": "Une action commencée dans le passé et toujours en cours se met au present perfect, ici sa forme continue, avec « since »."
    },
    {
     "langue": "en",
-    "question": "Choisis la bonne forme : « Prices ___ by 3 % since January. »",
+    "question": "« Actually » en anglais signifie :",
     "choix": [
-     "rose",
-     "have risen",
-     "are rising since",
-     "has raised"
+     "actuellement",
+     "en fait",
+     "autrefois",
+     "finalement"
     ],
     "bonne": 1,
-    "explication": "« since » appelle le present perfect : « have risen ». « To rise » est intransitif, « to raise » est transitif."
+    "explication": "C'est un faux-ami. « Actuellement » se dit « currently »."
    },
    {
     "langue": "en",
-    "question": "Quelle préposition convient : « The firm is accused ___ misleading customers » ?",
+    "question": "Choisissez la bonne préposition : « The economy grew ___ 3.2 % ».",
     "choix": [
-     "for",
-     "by",
      "of",
-     "with"
+     "with",
+     "by",
+     "to"
     ],
     "bonne": 2,
-    "explication": "« to accuse someone of » + verbe en -ing."
+    "explication": "L'ampleur d'une variation s'exprime avec « by » : grew by 3.2 %."
    },
    {
     "langue": "es",
-    "question": "Quelle phrase est correcte pour dire « Je suis enrhumé » ?",
+    "question": "Comment dit-on « Je ne pense pas qu'il soit prudent » ?",
     "choix": [
-     "Estoy constipado.",
-     "Estoy resfriado/constipado (rhume).",
-     "Estoy estreñido.",
-     "Soy constipado."
+     "No creo que es prudente.",
+     "No creo que sea prudente.",
+     "No creo que será prudente.",
+     "No creo que fue prudente."
     ],
     "bonne": 1,
-    "explication": "« Constipado » en espagnol signifie « enrhumé » (faux-ami). La constipation se dit « estreñimiento ». Un état passager s'exprime avec « estar »."
+    "explication": "Après « no creer que », on emploie le subjonctif présent : sea."
    },
    {
     "langue": "es",
-    "question": "Choisis : « Esta carta es ___ ti. »",
+    "question": "« Estoy constipado » signifie :",
     "choix": [
-     "por",
-     "para",
-     "de",
-     "a"
+     "Je suis constipé",
+     "Je suis enrhumé",
+     "Je suis fatigué",
+     "Je suis en retard"
     ],
     "bonne": 1,
-    "explication": "« para » indique le destinataire. « Por » indique la cause ou le moyen."
+    "explication": "« Constipado » est un faux-ami : il signifie « enrhumé »."
    },
    {
     "langue": "es",
-    "question": "Complète : « Espero que el gobierno ___ pronto una solución. »",
+    "question": "Quelle phrase est correcte pour « Il habite ici depuis cinq ans » ?",
     "choix": [
-     "encuentra",
-     "encontrará",
-     "encuentre",
-     "encontró"
+     "Vive aquí desde cinco años.",
+     "Vive aquí hace cinco años.",
+     "Vive aquí desde hace cinco años.",
+     "Vive aquí por cinco años."
     ],
     "bonne": 2,
-    "explication": "Après « esperar que » (souhait), on emploie le subjonctif présent : « encuentre »."
+    "explication": "Pour une durée, on emploie « desde hace » ; « desde » seul introduit un point de départ."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Économie (QRA)",
-  "sujet": "La désindustrialisation est-elle un problème pour une économie développée ?",
-  "analyse": "La désindustrialisation désigne la baisse durable du poids de l'industrie dans la valeur ajoutée et dans l'emploi, en lien avec la tertiarisation du système productif. Elle est-elle un « problème » ? Elle peut être le signe normal du développement (gains de productivité, évolution de la demande), mais elle peut aussi affaiblir l'indépendance économique et l'emploi. La tension est entre cause naturelle du développement et perte de capacités productives.",
-  "problematique": "La baisse du poids de l'industrie reflète-t-elle une évolution naturelle des économies développées ou une menace pour leur système productif ?",
+  "matiere": "Droit (veille juridique)",
+  "sujet": "Liberté d'entreprendre et sanction des pratiques de concurrence déloyale",
+  "analyse": "La liberté d'entreprendre est le droit de créer et d'exercer l'activité économique de son choix, ce qui inclut le droit de concurrencer et de vendre moins cher. La concurrence déloyale est un comportement fautif qui détourne la clientèle d'un concurrent par des moyens contraires aux usages loyaux. La tension tient à ce que la liberté de concurrencer s'arrête là où commence la faute.",
+  "problematique": "Dans quelle mesure le droit protège-t-il les entreprises contre une concurrence jugée agressive sans pour autant restreindre la liberté d'entreprendre ?",
   "parties": [
    {
-    "titre": "Une évolution largement liée au développement économique",
+    "titre": "La liberté d'entreprendre autorise une concurrence vive",
     "sous": [
-     "Les gains de productivité et le déplacement de l'emploi vers les services (Clark, Fourastié)",
-     "L'évolution de la demande (lois d'Engel) et la maladie des coûts de Baumol dans les services"
+     "Un principe de valeur constitutionnelle issu du décret d'Allarde (1791) et reconnu par le Conseil constitutionnel (1982)",
+     "Le droit de pratiquer des prix bas : une concurrence légitime en soi"
     ]
    },
    {
-    "titre": "Mais une menace réelle pour le système productif",
+    "titre": "Des limites sanctionnent les comportements fautifs",
     "sous": [
-     "L'ouverture, les délocalisations et la perte d'emplois et de savoir-faire industriels",
-     "Des réponses de politique industrielle à conditionner (innovation, règles de gouvernance, point de vue de Tirole)"
+     "La concurrence déloyale sur le fondement de l'art. 1240 C. civ. : imitation créant une confusion, dénigrement, parasitisme",
+     "Le droit des pratiques anticoncurrentielles : ententes (art. L. 420-1 C. com.) et abus de position dominante (art. L. 420-2 C. com.)"
     ]
    }
   ],
   "exemples": [
-   "Clark et Fourastié : déplacement de l'emploi entre secteurs primaire, secondaire et tertiaire",
-   "Baumol : maladie des coûts dans les services à faible productivité",
-   "Tirole : politique industrielle centrée sur l'innovation de rupture"
+   "Art. 1240 C. civ. : fondement de l'action en concurrence déloyale",
+   "Art. L. 420-1 et L. 420-2 C. com. : ententes et abus de position dominante",
+   "Actualité du jour : les matelas chinois à bas prix, qui montrent qu'un prix bas n'est pas, en soi, une faute"
   ]
  },
  "cas_pratique": {
-  "faits": "Mme Roy, particulière, a discuté avec M. Blanc, commerçant gérant un magasin de cuisines équipées, de l'achat d'une cuisine pour 4 000 €. Selon elle, M. Blanc lui a promis oralement une livraison avant fin octobre, contre le versement d'un acompte de 800 € par chèque. Aucun contrat écrit n'a été signé. La cuisine n'a jamais été livrée. Mme Roy réclame la livraison, mais M. Blanc soutient qu'aucun accord n'a été conclu. Mme Roy dispose du témoignage de sa voisine, présente lors de la discussion, et du talon du chèque.",
-  "question": "Mme Roy peut-elle prouver l'existence du contrat par témoignage et par les autres éléments dont elle dispose ?",
-  "qualification": "Il s'agit d'un acte juridique (vente d'une cuisine) d'une valeur supérieure à 1 500 €. L'acte est mixte : il est commercial pour M. Blanc, commerçant, et civil pour Mme Roy, particulière. Mme Roy, demanderesse, doit prouver l'existence de l'accord.",
-  "probleme": "Dans un acte mixte, selon quel régime de preuve la partie non commerçante peut-elle prouver un acte juridique supérieur à 1 500 € contre le commerçant, en l'absence d'écrit ?",
-  "majeure": "Art. 1353 C. civ. : celui qui réclame l'exécution d'une obligation doit la prouver. Art. 1359 C. civ. : l'acte juridique portant sur une somme supérieure à 1 500 € doit être prouvé par écrit. Art. L. 110-3 C. com. : à l'égard des commerçants, les actes de commerce se prouvent par tous moyens. Dans un acte mixte, le non-commerçant peut prouver contre le commerçant par tous moyens, tandis que le commerçant doit respecter le droit civil pour prouver contre le non-commerçant.",
-  "conclusion": "Mme Roy est demanderesse et doit prouver le contrat (art. 1353). Le contrat est supérieur à 1 500 € et un écrit serait normalement exigé (art. 1359). Mais l'acte est mixte : M. Blanc est commerçant, donc Mme Roy peut prouver contre lui par tous moyens (art. L. 110-3). Le témoignage de la voisine et le talon du chèque sont recevables, et le juge appréciera leur force probante. L'acompte peut former un indice de l'accord."
+  "faits": "La SARL Literie du Berry fabrique des matelas et les vend en magasin. Son concurrent, la société Dormezo, lance une gamme dont l'emballage reprend presque à l'identique les couleurs, le logo et la forme de celui de Literie du Berry. Plusieurs clients se trompent de produit. Dormezo envoie en outre à des revendeurs un message affirmant, sans preuve, que les matelas du Berry contiennent des substances dangereuses. Plusieurs revendeurs suspendent leurs commandes. Le dirigeant de Literie du Berry veut obtenir réparation de son préjudice.",
+  "question": "Literie du Berry peut-elle obtenir réparation du préjudice causé par Dormezo ?",
+  "qualification": "Une entreprise commerciale a copié l'emballage d'un concurrent, ce qui a créé une confusion chez les clients. Elle a aussi diffusé auprès de revendeurs une information fausse qui discrédite les produits de ce concurrent. Ces agissements ont causé une perte de commandes à l'entreprise visée.",
+  "probleme": "À quelles conditions les actes d'un concurrent, portés par la liberté d'entreprendre, engagent-ils sa responsabilité au titre de la concurrence déloyale ?",
+  "majeure": "La liberté d'entreprendre permet de concurrencer, mais elle ne permet pas de commettre des fautes. L'article 1240 du Code civil impose de réparer le dommage causé à autrui par sa faute. L'imitation créant une confusion dans l'esprit de la clientèle et le dénigrement, qui consiste à discréditer un concurrent, constituent des fautes de concurrence déloyale.",
+  "conclusion": "L'imitation de l'emballage, qui crée une confusion chez les clients, et le message mensonger auprès des revendeurs sont des fautes de concurrence déloyale. Le préjudice est établi par les commandes suspendues et le lien avec ces fautes est direct. Dormezo engage donc sa responsabilité sur le fondement de l'article 1240 du Code civil. Literie du Berry peut demander des dommages et intérêts."
  },
  "maths": [
   {
-   "titre": "Suite arithmétique : raison, premier terme et somme",
+   "titre": "Ch5 · Lancers de dé et traduction en événements",
    "niveau": 1,
-   "enonce": "Soit (u_n) une suite arithmétique telle que u_4 = 11 et u_9 = 26. 1) Déterminer la raison r. 2) Calculer u_0 et u_20. 3) Calculer S = u_0 + u_1 + … + u_20.",
+   "enonce": "On lance 3 fois un dé équilibré à 6 faces. Pour i = 1, 2, 3, on note Bᵢ l'événement « obtenir un 5 au i-ème lancer ». 1) Donner card(Ω). 2) Écrire avec les Bᵢ l'événement A : « aucun 5 n'est obtenu » puis l'événement C : « au moins un 5 est obtenu ». 3) Calculer card(A) puis card(C).",
    "etapes": [
-    "Formule : u_n = u_p + (n−p)r. Avec n = 9 et p = 4 : u_9 = u_4 + 5r, soit 26 = 11 + 5r.",
-    "On en déduit 5r = 15, donc r = 3.",
-    "Formule : u_0 = u_4 + (0−4)r. Application : u_0 = 11 − 4×3 = −1.",
-    "Formule : u_20 = u_0 + 20r. Application : u_20 = −1 + 20×3 = 59.",
-    "Formule de la somme arithmétique : (n−p+1)(u_p+u_n)/2. Ici n = 20 et p = 0, donc il y a 21 termes : S = 21×(u_0+u_20)/2 = 21×(−1+59)/2 = 21×29 = 609."
+    "Propriété : l'univers est Ω = ⟦1;6⟧³, donc card(Eⁿ) = (card E)ⁿ. Ici card(Ω) = 6³ = 216.",
+    "Propriété : « aucun 5 » signifie « pas de 5 au 1er, ni au 2e, ni au 3e ». Donc A = B̄₁ ∩ B̄₂ ∩ B̄₃.",
+    "Propriété (lois de Morgan) : complémentaire de (B₁ ∪ B₂ ∪ B₃) = B̄₁ ∩ B̄₂ ∩ B̄₃. Donc C = B₁ ∪ B₂ ∪ B₃ = Ā.",
+    "Propriété : à chaque lancer, il y a 5 résultats différents de 5. Donc A = ({1,2,3,4,6})³ et card(A) = 5³ = 125.",
+    "Propriété : card(Ā) = card(Ω) − card(A). Donc card(C) = 216 − 125 = 91."
    ],
-   "resultat": "r = 3 ; u_0 = −1 ; u_20 = 59 ; S = 609.",
-   "piege": "Compter 20 termes au lieu de 21 : de 0 à 20 inclus, il y a n−p+1 = 21 termes."
+   "resultat": "card(Ω) = 216, A = B̄₁ ∩ B̄₂ ∩ B̄₃, C = B₁ ∪ B₂ ∪ B₃, card(A) = 125 et card(C) = 91.",
+   "piege": "Écrire card(C) = 3 × 36 = 108 en additionnant les cardinaux des Bᵢ : ces événements ne sont pas incompatibles, il faudrait le crible. Le passage par le complémentaire est bien plus sûr."
   },
   {
-   "titre": "Suite arithmético-géométrique, récurrence et somme",
+   "titre": "Ch5 · Formule du crible sur ⟦1;100⟧",
    "niveau": 3,
-   "enonce": "Soit (u_n) définie par u_0 = 5 et u_{n+1} = (1/2)u_n + 3. 1) Déterminer le point fixe ℓ puis u_n en fonction de n. 2) Démontrer le résultat par récurrence. 3) Calculer S = u_0 + u_1 + … + u_9.",
+   "enonce": "Dans E = ⟦1;100⟧, on note A l'ensemble des multiples de 2, B celui des multiples de 3, C celui des multiples de 5. 1) Calculer card(A), card(B), card(C), card(A∩B), card(A∩C), card(B∩C) et card(A∩B∩C). 2) En déduire le nombre d'entiers de E divisibles par au moins un de ces trois nombres, puis le nombre d'entiers de E divisibles par aucun d'eux.",
    "etapes": [
-    "Formule : pour u_{n+1} = a u_n + b, le point fixe est ℓ = b/(1−a). Ici a = 1/2 et b = 3 : ℓ = 3/(1−1/2) = 6.",
-    "Formule : u_n = ℓ + (u_0−ℓ)a^n. Application : u_n = 6 + (5−6)(1/2)^n = 6 − (1/2)^n.",
-    "Récurrence, initialisation : pour n = 0, 6 − (1/2)^0 = 5 = u_0, donc c'est vrai au rang 0.",
-    "Hérédité : on suppose u_n = 6 − (1/2)^n. Alors u_{n+1} = (1/2)(6 − (1/2)^n) + 3 = 3 − (1/2)^{n+1} + 3 = 6 − (1/2)^{n+1}. La propriété est vraie au rang n+1, donc pour tout n.",
-    "Linéarité : S = Σ_{k=0}^{9} 6 − Σ_{k=0}^{9} (1/2)^k. Somme de constantes : (n−p+1)a = 10×6 = 60. Somme géométrique : u_p(1−q^(n−p+1))/(1−q) = 1×(1−(1/2)^10)/(1−1/2) = 2(1−1/1024).",
-    "Donc S = 60 − 2(1 − 1/1024) = 58 + 1/512 = 29 697/512."
+    "Propriété : le nombre de multiples de k dans ⟦1;100⟧ est la partie entière de 100/k. Donc card(A) = 50, card(B) = 33 et card(C) = 20.",
+    "Propriété : un entier divisible par 2 et par 3 est divisible par 6, car 2 et 3 sont premiers entre eux. De même pour 10 et 15. Donc card(A∩B) = ⌊100/6⌋ = 16, card(A∩C) = ⌊100/10⌋ = 10 et card(B∩C) = ⌊100/15⌋ = 6.",
+    "Propriété : A∩B∩C est l'ensemble des multiples de 30. Donc card(A∩B∩C) = ⌊100/30⌋ = 3.",
+    "Formule du crible : card(A∪B∪C) = card A + card B + card C − card(A∩B) − card(A∩C) − card(B∩C) + card(A∩B∩C). Application : 50 + 33 + 20 − 16 − 10 − 6 + 3 = 74.",
+    "Propriété : card(complémentaire de A∪B∪C) = card(E) − card(A∪B∪C). Application : 100 − 74 = 26."
    ],
-   "resultat": "u_n = 6 − (1/2)^n ; S = 58 + 1/512 = 29 697/512.",
-   "piege": "Oublier que la somme comporte n−p+1 = 10 termes (et non 9), et oublier le signe moins devant la somme géométrique."
+   "resultat": "74 entiers sont divisibles par au moins un des nombres 2, 3 ou 5, et 26 entiers ne le sont par aucun.",
+   "piege": "Oublier le dernier terme + card(A∩B∩C) du crible à trois ensembles, ce qui donne 71 au lieu de 74."
+  },
+  {
+   "titre": "Ch4 · Récurrence et somme d'une suite",
+   "niveau": 2,
+   "enonce": "Soit (uₙ) définie par u₀ = 1 et, pour tout n de ℕ, uₙ₊₁ = 2uₙ + 1. 1) Démontrer par récurrence que uₙ = 2ⁿ⁺¹ − 1 pour tout n de ℕ. 2) En déduire, pour n de ℕ, la valeur de S = u₀ + u₁ + … + uₙ.",
+   "etapes": [
+    "Principe de récurrence : on montre l'initialisation, puis l'hérédité. Initialisation : 2⁰⁺¹ − 1 = 2 − 1 = 1 = u₀, donc la propriété est vraie au rang 0.",
+    "Hérédité : on suppose uₙ = 2ⁿ⁺¹ − 1 pour un n fixé, c'est l'hypothèse de récurrence. Alors uₙ₊₁ = 2uₙ + 1 = 2(2ⁿ⁺¹ − 1) + 1.",
+    "On développe : uₙ₊₁ = 2ⁿ⁺² − 2 + 1 = 2ⁿ⁺² − 1. La propriété est donc vraie au rang n + 1 et, par récurrence, pour tout n.",
+    "Propriété : somme géométrique, Σ_{k=0}^{n} qᵏ = (qⁿ⁺¹ − 1)/(q − 1) pour q ≠ 1. Application : Σ_{k=0}^{n} 2ᵏ⁺¹ = 2 × (2ⁿ⁺¹ − 1) = 2ⁿ⁺² − 2.",
+    "Linéarité de la somme : S = Σ (2ᵏ⁺¹ − 1) = (2ⁿ⁺² − 2) − (n + 1) = 2ⁿ⁺² − n − 3. Vérification : n = 1 donne 8 − 1 − 3 = 4 = u₀ + u₁ = 1 + 3."
+   ],
+   "resultat": "uₙ = 2ⁿ⁺¹ − 1 pour tout n, et S = 2ⁿ⁺² − n − 3.",
+   "piege": "Oublier que la somme de k = 0 à n comporte n + 1 termes : le terme constant −1 donne alors −(n + 1), et non −n."
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "question": "Jean Tirole, coauteur de la tribune sur la politique industrielle, est rattaché à quel courant contemporain ?",
+   "question": "Quand l'OCDE prévoit une croissance mondiale de 3,2 % en 2026, que mesure ce taux ?",
    "choix": [
-    "Les mercantilistes",
-    "Les physiocrates",
-    "Les institutionnalistes",
-    "Les monétaristes"
+    "La variation en volume de la production de richesse (PIB) du monde",
+    "La hausse moyenne des prix à la consommation",
+    "La variation du chômage mondial",
+    "Le niveau de la dette publique mondiale"
    ],
-   "bonne": 2,
-   "explication": "Tirole est cité parmi les courants contemporains institutionnalistes, comme Coase, Williamson ou North. Ils s'intéressent aux règles, à la gouvernance et aux organisations.",
-   "id": "a6",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/04/jean-tirole-et-karine-van-der-straeten-la-reindustrialisation-n-est-pas-un-objectif-en-soi_6818184_3232.html"
+   "bonne": 0,
+   "explication": "Le taux de croissance est la variation du PIB en volume, c'est-à-dire corrigée de l'inflation. Il ne mesure ni les prix, ni l'emploi, ni la dette.",
+   "id": "a92",
+   "lien": "https://www.franceinfo.fr/economie/croissance/l-ocde-releve-sa-prevision-de-croissance-mondiale-pour-2026-mais-l-abaisse-pour-la-france_8314209.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "droit",
-   "question": "Des usagers veulent faire annuler devant le juge administratif des hausses de tarifs décidées par un acte réglementaire qu'ils jugent illégal. Quel recours est approprié ?",
+   "question": "Des fabricants dénoncent une concurrence déloyale. Dans le droit vu en cours, que faut-il pour que le comportement d'un concurrent soit sanctionné sur le fondement de l'article 1240 du Code civil ?",
    "choix": [
-    "La question prioritaire de constitutionnalité",
-    "Le recours pour excès de pouvoir",
-    "Le pourvoi en cassation",
-    "Le contrôle a priori de l'article 61 de la Constitution"
+    "Vendre simplement moins cher que les autres",
+    "Qu'il commette une faute, par exemple une imitation créant une confusion ou un dénigrement",
+    "Qu'il soit une entreprise étrangère",
+    "Qu'il ait au moins 50 % du marché"
    ],
    "bonne": 1,
-   "explication": "Le REP permet de demander au juge administratif d'annuler un acte réglementaire illégal. La QPC vise les lois et le contrôle de l'article 61 vise aussi des lois avant promulgation.",
-   "id": "a94",
-   "lien": "https://www.franceinfo.fr/economie/prix-des-peages-des-automobilistes-lancent-une-action-devant-le-conseil-d-etat-pour-denoncer-les-hausses-de-tarifs_8312787.html#xtor=RSS-3-%5Beconomie%5D"
+   "explication": "La concurrence déloyale suppose une faute, un dommage et un lien entre les deux. Un prix bas relève de la liberté d'entreprendre et n'est pas fautif en soi.",
+   "id": "a81",
+   "lien": "https://www.franceinfo.fr/economie/il-y-a-quelque-chose-qui-ne-va-pas-des-matelas-chinois-vendus-a-des-prix-imbattables-font-polemique_8314890.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "mgmt",
-   "question": "Le changement de nom de la holding d'Air France-KLM, pour accueillir de nouveaux transporteurs, relève de quel niveau de stratégie ?",
+   "question": "Nvidia admet des faiblesses dans ses contrôles internes. Quelle théorie du cours justifie l'importance de ces contrôles pour protéger les actionnaires ?",
    "choix": [
-    "La stratégie corporate, car elle concerne le portefeuille d'activités",
-    "La stratégie fonctionnelle de production",
-    "La stratégie business d'un seul DAS",
-    "Une décision opérationnelle de court terme"
+    "La matrice BCG",
+    "Les 5 forces de Porter",
+    "La théorie de l'agence (Jensen et Meckling)",
+    "La matrice d'Ansoff"
    ],
-   "bonne": 0,
-   "explication": "La stratégie globale (corporate) décide des métiers, de la croissance et du portefeuille d'activités du groupe. La stratégie business concerne la manière de concurrencer dans un DAS.",
-   "id": "a58",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/03/pourquoi-air-france-klm-change-de-nom-et-devient-aravel-group_6817945_3234.html"
+   "bonne": 2,
+   "explication": "La théorie de l'agence décrit le conflit possible entre les dirigeants (agents) et les actionnaires (principaux). Les contrôles internes et le reporting limitent ce risque.",
+   "id": "a37",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html"
   }
  ]
 }

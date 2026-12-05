@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T05:40:25.112Z",
+ "maj": "2026-12-05T05:30:12.671Z",
  "indicateurs": [
   {
    "id": "pib",
@@ -105,6 +105,69 @@
    "periode": "2025",
    "precedent": -5.8,
    "periode_prec": "2024"
+  },
+  {
+   "id": "taux_bce",
+   "nom": "Taux directeur BCE",
+   "zone": "Zone euro",
+   "unite": "%",
+   "decimales": 2,
+   "source": "BCE",
+   "lien": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.fr.html",
+   "definition": "Taux de la facilité de dépôt : taux auquel les banques placent leurs liquidités à la BCE. C'est le taux qui pilote aujourd'hui la politique monétaire.",
+   "pourquoi": "Il influence tous les taux d'intérêt (crédits immobiliers, prêts aux entreprises) et donc l'investissement, la consommation et l'inflation.",
+   "repere": "La BCE monte ses taux pour freiner l'inflation, les baisse pour soutenir l'activité.",
+   "notions": [
+    "Banque centrale",
+    "Taux d'intérêt",
+    "Politique monétaire"
+   ],
+   "valeur": 2.5,
+   "periode": "2026-09-16",
+   "precedent": 2.25,
+   "periode_prec": "2026-06-17"
+  },
+  {
+   "id": "oat",
+   "nom": "Taux d'emprunt à 10 ans",
+   "zone": "France",
+   "unite": "%",
+   "decimales": 2,
+   "source": "BCE",
+   "lien": "https://data.ecb.europa.eu/data/datasets/IRS",
+   "definition": "Taux d'intérêt auquel l'État français emprunte sur 10 ans sur les marchés financiers (obligations assimilables du Trésor, OAT).",
+   "pourquoi": "Il mesure la confiance des investisseurs dans les finances publiques et détermine le coût futur de la dette.",
+   "repere": "On le compare souvent au taux allemand : l'écart s'appelle le « spread ».",
+   "notions": [
+    "Marchés financiers",
+    "Obligations",
+    "Dette publique"
+   ],
+   "valeur": 4.89,
+   "periode": "2026-10",
+   "precedent": 4.44,
+   "periode_prec": "2026-09"
+  },
+  {
+   "id": "eurusd",
+   "nom": "Euro / dollar",
+   "zone": "Change",
+   "unite": "$ pour 1 €",
+   "decimales": 4,
+   "source": "BCE",
+   "lien": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
+   "definition": "Nombre de dollars qu'il faut pour acheter un euro (taux de change de référence de la BCE).",
+   "pourquoi": "Un euro fort rend les importations moins chères mais pénalise la compétitivité-prix des exportations européennes.",
+   "repere": "Il dépend notamment de l'écart de taux d'intérêt entre la BCE et la Fed.",
+   "notions": [
+    "Taux de change",
+    "Commerce international",
+    "Compétitivité"
+   ],
+   "valeur": 1.0801,
+   "periode": "2026-12-04",
+   "precedent": 1.0827,
+   "periode_prec": "2026-12-03"
   }
  ]
 }

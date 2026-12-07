@@ -1,246 +1,246 @@
 {
  "quiz_version": 2,
- "date": "2026-12-06",
- "genere_le": "2026-12-06T05:33:05.159Z",
+ "date": "2026-12-07",
+ "genere_le": "2026-12-07T05:48:19.857Z",
  "modele": "claude-sonnet-5-5",
  "notion_du_jour": {
-  "titre": "Pouvoir de négociation des clients",
-  "definition": "Dans le modèle des 5 forces de Porter, le pouvoir de négociation des clients mesure leur capacité à faire baisser les prix ou à exiger plus de qualité auprès de leurs fournisseurs. Il est fort quand quelques gros clients concentrent une grande part du chiffre d'affaires du fournisseur, quand les produits sont peu différenciés et quand les coûts de transfert (coût pour changer de fournisseur) sont faibles. Un fournisseur très dépendant d'un client voit sa marge et son autonomie menacées. Pour réduire cette dépendance, il peut diversifier sa clientèle ou se différencier.",
-  "exemple": "Un sous-traitant qui réalise 20 % de son chiffre d'affaires avec un seul client est exposé : ce client peut imposer ses prix ou changer de fournisseur. Le sous-traitant cherche alors de nouveaux clients, ce qui accroît son pouvoir de marché.",
-  "matiere": "Management"
+  "titre": "Les trois rôles du prix (F. Hayek)",
+  "definition": "Sur un marché, le prix n'est pas qu'un chiffre à payer. Pour Hayek, il remplit trois rôles : il informe (il résume ce que veulent les acheteurs et ce qui est rare), il incite (il pousse à produire ou à consommer plus ou moins) et il répartit les ressources (il les oriente vers les usages les plus demandés). Selon la loi de l'offre et de la demande, un prix qui monte signale une demande forte face à une offre limitée.",
+  "exemple": "Si les logements proches d'un collège réputé se vendent plus cher au m², le prix signale que beaucoup de ménages veulent ces biens. Il incite les vendeurs à proposer des biens et il sélectionne les acheteurs prêts à payer.",
+  "matiere": "Économie"
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a64",
-    "theme": "Emploi et chômage",
-    "titre": "France 2050 et réindustrialisation : quel combat pour l'emploi des jeunes ?",
-    "resume": "Deux économistes débattent de la stratégie France 2050 et de la réindustrialisation. La question posée est de savoir ce que ces politiques peuvent apporter à l'emploi des jeunes. Le débat oppose la volonté de relancer l'industrie aux transformations du système productif, notamment la tertiarisation et la numérisation. Les détails chiffrés ne figurent pas dans le chapeau, il faut donc rester général.",
-    "contexte": "Depuis plusieurs décennies, la part de l'industrie dans la valeur ajoutée et dans l'emploi recule en France. Redonner une place à l'industrie est un objectif de politique économique, avec un enjeu d'insertion pour les jeunes.",
+    "id": "a5",
+    "theme": "Concurrence et marchés",
+    "titre": "Habiter près d'un collège public réputé coûte en moyenne 12 % plus cher au m²",
+    "resume": "Une étude de SeLoger réalisée en décembre, dans les 11 plus grandes villes de France, compare les prix de l'immobilier. Elle indique que les logements situés près d'un collège public réputé sont en moyenne 12 % plus chers au m². Le prix intègre donc la valeur que les ménages accordent à l'accès à un bon établissement.",
+    "contexte": "Le logement est un bien rare : l'offre est limitée dans un quartier donné. Quand la demande y est forte, le prix monte. L'exemple montre comment un marché transforme une préférence (l'école) en prix.",
     "notions": [
-     "Désindustrialisation",
-     "Tertiarisation",
-     "Système productif",
-     "Maladie des coûts (Baumol)"
+     "Loi de l'offre et de la demande",
+     "3 rôles du prix (F. Hayek)",
+     "Déterminants de la demande",
+     "Rareté"
     ],
-    "copie": "À utiliser en QRA sur les transformations du système productif. Accroche possible : le recul de l'industrie dans l'emploi, expliqué par la tertiarisation et les gains de productivité. Exemple de nuance : réindustrialiser ne recrée pas forcément autant d'emplois qu'avant, car l'industrie moderne est plus productive et plus numérisée.",
-    "niveau": 2,
+    "copie": "Utilisable en accroche d'une QRA sur le rôle du prix. Le prix informe (la demande est forte), incite et répartit les logements entre les ménages. Il peut aussi servir d'exemple de limite : le marché sélectionne par le revenu.",
+    "niveau": 1,
     "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/replay-radio/les-debats-de-l-eco/france-2050-reindustrialisation-quel-combat-pour-l-emploi-des-jeunes_8293205.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-12-05T14:44:57.000Z",
-    "titre_original": "France 2050, r&#xE9;industrialisation&#xA0;: quel combat pour l&#x2019;emploi des jeunes&#xA0;?"
+    "lien": "https://www.franceinfo.fr/economie/pouvoir-achat/logement/info-franceinfo-habiter-pres-d-un-college-public-repute-coute-en-moyenne-12-plus-cher-au-m2_8199326.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-07T05:14:20.000Z",
+    "titre_original": "INFO FRANCEINFO. Habiter pr&#xE8;s d'un coll&#xE8;ge public r&#xE9;put&#xE9; co&#xFB;te en moyenne 12% plus cher au m2"
    }
   ],
   "droit": [
    {
-    "id": "a57",
+    "id": "a70",
     "theme": "Sources et institutions du droit",
-    "titre": "Grève des remorqueurs : la Commission européenne conteste l'obligation de pavillon national",
-    "resume": "La grève des marins remorqueurs est reconduite dans les ports français et des navires commerciaux restent bloqués. Les marins contestent la procédure d'infraction ouverte par la Commission européenne contre la France, l'Italie et l'Espagne. Celle-ci leur demande de se conformer à la législation européenne en supprimant l'obligation de battre pavillon national pour les navires de remorquage. Le conflit oppose donc une règle nationale au droit de l'Union.",
-    "contexte": "Il illustre la place du droit de l'UE dans la hiérarchie des normes : un État doit mettre sa réglementation en conformité avec les règles européennes. L'affaire a aussi un coût économique, puisque la grève bloque l'activité portuaire des entreprises.",
+    "titre": "Grève des remorqueurs dans les ports français contre l'ouverture à la concurrence",
+    "resume": "Les remorqueurs sont en grève dans les ports français. Ils protestent contre l'ouverture à la concurrence, ce qui bloque le trafic de plusieurs types de navires. La Commission européenne demande à la France, à l'Italie et à l'Espagne de se mettre en conformité avec la législation européenne. Elle vise en particulier l'obligation de battre pavillon national pour les navires de remorquage.",
+    "contexte": "L'affaire met face à face une règle nationale et le droit de l'Union européenne. La question est de savoir lequel doit l'emporter. Elle touche aussi la liberté d'entreprendre et la concurrence entre entreprises.",
     "notions": [
-     "Droit dérivé de l'UE",
      "Hiérarchie des normes (Kelsen)",
-     "Conflit entre une loi française et un traité (art. 55)",
+     "Droit dérivé de l'UE",
+     "Liberté d'entreprendre",
      "Contrôle de conventionnalité"
     ],
-    "copie": "À mobiliser en veille juridique sur les sources du droit, comme exemple récent de tension entre droit national et droit européen. On peut l'utiliser en majeure de cas pratique : une règle française contraire à une norme européenne doit s'effacer (art. 55 de la Constitution ; arrêt Nicolo, 1989). Rester prudent sur le fond, car le chapeau ne détaille pas la règle européenne visée.",
+    "copie": "Utilisable en veille juridique comme exemple de primauté du droit européen sur la loi nationale (art. 55 de la Constitution). Elle peut aussi servir de majeure pour montrer que la liberté d'entreprendre est encadrée mais soutenue par le droit de l'UE.",
     "niveau": 2,
-    "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-12-05T17:57:44.000Z",
-    "titre_original": "La gr&#xE8;ve des remorqueurs est reconduite dans les ports fran&#xE7;ais, des navires commerciaux toujours bloqu&#xE9;s"
+    "source": "Le Monde",
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/06/dans-les-ports-francais-la-greve-des-remorqueurs-contre-l-ouverture-a-la-concurrence-bloque-le-trafic-de-petroliers-chimiquiers-et-grands-porte-conteneurs_6818825_3234.html",
+    "date": "2026-12-06T15:00:09.000Z",
+    "titre_original": "Dans les ports français, la grève des remorqueurs contre l’ouverture à la concurrence bloque le trafic de « pétroliers, chimiquiers et grands porte-conteneurs »"
    }
   ],
   "mgmt": [
    {
-    "id": "a10",
+    "id": "a47",
     "theme": "Stratégie d'entreprise",
-    "titre": "Les fabricants de puces cherchent à réduire leur dépendance à Nvidia",
-    "resume": "SK Hynix et TSMC tirent près d'un cinquième de leurs revenus de Nvidia, dirigée par Jensen Huang. Cette concentration de la clientèle les rend vulnérables. Les deux fabricants cherchent donc à diminuer leur dépendance envers ce client majeur.",
-    "contexte": "Un client qui pèse très lourd dans le chiffre d'affaires peut imposer ses conditions et fragiliser le fournisseur s'il change de partenaire. Réduire cette dépendance est un enjeu stratégique de long terme.",
+    "titre": "Les compagnies aériennes à bas coûts face à la hausse durable du prix du carburant",
+    "resume": "Les compagnies aériennes subissent une hausse forte et durable de leurs coûts de carburant, liée au conflit au Moyen-Orient. Le débat porte sur la faillite possible de certaines compagnies à bas prix et sur une hausse des prix des billets. Les compagnies les plus fragiles sont celles qui ont peu de marge.",
+    "contexte": "Le carburant est un coût que l'entreprise ne maîtrise pas : il vient de son environnement. Cet exemple est utile pour distinguer ce qui relève du macro-environnement de ce qui relève du secteur. Il montre aussi comment une même menace touche différemment les entreprises selon leurs ressources.",
     "notions": [
-     "Pouvoir de négociation des clients",
-     "5 forces de Porter",
-     "Coûts de transfert",
-     "Diversification"
+     "PESTEL",
+     "Opportunités et menaces",
+     "Pouvoir de négociation des fournisseurs",
+     "Diagnostic externe"
     ],
-    "copie": "En étude de cas, application de la méthode TAC (Théorie, Application, Conclusion) : définir le pouvoir de négociation des clients (Porter), l'appliquer à la dépendance de SK Hynix et TSMC, puis conclure sur la nécessité de diversifier la clientèle pour accroître le pouvoir de marché.",
+    "copie": "En étude de cas, appliquez la méthode TAC : le carburant est un facteur économique du PESTEL et une menace pour le secteur. Dites ensuite que la capacité à y résister dépend du diagnostic interne (ressources, compétences).",
     "niveau": 2,
-    "source": "Financial Times",
-    "lien": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
-    "date": "2026-12-06T05:00:06.000Z",
-    "titre_original": "Chipmakers seek to reduce dependence on Nvidia"
+    "source": "BBC",
+    "lien": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-07T00:05:38.000Z",
+    "titre_original": "Will more budget airlines go bankrupt and ticket prices go up?"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "licence fee",
+    "mot": "interest rate hike",
     "langue": "en",
-    "traduction": "redevance",
-    "exemple": "The government wants to reform how the licence fee is funded."
+    "traduction": "hausse des taux d'intérêt",
+    "exemple": "Economists expect another interest rate hike this week."
    },
    {
-    "mot": "to levy",
+    "mot": "borrowing costs",
     "langue": "en",
-    "traduction": "prélever, lever (un impôt)",
-    "exemple": "Local councils can levy a charge on households."
+    "traduction": "coûts d'emprunt",
+    "exemple": "Higher borrowing costs can slow investment."
    },
    {
-    "mot": "safeguard",
+    "mot": "stock market volatility",
     "langue": "en",
-    "traduction": "garde-fou, garantie",
-    "exemple": "Critics say there are few safeguards against tax rises."
+    "traduction": "volatilité boursière",
+    "exemple": "Central banks look beyond stock market volatility."
    },
    {
-    "mot": "workforce",
+    "mot": "debt ceiling",
     "langue": "en",
-    "traduction": "main-d'œuvre, population active",
-    "exemple": "The workforce is shrinking in several industrial sectors."
+    "traduction": "plafond de la dette",
+    "exemple": "Congress must raise the debt ceiling to avoid default."
    },
    {
-    "mot": "el escaño",
+    "mot": "la fusión",
     "langue": "es",
-    "traduction": "siège (de député)",
-    "exemple": "El partido ganó treinta escaños en el Parlamento."
+    "traduction": "la fusion (d'entreprises)",
+    "exemple": "Bruselas quiere facilitar las fusiones entre empresas europeas."
    },
    {
-    "mot": "la abstención",
+    "mot": "los ingresos",
     "langue": "es",
-    "traduction": "l'abstention",
-    "exemple": "La abstención fue decisiva en los barrios populares."
+    "traduction": "les revenus, le chiffre d'affaires",
+    "exemple": "Los ingresos de las empresas armamentísticas alcanzaron un récord."
    },
    {
-    "mot": "la huelga",
+    "mot": "la deuda",
     "langue": "es",
-    "traduction": "la grève",
-    "exemple": "La huelga bloquea los puertos desde hace varios días."
+    "traduction": "la dette",
+    "exemple": "La deuda francesa preocupa a los mercados."
    },
    {
-    "mot": "el desempleo",
+    "mot": "la inflación",
     "langue": "es",
-    "traduction": "le chômage",
-    "exemple": "El desempleo juvenil sigue siendo muy alto."
+    "traduction": "l'inflation",
+    "exemple": "El BCE debe luchar contra la inflación."
    }
   ],
   "trous": {
    "en": {
-    "texte": "Dozens of areas in England {1} face tax rises as new parish councils are created. These bodies can levy a charge that is not capped, {2} critics say residents will pay more {3} the same services. The government argues that local people {4} have a greater say, {5} opponents warn that there are few safeguards. A final decision will be taken {6} the end of next year.",
+    "texte": "Economists expect the Federal Reserve to raise rates {1} back-to-back meetings. Policymakers are likely to look {2} stock market volatility and to focus {3} inflation, which has stayed high {4} several months. Credit becomes more expensive: {5} borrowing costs rise, households may save more. {6}, investment may slow.",
     "blancs": [
      {
       "choix": [
-       "could",
-       "might to",
-       "must to"
-      ],
-      "bonne": 0,
-      "explication": "Un modal est suivi de l'infinitif sans « to » : could face."
-     },
-     {
-      "choix": [
-       "while",
-       "during",
-       "despite"
-      ],
-      "bonne": 0,
-      "explication": "« while » exprime l'opposition entre deux propositions ; « during » et « despite » ne se construisent pas ainsi."
-     },
-     {
-      "choix": [
-       "for",
-       "since",
-       "at"
-      ],
-      "bonne": 0,
-      "explication": "On paie « pour » un service : pay for."
-     },
-     {
-      "choix": [
-       "should",
-       "must to",
-       "to"
-      ],
-      "bonne": 0,
-      "explication": "« should » exprime l'obligation ou la recommandation, suivi de l'infinitif sans « to »."
-     },
-     {
-      "choix": [
-       "but",
-       "so",
-       "because"
-      ],
-      "bonne": 0,
-      "explication": "« but » marque l'opposition entre le point de vue du gouvernement et celui de ses opposants."
-     },
-     {
-      "choix": [
-       "by",
        "at",
+       "on",
        "in"
       ],
       "bonne": 0,
-      "explication": "« by the end of » signifie « d'ici la fin de »."
+      "explication": "On dit « at meetings » pour des réunions."
+     },
+     {
+      "choix": [
+       "behind",
+       "beyond",
+       "between"
+      ],
+      "bonne": 1,
+      "explication": "« Look beyond » = regarder au-delà de."
+     },
+     {
+      "choix": [
+       "on",
+       "at",
+       "to"
+      ],
+      "bonne": 0,
+      "explication": "« Focus on » = se concentrer sur."
+     },
+     {
+      "choix": [
+       "since",
+       "during",
+       "for"
+      ],
+      "bonne": 2,
+      "explication": "« For » + durée (several months) ; « since » + point de départ."
+     },
+     {
+      "choix": [
+       "Unless",
+       "When",
+       "Despite"
+      ],
+      "bonne": 1,
+      "explication": "« When » introduit une condition ou un moment, ici la hausse des coûts."
+     },
+     {
+      "choix": [
+       "Nevertheless",
+       "Unless",
+       "As a result"
+      ],
+      "bonne": 2,
+      "explication": "« As a result » exprime la conséquence."
      }
     ]
    },
    "es": {
-    "texte": "La derecha ganó las elecciones {1} los barrios más humildes. Muchos votantes de izquierdas {2} cambiaron de bloque no querían cambiar de ideología, {3} de Gobierno. Los abstencionistas también {4} empujado a los partidos conservadores, {5} el País Vasco fue una excepción. Si el PP y Vox llegan a un pacto, el nuevo Gobierno {6} formarse en las próximas semanas.",
+    "texte": "La Comisión Europea presenta {1} lunes los nuevos criterios para examinar las fusiones. El objetivo es {2} la creación de grandes empresas europeas, capaces de competir {3} Estados Unidos y China. Algunos temen que, {4} se reduce la competencia, los precios {5} subir. Bruselas defiende {6} las operaciones seguirán bajo control.",
     "blancs": [
      {
       "choix": [
-       "en",
+       "este",
+       "esta",
+       "estos"
+      ],
+      "bonne": 0,
+      "explication": "« Lunes » est masculin singulier : « este lunes »."
+     },
+     {
+      "choix": [
+       "facilitando",
+       "facilitar",
+       "facilitado"
+      ],
+      "bonne": 1,
+      "explication": "Après « es » on utilise l'infinitif : facilitar."
+     },
+     {
+      "choix": [
        "a",
-       "por"
+       "con",
+       "de"
       ],
-      "bonne": 0,
-      "explication": "« ganar en los barrios » : on utilise « en » pour situer le lieu."
+      "bonne": 1,
+      "explication": "« Competir con » = rivaliser avec."
      },
      {
       "choix": [
+       "sino",
+       "si",
+       "sí"
+      ],
+      "bonne": 1,
+      "explication": "« Si » sans accent introduit une condition ; « sí » est l'affirmation."
+     },
+     {
+      "choix": [
+       "puede",
+       "poden",
+       "pueden"
+      ],
+      "bonne": 2,
+      "explication": "Le sujet « los precios » est pluriel : pueden."
+     },
+     {
+      "choix": [
+       "de que",
        "que",
-       "quien",
-       "cual"
+       "a que"
       ],
-      "bonne": 0,
-      "explication": "« que » est le relatif sujet qui reprend « votantes »."
-     },
-     {
-      "choix": [
-       "sino",
-       "pero",
-       "aunque"
-      ],
-      "bonne": 0,
-      "explication": "« sino » s'emploie après une négation pour corriger : no ... sino ..."
-     },
-     {
-      "choix": [
-       "han",
-       "están",
-       "son"
-      ],
-      "bonne": 0,
-      "explication": "Passé composé : « han empujado » (haber + participe)."
-     },
-     {
-      "choix": [
-       "aunque",
-       "sino",
-       "donde"
-      ],
-      "bonne": 0,
-      "explication": "« aunque » introduit une concession : « bien que »."
-     },
-     {
-      "choix": [
-       "podrá",
-       "podría",
-       "pudiera"
-      ],
-      "bonne": 0,
-      "explication": "Après « si » + présent, la principale est au futur : podrá."
+      "bonne": 1,
+      "explication": "« Defender que » se construit sans préposition."
      }
     ]
    }
@@ -248,201 +248,203 @@
   "pieges": [
    {
     "langue": "en",
+    "question": "Choisissez la bonne phrase : l'inflation est élevée depuis 2022.",
+    "choix": [
+     "Inflation is high since 2022.",
+     "Inflation has been high since 2022.",
+     "Inflation has been high for 2022.",
+     "Inflation was high since 2022."
+    ],
+    "bonne": 1,
+    "explication": "Une situation qui commence dans le passé et continue se dit au present perfect, avec « since » + date."
+   },
+   {
+    "langue": "en",
+    "question": "« Actually » en anglais signifie :",
+    "choix": [
+     "actuellement",
+     "en fait",
+     "autrefois",
+     "désormais"
+    ],
+    "bonne": 1,
+    "explication": "Faux-ami : « actually » = en fait ; « actuellement » se dit « currently »."
+   },
+   {
+    "langue": "en",
     "question": "Quelle phrase est correcte ?",
     "choix": [
-     "I live here since three years.",
-     "I have lived here for three years.",
-     "I have lived here since three years.",
-     "I am living here for three years."
+     "The Fed raised rates yesterday and it will raise them again next month.",
+     "The Fed raise rates yesterday.",
+     "The Fed has raised rates yesterday.",
+     "The Fed raises rates yesterday."
     ],
-    "bonne": 1,
-    "explication": "Durée écoulée : present perfect + « for » (durée). « since » s'emploie avec un point de départ (since 2023)."
-   },
-   {
-    "langue": "en",
-    "question": "Faux-ami : que signifie « eventually » dans « Eventually, the firm closed down » ?",
-    "choix": [
-     "Éventuellement",
-     "Finalement",
-     "Probablement",
-     "Rapidement"
-    ],
-    "bonne": 1,
-    "explication": "« eventually » veut dire « finalement ». « Éventuellement » se traduit par « possibly »."
-   },
-   {
-    "langue": "en",
-    "question": "Choisir la bonne forme : « There are ___ jobs than last year. »",
-    "choix": [
-     "less",
-     "fewer",
-     "lesser",
-     "least"
-    ],
-    "bonne": 1,
-    "explication": "« fewer » s'emploie avec un dénombrable pluriel (jobs), « less » avec un indénombrable."
+    "bonne": 0,
+    "explication": "Avec « yesterday », on emploie le prétérit ; pas de present perfect avec un repère de temps terminé."
    },
    {
     "langue": "es",
-    "question": "« La reunión ___ en la sala 3 » (elle a lieu dans la salle 3). Quel verbe ?",
+    "question": "« La empresa ___ en crisis desde hace meses » :",
     "choix": [
      "es",
      "está",
      "hay",
      "tiene"
     ],
-    "bonne": 0,
-    "explication": "Pour situer un événement, on emploie « ser » : « es en la sala 3 ». « estar » situe des personnes ou des objets."
+    "bonne": 1,
+    "explication": "Pour un état temporaire (la crise), on emploie « estar »."
    },
    {
     "langue": "es",
-    "question": "Comment dire « Il y a deux ans que je travaille ici » ?",
+    "question": "« Trabajo ___ ganar más dinero » (but) :",
     "choix": [
-     "Hace dos años que trabajo aquí.",
-     "Hay dos años que trabajo aquí.",
-     "Desde dos años trabajo aquí.",
-     "Hace dos años trabajaba aquí."
+     "por",
+     "para",
+     "de",
+     "en"
     ],
-    "bonne": 0,
-    "explication": "« Hace + durée + que + présent » exprime une durée. « hay » ne s'emploie pas pour le temps."
+    "bonne": 1,
+    "explication": "« Para » + infinitif exprime le but."
    },
    {
     "langue": "es",
-    "question": "Quelle phrase est correcte ?",
+    "question": "Pour dire « il y a deux ans que le chômage baisse » :",
     "choix": [
-     "Lo hice por ti, para ayudarte.",
-     "Lo hice para ti, por ayudarte.",
-     "Lo hice por ti, por ayudarte.",
-     "Lo hice para ti, para ayudarte."
+     "Desde dos años el paro baja.",
+     "Hace dos años que el paro baja.",
+     "Hay dos años el paro baja.",
+     "Dentro de dos años el paro baja."
     ],
-    "bonne": 0,
-    "explication": "« por » marque la cause ou le bénéficiaire (por ti), « para » marque le but suivi d'un infinitif (para ayudarte)."
+    "bonne": 1,
+    "explication": "« Hace + durée + que » exprime « il y a… que » ; « desde » se combine avec une date."
    }
   ],
   "traduction": []
  },
  "plan": {
   "matiere": "Économie (QRA)",
-  "sujet": "La réindustrialisation peut-elle répondre à l'enjeu de l'emploi des jeunes ?",
-  "analyse": "La réindustrialisation désigne la hausse du poids de l'industrie dans la valeur ajoutée et dans l'emploi après une phase de désindustrialisation. L'emploi des jeunes renvoie à leur insertion sur le marché du travail. La tension tient au fait que l'économie s'est tertiarisée et que l'industrie, plus productive et plus numérisée, crée moins d'emplois par unité produite.",
-  "problematique": "Dans une économie tertiarisée, relancer l'industrie suffit-il à créer des emplois pour les jeunes ?",
+  "sujet": "Le prix suffit-il à coordonner l'offre et la demande sur un marché ?",
+  "analyse": "Le prix est la somme monétaire échangée contre un bien ; il informe, incite et répartit les ressources (Hayek). Coordonner, c'est faire coïncider ce que les producteurs offrent et ce que les consommateurs demandent. La tension : le prix ajuste le marché en théorie (Smith, Walras), mais il peut être rigide ou exclure ceux qui ne peuvent pas payer.",
+  "problematique": "Dans quelle mesure le prix permet-il d'équilibrer l'offre et la demande, et quelles limites justifient d'autres mécanismes de régulation ?",
   "parties": [
    {
-    "titre": "La désindustrialisation et la tertiarisation expliquent la structure actuelle de l'emploi",
+    "titre": "Le prix, mécanisme central de coordination des marchés",
     "sous": [
-     "Le déplacement de l'emploi vers les services (C. Clark, J. Fourastié)",
-     "Les gains de productivité plus forts dans l'industrie que dans les services (W. Baumol)"
+     "Les trois rôles du prix (informer, inciter, répartir) et la loi de l'offre et de la demande",
+     "De la main invisible au tâtonnement walrasien : vers l'équilibre"
     ]
    },
    {
-    "titre": "La réindustrialisation est utile mais limitée",
+    "titre": "Des limites qui appellent d'autres régulations",
     "sous": [
-     "Elle peut créer des emplois qualifiés et soutenir la valeur ajoutée, face à l'ouverture et à la numérisation",
-     "Elle reste insuffisante : la productivité élevée limite les créations d'emplois et l'emploi des jeunes dépend aussi des services"
+     "Prix rigides et déséquilibres durables",
+     "Inégalités d'accès aux biens rares et rôle de l'État dans un capitalisme mixte"
     ]
    }
   ],
   "exemples": [
-   "W. Baumol : la maladie des coûts, différence de gains de productivité entre industrie et services",
-   "C. Clark et J. Fourastié : le déplacement de l'emploi entre secteurs primaire, secondaire et tertiaire",
-   "La France : recul de la part de l'industrie dans la valeur ajoutée et stratégie France 2050"
+   "F. Hayek : les trois rôles du prix",
+   "A. Smith (1776) : la main invisible",
+   "L. Walras : tâtonnement et équilibre général"
   ]
  },
  "cas_pratique": {
-  "faits": "Karim achète un meuble ancien à Léa, une particulière, pour 3 000 €. Aucun contrat écrit n'est signé. Karim affirme avoir versé 2 000 € d'acompte en espèces, mais Léa nie l'avoir reçu et lui réclame la totalité du prix. Karim ne peut produire qu'un SMS de Léa disant : « Bien reçu pour l'acompte, je te garde le meuble jusqu'à samedi ». Il n'a ni reçu ni témoin. Karim veut prouver le versement de l'acompte devant le tribunal.",
-  "question": "Karim peut-il prouver le versement de l'acompte de 2 000 € ?",
-  "qualification": "Deux particuliers ont conclu une vente, qui est un acte juridique. Un acompte de 2 000 €, supérieur à 1 500 €, est allégué et contesté. Karim ne dispose d'aucun écrit signé par Léa, mais seulement d'un SMS émanant d'elle, qui rend vraisemblable le versement.",
-  "probleme": "Comment prouve-t-on un acte juridique d'un montant supérieur à 1 500 € entre particuliers, et un écrit non signé émanant de l'adversaire peut-il suffire ?",
-  "majeure": "Article 1359 du Code civil : l'acte juridique portant sur une somme supérieure à 1 500 € doit être prouvé par écrit signé des parties. Article 1362 du Code civil : un écrit émanant de celui à qui on l'oppose, qui rend vraisemblable le fait allégué, constitue un commencement de preuve par écrit, à compléter par tout autre moyen (témoignage, présomptions).",
-  "conclusion": "Karim ne peut pas prouver l'acompte par la seule parole ni sans écrit signé, car le montant dépasse 1 500 €. En revanche, le SMS de Léa émane d'elle et rend vraisemblable le versement : c'est un commencement de preuve par écrit. Karim peut donc le compléter par d'autres éléments (témoignage, présomptions, relevé bancaire d'un retrait). La preuve est possible, mais incomplète en l'état.",
-  "niveau": 2
+  "faits": "En mars, Léa remet à son frère Hugo 3 000 € en espèces pour l'aider à financer sa formation. Ils conviennent oralement qu'il remboursera dans un an. Léa, qui lui fait confiance, n'a demandé aucun écrit. Un an plus tard, Hugo conteste avoir reçu cette somme et refuse de rembourser. Léa saisit le juge. Elle ne dispose d'aucun document, mais deux cousins étaient présents lors de la remise de l'argent et acceptent de témoigner. Hugo soutient que, sans écrit, la preuve est impossible, car la somme dépasse 1 500 €.",
+  "question": "Léa peut-elle prouver la remise des 3 000 € par témoignage ?",
+  "qualification": "Léa et Hugo, deux particuliers, ont conclu un acte juridique portant sur une somme supérieure à 1 500 €. Léa, qui réclame l'exécution, doit prouver l'existence de l'obligation. Elle n'a pas d'écrit mais des témoins. L'acte a eu lieu entre proches.",
+  "probleme": "Un acte juridique d'un montant supérieur à 1 500 € entre particuliers peut-il être prouvé sans écrit, par témoignage, en raison des liens familiaux ?",
+  "majeure": "Art. 1353 C. civ. : celui qui réclame l'exécution d'une obligation doit la prouver. Art. 1359 C. civ. : un acte juridique portant sur une somme supérieure à 1 500 € doit être prouvé par écrit. Art. 1360 C. civ. : l'écrit n'est pas exigé en cas d'impossibilité matérielle ou morale de s'en procurer un ; la preuve est alors libre, notamment par témoignage.",
+  "conclusion": "Léa doit prouver la remise de la somme (art. 1353). Le montant dépasse 1 500 €, donc un écrit est en principe exigé (art. 1359). Mais elle peut invoquer l'impossibilité morale de demander un écrit à son frère (art. 1360). Si le juge l'admet, elle pourra prouver par les témoignages de ses cousins ; le juge apprécie souverainement cette impossibilité et la valeur des témoignages."
  },
  "maths": [
   {
-   "titre": "Quatre lancers de dé : traduire en événements et dénombrer (Ch. 5)",
+   "titre": "Ch.5 – Traduire en événements et dénombrer (dé lancé 3 fois)",
    "niveau": 1,
-   "enonce": "On lance 4 fois un dé à 6 faces. Ω = ⟦1;6⟧⁴. Pour i de 1 à 4, Bᵢ : « on obtient 5 au i-ème lancer ». 1) Calculer card(Ω). 2) Écrire avec les Bᵢ l'événement E : « le premier 5 apparaît au 3e lancer ». 3) Calculer card(E). 4) Soit F : « on obtient au moins un 5 ». Écrire F̄ et calculer card(F).",
+   "enonce": "On lance 3 fois un dé équilibré à 6 faces. Pour i ∈ ⟦1;3⟧, on note A_i : « le résultat du i-ème lancer est pair ». 1) Quel est le cardinal de l'univers Ω ? 2) Écrire avec les A_i : a) « aucun résultat pair » ; b) « au moins un résultat pair » ; c) « un pair uniquement au 2e lancer ». 3) Combien d'issues réalisent « au moins un résultat pair » ?",
    "etapes": [
-    "Formule : card(Eⁿ) = (card E)ⁿ. Ici card(Ω) = 6⁴ = 1296.",
-    "Le premier 5 au 3e lancer signifie : pas de 5 aux lancers 1 et 2, puis un 5 au lancer 3. Donc E = B̄₁ ∩ B̄₂ ∩ B₃. Le 4e lancer est libre.",
-    "Formule : card(A×B) = card A × card B, appliquée aux 4 lancers. Lancers 1 et 2 : 5 choix chacun (1, 2, 3, 4, 6). Lancer 3 : 1 choix (le 5). Lancer 4 : 6 choix. card(E) = 5 × 5 × 1 × 6 = 150.",
-    "Loi de Morgan : le complémentaire d'une réunion est l'intersection des complémentaires. F = B₁ ∪ B₂ ∪ B₃ ∪ B₄, donc F̄ = B̄₁ ∩ B̄₂ ∩ B̄₃ ∩ B̄₄.",
-    "Formule : card(F) = card(Ω) − card(F̄). F̄ correspond à 4 lancers dans {1,2,3,4,6}, donc card(F̄) = 5⁴ = 625. card(F) = 1296 − 625 = 671."
+    "Propriété : card(Eⁿ) = (card E)ⁿ. Ici Ω = ⟦1;6⟧³, donc card Ω = 6³ = 216.",
+    "Propriété : le contraire de « pair » est « impair », noté Ā_i. a) « Aucun pair » = les 3 lancers sont impairs : Ā1 ∩ Ā2 ∩ Ā3.",
+    "b) « Au moins un pair » est le complémentaire de a). Par les lois de Morgan : complémentaire de (Ā1 ∩ Ā2 ∩ Ā3) = A1 ∪ A2 ∪ A3.",
+    "c) Pair au 2e lancer et impair aux deux autres : Ā1 ∩ A2 ∩ Ā3.",
+    "Formule : card(complémentaire de E) = card Ω − card E. Les issues « tout impair » sont dans ⟦1;3⟧ prises dans {1,3,5}³, soit card = 3³ = 27.",
+    "Application : card(A1 ∪ A2 ∪ A3) = 216 − 27 = 189."
    ],
-   "resultat": "card(Ω) = 1296 ; E = B̄₁ ∩ B̄₂ ∩ B₃ avec card(E) = 150 ; card(F) = 671.",
-   "piege": "Oublier que le 4e lancer est libre dans E (compter 5×5×1 = 25 au lieu de 150), ou calculer card(F) comme 4 × 6³ en comptant plusieurs fois les mêmes issues."
+   "resultat": "card Ω = 216 ; événements : Ā1∩Ā2∩Ā3, A1∪A2∪A3, Ā1∩A2∩Ā3 ; 189 issues pour « au moins un pair ».",
+   "piege": "Ne pas écrire A1 ∩ A2 ∩ A3 pour « au moins un » : c'est « tous pairs ». Le contraire de « au moins un » est « aucun », pas « un seul »."
   },
   {
-   "titre": "Formule du crible et produit cartésien (Ch. 5)",
+   "titre": "Ch.5 – Formule du crible à trois ensembles",
    "niveau": 3,
-   "enonce": "Dans une promotion de 60 étudiants, A, B, C sont les ensembles des étudiants qui apprennent l'anglais (card 35), l'espagnol (card 28) et l'allemand (card 20). card(A∩B) = 15, card(A∩C) = 9, card(B∩C) = 8, card(A∩B∩C) = 4. 1) Combien d'étudiants apprennent au moins une langue ? 2) Combien n'en apprennent aucune ? 3) Combien de couples (étudiant d'anglais, étudiant d'espagnol) peut-on former ? 4) Combien d'étudiants apprennent l'anglais mais pas l'espagnol ?",
+   "enonce": "Dans Ω = ⟦1;100⟧, on note A, B, C les ensembles des multiples de 2, de 3 et de 5. Calculer card(A), card(B), card(C), card(A∩B), card(A∩C), card(B∩C), card(A∩B∩C), puis le nombre d'entiers de ⟦1;100⟧ qui ne sont multiples ni de 2, ni de 3, ni de 5.",
    "etapes": [
+    "Propriété : le nombre de multiples de k dans ⟦1;100⟧ est la partie entière de 100/k. Donc card A = 50, card B = 33, card C = 20.",
+    "Un multiple de 2 et de 3 est multiple de 6 : card(A∩B) = ⌊100/6⌋ = 16. De même card(A∩C) = ⌊100/10⌋ = 10 et card(B∩C) = ⌊100/15⌋ = 6.",
+    "Multiple de 2, 3 et 5 : multiple de 30, donc card(A∩B∩C) = ⌊100/30⌋ = 3.",
     "Formule du crible : card(A∪B∪C) = card A + card B + card C − card(A∩B) − card(A∩C) − card(B∩C) + card(A∩B∩C).",
-    "Application : 35 + 28 + 20 − 15 − 9 − 8 + 4 = 83 − 32 + 4 = 55 étudiants apprennent au moins une langue.",
-    "Formule : card(Ā∩B̄∩C̄) = card(Ω) − card(A∪B∪C). Donc 60 − 55 = 5 étudiants n'apprennent aucune langue.",
-    "Formule : card(A×B) = card A × card B. Application : 35 × 28 = 980 couples. Le couple est ordonné et un étudiant peut apparaître dans les deux ensembles.",
-    "Formule : card(A∖B) = card A − card(A∩B). Application : 35 − 15 = 20 étudiants apprennent l'anglais sans l'espagnol."
+    "Application : 50 + 33 + 20 − 16 − 10 − 6 + 3 = 74.",
+    "Le complémentaire de A∪B∪C dans Ω a pour cardinal 100 − 74 = 26 (lois de Morgan : c'est l'événement Ā ∩ B̄ ∩ C̄)."
    ],
-   "resultat": "55 étudiants apprennent au moins une langue ; 5 aucune ; 980 couples ; 20 étudiants font l'anglais sans l'espagnol.",
-   "piege": "Oublier d'ajouter card(A∩B∩C) à la fin du crible (on trouverait 51), ou confondre les couples (ordonnés, produit cartésien) avec les paires (non ordonnées)."
+   "resultat": "74 entiers sont multiples de 2, 3 ou 5 ; 26 ne sont multiples d'aucun des trois.",
+   "piege": "Oublier le terme + card(A∩B∩C) à la fin, ou additionner 50 + 33 + 20 sans retrancher les intersections (double comptage)."
   },
   {
-   "titre": "Récurrence et somme de termes (Ch. 4)",
+   "titre": "Ch.4 – Suite définie par récurrence, récurrence et somme",
    "niveau": 2,
-   "enonce": "Soit (uₙ) définie par u₀ = 1 et uₙ₊₁ = 2uₙ + 1 pour tout entier n. 1) Calculer u₁, u₂ et u₃. 2) Démontrer par récurrence que uₙ = 2ⁿ⁺¹ − 1 pour tout n. 3) En déduire S = u₀ + u₁ + … + uₙ en fonction de n.",
+   "enonce": "Soit (uₙ) définie par u₀ = 1 et, pour tout n ∈ ℕ, u_{n+1} = 2uₙ + 1. 1) Montrer par récurrence que uₙ = 2^{n+1} − 1 pour tout n ∈ ℕ. 2) En déduire la somme S_n = u₀ + u₁ + … + uₙ.",
    "etapes": [
-    "Application de la relation : u₁ = 2×1 + 1 = 3, u₂ = 2×3 + 1 = 7, u₃ = 2×7 + 1 = 15.",
-    "Principe de récurrence : on vérifie l'initialisation, puis l'hérédité. Initialisation : pour n = 0, 2¹ − 1 = 1 = u₀, donc la propriété est vraie.",
-    "Hérédité : on suppose uₙ = 2ⁿ⁺¹ − 1 pour un n fixé. Alors uₙ₊₁ = 2uₙ + 1 = 2(2ⁿ⁺¹ − 1) + 1 = 2ⁿ⁺² − 2 + 1 = 2ⁿ⁺² − 1. La propriété est vraie au rang n+1, donc pour tout n.",
-    "Formule : somme des termes d'une suite géométrique Σ qᵏ (k de 0 à n) = (1 − qⁿ⁺¹)/(1 − q). On a S = Σ (2ᵏ⁺¹ − 1) pour k de 0 à n = 2 × Σ 2ᵏ − (n+1).",
-    "Application : Σ 2ᵏ = (2ⁿ⁺¹ − 1)/(2 − 1) = 2ⁿ⁺¹ − 1. Donc S = 2(2ⁿ⁺¹ − 1) − (n+1) = 2ⁿ⁺² − 2 − n − 1 = 2ⁿ⁺² − n − 3. Vérification pour n = 1 : 1 + 3 = 4 et 2³ − 1 − 3 = 4."
+    "Principe de récurrence : on montre P(0), puis P(n) ⟹ P(n+1). Initialisation : 2^{0+1} − 1 = 1 = u₀, donc P(0) est vraie.",
+    "Hérédité : on suppose uₙ = 2^{n+1} − 1 pour un n fixé. Alors u_{n+1} = 2uₙ + 1 = 2(2^{n+1} − 1) + 1.",
+    "Calcul : 2(2^{n+1} − 1) + 1 = 2^{n+2} − 2 + 1 = 2^{n+2} − 1, donc P(n+1) est vraie. Par récurrence, P(n) est vraie pour tout n.",
+    "Propriété : somme géométrique Σ_{k=0}^{n} qᵏ = (q^{n+1} − 1)/(q − 1) pour q ≠ 1. Ici S_n = Σ (2^{k+1} − 1) = 2 Σ 2ᵏ − (n+1).",
+    "Application : Σ_{k=0}^{n} 2ᵏ = 2^{n+1} − 1, donc S_n = 2(2^{n+1} − 1) − (n+1) = 2^{n+2} − n − 3.",
+    "Vérification pour n = 0 : S₀ = u₀ = 1 et 2² − 0 − 3 = 1 ✓."
    ],
-   "resultat": "u₁ = 3, u₂ = 7, u₃ = 15 ; uₙ = 2ⁿ⁺¹ − 1 ; S = 2ⁿ⁺² − n − 3.",
-   "piege": "Oublier que la somme de k = 0 à n contient n+1 termes : le « −1 » sommé donne −(n+1), pas −n."
+   "resultat": "uₙ = 2^{n+1} − 1 et S_n = 2^{n+2} − n − 3.",
+   "piege": "Pour la somme, oublier que le « −1 » est additionné n+1 fois (de k = 0 à n), pas n fois."
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "question": "Le débat sur la réindustrialisation repose sur le recul de l'industrie dans l'économie française. Comment appelle-t-on ce phénomène ?",
+   "question": "Les logements proches d'un collège réputé sont en moyenne plus chers au m². Quelle notion cet exemple illustre-t-il le mieux ?",
    "choix": [
-    "La tertiarisation",
-    "La désindustrialisation",
-    "L'effet de substitution",
-    "La concentration"
+    "Le prix informe sur une forte demande pour un bien rare",
+    "Le prix est fixé par l'État pour tous les biens",
+    "La monnaie est neutre à long terme",
+    "L'entreprise remplace le marché"
    ],
-   "bonne": 1,
-   "explication": "La désindustrialisation désigne la baisse du poids de l'industrie dans l'emploi et la valeur ajoutée. La tertiarisation est la hausse du poids des services, qui en est le pendant.",
-   "id": "a64",
-   "lien": "https://www.franceinfo.fr/replay-radio/les-debats-de-l-eco/france-2050-reindustrialisation-quel-combat-pour-l-emploi-des-jeunes_8293205.html#xtor=RSS-3-%5Beconomie%5D"
+   "bonne": 0,
+   "explication": "Un bien rare très demandé voit son prix monter. Le prix joue ici son rôle d'information (Hayek) et sélectionne les acheteurs. Les autres propositions ne concernent pas cet exemple.",
+   "id": "a5",
+   "lien": "https://www.franceinfo.fr/economie/pouvoir-achat/logement/info-franceinfo-habiter-pres-d-un-college-public-repute-coute-en-moyenne-12-plus-cher-au-m2_8199326.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "droit",
-   "question": "La Commission européenne demande à plusieurs États de supprimer une règle nationale contraire au droit de l'UE. Quelle conséquence découle de la hiérarchie des normes ?",
+   "question": "La Commission européenne demande à la France de se conformer au droit européen sur le remorquage. Que dit la hiérarchie des normes ?",
    "choix": [
-    "La règle nationale prime toujours sur la règle européenne",
-    "La règle nationale contraire doit s'effacer devant la norme européenne (art. 55 de la Constitution ; arrêt Nicolo, 1989)",
-    "Seul le juge pénal peut écarter la règle nationale",
-    "La règle européenne ne s'applique qu'aux États qui l'acceptent par référendum"
+    "La loi française prime toujours sur le droit de l'UE",
+    "Les traités et le droit de l'UE ont une autorité supérieure à la loi (art. 55 de la Constitution)",
+    "Seul le règlement du gouvernement s'applique",
+    "Le droit européen n'a aucune force en France"
    ],
    "bonne": 1,
-   "explication": "Le droit de l'UE prime sur la loi nationale, comme les traités selon l'article 55. Le juge contrôle ainsi la conventionnalité de la loi.",
-   "id": "a57",
-   "lien": "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html#xtor=RSS-3-%5Beconomie%5D"
+   "explication": "Selon l'article 55 de la Constitution, les traités régulièrement ratifiés ont une autorité supérieure à celle des lois. Le juge ordinaire peut écarter une loi contraire (contrôle de conventionnalité, arrêts Jacques Vabre et Nicolo).",
+   "id": "a70",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/06/dans-les-ports-francais-la-greve-des-remorqueurs-contre-l-ouverture-a-la-concurrence-bloque-le-trafic-de-petroliers-chimiquiers-et-grands-porte-conteneurs_6818825_3234.html"
   },
   {
    "matiere": "mgmt",
-   "question": "SK Hynix et TSMC tirent près d'un cinquième de leurs revenus de Nvidia. Quelle force de Porter cette situation illustre-t-elle ?",
+   "question": "La hausse durable du prix du carburant touche toutes les compagnies aériennes. Dans un diagnostic externe, comment la qualifier ?",
    "choix": [
-    "La menace des nouveaux entrants",
-    "Le pouvoir de négociation des clients",
-    "La menace des produits de substitution",
-    "Le pouvoir de négociation des fournisseurs"
+    "Une menace liée au macro-environnement (facteur économique du PESTEL)",
+    "Une force du diagnostic interne",
+    "Une opportunité du micro-environnement",
+    "Une barrière à l'entrée supprimée"
    ],
-   "bonne": 1,
-   "explication": "Un client qui concentre une part importante du chiffre d'affaires dispose d'un fort pouvoir de négociation. Le fournisseur cherche alors à diversifier sa clientèle.",
-   "id": "a10",
-   "lien": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1"
+   "bonne": 0,
+   "explication": "Le coût du carburant vient de l'environnement et non de l'entreprise : c'est un facteur économique du PESTEL, perçu comme une menace. Son effet dépend ensuite des ressources de chaque compagnie.",
+   "id": "a47",
+   "lien": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
   }
  ]
 }

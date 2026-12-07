@@ -1,0 +1,518 @@
+{
+ "droit": {
+  "T1 · C1": {
+   "fil": [
+    "Le <b>droit</b>, c'est des règles générales, obligatoires, sanctionnées par l'État (droit objectif) qui donnent des prérogatives aux personnes (droits subjectifs).",
+    "Pour avoir des droits, il faut la <b>personnalité juridique</b> : à la naissance pour une personne physique, à l'immatriculation pour une personne morale.",
+    "Chaque personne a un <b>patrimoine</b> : droits patrimoniaux (ça vaut de l'argent) et extrapatrimoniaux (vie privée, image : hors commerce).",
+    "La <b>vie privée</b> (art. 9 C. civ., art. 8 CESDH) protège aussi le salarié : surveillance seulement si justifiée et proportionnée.",
+    "Côté entreprise : depuis 2022, le patrimoine perso de l'entrepreneur individuel est <b>protégé par défaut</b>. Et certaines lois s'imposent (impératives), d'autres s'écartent (supplétives)."
+   ],
+   "pieges": [
+    [
+     "Entreprise individuelle ≠ société",
+     "L'EI n'a <b>pas</b> de personnalité morale. La société, si (une fois immatriculée)."
+    ],
+    [
+     "Ordre public de direction / protection",
+     "Direction = orienter l'économie (concurrence). Protection = protéger la partie faible (salarié, consommateur)."
+    ],
+    [
+     "Vie privée au travail",
+     "Un motif tiré de la vie privée ne justifie pas un licenciement, <b>sauf</b> trouble caractérisé dans l'entreprise."
+    ]
+   ]
+  },
+  "T1 · C2": {
+   "fil": [
+    "Les règles de droit sont rangées en <b>pyramide</b> (Kelsen) : Constitution, puis traités, puis lois, puis règlements.",
+    "Loi ou règlement ? L'<b>art. 34</b> liste les domaines de la loi, tout le reste est réglementaire (<b>art. 37</b>).",
+    "Les <b>traités</b> sont au-dessus des lois (<b>art. 55</b>). C'est le juge ordinaire qui le contrôle (Jacques Vabre 1975, Nicolo 1989), pas le Conseil constitutionnel (IVG 1975).",
+    "La loi est contrôlée par le Conseil constitutionnel : avant (<b>art. 61</b>) ou pendant un procès (<b>QPC, art. 61-1</b>).",
+    "Le règlement illégal, lui, s'attaque par le <b>REP</b> (annulé pour tous, 2 mois) ou l'<b>exception d'illégalité</b> (juste écarté du litige)."
+   ],
+   "pieges": [
+    [
+     "QPC ≠ exception d'illégalité",
+     "QPC = une <b>loi</b> contraire à la Constitution. Exception d'illégalité = un <b>règlement</b> contraire à la loi."
+    ],
+    [
+     "Art. 61 vs 61-1",
+     "61 = contrôle a priori, avant promulgation. 61-1 = QPC, en cours de procès, depuis 2008."
+    ],
+    [
+     "Délai du REP",
+     "<b>2 mois</b> après publication. Pas 2 semaines."
+    ],
+    [
+     "Art. 55",
+     "Il dit que les traités sont supérieurs aux lois. Rien à voir avec le contrôle de constitutionnalité."
+    ]
+   ]
+  },
+  "T1 · C3": {
+   "fil": [
+    "Un litige se règle devant le juge selon un <b>procès équitable</b> (art. 6 CESDH) : contradictoire, impartialité, délai raisonnable.",
+    "On peut faire <b>appel</b> (rejuge faits et droit, 1 mois) puis se pourvoir en <b>cassation</b> (juge le droit seulement, 2 mois).",
+    "La loi ne vaut que pour l'avenir (<b>art. 2 C. civ.</b>), sauf exceptions (loi pénale plus douce, lois interprétatives…).",
+    "Pour gagner, il faut <b>prouver</b> (art. 1353). Faits juridiques : preuve libre. Acte juridique de plus de 1 500 € : il faut un écrit (art. 1359).",
+    "Exceptions : impossibilité (1360), commencement de preuve par écrit (1362), et entre commerçants la preuve est libre (L. 110-3)."
+   ],
+   "pieges": [
+    [
+     "Acte mixte",
+     "Contre le commerçant, preuve libre. Mais le commerçant, lui, doit un écrit au-delà de 1 500 € contre le particulier."
+    ],
+    [
+     "Enregistrement à l'insu",
+     "Illicite en principe (Cass. soc. 1991), <b>sauf</b> s'il est indispensable et proportionné (Ass. plén. 22 déc. 2023)."
+    ],
+    [
+     "Cassation",
+     "Elle ne rejuge pas les faits : elle casse et renvoie."
+    ],
+    [
+     "Nul ne peut se constituer de titre à soi-même",
+     "Ta propre facture ou ton propre mail ne prouvent rien contre l'autre (art. 1363)."
+    ]
+   ]
+  },
+  "T2 · C1": {
+   "fil": [
+    "La <b>liberté d'entreprendre</b> vient du décret d'Allarde (1791) et a valeur constitutionnelle depuis 1982 : créer (établissement) et gérer (exercice) comme on veut.",
+    "Elle a des limites : ne pas nuire à autrui (art. 4 DDHC), l'ordre public, les règles de l'UE et du numérique (DSA).",
+    "Le marché doit rester concurrentiel : <b>ententes</b> (L. 420-1) et <b>abus de position dominante</b> (L. 420-2) sont interdits.",
+    "Sanctions : nullité (L. 420-3), amendes de l'Autorité de la concurrence. La <b>clémence</b> récompense celui qui balance en premier.",
+    "Entre concurrents, la <b>concurrence déloyale</b> (confusion, parasitisme, dénigrement, désorganisation) se répare par l'art. 1240."
+   ],
+   "pieges": [
+    [
+     "Perdre des clients ≠ préjudice",
+     "S'installer en face et attirer des clients, c'est la concurrence normale. Il faut une <b>faute</b>."
+    ],
+    [
+     "Filiales d'un même groupe",
+     "Elles ne peuvent pas former une entente : elles ne sont pas indépendantes."
+    ],
+    [
+     "Exemption L. 420-4",
+     "Les conditions sont <b>cumulatives</b> : une seule ne suffit pas."
+    ],
+    [
+     "Parasitisme",
+     "Apprécié sur l'<b>ensemble</b> des éléments repris, pas un par un (Cass. com. 1999)."
+    ]
+   ]
+  },
+  "T2 · C2": {
+   "fil": [
+    "Est <b>commerçant</b> celui qui fait des actes de commerce à titre de profession habituelle (L. 121-1), de façon indépendante.",
+    "Il y a 3 sortes d'<b>actes de commerce</b> : par nature, par la forme, par accessoire (L. 110-1).",
+    "Le commerçant a des <b>obligations</b> (RCS, comptabilité) et des règles à lui : preuve libre, prescription 5 ans, tribunal de commerce.",
+    "Pour entreprendre : en <b>EI</b> (patrimoine pro et perso séparés depuis 2022) ou en <b>société</b> (art. 1832 : apports, bénéfices, pertes).",
+    "Le choix de la société dépend de la responsabilité, du nombre d'associés et de la confiance entre eux (société de personnes ou de capitaux)."
+   ],
+   "pieges": [
+    [
+     "Commerçant de fait",
+     "Pas immatriculé au RCS : il a toutes les obligations du statut, sans les avantages."
+    ],
+    [
+     "Clause attributive de compétence",
+     "Valable <b>seulement entre commerçants</b>, et très apparente (art. 48 CPC)."
+    ],
+    [
+     "EIRL",
+     "On ne peut plus en créer depuis 2022. Et elle n'a jamais été une personne morale."
+    ],
+    [
+     "SNC",
+     "Responsabilité <b>illimitée et solidaire</b> des associés, contrairement à la SARL ou la SAS."
+    ]
+   ]
+  }
+ },
+ "eco": {
+  "Intro": {
+   "fil": [
+    "L'<b>économie</b> étudie comment utiliser des ressources <b>rares</b> pour satisfaire des besoins (Malinvaud, 1969).",
+    "Deux niveaux : <b>micro</b> (l'agent qui choisit) et <b>macro</b> (les agrégats : croissance, chômage).",
+    "C'est une science discutée : faible pouvoir prédictif, pas neutre (Popper : une théorie doit pouvoir être réfutée).",
+    "Les grands courants : mercantilistes, physiocrates, <b>classiques</b> (Smith), Marx, <b>néoclassiques</b> (Walras), <b>Keynes</b>, monétaristes (Friedman).",
+    "Le fil qui traverse tout : le marché s'autorégule-t-il (libéraux) ou faut-il l'État (Keynes) ?"
+   ],
+   "pieges": [
+    [
+     "Say",
+     "« L'offre crée sa propre demande » : c'est Say (classique), pas Keynes. Keynes dit l'inverse."
+    ],
+    [
+     "Walras / Marshall",
+     "Walras = équilibre général. Marshall = équilibre partiel. Ton poly les a inversés une fois : méfie-toi."
+    ],
+    [
+     "Micro ≠ macro",
+     "Micro = individualisme méthodologique. Macro = holisme."
+    ]
+   ]
+  },
+  "T1 · C1": {
+   "fil": [
+    "Tout part d'un <b>besoin</b> face à des ressources <b>rares</b> : il faut choisir, et chaque choix a un <b>coût d'opportunité</b>.",
+    "L'<b>entreprise</b> combine des facteurs (travail, capital) pour produire ; elle existe parce que le marché coûte cher (Coase).",
+    "Les agents raisonnent <b>à la marge</b> : on continue tant que le gain marginal dépasse le coût marginal.",
+    "On mesure la richesse créée par la <b>valeur ajoutée</b> (CA − CI), et au niveau du pays par le <b>PIB</b> (somme des VA).",
+    "Le PIB a des limites (travail domestique, pollution, bien-être) : d'où le RNB, le PIB vert, l'IDH."
+   ],
+   "pieges": [
+    [
+     "VA ≠ CA",
+     "VA = chiffre d'affaires <b>moins</b> les consommations intermédiaires."
+    ],
+    [
+     "Biens de club / communs",
+     "Club = exclusif mais non rival (autoroute). Commun = rival mais non exclusif (poissons)."
+    ],
+    [
+     "Rationalité",
+     "Simon = rationalité limitée. Kahneman = biais cognitifs. Deux limites différentes."
+    ]
+   ]
+  },
+  "T1 · C2": {
+   "fil": [
+    "Le <b>système productif</b> français : beaucoup de TPE, mais quelques grandes entreprises pèsent lourd.",
+    "On découpe en <b>secteurs</b> (activité principale, Clark) ou en <b>branches</b> (même produit).",
+    "Côté offre : <b>concentration</b> des entreprises ; côté demande : revenu, prix, <b>élasticités</b>, lois d'Engel.",
+    "Trois grandes mutations : <b>tertiarisation</b>, <b>désindustrialisation</b>, <b>numérisation</b>, plus l'ouverture au monde.",
+    "Les services coûtent relativement plus cher car leur productivité stagne (<b>Baumol</b>)."
+   ],
+   "pieges": [
+    [
+     "Secteur ≠ branche",
+     "Secteur = activité <b>principale</b> de l'entreprise. Branche = unités qui fabriquent le même produit."
+    ],
+    [
+     "Désindustrialisation",
+     "Baisse du poids <b>relatif</b> de l'industrie, pas forcément de la production en volume."
+    ],
+    [
+     "Veblen / Giffen",
+     "Les deux : la demande monte avec le prix. Veblen = ostentation. Giffen = bien de base des pauvres."
+    ],
+    [
+     "Taux d'ouverture",
+     "(X + M) / 2, rapporté au PIB. N'oublie pas le /2."
+    ]
+   ]
+  },
+  "T1 · C3": {
+   "fil": [
+    "L'économie est un <b>circuit</b> : les agents (ménages, entreprises, banques, État) échangent biens, revenus et financements.",
+    "Le <b>revenu disponible</b> = revenus primaires + transferts − prélèvements obligatoires.",
+    "La <b>monnaie</b> a 3 fonctions (Aristote) ; elle est créée par les banques quand elles prêtent : « les crédits font les dépôts ».",
+    "Débat : la monnaie est-elle <b>neutre</b> ? Oui pour Friedman (MV = PT), non pour Keynes (préférence pour la liquidité).",
+    "L'épargne finance l'investissement : <b>I = S</b> en économie fermée, <b>S − I = X − M</b> en économie ouverte."
+   ],
+   "pieges": [
+    [
+     "Qui crée la monnaie ?",
+     "Les <b>banques commerciales</b>, en accordant des crédits. La BCE contrôle, elle ne crée pas tout."
+    ],
+    [
+     "Cryptomonnaies",
+     "Pas juridiquement une monnaie : pas de cours légal."
+    ],
+    [
+     "I = S chez Keynes",
+     "Égalité <b>ex post</b> : c'est l'investissement qui crée l'épargne, pas l'inverse."
+    ],
+    [
+     "Marché du travail",
+     "Les ménages offrent, les entreprises demandent."
+    ]
+   ]
+  },
+  "T2 · C1": {
+   "fil": [
+    "Le <b>marché</b> = rencontre offre/demande qui sort un prix et une quantité d'équilibre. Trois marchés : biens et services, travail, capitaux.",
+    "Offre et demande dépendent du prix, mais pas que : coûts, techno, anticipations ; revenu, élasticités, effets sociaux (Veblen, cliquet).",
+    "Consommer ou épargner ? <b>Keynes</b> (revenu courant), <b>Friedman</b> (revenu permanent), <b>Modigliani</b> (cycle de vie). Épargne : vertu pour les classiques, vice collectif pour Keynes.",
+    "Le <b>prix</b> fait le boulot : il équilibre, informe (Hayek), incite. Main invisible (Smith), tâtonnement (Walras).",
+    "Mais les prix sont <b>rigides</b> (SMIC, loyers, coûts de menu). D'où libéralisme vs interventionnisme, et la France en <b>capitalisme mixte</b>."
+   ],
+   "pieges": [
+    [
+     "Marché du travail",
+     "L'offreur, c'est le <b>travailleur</b>. L'entreprise demande."
+    ],
+    [
+     "Le multiplicateur de ton poly",
+     "Ton poly écrit « propension moyenne » dans k = 1/(1 − c). C'est la propension <b>marginale</b>."
+    ],
+    [
+     "Keynes vs Friedman sur une prime",
+     "Keynes : il en consomme une part c. Friedman : revenu transitoire, il l'épargne presque toute."
+    ],
+    [
+     "Capitalisme ≠ économie de marché",
+     "Capitalisme = qui possède et accumule. Économie de marché = coordination par les prix."
+    ],
+    [
+     "Veblen vs cliquet",
+     "Veblen : payer cher <b>pour</b> montrer. Cliquet : ne pas arriver à <b>réduire</b> sa conso quand le revenu baisse."
+    ]
+   ]
+  }
+ },
+ "mgmt": {
+  "C1": {
+   "fil": [
+    "La <b>stratégie</b> = fixer des objectifs de long terme et les moyens pour les atteindre (Chandler, 1962).",
+    "Elle se construit en croisant diagnostic externe et interne (<b>LCAG</b>, 1965), de façon délibérée ou émergente (Mintzberg).",
+    "Elle sert des <b>finalités</b> (Drucker) déclinées en objectifs ; depuis la loi PACTE (2019), une raison d'être possible.",
+    "Deux niveaux : <b>corporate</b> (quels DAS) et <b>business</b> (comment gagner dans un DAS).",
+    "Décider, c'est faire face au risque et à l'incertitude (Knight) avec une rationalité limitée (Simon) et des biais (Kahneman)."
+   ],
+   "pieges": [
+    [
+     "Risque ≠ incertitude",
+     "Risque = probabilisable. Incertitude = pas probabilisable (Knight, 1921)."
+    ],
+    [
+     "DAS",
+     "3 critères : besoins, clients, technologies. Pas « un produit »."
+    ],
+    [
+     "Finalité ≠ objectif",
+     "Finalité = raison d'être. Objectif = cible chiffrée qui la décline."
+    ]
+   ]
+  },
+  "C2": {
+   "fil": [
+    "L'entreprise a des <b>parties prenantes</b> : tous ceux qui l'affectent ou qu'elle affecte (Freeman, 1984).",
+    "La <b>RSE</b>, c'est intégrer volontairement le social et l'environnemental (Bowen, 1953, le père de la RSE).",
+    "Elle suit le <b>développement durable</b> (Brundtland, 1987) et se lit avec la <b>pyramide de Carroll</b> : économique, légal, éthique, philanthropique.",
+    "La RSE peut être rentable si elle cible les bonnes parties prenantes (Burke et Logsdon, 1996). Gare au greenwashing.",
+    "La <b>gouvernance</b> contrôle les dirigeants : actionnariale ou partenariale ; théorie de l'agence (Jensen et Meckling)."
+   ],
+   "pieges": [
+    [
+     "Freeman",
+     "1984. Pas 1951 (c'est sa date de naissance dans ton poly)."
+    ],
+    [
+     "Brundtland",
+     "Avec un « d ». C'est un rapport, pas un auteur."
+    ],
+    [
+     "Carroll",
+     "Ordre de la base au sommet : É-L-É-P (économique, légal, éthique, philanthropique)."
+    ],
+    [
+     "Greenwashing ≠ window dressing",
+     "Greenwashing = engagement imaginaire. Window dressing = actions réelles mais minuscules mises en vitrine."
+    ]
+   ]
+  },
+  "C3": {
+   "fil": [
+    "Le <b>diagnostic externe</b> cherche les opportunités et menaces, que l'entreprise ne maîtrise pas.",
+    "Niveau <b>macro</b> : tout l'environnement, analysé avec le <b>PESTEL</b>.",
+    "Niveau <b>micro</b> (le secteur) : les <b>5 (+1) forces de Porter</b> ; plus l'intensité concurrentielle est forte, moins le secteur est rentable.",
+    "On en déduit les <b>FCS</b> et le pouvoir de marché de l'entreprise.",
+    "Pour une entreprise diversifiée : <b>matrices BCG</b> (croissance × PDM relative) et <b>McKinsey</b> (attrait × atouts), avec leurs limites."
+   ],
+   "pieges": [
+    [
+     "Macro-environnement ≠ macroéconomie",
+     "On dit macro-<b>environnement</b> et micro-<b>environnement</b>."
+    ],
+    [
+     "Porter ≠ forces/faiblesses",
+     "Les forces de Porter sont externes. Forces et faiblesses = diagnostic <b>interne</b> (C4)."
+    ],
+    [
+     "Clients vs concurrents",
+     "Pouvoir de négociation = clients et fournisseurs. Les concurrents, c'est la rivalité."
+    ],
+    [
+     "Barrières à l'entrée",
+     "5 types : économiques, financières, commerciales, technologiques, légales."
+    ]
+   ]
+  },
+  "C4": {
+   "fil": [
+    "Le <b>diagnostic interne</b> cherche les forces et faiblesses : la capacité stratégique de l'entreprise.",
+    "Elle s'appuie sur des <b>ressources</b> tangibles et intangibles (Penrose, 1959, approche par les ressources).",
+    "Les <b>compétences</b> transforment ces ressources en valeur ; les compétences <b>distinctives</b> (Hamel et Prahalad, 1990) sont dures à imiter.",
+    "Pour durer, il faut des <b>capacités dynamiques</b> (Teece et Pisano, 1997) et des ressources <b>VRIO</b> (Barney, 1991).",
+    "Tout se résume dans la <b>SWOT</b>, issue du modèle LCAG."
+   ],
+   "pieges": [
+    [
+     "Ressource ≠ compétence",
+     "Ressource = ce qu'on a. Compétence = ce qu'on sait en faire."
+    ],
+    [
+     "VRIN / VRIO",
+     "VRIN : Valorisable, Rare, Inimitable, Non substituable. VRIO remplace N par <b>O</b>rganisation."
+    ],
+    [
+     "FCS",
+     "Communs à toutes les entreprises du DAS : ce n'est pas un avantage, c'est le minimum."
+    ],
+    [
+     "SWOT",
+     "S/W = interne. O/T = externe. Ne mets jamais une menace en faiblesse."
+    ]
+   ]
+  },
+  "C5": {
+   "fil": [
+    "La <b>stratégie globale</b> (corporate) décide dans quels DAS être présent, avec quelles ressources.",
+    "<b>Spécialisation</b> : rester sur son métier (Ansoff : pénétration, développement de produit ou de marché). Avantages : économies d'échelle ; limite : dépendance.",
+    "<b>Diversification</b> : aller vers de nouveaux DAS, liée (synergies, pivots technologique ou commercial) ou conglomérale (sans lien).",
+    "Elle répartit les risques mais complique le contrôle et disperse les ressources.",
+    "<b>Recentrage</b> : abandonner des DAS (poids morts, besoin de trésorerie) pour se concentrer sur le cœur de métier."
+   ],
+   "pieges": [
+    [
+     "Spécialisation ≠ monoproduction",
+     "Une entreprise spécialisée peut vendre plusieurs produits : elle a un seul <b>métier</b>."
+    ],
+    [
+     "Diversification commerciale",
+     "Élargir sa gamme (nouveau sirop) reste dans le même DAS : ce n'est pas une vraie diversification."
+    ],
+    [
+     "Liée vs conglomérale",
+     "Liée = synergies. Conglomérale = aucun lien technologique ni commercial."
+    ],
+    [
+     "C5 ≠ C7",
+     "Croissance interne/externe et internationalisation, c'est le C7. Pas ici."
+    ]
+   ]
+  }
+ },
+ "maths": {
+  "Ch. 2": {
+   "fil": [
+    "Degré 1 : une seule racine, et le signe change à la racine (du signe de a à droite).",
+    "Degré 2 : on calcule <b>Δ = b² − 4ac</b>, qui donne 0, 1 ou 2 racines.",
+    "Signe d'un trinôme : du signe de a <b>à l'extérieur</b> des racines.",
+    "Degré 3 : on cherche une <b>racine évidente</b>, puis on factorise et on revient au degré 2."
+   ],
+   "pieges": [
+    [
+     "Signe de a",
+     "Du signe de a à l'extérieur des racines, du signe contraire entre elles."
+    ],
+    [
+     "Δ < 0",
+     "Pas de racine réelle : le trinôme a le signe de a partout."
+    ],
+    [
+     "Factoriser",
+     "Si x₀ est racine, on factorise par (x − x₀), pas (x + x₀)."
+    ]
+   ]
+  },
+  "Ch. 3": {
+   "fil": [
+    "|x| = distance de x à 0 : toujours positive.",
+    "<b>|X| = a</b> : pas de solution si a < 0 ; sinon X = a ou X = −a.",
+    "Inéquations : |X| ≤ a ⟺ −a ≤ X ≤ a.",
+    "Racine carrée : on simplifie avec les règles de calcul, et on vire les racines du dénominateur avec la <b>quantité conjuguée</b>."
+   ],
+   "pieges": [
+    [
+     "√(a + b)",
+     "≠ √a + √b. Jamais."
+    ],
+    [
+     "√(x²)",
+     "= |x|, pas x."
+    ],
+    [
+     "|X| ≥ a",
+     "Donne X ≤ −a <b>ou</b> X ≥ a : deux morceaux."
+    ]
+   ]
+  },
+  "Ch. 4": {
+   "fil": [
+    "Suite <b>arithmétique</b> : on ajoute r. Suite <b>géométrique</b> : on multiplie par q.",
+    "Suite <b>arithmético-géométrique</b> uₙ₊₁ = a·uₙ + b : on passe par le point fixe ℓ et la suite vₙ = uₙ − ℓ, géométrique.",
+    "<b>Récurrence</b> : initialisation, hérédité (on suppose P(n), on montre P(n+1)), conclusion.",
+    "Sommes : compter les termes (n − p + 1), puis la bonne formule (constante, arithmétique, géométrique) et la linéarité."
+   ],
+   "pieges": [
+    [
+     "Nombre de termes",
+     "De p à n, il y a <b>n − p + 1</b> termes, pas n − p."
+    ],
+    [
+     "Récurrence sur une somme",
+     "Dans l'hérédité, écris Σ jusqu'à n+1 = (Σ jusqu'à n) + dernier terme, puis remplace par l'hypothèse."
+    ],
+    [
+     "Géométrique",
+     "La somme commence au premier terme <b>Up</b>, pas forcément U0."
+    ],
+    [
+     "Linéarité",
+     "Σ(a·uₖ + b) = a·Σuₖ + Σb, et Σb = (n − p + 1)·b, pas b."
+    ]
+   ]
+  },
+  "Ch. 5": {
+   "fil": [
+    "On décrit les situations avec des <b>ensembles</b> : appartenance ∈, inclusion ⊂.",
+    "Les phrases deviennent des <b>propositions</b> avec et / ou, et des quantificateurs ∀ / ∃.",
+    "En probas, un <b>événement</b> est une partie de l'univers : union, intersection, contraire, lois de Morgan.",
+    "Pour compter : <b>produit cartésien</b>, cardinal, formule du crible."
+   ],
+   "pieges": [
+    [
+     "∈ vs ⊂",
+     "Un élément <b>appartient</b> ; un ensemble est <b>inclus</b>."
+    ],
+    [
+     "Contraire de « au moins un »",
+     "C'est « aucun ». Pense à Morgan : contraire de A ∪ B = Ā ∩ B̄."
+    ],
+    [
+     "Nommer les événements",
+     "Avant tout calcul : « Aᵢ : le i-ème tirage est rouge ». Sinon pas de points en DS."
+    ]
+   ]
+  },
+  "Ch. 6": {
+   "fil": [
+    "Une probabilité sur un univers fini : P(Ω) = 1, additive pour des événements incompatibles.",
+    "En <b>équiprobabilité</b> : P(A) = card(A) / card(Ω).",
+    "<b>Conditionnement</b> : P_B(A) = P(A ∩ B) / P(B) ; arbre = probabilités composées.",
+    "<b>Probabilités totales</b> sur un système complet, puis <b>Bayes</b> pour remonter la cause.",
+    "<b>Indépendance</b> : P(A ∩ B) = P(A)·P(B)."
+   ],
+   "pieges": [
+    [
+     "Incompatibles ≠ indépendants",
+     "Incompatibles : A ∩ B = ∅. Indépendants : P(A ∩ B) = P(A)P(B). Presque jamais les deux."
+    ],
+    [
+     "Probabilités totales",
+     "Écris le <b>système complet</b> utilisé, sinon la formule ne vaut rien en DS."
+    ],
+    [
+     "Conditionnelle",
+     "P_B(A) ≠ P_A(B). Bayes sert justement à passer de l'un à l'autre."
+    ]
+   ]
+  }
+ }
+}

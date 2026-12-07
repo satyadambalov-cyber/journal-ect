@@ -23,10 +23,11 @@ const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem("ect:" + k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem("ect:" + k, JSON.stringify(v)); } catch {} },
 };
-const TABS = ["auj", "actu", "reviser", "langues", "moi"];
+const TABS = ["auj", "chap", "actu", "moi"];
 let state = {
-  ed: null, tab: TABS.includes(store.get("tab")) ? store.get("tab") : "auj",
-  sub: { actu: "jour", reviser: "cours", langues: "vocab", moi: "agenda", ...store.get("subs", {}) },
+  ed: null, tab: TABS.includes(store.get("tab")) ? store.get("tab") : ["reviser", "langues"].includes(store.get("tab")) ? "chap" : "auj",
+  sub: { actu: "jour", reviser: "kholle", chap: "", langues: "vocab", moi: "agenda", ...store.get("subs", {}) },
+  chapMat: store.get("chapMat", "eco"), chapOpen: null,
   answers: store.get("answers", {}),   // { "2026-11-11": { 0: 2, 1: 0 } }
   read: store.get("read", {}),
   stats: store.get("stats", { streak: 0, best: 0 }),
@@ -35,7 +36,7 @@ let state = {
 };
 // anciennes rubriques retirées -> on retombe sur une rubrique existante
 if (!["jour", "exemples"].includes(state.sub.actu)) state.sub.actu = "jour";
-if (["classement", "methodes"].includes(state.sub.reviser)) state.sub.reviser = "cours";
+if (!["", "kholle", "erreurs", "theo"].includes(state.sub.chap)) state.sub.chap = "";
 if (!["vocab", "trous", "pieges"].includes(state.sub.langues)) state.sub.langues = "vocab";
 const actif = () => { const a = store.get("actif", {}); a[today()] = true; store.set("actif", a); };
 mxInit({ store, esc, today, actif, addErreur: (e) => addErreur(e), title: (...a) => title(...a) });
@@ -249,29 +250,22 @@ function planningJour(iso) {
 
 // séance du jour, remplie selon la semaine type
 function seance(iso) {
-  const P = state.plan, ed = state.ed, wd = wdIdx(iso), J = P.semaine[wd], items = [];
-  const tk = store.get("todo", {})[iso] || {}, cards = Array.isArray(state.cards), vus = store.get("vus", {});
+  const P = state.plan, wd = wdIdx(iso), J = P.semaine[wd], items = [];
+  const tk = store.get("todo", {})[iso] || {}, cards = Array.isArray(state.cards);
   const man = (id, t, s, go) => items.push({ id, t, s, ok: !!tk[id], go });
   const auto = (t, s, ok, go) => items.push({ t, s, ok, go });
-  const flash = (m, label) => { const n = cards ? fichesQueue("cours", m).length : "…"; auto(`Flashcards ${label}`, n === 0 ? "à jour" : `${n} à revoir`, n === 0, `reviser:fiches:${m}`); };
-  const qcmJour = (id, t) => { const h = (store.get("qcmHist", {})[id] || [])[0], fait = !!h && h.date.slice(0, 10) === iso;
-    auto(t, fait ? `${String(Math.round((h.ok / h.n) * 200) / 10).replace(".", ",")}/20` : `${QCMS[id].n} questions`, fait, `reviser:entrainement:qcm=${id}`); };
+  // le dernier chapitre de chaque matière, avec son score aux questions du colleur
+  const dernier = (m) => { const L = state.fiches?.[m]?.chapters; return L?.length ? L.length - 1 : 0; };
+  const page = (m, label) => {
+    const ch = state.fiches?.[m]?.chapters?.[dernier(m)], qs = ch && state.oral ? chapQs(m, ch) : [], S = store.get("colleur", {}), su = qs.filter((q) => S[q.id] === "ok").length;
+    man(`page-${m}`, `${label} : ${ch ? ch.title : "dernier chapitre"}`, qs.length ? `colleur ${su}/${qs.length}` : "fil rouge, notions", `chap:page:${m}.${dernier(m)}`);
+  };
+  if (!fichesReady() || !state.chapData) chapReady();
   const vac = enVacances(iso);
   // matin
-  if (!vac && J.matin === "maths") {
-    man("cours", "Réciter le cours de maths", "formules", "reviser:cours:maths");
-    if (ed?.maths?.length) auto("Exercices de maths du jour", `${ed.maths.length} exos`, ed.maths.every((m, i) => vus[`maths:${ed.date}:${i}`]), "reviser:entrainement:maths");
-    auto("Machine à exos", `${Math.min(mxJour(), 5)}/5 exos`, mxJour() >= 5, "reviser:entrainement:machine");
-    flash("maths", "maths");
-  } else if (!vac && J.matin === "de") {
-    man("cours", "Fiches droit et éco du cours de la veille", "articles, notions", "reviser:cours:droit");
-    qcmJour("droit-c3", "QCM droit : justice et preuve");
-    flash("droit", "droit"); flash("eco", "éco");
-  } else if (!vac && J.matin === "mgmt") {
-    man("cours", "Fiche de management du cours de la veille", "théorisations", "reviser:cours:mgmt");
-    qcmJour("mgmt-c34", "QCM management : les diagnostics");
-    flash("mgmt", "management");
-  }
+  if (!vac && J.matin === "maths") page("maths", "Maths");
+  else if (!vac && J.matin === "de") { page("droit", "Droit"); page("eco", "Éco"); }
+  else if (!vac && J.matin === "mgmt") page("mgmt", "Management");
   // khôlles et DS du jour
   evenements(iso).forEach((e) => {
     if (e.type === "kholle" && e.key) {
@@ -289,11 +283,7 @@ function seance(iso) {
     const n = cards ? fichesQueue("vocab", J.soir).length : "…";
     auto(J.soir === "en" ? "Anglais · 25 min" : "Espagnol · 20 min", n === 0 ? "vocabulaire à jour" : `${n} mots puis texte à trous`, n === 0, `langues:vocab:${J.soir}`);
   }
-  if (!vac && J.soir === "flash") { const n = cards ? fichesQueue("cours", "").length : "…"; auto("Flashcards · 25 min", n === 0 ? "à jour" : `${n} à revoir`, n === 0, "reviser:fiches:"); }
-  if (ed?.quiz?.length && ed.date === iso) {
-    const qDone = Object.keys(state.answers[qKey(ed)] || {}).length;
-    auto("Quiz du jour", `${qDone}/${ed.quiz.length}`, qDone === ed.quiz.length, "reviser:quiz");
-  }
+  if (!vac && J.soir === "flash") man("colleur", "Questions du colleur · 25 min", "tes derniers chapitres", "chap");
   return items;
 }
 
@@ -315,7 +305,7 @@ function aujourdhui() {
     ${title("Ta séance du jour")}
     <div class="progress"><div class="row"><span>${done === items.length && done ? "Séance terminée, bravo !" : "Progression"}</span><span>${done}/${items.length}</span></div>
       <div class="track"><div class="fill" style="width:${pct}%"></div></div></div>
-    <div class="todo">${items.map((x) => `<a href="#" ${x.go ? `data-goto="${x.go}"` : `data-tick="${x.id}"`} class="${x.ok ? "ok" : ""}"><span class="tick" ${x.id ? `data-tick="${x.id}"` : ""}></span><span>${esc(x.t)}</span><small>${esc(x.s)}</small></a>`).join("") || `<a href="#" data-goto="reviser:fiches"><span class="tick"></span><span>Rien d'imposé aujourd'hui</span><small>flashcards</small></a>`}</div>
+    <div class="todo">${items.map((x) => `<a href="#" ${x.go ? `data-goto="${x.go}"` : `data-tick="${x.id}"`} class="${x.ok ? "ok" : ""}"><span class="tick" ${x.id ? `data-tick="${x.id}"` : ""}></span><span>${esc(x.t)}</span><small>${esc(x.s)}</small></a>`).join("") || `<a href="#" data-goto="chap"><span class="tick"></span><span>Rien d'imposé aujourd'hui</span><small>chapitres</small></a>`}</div>
     ${title("Ton planning")}
     <div class="week-nav"><button class="read-btn" data-pweek="-1" aria-label="Semaine précédente">‹</button>
       <span>${wk === 0 ? "Cette semaine" : wk === 1 ? "Semaine prochaine" : wk === -1 ? "Semaine dernière" : "Semaine"} · du ${fmtDate(monday + "T12:00", { day: "numeric", month: "numeric" })} au ${fmtDate(addDays(6, monday) + "T12:00", { day: "numeric", month: "numeric" })}</span>
@@ -864,11 +854,118 @@ function khGrade(ok) {
   if (j.i >= j.list.length) { const h = store.get("kholleHist", []); h.unshift({ d: today(), m: j.m, ok: j.ok, n: j.list.length }); store.set("kholleHist", h.slice(0, 60)); }
 }
 
-function reviser() {
-  const s = state.sub.reviser;
-  const body = s === "quiz" ? (state.ed ? quiz() : loading("Pas de quiz aujourd'hui.")) : s === "entrainement" ? entrainement()
-    : s === "jeux" ? jeux() : s === "kholle" ? kholle() : s === "erreurs" ? erreurs() : s === "fiches" ? fiches() : cours();
-  return subtabs("reviser", { cours: "Fiches", fiches: "Flashcards", kholle: "Khôlle", erreurs: "Erreurs", entrainement: "Exos", quiz: "Quiz", jeux: "Jeux" }) + body;
+// =====================================================================
+//  CHAPITRES : une page par chapitre (fil rouge, notions, pièges, actu, colleur)
+// =====================================================================
+const CH_MAT = { eco: "Éco", droit: "Droit", mgmt: "Mgmt", maths: "Maths", langues: "Langues" };
+async function loadChap() {
+  if (state.chapData) return;
+  state.chapData = "loading";
+  const [c, o] = await Promise.all([loadJSON("data/chapitres.json").catch(() => ({})), loadJSON("data/oral.json").catch(() => ({ questions: [] }))]);
+  state.chapData = c; state.oral = o.questions || []; render();
+}
+const chapReady = () => { const f = fichesReady(); if (!state.chapData) loadChap(); return f && state.chapData && state.chapData !== "loading"; };
+const oralKey = (k) => k.replace(/\s*·\s*/g, " ").replace(/^Ch\.\s*(\d+)/, "C$1");
+const chapQs = (m, ch) => (state.oral || []).filter((q) => q.m === m && q.ch === oralKey(ch.k));
+const chapCouleur = (m) => RUB[m]?.c || "var(--maths)";
+// actus de la banque reliées au chapitre (par les notions de l'article)
+function chapArticles(m, ch) {
+  if (!ACTU.includes(m) || !Array.isArray(state.bank)) return [];
+  const keys = new Set();
+  const addA = (a) => norm(a).replace(/\(.*?\)|\d{4}/g, "").split(/[;,/]| et /).forEach((x) => { x = x.replace(/^[a-z]\.\s*([a-z]\.\s*)?/, "").trim(); if (x.length > 4) keys.add(x); });
+  ch.groups.forEach((g) => g.items.forEach((it) => { keys.add(norm(it.k)); if (it.a) addA(it.a); }));
+  (ch.maj || []).forEach((g) => g.items.forEach((it) => keys.add(norm(it.k))));
+  const K = [...keys].filter((k) => k.length > 3);
+  return state.bank.filter((a) => a.rub === m && (a.notions || []).some((n) => { const x = norm(n); return K.some((k) => x.includes(k) || (x.length > 4 && k.includes(x))); })).slice(0, 6);
+}
+const actuMini = (a) => `<div class="ch-act"><div class="d">${fmtDate(a.date, { day: "numeric", month: "short" })} · ${esc(a.source)}</div><b>${esc(a.titre)}</b>
+  <p>${esc(a.copie)}</p><a href="${esc(a.lien)}" target="_blank" rel="noopener">Lire l'article ↗</a></div>`;
+
+function chapPage(m, i) {
+  const F = state.fiches[m], ch = F?.chapters[i];
+  if (!ch) { state.chapOpen = null; return chapHome(); }
+  const X = state.chapData[m]?.[ch.k] || {}, S = store.get("colleur", {}), rev = store.get("coursRev", false);
+  const qs = chapQs(m, ch), sus = qs.filter((q) => S[q.id] === "ok").length, isCas = (g) => /^Cas pratiques/.test(g.h);
+  let notions = (ch.maj || []).map((g) => `<h4 class="gh">${g.h}</h4>` + g.items.map((it) => `<div class="it mj" data-it><div class="k"><span class="ref">${it.k}</span></div><p class="t">${it.r}</p></div>`).join("")).join("");
+  notions += ch.groups.filter((g) => !isCas(g)).map((g) => `<h4 class="gh">${g.h}</h4>` + g.items.map((it) => ficheItem(it, F.uLabel, m, false)).join("")).join("");
+  const cas = ch.groups.filter(isCas);
+  const arts = ACTU.includes(m) ? (bankReady() ? chapArticles(m, ch) : null) : [];
+  const sec = (id, t, right = "") => `<h2 class="ch-h" id="${id}">${t}${right ? `<small>${right}</small>` : ""}</h2>`;
+  const nav = [["ch-fil", "Fil rouge", X.fil], ["ch-not", "Notions", 1], ["ch-pg", "Pièges", X.pieges], ["ch-act", "Actu", arts?.length], ["ch-col", "Colleur", qs.length]].filter((x) => x[2]);
+  return `<div class="ch-page" style="--c:${chapCouleur(m)}">
+    <button class="read-btn ch-back" data-chback>‹ ${CH_MAT[m]}</button>
+    <div class="ch-kick">${ch.k}</div><h1 class="ch-t">${ch.title}</h1><p class="lead">${ch.sub}</p>
+    <div class="chips">${nav.map(([id, t]) => `<a class="chip" href="#${id}" data-chjump="${id}">${t}</a>`).join("")}</div>
+    ${X.fil ? sec("ch-fil", "Le chapitre en 1 minute") + `<ol class="ch-fil">${X.fil.map((l) => `<li>${l}</li>`).join("")}</ol>` : ""}
+    ${sec("ch-not", "Les notions")}
+    <div class="chips"><button class="chip ${rev ? "on" : ""}" data-crev>${rev ? "✓ " : ""}Mode test : cacher les définitions</button></div>
+    <div class="fiches ${rev ? "rev" : ""}">${notions}
+      ${ch.box ? `<div class="box"><div class="bt">${ch.box.title}</div>${ch.box.lines ? `<ol>${ch.box.lines.map((l) => `<li>${l}</li>`).join("")}</ol>` : ""}${ch.box.table ? tableHTML(ch.box.table) : ""}</div>` : ""}
+      ${ch.qra ? `<div class="box"><div class="bt">Sujet de QRA type</div><p><b>${ch.qra.sujet}</b></p><ol>${ch.qra.plan.map((p) => `<li>${p}</li>`).join("")}</ol></div>` : ""}
+      ${cas.length ? `<details class="corr ch-cas"><summary>Cas pratiques types (${cas.reduce((n, g) => n + g.items.length, 0)})</summary>${cas.map((g) => `<h4 class="gh">${g.h}</h4>` + g.items.map((it) => ficheItem(it, F.uLabel, m, false)).join("")).join("")}</details>` : ""}
+    </div>
+    ${X.pieges ? sec("ch-pg", "Les pièges") + X.pieges.map(([t, x]) => `<div class="ch-pg"><b>${t}</b><p>${x}</p></div>`).join("") : ""}
+    ${arts === null ? sec("ch-act", "L'actu à placer") + loading("Chargement des actus…") : arts.length ? sec("ch-act", "L'actu à placer", `${arts.length}`) + `<p class="lead">Retiens-en 2 ou 3, avec la date. Une notion sans exemple récent, c'est des points perdus.</p>` + arts.map(actuMini).join("") : ""}
+    ${qs.length ? sec("ch-col", "Le colleur te demande…", `${sus}/${qs.length} sues`) + `<p class="lead">Réponds à voix haute <b>avant</b> d'ouvrir. Ce que tu rates part dans ton carnet d'erreurs.</p>
+      <div class="ch-qs">${qs.map((q, j) => `<details class="ch-q" data-s="${S[q.id] || ""}" ${state.chapQ1 === q.id ? "open" : ""}><summary><span>${j + 1}. ${esc(q.q)}</span><em>${S[q.id] === "ok" ? "su" : S[q.id] === "ko" ? "à revoir" : ""}</em></summary>
+        <div class="expl">${esc(q.rep)}</div><div class="flash-btns"><button class="choice ko" data-colq="${q.id}" data-v="ko">✗ Raté</button><button class="choice ok" data-colq="${q.id}" data-v="ok">✓ Je l'avais</button></div></details>`).join("")}</div>
+      ${sus || qs.some((q) => S[q.id]) ? `<p style="text-align:center"><button class="read-btn" data-colreset="${m}.${i}">Remettre ce chapitre à zéro</button></p>` : ""}` : ""}
+    ${bigBtn("🎤 Série khôlle sur ce chapitre (10 questions)", `data-chkh="${m}.${i}"`)}
+  </div>`;
+}
+
+function chapRecherche(q) {
+  const out = [], arts = [];
+  ["eco", "droit", "mgmt", "maths"].forEach((m) => (state.fiches[m]?.chapters || []).forEach((ch, i) => {
+    (ch.maj || []).forEach((g) => g.items.forEach((it) => { if (norm(it.k + " " + it.r).includes(q)) out.push({ m, i, ch, k: it.k, t: it.r }); }));
+    ch.groups.forEach((g) => g.items.forEach((it) => { if (norm([it.k, it.a, it.th, it.t, it.pd, it.f, it.c].join(" ")).includes(q)) out.push({ m, i, ch, k: it.k, a: it.a, t: it.th || it.t || it.pd || it.c, tex: m === "maths" }); }));
+  }));
+  if (Array.isArray(state.bank)) state.bank.filter((a) => ACTU.includes(a.rub) && norm([a.titre, a.copie, ...(a.notions || [])].join(" ")).includes(q)).slice(0, 15).forEach((a) => arts.push(a));
+  return title("Notions", `${out.length}`) + (out.slice(0, 40).map((r) => `<a href="#" class="ch-res" data-chopen="${r.m}.${r.i}" style="--c:${chapCouleur(r.m)}"><span class="ch-kick">${CH_MAT[r.m]} · ${r.ch.k}</span><b>${r.k}${r.a ? ` <small>${r.a}</small>` : ""}</b><span class="${r.tex ? "tex" : ""}">${r.t || ""}</span></a>`).join("") || `<p class="lead">Aucune notion.</p>`)
+    + title("Articles", Array.isArray(state.bank) ? `${arts.length}` : "…") + (arts.map(actuMini).join("") || `<p class="lead">${Array.isArray(state.bank) ? "Aucun article." : "Chargement…"}</p>`);
+}
+
+function chapTheo(m) {
+  const F = state.fiches[m];
+  const body = F.chapters.map((ch, i) => {
+    const L = m === "droit" ? (ch.maj || []).flatMap((g) => g.items).map((it) => `<div class="it mj" data-it><div class="k"><span class="ref">${it.k}</span></div><p class="t">${it.r}</p></div>`)
+      : ch.groups.flatMap((g) => g.items).filter((it) => it.th).map((it) => `<div class="it" data-it><div class="k"><span class="ref">${it.k}</span>${it.a ? `<span class="chip2">${it.a}</span>` : ""}</div><p class="th">${it.th}</p></div>`);
+    return L.length ? `<h4 class="gh"><a href="#" data-chopen="${m}.${i}">${ch.k} · ${ch.title} ›</a></h4>` + L.join("") : "";
+  }).join("");
+  const rev = store.get("coursRev", false);
+  return `<button class="read-btn ch-back" data-chback>‹ ${CH_MAT[m]}</button><h1 class="ch-t">${m === "droit" ? "Toutes les majeures" : "Toutes les théorisations"}</h1>
+    <p class="lead">${m === "droit" ? "Les règles à réciter en majeure, chapitre par chapitre." : "Les phrases prêtes à recopier, chapitre par chapitre."}</p>
+    <div class="chips"><button class="chip ${rev ? "on" : ""}" data-crev>${rev ? "✓ " : ""}Mode test : cacher</button></div>
+    <div class="fiches ${rev ? "rev" : ""}" style="--c:${chapCouleur(m)}">${body}</div>`;
+}
+
+function chapHome() {
+  const m = CH_MAT[state.chapMat] ? state.chapMat : "eco", q = norm(state.chapQ || "").trim();
+  if (q.length > 1 && !Array.isArray(state.bank)) loadBank();
+  const chips = `<div class="chips">${Object.entries(CH_MAT).map(([k, v]) => `<button class="chip ${k === m ? "on" : ""}" data-chm="${k}">${v}</button>`).join("")}</div>`;
+  const search = `<input id="chapq" class="search" type="search" placeholder="Chercher partout : Keynes, art. 55, Porter, SMIC…" value="${esc(state.chapQ || "")}">`;
+  if (q.length > 1) return search + chapRecherche(q);
+  if (m === "langues") return search + chips + langues();
+  const F = state.fiches[m], S = store.get("colleur", {}), E = store.get("erreurs", []).filter((e) => !e.ok).length;
+  const cards = F.chapters.map((ch, i) => ({ ch, i })).reverse().map(({ ch, i }, j) => {
+    const qs = chapQs(m, ch), su = qs.filter((x) => S[x.id] === "ok").length, p = qs.length ? Math.round((100 * su) / qs.length) : 0;
+    return `<a href="#" class="ch-card" data-chopen="${m}.${i}" style="--c:${chapCouleur(m)}"><span class="ch-kick">${ch.k}${j === 0 ? " · dernier chapitre" : ""}</span>
+      <b>${ch.title}</b><span class="ch-sub">${ch.sub}</span>${qs.length ? `<span class="ch-bar"><i style="width:${p}%"></i></span><small>${su}/${qs.length} questions du colleur sues</small>` : ""}</a>`;
+  }).join("");
+  return search + chips + cards + title("Outils") + `<div class="chips wrap">
+    <button class="chip" data-sub="chap:kholle">🎤 Mode khôlle</button>
+    <button class="chip" data-sub="chap:erreurs">📒 Carnet d'erreurs${E ? ` <small>${E}</small>` : ""}</button>
+    ${m !== "maths" ? `<button class="chip" data-sub="chap:theo">${m === "droit" ? "Toutes les majeures" : "Toutes les théorisations"}</button>` : ""}
+    <button class="chip" data-goto="actu:exemples">Tous les articles</button></div>`;
+}
+
+function chapitres() {
+  if (!chapReady()) return loading("Chargement des chapitres…");
+  const s = state.sub.chap, m = CH_MAT[state.chapMat] && state.chapMat !== "langues" ? state.chapMat : "eco";
+  if (s === "kholle" || s === "erreurs") return `<button class="read-btn ch-back" data-chback>‹ Chapitres</button>` + (s === "kholle" ? kholle() : erreurs());
+  if (s === "theo") return chapTheo(m);
+  if (state.chapOpen) { const [cm, ci] = state.chapOpen.split("."); return chapPage(cm, +ci); }
+  return chapHome();
 }
 
 // =====================================================================
@@ -1085,31 +1182,24 @@ function agenda() {
 }
 
 function stats() {
-  const agg = aggregat(), hist = store.get("history", {}), days = Object.keys(hist).sort().reverse();
-  const tot = days.reduce((a, k) => [a[0] + hist[k].ok, a[1] + hist[k].n], [0, 0]);
-  const prog = store.get("leitner", {}), cards = Array.isArray(state.cards) ? state.cards : [];
+  if (!chapReady()) return loading();
+  const S = store.get("colleur", {}), E = store.get("erreurs", []);
   const notes = {}; store.get("agenda", []).forEach((e) => { if (e.note !== undefined && e.note !== "") (notes[e.matiere] ||= []).push(+e.note); });
-  const deckStat = Object.entries({ ...MAT, en: "Anglais", es: "Espagnol" }).map(([m, v]) => {
-    const pool = cards.filter((c) => c.m === m), vu = pool.filter((c) => prog[c.id]).length, su = pool.filter((c) => prog[c.id]?.box >= 3).length;
-    const p = pool.length ? Math.round((100 * su) / pool.length) : 0;
-    return `<div class="bar" style="--c:${RUB[m]?.c || "var(--monde)"}">${v} — ${su} sues / ${vu} vues / ${pool.length}<div class="track"><div class="fill" style="width:${p}%"></div></div></div>`;
-  }).join("");
+  const parMat = ["eco", "droit", "mgmt", "maths"].map((m) => {
+    const qs = (state.fiches[m]?.chapters || []).flatMap((ch) => chapQs(m, ch)), su = qs.filter((q) => S[q.id] === "ok").length, p = qs.length ? Math.round((100 * su) / qs.length) : 0;
+    return [m, su, qs.length, p];
+  });
+  const totSu = parMat.reduce((a, x) => a + x[1], 0);
   return `<div class="stats">
       <div class="stat"><b>${serieJours()}</b><span>jours d'affilée</span></div>
-      <div class="stat"><b>${state.stats.best}</b><span>meilleure série quiz</span></div>
-      <div class="stat"><b>${tot[1] ? Math.round((100 * tot[0]) / tot[1]) : 0}%</b><span>réussite quiz</span></div>
-      <div class="stat"><b>${Object.values(prog).filter((p) => p.box >= 3).length}</b><span>flashcards sues</span></div>
+      <div class="stat"><b>${totSu}</b><span>questions du colleur sues</span></div>
+      <div class="stat"><b>${E.filter((e) => !e.ok).length}</b><span>erreurs à revoir</span></div>
+      <div class="stat"><b>${E.filter((e) => e.ok).length}</b><span>erreurs maîtrisées</span></div>
     </div>
+    ${title("Questions du colleur par matière")}<div class="bars">${parMat.map(([m, su, n, p]) => `<div class="bar" style="--c:${chapCouleur(m)}">${CH_MAT[m]} — ${su}/${n} (${p}%)<div class="track"><div class="fill" style="width:${p}%"></div></div></div>`).join("")}</div>
     ${Object.keys(notes).length ? title("Moyennes (notes de l'agenda)") + `<table class="hist">${Object.entries(notes).map(([m, l]) =>
       `<tr><td>${MATS_AG[m] || m} · ${l.length} note${l.length > 1 ? "s" : ""}</td><td><b>${(l.reduce((a, b) => a + b, 0) / l.length).toFixed(2).replace(".", ",")}</b>/20</td></tr>`).join("")}</table>` : ""}
-    ${(() => { const E = store.get("erreurs", []); return E.length ? title("Carnet d'erreurs") + `<table class="hist">${Object.entries(MAT_ERR).filter(([k]) => E.some((e) => e.m === k)).map(([k, v]) => `<tr><td>${v}</td><td>${E.filter((e) => e.m === k && !e.ok).length} à revoir · ${E.filter((e) => e.m === k && e.ok).length} maîtrisées</td></tr>`).join("")}</table>` : ""; })()}
-    ${title("Maîtrise des flashcards")}<div class="bars">${deckStat}</div>
-    ${title("Quiz : réussite par matière")}<div class="bars">${ACTU.map((m) => {
-      const s = agg[m] || { ok: 0, n: 0 }, p = s.n ? Math.round((100 * s.ok) / s.n) : 0;
-      return `<div class="bar" style="--c:${RUB[m].c}">${RUB[m].nom} — ${s.ok}/${s.n} (${p}%)<div class="track"><div class="fill" style="width:${p}%"></div></div></div>`;
-    }).join("")}</div>
-    ${title("Historique des quiz", `${days.length} jours`)}
-    <table class="hist">${days.slice(0, 30).map((k) => `<tr><td>${fmtDate(k, { weekday: "short", day: "numeric", month: "short" })}</td><td>${hist[k].ok}/${hist[k].n}</td></tr>`).join("") || "<tr><td>Aucun quiz terminé pour l'instant.</td></tr>"}</table>`;
+    ${E.length ? title("Carnet d'erreurs") + `<table class="hist">${Object.entries(MAT_ERR).filter(([k]) => E.some((e) => e.m === k)).map(([k, v]) => `<tr><td>${v}</td><td>${E.filter((e) => e.m === k && !e.ok).length} à revoir · ${E.filter((e) => e.m === k && e.ok).length} maîtrisées</td></tr>`).join("")}</table>` : ""}`;
 }
 
 function reglages() {
@@ -1138,7 +1228,7 @@ function render() {
     `Quiz <b>${(ed.quiz || []).length}</b>`, `MàJ <b>${fmtHour(ed.genere_le)}</b>`].map((s) => `<span>${s}</span>`).join("") : "";
   const needsEd = state.tab === "actu";
   if (needsEd && !ed) { v.innerHTML = `<div class="empty"><h2>Pas encore d'édition</h2><p>La prochaine édition sera publiée vers 6 h.</p></div>`; return; }
-  v.innerHTML = { auj: aujourdhui, actu, reviser, langues, moi }[state.tab]();
+  v.innerHTML = { auj: aujourdhui, chap: chapitres, actu, moi }[state.tab]();
   renderTex();
   mxAfter();
 }
@@ -1156,13 +1246,17 @@ function renderTex() {
   katexP = loadScript(K + "katex.min.js").then(() => loadScript(K + "auto-render.min.js")).then(renderTex).catch(() => { katexP = null; });
 }
 const goTo = (tab, sub, x) => {
+  // anciennes adresses (onglets Réviser et Langues) -> onglet Chapitres
+  if (tab === "reviser") { tab = "chap"; sub = ["kholle", "erreurs"].includes(sub) ? sub : ""; if (!sub) x = undefined; }
+  if (tab === "langues") { state.chapMat = "langues"; store.set("chapMat", "langues"); if (sub) { state.sub.langues = sub; store.set("subs", state.sub); } if (x) { state.lang = x; store.set("lang", x); } tab = "chap"; sub = ""; x = undefined; }
+  if (tab === "chap") { state.chapOpen = null; state.chapQ = ""; }
+  if (tab === "chap" && sub === "page") { state.chapOpen = x; const cm = x.split(".")[0]; state.chapMat = cm; store.set("chapMat", cm); sub = ""; x = undefined; }
   if (x !== undefined) {
     if (sub === "cours") { state.coursMat = x; store.set("coursMat", x); state.coursQ = ""; }
     if (sub === "fiches") state.ficheMat = x;
     if (sub === "entrainement") { const [t, q] = x.split("="); state.trainSub = t; if (q) state.qcmId = q; }
     if (sub === "kholle") { state.khMat = x; if (state.kh?.m !== x) state.kh = null; }
     if (sub === "erreurs") { state.errMode = x; state.relIdx = 0; state.relShow = false; }
-    if (tab === "langues") { state.lang = x; store.set("lang", x); }
   }
   state.tab = tab; store.set("tab", tab);
   if (sub) { state.sub[tab] = sub; store.set("subs", state.sub); }
@@ -1184,6 +1278,25 @@ $("#view").addEventListener("click", (e) => {
   }
   if ((el = at("data-goto"))) { e.preventDefault(); const [tab, sub, x] = el.dataset.goto.split(":"); return goTo(tab, sub, x); }
   if ((el = at("data-mx"))) { e.preventDefault(); if (mxClick(el) === "top") { render(); scrollTo(0, 0); } else keep(); return; }
+  // chapitres
+  if ((el = at("data-chm"))) { state.chapMat = el.dataset.chm; store.set("chapMat", state.chapMat); state.chapOpen = null; return render(); }
+  if ((el = at("data-chopen"))) { e.preventDefault(); state.chapOpen = el.dataset.chopen; state.chapQ = ""; state.sub.chap = ""; const cm = state.chapOpen.split(".")[0]; state.chapMat = cm; store.set("chapMat", cm); render(); return scrollTo(0, 0); }
+  if (at("data-chback")) { if (state.sub.chap) { state.sub.chap = ""; store.set("subs", state.sub); } else state.chapOpen = null; render(); return scrollTo(0, 0); }
+  if ((el = at("data-chjump"))) { e.preventDefault(); document.getElementById(el.dataset.chjump)?.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+  if ((el = at("data-colq"))) {
+    const S = store.get("colleur", {}), id = el.dataset.colq, ok = el.dataset.v === "ok", q = (state.oral || []).find((x) => x.id === id); S[id] = ok ? "ok" : "ko"; store.set("colleur", S); actif();
+    if (q) { const [cm, ci] = (state.chapOpen || "").split("."), ch = state.fiches?.[cm]?.chapters[+ci];
+      if (!ok) addErreur({ m: q.m, chap: ch ? `${ch.k} · ${ch.title}` : q.ch, erreur: q.q, correction: q.rep, src: `oral:${id}` });
+      else { const L = store.get("erreurs", []), x = L.find((y) => y.src === `oral:${id}`); if (x) { x.ok = true; store.set("erreurs", L); } } }
+    const qs = [...document.querySelectorAll(".ch-q")], d = el.closest(".ch-q"), nx = qs[qs.indexOf(d) + 1];
+    state.chapQ1 = nx && !nx.dataset.s ? nx.querySelector("[data-colq]")?.dataset.colq : null; return keep();
+  }
+  if ((el = at("data-colreset"))) { const [cm, ci] = el.dataset.colreset.split("."), S = store.get("colleur", {}); chapQs(cm, state.fiches[cm].chapters[+ci]).forEach((q) => delete S[q.id]); store.set("colleur", S); return keep(); }
+  if ((el = at("data-chkh"))) {
+    const [cm, ci] = el.dataset.chkh.split("."), ch = state.fiches[cm].chapters[+ci];
+    const list = melange(khPool(cm).filter((x) => String(x.chNom || "").startsWith(ch.k))).slice(0, 10);
+    state.khMat = cm; state.kh = { m: cm, list, i: 0, ok: 0, rates: [], show: false }; state.sub.chap = "kholle"; render(); return scrollTo(0, 0);
+  }
   if ((el = at("data-sub"))) { const [tab, sub] = el.dataset.sub.split(":"); state.sub[tab] = sub; store.set("subs", state.sub); if (sub === "erreurs") state.errMode = ""; state.showBack = false; return render(); }
   if ((el = at("data-pday"))) { state.planDay = +el.dataset.pday; return keep(); }
   if ((el = at("data-pweek"))) { // le dimanche, « › » ouvre directement le lundi suivant
@@ -1282,7 +1395,7 @@ $("#view").addEventListener("click", (e) => {
 
   if (t.id === "export") {
     const data = {};
-    for (const k of ["answers", "stats", "history", "read", "leitner", "newDay", "agenda", "actif", "vus", "pieges", "concours", "qcmHist", ...Object.keys(QCMS).map((k) => `qcm:${k}`), "erreurs", "todo", "kholleHist", "relu", "jeuRec", "coursMat", "coursRev", "droitVue", "lang"]) data[k] = store.get(k, null);
+    for (const k of ["answers", "stats", "history", "read", "leitner", "newDay", "agenda", "actif", "vus", "pieges", "concours", "qcmHist", ...Object.keys(QCMS).map((k) => `qcm:${k}`), "erreurs", "todo", "kholleHist", "relu", "jeuRec", "coursMat", "coursRev", "droitVue", "lang", "colleur", "chapMat"]) data[k] = store.get(k, null);
     for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith("ect:trous:")) data[k.slice(4)] = store.get(k.slice(4)); }
     const txt = JSON.stringify(data);
     navigator.clipboard?.writeText(txt).then(() => alert("Progression copiée. Colle-la dans une note pour la sauvegarder."), () => prompt("Copie ce texte :", txt));
@@ -1312,8 +1425,8 @@ $("#view").addEventListener("change", (e) => {
 $("#view").addEventListener("input", (e) => {
   if (e.target.closest("[data-mx-step]")) return mxDraft(e.target);
   const id = e.target.id;
-  if (id !== "bankq" && id !== "coursq") return;
-  state[id === "bankq" ? "bankQ" : "coursQ"] = e.target.value; render();
+  if (id !== "bankq" && id !== "coursq" && id !== "chapq") return;
+  state[{ bankq: "bankQ", coursq: "coursQ", chapq: "chapQ" }[id]] = e.target.value; render();
   const i = $("#" + id); i.focus(); i.setSelectionRange(i.value.length, i.value.length);
 });
 // fiches de cours : on retient les chapitres ouverts

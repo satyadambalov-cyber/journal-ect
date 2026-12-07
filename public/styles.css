@@ -155,7 +155,7 @@ main { padding: 16px 16px 24px; max-width: 680px; margin: 0 auto; outline: none;
 .final b { display: block; font: 800 44px/1.1 var(--serif); letter-spacing: -.04em; color: var(--accent); margin: 4px 0; }
 
 /* ---- Barre d'onglets ---- */
-.tabs { position: fixed; bottom: 0; left: 0; right: 0; z-index: 5; display: grid; grid-template-columns: repeat(5, 1fr);
+.tabs { position: fixed; bottom: 0; left: 0; right: 0; z-index: 5; display: grid; grid-template-columns: repeat(4, 1fr);
   background: var(--bar); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px);
   border-top: .5px solid var(--line); padding: 6px 4px calc(4px + env(safe-area-inset-bottom)); }
 .tabs button { background: none; border: 0; display: flex; flex-direction: column; align-items: center; gap: 3px;
@@ -423,3 +423,43 @@ textarea.search { resize: vertical; min-height: 64px; line-height: 1.4; }
 .mx-w .mx-btn { min-height: 36px; padding: 6px 12px; font-size: 14px; }
 .mx-bar { height: 5px; border-radius: 3px; background: var(--fill); margin-top: 6px; overflow: hidden; }
 .mx-bar i { display: block; height: 100%; background: var(--maths); border-radius: 3px; }
+
+/* ---------- Chapitres : une page par chapitre ---------- */
+.ch-back { margin: 0 0 10px; }
+.ch-kick { display: block; font: 600 12px var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--c, var(--accent)); }
+.ch-t { font: 700 clamp(26px, 7vw, 34px)/1.1 var(--serif); letter-spacing: -.02em; margin: 4px 0 8px; text-wrap: balance; }
+.ch-h { font: 700 21px/1.2 var(--serif); margin: 28px 0 10px; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; scroll-margin-top: 12px; }
+.ch-h small { font: 600 13px var(--sans); color: var(--muted); white-space: nowrap; }
+.ch-fil { list-style: none; counter-reset: f; padding: 0; margin: 0; background: var(--surface); border-radius: var(--r); box-shadow: var(--shadow); }
+.ch-fil li { counter-increment: f; position: relative; padding: 12px 14px 12px 50px; font-size: 15.5px; border-top: .5px solid var(--line); }
+.ch-fil li:first-child { border-top: 0; }
+.ch-fil li::before { content: counter(f); position: absolute; left: 14px; top: 11px; width: 26px; height: 26px; border-radius: 50%; background: color-mix(in srgb, var(--c) 16%, transparent); color: var(--c); font-weight: 700; font-size: 14px; display: grid; place-items: center; }
+.ch-page .fiches { background: var(--surface); border-radius: var(--r); box-shadow: var(--shadow); padding: 4px 14px 14px; }
+.ch-cas { margin-top: 14px; }
+.ch-pg { background: var(--warn-bg); color: var(--warn-fg); border-radius: 12px; padding: 11px 14px; margin-bottom: 8px; font-size: 15px; }
+.ch-pg p { margin: 3px 0 0; color: var(--ink); }
+.ch-act { background: var(--surface); box-shadow: var(--shadow); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; font-size: 15px; }
+.ch-act .d { font-size: 13px; color: var(--muted); }
+.ch-act p { margin: 6px 0; }
+.ch-act a { color: var(--accent); font-weight: 600; text-decoration: none; font-size: 14px; }
+.ch-q { background: var(--surface); box-shadow: var(--shadow); border-radius: 12px; margin-bottom: 8px; padding: 0 14px; }
+.ch-q summary { list-style: none; cursor: pointer; padding: 13px 0; font-weight: 600; font-size: 15.5px; display: flex; gap: 10px; }
+.ch-q summary::-webkit-details-marker { display: none; }
+.ch-q summary span { flex: 1; }
+.ch-q summary em { flex: none; font-style: normal; font-size: 13px; color: var(--muted); }
+.ch-q[data-s=ok] summary em { color: var(--good); }
+.ch-q[data-s=ko] summary em { color: var(--bad); }
+.ch-q[data-s=ok] { opacity: .7; }
+.ch-q .expl { margin-top: 0; }
+.ch-q .flash-btns { padding: 10px 0 14px; }
+.ch-page > .choice { margin-top: 22px; }
+.ch-card, .ch-res { display: block; text-decoration: none; color: inherit; background: var(--surface); box-shadow: var(--shadow); border-radius: var(--r); padding: 14px 16px; margin-bottom: 10px; border-left: 4px solid var(--c); }
+.ch-card b { display: block; font: 600 18px/1.3 var(--serif); margin: 4px 0 3px; }
+.ch-card .ch-sub { display: block; font-size: 14px; color: var(--muted); }
+.ch-card small { font-size: 12.5px; color: var(--muted); }
+.ch-bar { display: block; height: 6px; border-radius: 3px; background: var(--fill); margin: 10px 0 4px; overflow: hidden; }
+.ch-bar i { display: block; height: 100%; background: var(--c); }
+.ch-res b { display: block; margin: 3px 0; font-size: 15.5px; }
+.ch-res b small { font-weight: 500; color: var(--muted); }
+.ch-res > span:last-child { font-size: 14.5px; color: var(--muted); display: block; }
+.fiches .gh a { color: inherit; text-decoration: none; }

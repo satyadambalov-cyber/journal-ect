@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T05:31:51.689Z",
+ "maj": "2026-12-09T06:10:20.921Z",
  "indicateurs": [
   {
    "id": "pib",
@@ -147,27 +147,6 @@
    "periode": "2026-10",
    "precedent": 4.44,
    "periode_prec": "2026-09"
-  },
-  {
-   "id": "eurusd",
-   "nom": "Euro / dollar",
-   "zone": "Change",
-   "unite": "$ pour 1 €",
-   "decimales": 4,
-   "source": "BCE",
-   "lien": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.fr.html",
-   "definition": "Nombre de dollars qu'il faut pour acheter un euro (taux de change de référence de la BCE).",
-   "pourquoi": "Un euro fort rend les importations moins chères mais pénalise la compétitivité-prix des exportations européennes.",
-   "repere": "Il dépend notamment de l'écart de taux d'intérêt entre la BCE et la Fed.",
-   "notions": [
-    "Taux de change",
-    "Commerce international",
-    "Compétitivité"
-   ],
-   "valeur": 1.0865,
-   "periode": "2026-12-07",
-   "precedent": 1.0801,
-   "periode_prec": "2026-12-04"
   }
  ]
 }

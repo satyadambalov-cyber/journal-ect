@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T06:19:23.611Z",
+ "maj": "2026-12-11T06:11:33.364Z",
  "indicateurs": [
   {
    "id": "pib",
@@ -143,10 +143,10 @@
     "Obligations",
     "Dette publique"
    ],
-   "valeur": 4.89,
-   "periode": "2026-10",
-   "precedent": 4.44,
-   "periode_prec": "2026-09"
+   "valeur": 4.81,
+   "periode": "2026-11",
+   "precedent": 4.89,
+   "periode_prec": "2026-10"
   },
   {
    "id": "eurusd",
@@ -164,10 +164,10 @@
     "Commerce international",
     "Compétitivité"
    ],
-   "valeur": 1.088,
-   "periode": "2026-12-09",
-   "precedent": 1.0846,
-   "periode_prec": "2026-12-08"
+   "valeur": 1.0855,
+   "periode": "2026-12-10",
+   "precedent": 1.088,
+   "periode_prec": "2026-12-09"
   }
  ]
 }

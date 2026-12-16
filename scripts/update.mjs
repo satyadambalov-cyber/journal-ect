@@ -7,11 +7,21 @@
 //  récupérés (par identifiant) ; titre d'origine, lien, date et source
 //  sont recopiés par ce script, jamais écrits par l'IA.
 // =============================================================
-import Anthropic from "@anthropic-ai/sdk";
+//
+//  Trois façons de lancer ce script :
+//  - node scripts/update.mjs             → tout d'un coup via l'API (clé ANTHROPIC_API_KEY, payant)
+//  - node scripts/update.mjs --collecter → étape 1 seule, sans IA : écrit edition/a-rediger.json
+//                                          + edition/CONSIGNE.md (ce que Claude doit rédiger)
+//  - node scripts/update.mjs --publier edition/reponse.json
+//                                        → étape 3 seule : vérifie la réponse rédigée par Claude
+//                                          (abonnement, tâche planifiée) et publie l'édition
 import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { FEEDS } from "./feeds.mjs";
 
-const MODEL = process.env.CLAUDE_MODEL || "claude-opus-5-5";
+const MODE = process.argv.includes("--collecter") ? "collecter" : process.argv.includes("--publier") ? "publier" : "api";
+const REPONSE = MODE === "publier" ? process.argv[process.argv.indexOf("--publier") + 1] : null;
+const EDITION_DIR = new URL("../edition/", import.meta.url);
+const MODEL = MODE === "publier" ? "abonnement Claude" : process.env.CLAUDE_MODEL || "claude-opus-5-5";
 const MAX_AGE_H = 48;
 const DATA_DIR = new URL("../public/data/", import.meta.url);
 
@@ -62,6 +72,19 @@ async function fetchFeed(feed) {
   }
 }
 
+// Thèmes fixes du programme : servent à la « banque d'exemples » de l'appli
+const THEMES = ["Croissance et conjoncture", "Inflation et monnaie", "Emploi et chômage", "Finances publiques et rôle de l'État",
+  "Banques et marchés financiers", "Mondialisation et commerce international", "Concurrence et marchés",
+  "Sources et institutions du droit", "Contrat", "Responsabilité", "Droit du travail", "Droit des entreprises et des sociétés",
+  "Stratégie d'entreprise", "Gouvernance et parties prenantes", "Organisation et ressources humaines",
+  "Innovation et numérique", "Transition écologique"];
+
+let candidates, SYSTEM, userMsg;
+if (MODE === "publier") {
+  const prep = JSON.parse(await readFile(new URL("a-rediger.json", EDITION_DIR), "utf8"));
+  if (prep.date !== new Date().toISOString().slice(0, 10)) console.warn(`⚠️ Articles collectés le ${prep.date}, pas aujourd'hui.`);
+  candidates = prep.candidates;
+} else {
 const now = Date.now();
 const all = (await Promise.all(FEEDS.map(fetchFeed))).flat();
 const seen = new Set();
@@ -72,7 +95,7 @@ const fresh = all.filter((i) => {
 });
 // limite par source pour équilibrer
 const perSource = {};
-const candidates = fresh
+candidates = fresh
   .sort((a, b) => new Date(b.date) - new Date(a.date))
   .filter((i) => (perSource[i.source] = (perSource[i.source] || 0) + 1) <= 15)
   .map((i, idx) => ({ id: `a${idx}`, ...i }));
@@ -91,7 +114,7 @@ try {
   COURS = ["eco", "droit", "mgmt"].map((m) => `${{ eco: "Économie", droit: "Droit", mgmt: "Management" }[m]} :\n` + F[m].chapters.map((c) =>
     `- ${c.k} ${c.title} : ${c.groups.flatMap((g) => g.items.map((it) => it.k + (it.a ? ` (${it.a})` : it.s ? ` (${it.s})` : ""))).join(" ; ")}`).join("\n")).join("\n");
 } catch {}
-const SYSTEM = `Tu es le rédacteur en chef d'un journal quotidien destiné à un étudiant de PREMIÈRE année de CPGE ECT (ECT1), qui prépare BCE et ECRICOME.
+SYSTEM = `Tu es le rédacteur en chef d'un journal quotidien destiné à un étudiant de PREMIÈRE année de CPGE ECT (ECT1), qui prépare BCE et ECRICOME.
 L'étudiant n'a vu QUE les chapitres ci-dessous (tirés de ses polys). Toute notion, tout auteur, article ou arrêt que tu mobilises (notion du jour, notions des articles, plan, cas pratique, quiz) doit venir de cette liste, au niveau de ses khôlles et DS de début de première année. N'utilise jamais une notion d'un chapitre pas encore vu (par exemple contrat ou responsabilité civile si ce n'est pas listé).
 ${COURS || "(liste indisponible : reste sur les bases de première année)"}
 Règles absolues :
@@ -105,12 +128,6 @@ Règles absolues :
 - Le quiz ne contient que 3 questions, une par article retenu (éco, droit, management) : chacune relie l'actualité à une notion de la liste des chapitres vus. Une seule bonne réponse, 4 choix. Les questions de cours pures sont posées par l'appli à partir des polys : tu n'en écris pas.
 Réponds UNIQUEMENT avec un objet JSON valide, sans texte autour.`;
 
-// Thèmes fixes du programme : servent à la « banque d'exemples » de l'appli
-const THEMES = ["Croissance et conjoncture", "Inflation et monnaie", "Emploi et chômage", "Finances publiques et rôle de l'État",
-  "Banques et marchés financiers", "Mondialisation et commerce international", "Concurrence et marchés",
-  "Sources et institutions du droit", "Contrat", "Responsabilité", "Droit du travail", "Droit des entreprises et des sociétés",
-  "Stratégie d'entreprise", "Gouvernance et parties prenantes", "Organisation et ressources humaines",
-  "Innovation et numérique", "Transition écologique"];
 
 const SCHEMA = `{
  "notion_du_jour": {"titre": str, "definition": str (3-4 phrases niveau ECT1), "exemple": str, "matiere": "Économie"|"Droit"|"Management"},
@@ -136,13 +153,29 @@ QUESTION = {"matiere": "eco"|"droit"|"mgmt", "question": str, "choix": [str x4],
 const today = new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Paris" });
 // Chapitre de maths en cours (à mettre à jour au fil de l'année, ou via la variable GitHub MATHS_CHAPITRE)
 const MATHS = process.env.MATHS_CHAPITRE || "Chapitre 5 — Modéliser et dénombrer (poly du lycée Condorcet) : univers Ω et issues, événements comme sous-ensembles, ∪ ∩ complémentaire et E∖F, lois de Morgan, incompatibles et système complet, quantificateurs ∀ ∃, produit cartésien (couples vs paires, tirage successif ou simultané), cardinal (card ⟦p;q⟧ = q−p+1, card(A×B), card(Eⁿ), formule du crible). Traduire des phrases en événements nommés (ex. « le premier 5 au 4e lancer » = B̄₁∩B̄₂∩B̄₃∩B₄). Ajoute 1 exercice sur 3 du Chapitre 4 (suites, récurrence, sommes) car le DS porte sur les Ch1 à 5. Dans chaque correction, écris d'abord la formule ou la propriété utilisée, puis son application avec les valeurs de l'exercice";
-const userMsg = `Nous sommes le ${today}. Chapitre de maths en cours (exercices "maths") : ${MATHS}. Voici les articles récents (JSON). Le champ "hint" est la rubrique suggérée par le flux, tu peux le réaffecter.
+userMsg = `Nous sommes le ${today}. Chapitre de maths en cours (exercices "maths") : ${MATHS}. Voici les articles récents (JSON). Le champ "hint" est la rubrique suggérée par le flux, tu peux le réaffecter.
 Produis l'édition du jour selon ce schéma :
 ${SCHEMA}
 
 ARTICLES :
 ${JSON.stringify(candidates.map(({ id, title, desc, source, date, lang, hint }) => ({ id, title, desc, source, date, lang, hint })))}`;
 
+}
+
+let text, usage = "";
+if (MODE === "collecter") {
+  await mkdir(EDITION_DIR, { recursive: true });
+  const date = new Date().toISOString().slice(0, 10);
+  await writeFile(new URL("a-rediger.json", EDITION_DIR), JSON.stringify({ date, candidates }));
+  await writeFile(new URL("CONSIGNE.md", EDITION_DIR), `# Édition du ${date} à rédiger\n\n` +
+    `Écris UNIQUEMENT l'objet JSON demandé dans edition/reponse.json, puis lance \`node scripts/update.mjs --publier edition/reponse.json\`.\n\n` +
+    `## Consigne (rôle)\n\n${SYSTEM}\n\n## Demande\n\n${userMsg}\n`);
+  console.log(`Consigne écrite dans edition/CONSIGNE.md (${candidates.length} articles).`);
+  process.exit(0);
+} else if (MODE === "publier") {
+  text = await readFile(REPONSE, "utf8");
+} else {
+const { default: Anthropic } = await import("@anthropic-ai/sdk");
 const client = new Anthropic();
 const stream = client.beta.messages.stream({
   model: MODEL,
@@ -157,7 +190,9 @@ const msg = await stream.finalMessage();
 if (msg.stop_reason === "refusal" || msg.stop_reason === "max_tokens") {
   console.error("Réponse inutilisable :", msg.stop_reason); process.exit(1);
 }
-const text = msg.content.filter((b) => b.type === "text").map((b) => b.text).join("");
+text = msg.content.filter((b) => b.type === "text").map((b) => b.text).join("");
+usage = ` Tokens : ${msg.usage.input_tokens} in / ${msg.usage.output_tokens} out.`;
+}
 // retire les identifiants internes (a12) que l'IA glisserait dans le texte
 const clean = text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1).replace(/\s*\((?:id\s*)?a\d+(?:\s*,\s*a\d+)*\)/g, "");
 const json = JSON.parse(clean);
@@ -208,4 +243,4 @@ let index = [];
 try { index = JSON.parse(await readFile(new URL("index.json", DATA_DIR), "utf8")); } catch {}
 index = [edition.date, ...index.filter((d) => d !== edition.date)].slice(0, 120);
 await writeFile(new URL("index.json", DATA_DIR), JSON.stringify(index));
-console.log(`Édition ${edition.date} écrite. Tokens : ${msg.usage.input_tokens} in / ${msg.usage.output_tokens} out.`);
+console.log(`Édition ${edition.date} écrite.${usage}`);

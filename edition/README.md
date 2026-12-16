@@ -4,7 +4,9 @@
    `a-rediger.json` (les articles) et `CONSIGNE.md` (la consigne complète pour Claude).
 2. ~45 min plus tard, une tâche planifiée Claude Code (sur l'abonnement Claude) lit `CONSIGNE.md`,
    écrit `reponse.json`, lance `node scripts/update.mjs --publier edition/reponse.json`
-   (vérifie que chaque article existe vraiment et recopie titre/lien/date depuis le flux),
-   puis pousse sur `main`, ce qui republie le site.
+   pour vérifier sa réponse, puis pousse `edition/reponse.json` sur une branche `claude/…`.
+3. Le workflow « Publier l'édition rédigée via l'abonnement Claude » refait la vérification sur `main`
+   (articles inventés supprimés, titre/lien/date recopiés du flux), commite l'édition sur `main`,
+   republie le site et supprime la branche.
 
 Si un secret `ANTHROPIC_API_KEY` existe encore, l'ancien mode payant (API) reste utilisé.

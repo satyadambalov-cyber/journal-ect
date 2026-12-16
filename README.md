@@ -18,7 +18,9 @@ Application web installable sur iPhone (PWA) qui publie **chaque matin, automati
  Ta progression (scores, séries, historique) reste sur ton téléphone.
 ```
 
-**Coût** : hébergement et automatisation gratuits. Seul l'appel à Claude est payant : environ **0,25 à 0,40 $ par jour** avec le modèle par défaut (Claude Opus 5.5), soit ~10 $/mois. Pour ~1 $/mois, voir « Réduire le coût » plus bas.
+**Sans clé API (abonnement Claude)** : supprime le secret `ANTHROPIC_API_KEY`. GitHub Actions ne fait alors que récupérer les articles (gratuit), et une tâche planifiée Claude Code, qui tourne sur ton abonnement Claude, rédige et publie l'édition chaque matin. Détails dans `edition/README.md`.
+
+**Coût (mode API)** : hébergement et automatisation gratuits. Seul l'appel à Claude est payant : environ **0,25 à 0,40 $ par jour** avec le modèle par défaut (Claude Opus 5.5), soit ~10 $/mois. Pour ~1 $/mois, voir « Réduire le coût » plus bas.
 
 ---
 

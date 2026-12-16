@@ -43,14 +43,18 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
         continue-on-error: true
-        run: node scripts/update.mjs
+        # Avec une clé API : édition générée ici (payant).
+        # Sans clé : on collecte seulement les articles (gratuit) ; la tâche planifiée
+        # Claude Code (abonnement Claude) rédige l'édition ~45 min plus tard et la publie.
+        run: |
+          if [ -n "$ANTHROPIC_API_KEY" ]; then node scripts/update.mjs; else node scripts/update.mjs --collecter; fi
 
       - name: Enregistrer l'édition dans le dépôt
         if: github.event_name != 'push'
         run: |
           git config user.name "journal-bot"
           git config user.email "journal-bot@users.noreply.github.com"
-          git add public/data
+          git add public/data edition
           git diff --cached --quiet || git commit -m "Édition du $(date -u +%F)"
           git push
 

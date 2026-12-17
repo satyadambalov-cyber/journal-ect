@@ -9,4 +9,8 @@
    (articles inventés supprimés, titre/lien/date recopiés du flux), commite l'édition sur `main`,
    republie le site et supprime la branche.
 
-Si un secret `ANTHROPIC_API_KEY` existe encore, l'ancien mode payant (API) reste utilisé.
+Le cron GitHub est souvent en retard de plusieurs heures : la tâche Claude relance donc elle-même
+la collecte (workflow_dispatch de daily.yml) si les articles du jour ne sont pas encore là.
+
+Si un secret `ANTHROPIC_API_KEY` existe et que l'API répond, l'ancien mode payant reste utilisé ;
+si l'API échoue (crédit épuisé…), on bascule automatiquement sur la collecte pour l'abonnement.

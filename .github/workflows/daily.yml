@@ -52,7 +52,9 @@ jobs:
         # Sans clé : on collecte seulement les articles (gratuit) ; la tâche planifiée
         # Claude Code (abonnement Claude) rédige l'édition vers 5h17 (heure de Paris) et la publie.
         run: |
-          if [ -n "$ANTHROPIC_API_KEY" ]; then node scripts/update.mjs; else node scripts/update.mjs --collecter; fi
+          if [ -n "$ANTHROPIC_API_KEY" ] && node scripts/update.mjs; then exit 0; fi
+          # pas de clé, ou API en échec (crédit épuisé…) : on prépare la rédaction par l'abonnement
+          node scripts/update.mjs --collecter
 
       - name: Enregistrer l'édition dans le dépôt
         if: github.event_name != 'push' && !inputs.deployer_seulement

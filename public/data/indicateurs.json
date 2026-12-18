@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T10:22:24.177Z",
+ "maj": "2026-12-18T04:22:14.601Z",
  "indicateurs": [
   {
    "id": "pib",
@@ -61,8 +61,8 @@
    ],
    "valeur": 8.3,
    "periode": "2026-10",
-   "precedent": 8.3,
-   "periode_prec": "2026-09"
+   "precedent": null,
+   "periode_prec": null
   },
   {
    "id": "dette",
@@ -122,10 +122,10 @@
     "Taux d'intérêt",
     "Politique monétaire"
    ],
-   "valeur": 2.5,
-   "periode": "2026-09-16",
-   "precedent": 2.25,
-   "periode_prec": "2026-06-17"
+   "valeur": 2.75,
+   "periode": "2026-12-23",
+   "precedent": 2.5,
+   "periode_prec": "2026-09-16"
   },
   {
    "id": "oat",
@@ -164,10 +164,10 @@
     "Commerce international",
     "Compétitivité"
    ],
-   "valeur": 1.0704,
-   "periode": "2026-12-16",
-   "precedent": 1.0733,
-   "periode_prec": "2026-12-15"
+   "valeur": 1.0711,
+   "periode": "2026-12-17",
+   "precedent": 1.0704,
+   "periode_prec": "2026-12-16"
   }
  ]
 }

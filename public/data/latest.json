@@ -1,246 +1,245 @@
 {
  "quiz_version": 2,
- "date": "2026-12-18",
- "genere_le": "2026-12-18T04:24:36.192Z",
+ "date": "2026-12-19",
+ "genere_le": "2026-12-19T04:22:02.546Z",
  "modele": "abonnement Claude",
  "notion_du_jour": {
-  "titre": "Neutralité de la monnaie",
-  "definition": "Dire que la monnaie est neutre, c'est dire qu'elle n'agit que sur les prix et pas sur l'économie réelle (production, emploi). C'est la position des classiques et de la théorie quantitative de la monnaie (déjà chez Bodin, puis reprise par Friedman à long terme) : la monnaie est un simple « voile » sur les échanges. Keynes conteste cette idée : la monnaie est aussi une réserve de valeur, et le taux d'intérêt influence l'investissement, donc la production. La monnaie n'est alors plus neutre.",
-  "exemple": "Quand une banque centrale relève ses taux pour freiner l'inflation, un keynésien s'attend aussi à un recul de l'investissement et de l'activité : c'est la preuve qu'il ne croit pas à la neutralité de la monnaie.",
-  "matiere": "Économie"
+  "titre": "Barrières à l'entrée",
+  "definition": "Les barrières à l'entrée sont tous les obstacles qui rendent difficile, coûteuse ou risquée l'arrivée d'une nouvelle entreprise sur un secteur. Chez M. Porter (1979), elles conditionnent la menace des nouveaux entrants, l'une des 5 forces. Elles peuvent être économiques (économies d'échelle, coût du capital de départ), commerciales (notoriété des marques en place, accès à la distribution) ou réglementaires (normes, autorisations). Plus elles sont hautes, moins la menace des nouveaux entrants est forte et plus la rentabilité du secteur est protégée pour les entreprises déjà installées.",
+  "exemple": "Livrer des produits frais à domicile demande des entrepôts réfrigérés, une flotte de livraison et une grosse base de clients : un petit nouveau a du mal à suivre, alors qu'un géant déjà équipé en logistique entre plus facilement.",
+  "matiere": "Management"
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a67",
-    "theme": "Inflation et monnaie",
-    "titre": "La BCE relève encore ses taux, au risque d'étouffer l'économie européenne",
-    "resume": "La Banque centrale européenne a augmenté son taux d'intérêt pour la troisième fois cette année, à 2,75 %. L'objectif affiché est de contenir l'inflation. Certains observateurs jugent la décision risquée, car elle pourrait peser peu à peu sur l'activité économique. La décision s'inscrit dans un mouvement mondial de hausse des taux.",
-    "contexte": "Le taux d'intérêt est le prix de l'argent emprunté : quand il monte, le crédit coûte plus cher aux ménages et aux entreprises. Toute la question est de savoir si cette décision monétaire ne touche que les prix (monnaie neutre) ou aussi la production et l'emploi (monnaie non neutre).",
+    "id": "a17",
+    "theme": "Finances publiques et rôle de l'État",
+    "titre": "Budget 2027 adopté : près de 60 milliards d'euros d'économies pour ramener le déficit à 5 %",
+    "resume": "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été adoptés vendredi soir. Ils prévoient près de 60 milliards d'euros d'économies pour ramener le déficit public à 5 % en 2027. Parmi les mesures qui touchent directement les ménages : une modification de l'abattement fiscal des retraités, un gel des APL et des moyens pour les lycéens et les étudiants.",
+    "contexte": "Le budget, c'est l'outil principal par lequel l'État prélève (impôts, cotisations) et redistribue (prestations sociales). Toucher aux APL ou à la fiscalité des retraités modifie directement le revenu disponible de millions de ménages, donc leur consommation. C'est un cas concret du débat entre rigueur budgétaire et soutien à l'activité.",
     "notions": [
-     "Neutralité de la monnaie",
-     "Investissement (Keynes)",
-     "Épargne",
-     "Demande de monnaie"
+     "Opérations de répartition",
+     "Revenu disponible",
+     "Libéralisme / interventionnisme",
+     "Capitalisme français : mixte"
     ],
-    "copie": "Exemple parfait pour une QRA sur la neutralité de la monnaie : « la BCE porte son taux à 2,75 %, troisième hausse de l'année, pour contenir l'inflation ». Partie 1 : la vision classique et monétariste (la monnaie agit sur les prix) ; partie 2 : Keynes (le taux d'intérêt pèse sur l'investissement, donc l'activité).",
-    "niveau": 2,
-    "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/17/en-europe-en-rehaussant-les-taux-la-bce-prend-le-risque-d-etouffer-peu-a-peu-l-economie-on-dirait-don-quichotte-qui-se-bat-contre-les-moulins-a-vent_6822585_3234.html",
-    "date": "2026-12-17T16:38:20.000Z",
-    "titre_original": "En Europe, en rehaussant les taux, la BCE prend le risque d’étouffer peu à peu l’économie : « On dirait Don Quichotte qui se bat contre les moulins à vent ! »"
+    "copie": "En QRA sur le rôle de l'État ou le revenu disponible : le gel des APL est une baisse de prestation (opération de répartition), donc un revenu disponible plus faible pour les ménages concernés. Bon exemple aussi pour illustrer que le capitalisme français est mixte : l'État reste un acteur central qui redistribue, même quand il cherche à faire des économies.",
+    "niveau": 1,
+    "source": "franceinfo",
+    "lien": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-18T23:04:54.000Z",
+    "titre_original": "Abattement fiscal des retrait&#xE9;s, gel des APL, moyens pour les lyc&#xE9;ens et &#xE9;tudiants&#x2026; Voici les principales mesures qui vous concernent dans le budget 2027 adopt&#xE9; vendredi"
    }
   ],
   "droit": [
    {
-    "id": "a80",
+    "id": "a68",
     "theme": "Sources et institutions du droit",
-    "titre": "Le Parlement inscrit dans le Code civil que le mariage n'impose aucune relation sexuelle",
-    "resume": "Le Parlement a adopté une réforme qui met fin au « devoir conjugal ». Le Code civil précisera désormais que le mariage n'implique aucune obligation d'avoir des relations sexuelles. Cette réforme a été adoptée après une condamnation de la France par la Cour européenne des droits de l'homme. Elle vise à lutter contre les violences au sein du couple et à protéger la liberté de chacun de disposer de son corps.",
-    "contexte": "C'est un cas d'école de hiérarchie des normes : la Convention européenne des droits de l'homme est un traité, supérieur aux lois (art. 55 de la Constitution). Quand la CEDH constate une violation, la France adapte sa règle de droit. Cela montre aussi le poids de la jurisprudence comme source du droit.",
+    "titre": "Airbags Takata : l'accord de médiation avec Stellantis contesté",
+    "resume": "Dans l'affaire des airbags Takata, un accord de médiation a été trouvé pour indemniser les victimes. Mais un avocat de victimes le conteste : selon lui, l'indemnisation concédée par Stellantis est moins avantageuse que celle imposée par la justice en Italie. Le choix entre solution négociée et décision d'un juge est donc au cœur du débat.",
+    "contexte": "La médiation est un mode alternatif de règlement des litiges : un tiers aide les parties à trouver elles-mêmes un accord, sans procès. C'est plus rapide et moins coûteux, mais la solution dépend du rapport de force, alors qu'un juge tranche en appliquant la règle de droit. L'affaire montre très bien la limite de ces modes alternatifs.",
     "notions": [
-     "Hiérarchie des normes",
-     "Contrôle de conventionnalité",
-     "Jurisprudence",
-     "Droits extrapatrimoniaux"
+     "Mode alternatif ou procès (conciliation, médiation, arbitrage)",
+     "Action en justice (art. 31 CPC)",
+     "Égalité devant la justice (art. 6 § 1 CESDH)"
     ],
-    "copie": "En veille juridique, illustration récente de l'influence du droit européen des droits de l'homme sur la loi française : une condamnation par la CEDH conduit le législateur à modifier le Code civil. Utilisable aussi pour montrer que les droits extrapatrimoniaux (liberté sur son propre corps, vie privée) priment sur une obligation tirée d'un contrat comme le mariage.",
+    "copie": "En veille juridique sur le fonctionnement de la justice : exemple parfait pour opposer médiation (rapide, confidentielle, mais négociée) et procès (plus long, mais décision imposée par un juge). Accroche possible : quand une petite victime négocie face à un grand groupe, l'égalité des armes est-elle vraiment garantie hors du juge ?",
     "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/17/le-parlement-met-fin-au-devoir-conjugal-et-inscrit-dans-le-code-civil-que-le-mariage-n-implique-aucune-obligation-d-avoir-des-relations-sexuelles_6822565_823448.html",
-    "date": "2026-12-17T15:12:11.000Z",
-    "titre_original": "Le Parlement met fin au « devoir conjugal » et inscrit dans le code civil que le mariage n’implique aucune obligation d’avoir des relations sexuelles"
+    "lien": "https://www.lemonde.fr/argent/article/2026/12/18/airbags-takata-l-accord-de-mediation-conteste_6822870_1657007.html",
+    "date": "2026-12-18T17:23:39.000Z",
+    "titre_original": "Airbags Takata : l’accord de médiation contesté"
    }
   ],
   "mgmt": [
    {
-    "id": "a13",
+    "id": "a29",
     "theme": "Stratégie d'entreprise",
-    "titre": "Amazon contre Walmart : la course à la livraison la plus rapide",
-    "resume": "Les deux géants de la distribution investissent des milliards de dollars pour accélérer leurs livraisons. Chacun cherche à livrer ses clients plus vite que l'autre. L'article se demande lequel des deux va gagner cette bataille.",
-    "contexte": "La rapidité de livraison est devenue un facteur clé de succès dans la distribution. Investir des milliards pour la maîtriser, c'est chercher un avantage concurrentiel durable face à un rival direct.",
+    "titre": "Amazon se lance dans la livraison de produits frais en région parisienne",
+    "resume": "Amazon a lancé vendredi 18 décembre la livraison de produits frais à domicile en région parisienne. Il arrive sur un marché où plusieurs plateformes se battent déjà. Le chiffre d'affaires de ce secteur a été multiplié par quatre en dix ans.",
+    "contexte": "Un secteur dont le chiffre d'affaires a quadruplé en dix ans attire forcément de nouveaux entrants. L'arrivée d'un géant comme Amazon intensifie la rivalité et teste la hauteur des barrières à l'entrée. C'est un cas d'école pour le diagnostic externe et pour la matrice d'Ansoff.",
     "notions": [
+     "Nouveaux entrants",
+     "Barrières à l'entrée",
      "Rivalité entre concurrents",
-     "FCS",
-     "Avantage concurrentiel",
-     "Compétences distinctives"
+     "Matrice d'Ansoff"
     ],
-    "copie": "Avec la méthode TAC : Théorie = la rivalité entre concurrents (Porter) et les FCS ; Application = Amazon et Walmart investissent des milliards dans la vitesse de livraison ; Conclusion = la vitesse est un FCS du secteur, mais si les deux la maîtrisent, elle ne différencie plus personne. Bon exemple aussi pour discuter le critère « rare » de VRIN.",
+    "copie": "Méthode TAC : Théorie = les 5 forces de M. Porter (1979), la menace des nouveaux entrants dépend des barrières à l'entrée. Application = Amazon entre sur la livraison de produits frais, un secteur en forte croissance. Conclusion = pour les plateformes déjà en place, la rivalité augmente ; pour Amazon, c'est un développement de produit au sens d'Ansoff (nouveau produit pour une clientèle qu'il connaît déjà).",
     "niveau": 1,
-    "source": "BBC",
-    "lien": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-18T00:02:50.000Z",
-    "titre_original": "Amazon versus Walmart – the race for faster delivery"
+    "source": "franceinfo",
+    "lien": "https://www.franceinfo.fr/economie/les-plateformes-se-battent-sur-le-marche-de-la-livraison-de-produits-frais-a-domicile_8335824.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-18T21:31:15.000Z",
+    "titre_original": "Les plateformes se battent sur le march&#xE9; de la livraison de produits frais &#xE0; domicile"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "interest rate",
+    "mot": "cost of living crisis",
     "langue": "en",
-    "traduction": "taux d'intérêt",
-    "exemple": "The central bank raised its interest rate to fight inflation."
+    "traduction": "crise du coût de la vie",
+    "exemple": "Retailers say trading has been hit by the cost of living crisis."
    },
    {
-    "mot": "to override a veto",
+    "mot": "to tighten monetary policy",
     "langue": "en",
-    "traduction": "passer outre un veto",
-    "exemple": "Congress voted to override the president's veto."
+    "traduction": "durcir la politique monétaire",
+    "exemple": "The central bank is ready to tighten monetary policy to fight inflation."
    },
    {
-    "mot": "delivery",
+    "mot": "a surge",
     "langue": "en",
-    "traduction": "livraison",
-    "exemple": "Retail giants are investing billions in faster delivery."
+    "traduction": "une forte hausse, un afflux soudain",
+    "exemple": "Shops are counting on a late surge in Christmas shopping."
    },
    {
-    "mot": "theft",
+    "mot": "globalisation",
     "langue": "en",
-    "traduction": "vol",
-    "exemple": "Crypto thefts soared to a new high this year."
+    "traduction": "mondialisation",
+    "exemple": "Despite tariffs, globalisation has not come to an end."
    },
    {
-    "mot": "la subcontratación",
+    "mot": "la tasa de desempleo",
     "langue": "es",
-    "traduction": "la sous-traitance",
-    "exemple": "La ley limita la subcontratación de las entregas."
+    "traduction": "le taux de chômage",
+    "exemple": "La tasa de desempleo alcanza su mayor nivel en cinco años."
    },
    {
-    "mot": "la recesión",
+    "mot": "la desocupación",
     "langue": "es",
-    "traduction": "la récession",
-    "exemple": "Argentina entró en recesión técnica en 2026."
+    "traduction": "le chômage (Amérique latine)",
+    "exemple": "La desocupación sube 1,7 puntos respecto del año pasado."
    },
    {
-    "mot": "el presupuesto",
+    "mot": "frenar la emigración",
     "langue": "es",
-    "traduction": "le budget",
-    "exemple": "El gobierno regional aprobó sus presupuestos."
+    "traduction": "freiner l'émigration",
+    "exemple": "Sicilia quiere frenar la emigración de los jóvenes."
    },
    {
-    "mot": "despedir",
+    "mot": "los presupuestos",
     "langue": "es",
-    "traduction": "licencier",
-    "exemple": "La empresa fue condenada por despedir a una empleada."
+    "traduction": "le budget (de l'État)",
+    "exemple": "El Gobierno francés aprueba los presupuestos de 2027."
    }
   ],
   "trous": {
    "en": {
-    "texte": "Amazon and Walmart are investing billions of dollars {1} speeding up delivery. Both companies want customers to receive their orders {2} quickly as possible. Walmart {3} expanded its network of stores used as warehouses, {4} Amazon relies on its huge logistics system. {5} delivery times keep falling, smaller retailers may struggle {6} compete.",
+    "texte": "Retailers in Scotland say that a late surge in Christmas shopping is {1} after a difficult year. Trading {2} hit by the cost of living crisis, as many households have less money to spend. {3} prices keep rising, families are cutting back {4} non-essential goods. Shop owners hope customers will spend more {5} the last weekend before Christmas, {6} the outlook for next year remains uncertain.",
     "blancs": [
      {
       "choix": [
-       "on",
-       "in",
-       "at"
+       "essence",
+       "essential",
+       "essentially"
       ],
       "bonne": 1,
-      "explication": "On dit « invest in something » : investir dans quelque chose."
+      "explication": "Après « is », il faut un adjectif : essential (indispensable)."
      },
      {
       "choix": [
-       "as",
+       "is being",
+       "had",
+       "has been"
+      ],
+      "bonne": 2,
+      "explication": "Present perfect passif : une situation qui dure jusqu'à aujourd'hui (« a été touché »)."
+     },
+     {
+      "choix": [
+       "Because",
+       "Although",
+       "Despite"
+      ],
+      "bonne": 0,
+      "explication": "Because introduit une cause suivie d'une proposition ; despite est suivi d'un nom."
+     },
+     {
+      "choix": [
+       "at",
+       "of",
+       "on"
+      ],
+      "bonne": 2,
+      "explication": "On dit « to cut back on something » : réduire sa consommation de quelque chose."
+     },
+     {
+      "choix": [
+       "since",
+       "during",
+       "for"
+      ],
+      "bonne": 1,
+      "explication": "During + période précise (pendant le week-end) ; for + durée chiffrée."
+     },
+     {
+      "choix": [
        "so",
-       "more"
-      ],
-      "bonne": 0,
-      "explication": "« as quickly as possible » = le plus vite possible."
-     },
-     {
-      "choix": [
-       "has",
-       "have",
-       "is"
-      ],
-      "bonne": 0,
-      "explication": "Present perfect, 3e personne du singulier : Walmart has expanded."
-     },
-     {
-      "choix": [
-       "whereas",
        "because",
-       "unless"
+       "but"
       ],
-      "bonne": 0,
-      "explication": "« whereas » marque l'opposition entre les deux stratégies (alors que)."
-     },
-     {
-      "choix": [
-       "Despite",
-       "If",
-       "Although of"
-      ],
-      "bonne": 1,
-      "explication": "« If » introduit une condition : si les délais continuent de baisser."
-     },
-     {
-      "choix": [
-       "for",
-       "to",
-       "at"
-      ],
-      "bonne": 1,
-      "explication": "On dit « struggle to do something » : avoir du mal à faire quelque chose."
+      "bonne": 2,
+      "explication": "But marque l'opposition entre l'espoir des commerçants et l'incertitude."
      }
     ]
    },
    "es": {
-    "texte": "El Consejo Municipal de Nueva York {1} aprobado una ley para regular el reparto de Amazon. La norma busca limitar la subcontratación {2} las entregas. A partir de ahora, las empresas de reparto {3} obtener una licencia. El alcalde Mamdani apoyó la ley {4} considera que protege a los trabajadores. {5} embargo, la compañía podría {6} sus costes aumentar.",
+    "texte": "En Argentina, el desempleo {1} al 8,3 % en el tercer trimestre y alcanza su mayor nivel {2} cinco años. La tasa de desocupación sube 1,7 puntos respecto {3} mismo período del año pasado. {4} el Gobierno busca reducir el gasto público, muchos trabajadores temen perder {5} empleo. Los expertos piden medidas para que la reactivación {6} note en los barrios.",
     "blancs": [
      {
       "choix": [
-       "ha",
-       "es",
-       "está"
+       "aumenta",
+       "aumentando",
+       "aumente"
       ],
       "bonne": 0,
-      "explication": "Pretérito perfecto : haber + participio → ha aprobado."
+      "explication": "Indicatif présent pour un fait constaté : aumenta."
      },
      {
       "choix": [
        "en",
-       "de",
-       "por"
+       "por",
+       "desde"
+      ],
+      "bonne": 0,
+      "explication": "« Su mayor nivel en cinco años » : en + durée = depuis cinq ans."
+     },
+     {
+      "choix": [
+       "al",
+       "de la",
+       "del"
+      ],
+      "bonne": 2,
+      "explication": "« Respecto de » + « el mismo período » = respecto del (contraction de + el)."
+     },
+     {
+      "choix": [
+       "Aunque sea",
+       "Mientras",
+       "Por eso"
       ],
       "bonne": 1,
-      "explication": "« la subcontratación de las entregas » : complément du nom avec « de »."
+      "explication": "Mientras = tandis que, pendant que : deux faits simultanés."
      },
      {
       "choix": [
-       "deberán",
-       "debían",
-       "deben de"
+       "su",
+       "sus",
+       "suyo"
       ],
       "bonne": 0,
-      "explication": "Futur d'obligation : deberán (elles devront). « deber de » exprime une probabilité."
+      "explication": "Adjectif possessif singulier devant un nom singulier (empleo) : su."
      },
      {
       "choix": [
-       "porque",
-       "por qué",
-       "porqué"
+       "se",
+       "lo",
+       "le"
       ],
       "bonne": 0,
-      "explication": "« porque » (en un mot, sans accent) = parce que."
-     },
-     {
-      "choix": [
-       "Sin",
-       "Con",
-       "Por"
-      ],
-      "bonne": 0,
-      "explication": "« Sin embargo » = cependant."
-     },
-     {
-      "choix": [
-       "ver",
-       "mirar",
-       "visto"
-      ],
-      "bonne": 0,
-      "explication": "Après « podría », on met l'infinitif : podría ver sus costes aumentar."
+      "explication": "Notarse = se faire sentir : forme pronominale « se note » (subjonctif après para que)."
      }
     ]
    }
@@ -248,188 +247,187 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Faux-ami : « actually » signifie…",
+    "question": "Faux-ami : comment traduire « actuellement » ?",
     "choix": [
-     "actuellement",
-     "en fait",
-     "activement",
-     "bientôt"
+     "eventually",
+     "actually",
+     "finally",
+     "currently"
     ],
-    "bonne": 1,
-    "explication": "« actually » = en fait, en réalité. « Actuellement » se dit « currently » ou « at the moment »."
+    "bonne": 3,
+    "explication": "Actually = en fait, en réalité. Actuellement se dit currently ou at present."
    },
    {
     "langue": "en",
-    "question": "Choisis la bonne forme : « Inflation ___ in Japan since last year. »",
+    "question": "Choisis la bonne forme : « Unemployment ___ since last year. »",
     "choix": [
-     "accelerates",
-     "has accelerated",
-     "accelerated",
-     "is accelerate"
+     "has risen",
+     "rises",
+     "rose",
+     "is rising since"
     ],
-    "bonne": 1,
-    "explication": "Avec « since », on utilise le present perfect : l'action commence dans le passé et dure jusqu'à maintenant."
+    "bonne": 0,
+    "explication": "Since + point de départ impose le present perfect : has risen."
    },
    {
     "langue": "en",
-    "question": "Comment traduire « une loi » dans « Congress passed a ___ » ?",
+    "question": "Quel mot est indénombrable (pas de pluriel) ?",
     "choix": [
-     "law",
-     "bill",
-     "rule",
-     "low"
+     "policy",
+     "information",
+     "budget",
+     "tax"
     ],
     "bonne": 1,
-    "explication": "Au stade du vote, le texte est un « bill » (projet ou proposition de loi). Il devient « law » une fois promulgué."
+    "explication": "Information est indénombrable : on dit « a piece of information », jamais « informations »."
    },
    {
     "langue": "es",
-    "question": "Faux-ami : « la carrera » signifie…",
+    "question": "Faux-ami : que veut dire « el éxito » ?",
     "choix": [
-     "la carrière seulement",
-     "la course (ou les études)",
-     "le carré",
-     "la carrière de pierre"
+     "l'excès",
+     "le succès",
+     "la sortie",
+     "l'exit"
     ],
     "bonne": 1,
-    "explication": "« la carrera » = la course, et aussi le cursus universitaire. Ici : « la carrera presidencial » = la course à la présidence."
+    "explication": "El éxito = le succès. La sortie se dit la salida."
    },
    {
     "langue": "es",
-    "question": "Choisis la bonne forme : « Es importante que el gobierno ___ la inflación. »",
+    "question": "Choisis la bonne forme : « Es necesario que el Gobierno ___ el paro. »",
     "choix": [
-     "controla",
-     "controle",
-     "controlará",
-     "controlaba"
+     "reduce",
+     "reducirá",
+     "reducir",
+     "reduzca"
     ],
-    "bonne": 1,
-    "explication": "« Es importante que » est suivi du subjonctif présent : controle."
+    "bonne": 3,
+    "explication": "Es necesario que + subjonctif : reduzca (reducir, radical en -zc)."
    },
    {
     "langue": "es",
-    "question": "« Hace dos años » se traduit par…",
+    "question": "Ser ou estar : « La economía argentina ___ en crisis. »",
     "choix": [
-     "il fait deux ans",
-     "il y a deux ans",
-     "dans deux ans",
-     "depuis deux ans"
+     "tiene",
+     "es",
+     "hay",
+     "está"
     ],
-    "bonne": 1,
-    "explication": "« hace + durée » = il y a. « Dans deux ans » = dentro de dos años ; « depuis » = desde hace."
+    "bonne": 3,
+    "explication": "Estar en crisis : état passager, situation du moment, donc estar."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Économie (QRA)",
-  "sujet": "La monnaie est-elle neutre ?",
-  "analyse": "La monnaie est un actif liquide qui remplit trois fonctions (Aristote) : unité de compte, intermédiaire des échanges, réserve de valeur. Être « neutre » signifie n'avoir d'effet que sur le niveau des prix et pas sur les variables réelles (production, emploi). La tension : la hausse actuelle des taux de la BCE vise les prix, mais pourrait aussi freiner l'activité.",
-  "problematique": "La monnaie se contente-t-elle de déterminer le niveau des prix, ou peut-elle agir sur la production et l'emploi ?",
+  "matiere": "Droit (veille juridique)",
+  "sujet": "La liberté d'entreprendre permet-elle de tout faire face à ses concurrents ?",
+  "analyse": "La liberté d'entreprendre est le droit de créer une activité économique, d'y accéder et de l'exercer librement ; elle a valeur constitutionnelle depuis la décision du Conseil constitutionnel de 1982. Les concurrents sont les entreprises qui proposent des biens ou services substituables sur un même marché. La tension : cette liberté pousse à conquérir le marché, mais si chacun peut tout faire, la concurrence elle-même risque d'être faussée.",
+  "problematique": "Dans quelle mesure le droit protège-t-il la liberté d'entreprendre tout en l'encadrant pour préserver une concurrence loyale et effective ?",
   "parties": [
    {
-    "titre": "I. Pour les classiques et les monétaristes, la monnaie est neutre : elle n'agit que sur les prix",
+    "titre": "I. Une liberté fondamentale qui autorise la conquête du marché",
     "sous": [
-     "A. La monnaie n'est qu'un voile sur les échanges : Bodin et la théorie quantitative (plus de monnaie = hausse des prix), Say (les produits s'échangent contre des produits)",
-     "B. Friedman : à long terme, la création monétaire excessive se traduit seulement en inflation ; Marshall et Pigou insistent sur la monnaie comme simple intermédiaire"
+     "A. Une liberté ancienne et de valeur constitutionnelle (décret d'Allarde de 1791, Conseil constitutionnel 1982)",
+     "B. Le libre accès au marché : tout nouvel entrant peut venir concurrencer les entreprises en place"
     ]
    },
    {
-    "titre": "II. Pour Keynes, la monnaie n'est pas neutre : elle influence l'activité réelle",
+    "titre": "II. Une liberté encadrée pour protéger le marché et les concurrents",
     "sous": [
-     "A. La monnaie est aussi une réserve de valeur : demande de monnaie pour motif de transaction, de précaution et de spéculation (préférence pour la liquidité)",
-     "B. Le taux d'intérêt pèse sur l'investissement, donc sur la production et l'emploi : exemple de la BCE qui relève son taux à 2,75 % au risque d'étouffer l'économie"
+     "A. Les pratiques anticoncurrentielles interdites : ententes (art. L. 420-1 C. com.) et abus de position dominante (art. L. 420-2 C. com.)",
+     "B. La concurrence déloyale sanctionnée sur le fondement de l'art. 1240 C. civ. (dénigrement, imitation, parasitisme)"
     ]
    }
   ],
   "exemples": [
-   "J. Bodin (XVIe) : l'afflux d'or d'Amérique explique la hausse des prix",
-   "M. Friedman : « l'inflation est toujours et partout un phénomène monétaire »",
-   "J. M. Keynes, Théorie générale (1936) : préférence pour la liquidité et rôle du taux d'intérêt sur l'investissement"
+   "Décret d'Allarde (1791) et décision du Conseil constitutionnel de 1982 : fondements de la liberté d'entreprendre.",
+   "Art. L. 420-1 et L. 420-2 C. com. : interdiction des ententes et des abus de position dominante ; art. 1240 C. civ. pour la concurrence déloyale.",
+   "Actualité : l'arrivée d'Amazon dans la livraison de produits frais en région parisienne illustre le libre accès d'un nouvel entrant à un marché déjà disputé."
   ]
  },
  "cas_pratique": {
-  "faits": "Hugo, 20 ans, achète depuis un an des baskets auprès de grossistes pour les revendre plus cher sur Instagram. Il y consacre ses journées et en tire l'essentiel de ses revenus, mais ne s'est jamais immatriculé. En octobre, il commande 40 paires à la société Sneak'Gros pour 3 200 €. Tout l'accord tient dans des échanges de courriels. Hugo n'a versé que 1 200 €. Sneak'Gros réclame les 2 000 € restants en produisant les courriels. Hugo répond qu'il n'est « qu'un particulier » : sans contrat écrit et signé, la société ne pourrait rien prouver au-delà de 1 500 €.",
-  "question": "Sneak'Gros peut-elle prouver sa créance grâce aux seuls courriels ?",
-  "qualification": "Une personne physique non immatriculée accomplit de manière habituelle et professionnelle des achats de biens en vue de leur revente. Un créancier commerçant veut prouver contre elle, par des courriels, un acte juridique d'une valeur supérieure à 1 500 €.",
-  "probleme": "Une personne qui accomplit habituellement des actes de commerce sans être immatriculée a-t-elle la qualité de commerçant, de sorte que la preuve des actes de commerce à son encontre est libre ?",
-  "majeure": "Art. L. 121-1 C. com. : est commerçant celui qui exerce des actes de commerce et en fait sa profession habituelle (l'immatriculation n'est pas une condition : sans elle, on est commerçant de fait). Art. L. 110-1 C. com. : l'achat de biens pour les revendre est un acte de commerce par nature. Art. L. 110-3 C. com. : à l'égard des commerçants, les actes de commerce peuvent se prouver par tous moyens (sinon, art. 1359 C. civ. : écrit exigé au-delà de 1 500 €).",
-  "conclusion": "Hugo achète des baskets pour les revendre : ce sont des actes de commerce par nature. Il le fait chaque jour depuis un an et en tire l'essentiel de ses revenus : c'est sa profession habituelle. Il est donc commerçant, même sans immatriculation (commerçant de fait), et ne peut pas se prévaloir de son absence d'immatriculation. La vente est un acte de commerce entre commerçants : la preuve est libre. Les courriels suffisent, et Hugo devra payer les 2 000 € restants."
+  "faits": "Dans une ville moyenne, trois boulangeries industrielles, Pain'Up, Fournil Express et Mie & Co, se partagent la quasi-totalité des ventes de pain aux cantines et aux restaurants. Lors d'un salon professionnel, leurs trois gérants se retrouvent et conviennent, par écrit sur une messagerie, d'augmenter tous ensemble le prix de la baguette livrée de 15 % au 1er janvier, « pour que personne ne casse les prix ». Le 1er janvier, les trois hausses tombent le même jour. Un restaurateur, furieux, découvre les messages. Les gérants répondent qu'ils sont libres de fixer leurs prix et que la hausse leur permettra de garder leurs emplois.",
+  "question": "Les trois boulangeries ont-elles agi légalement ?",
+  "qualification": "Trois entreprises concurrentes sur un même marché se sont mises d'accord, de façon expresse, pour augmenter leurs prix du même montant à la même date. Cet accord a été appliqué et prive les clients d'une concurrence par les prix. Les entreprises invoquent le maintien de l'emploi pour justifier leur accord.",
+  "probleme": "Des entreprises concurrentes peuvent-elles s'entendre pour fixer ensemble leurs prix, et une telle entente peut-elle être justifiée par un bénéfice économique ?",
+  "majeure": "Art. L. 420-1 C. com. : sont interdites les ententes entre entreprises qui ont pour objet ou peuvent avoir pour effet de fausser le jeu de la concurrence, notamment en faisant obstacle à la libre fixation des prix.\nArt. L. 420-4 C. com. : une entente peut échapper à l'interdiction si elle contribue au progrès économique (y compris la création ou le maintien d'emplois), réserve aux utilisateurs une partie équitable du profit et n'élimine pas la concurrence pour une partie substantielle des produits.",
+  "conclusion": "En l'espèce, l'accord écrit entre les trois boulangeries pour augmenter leurs prix de 15 % le même jour empêche la libre fixation des prix : c'est une entente illicite au sens de l'art. L. 420-1. L'argument de l'emploi ne suffit pas pour l'art. L. 420-4 : les clients ne retirent aucune part du profit (ils paient seulement plus cher) et l'entente élimine la concurrence par les prix sur la quasi-totalité du marché. Les trois entreprises ont donc agi illégalement et s'exposent à des sanctions, le restaurateur pouvant dénoncer la pratique."
  },
  "maths": [
   {
-   "titre": "Ch.5 – Quatre lancers de pièce : traduire et dénombrer",
+   "titre": "Ch.5 – Code à 3 chiffres : traduire et dénombrer",
    "niveau": 2,
-   "enonce": "On lance 4 fois une pièce et on note la suite des résultats (P pour pile, F pour face). Pour i ∈ ⟦1;4⟧, on note Aᵢ l'événement « obtenir pile au i-ème lancer ». 1) Décrire Ω et donner card(Ω). 2) Écrire avec les Aᵢ l'événement B « obtenir au moins un pile », puis calculer card(B). 3) Écrire avec les Aᵢ l'événement C « le premier pile apparaît au 3e lancer » et calculer card(C).",
+   "enonce": "Un cadenas a un code de 3 chiffres, chacun pris dans ⟦0;9⟧ (les répétitions sont autorisées). On note Ω l'ensemble des codes possibles. Pour i ∈ ⟦1;3⟧, on note Zᵢ l'événement « le i-ème chiffre est 0 ». 1) Donner card(⟦0;9⟧) puis card(Ω). 2) Écrire avec les Zᵢ l'événement A « le code ne contient aucun 0 » et calculer card(A). 3) En déduire le nombre de codes contenant au moins un 0. 4) Écrire avec les Zᵢ l'événement B « le premier 0 est en 3e position » et calculer card(B).",
    "etapes": [
-    "1) Propriété : si Ω = Eⁿ, alors card(Ω) = card(E)ⁿ. Application : Ω = {P,F}⁴ (l'ordre compte, ce sont des 4-uplets), donc card(Ω) = 2⁴ = 16.",
-    "2) « Au moins un pile » = pile au 1er OU au 2e OU au 3e OU au 4e : B = A₁ ∪ A₂ ∪ A₃ ∪ A₄.",
-    "Loi de Morgan : le complémentaire d'une union est l'intersection des complémentaires. Application : B̄ = Ā₁ ∩ Ā₂ ∩ Ā₃ ∩ Ā₄ = « que des faces » = {(F,F,F,F)}, donc card(B̄) = 1.",
-    "Propriété : card(B) = card(Ω) − card(B̄). Application : card(B) = 16 − 1 = 15.",
-    "3) « Le premier pile au 3e lancer » = face au 1er ET face au 2e ET pile au 3e (le 4e est libre) : C = Ā₁ ∩ Ā₂ ∩ A₃.",
-    "Propriété : card(A×B) = card(A)×card(B). Application : C = {F}×{F}×{P}×{P,F}, donc card(C) = 1×1×1×2 = 2."
+    "1) Propriété : card ⟦p;q⟧ = q − p + 1. Application : card ⟦0;9⟧ = 9 − 0 + 1 = 10. Propriété : card(Eⁿ) = card(E)ⁿ. Application : un code est un triplet ordonné de ⟦0;9⟧³, donc card(Ω) = 10³ = 1 000.",
+    "2) « Aucun 0 » = pas de 0 en 1re position ET pas en 2e ET pas en 3e : A = Z̄₁ ∩ Z̄₂ ∩ Z̄₃. Chaque chiffre est alors dans ⟦1;9⟧, de cardinal 9 − 1 + 1 = 9, donc A = ⟦1;9⟧³ et card(A) = 9³ = 729.",
+    "3) Propriété : card(Ā) = card(Ω) − card(A). « Au moins un 0 » est le contraire de « aucun 0 » (et par Morgan, Ā = Z₁ ∪ Z₂ ∪ Z₃). Application : card(Ā) = 1 000 − 729 = 271.",
+    "4) « Le premier 0 est en 3e position » = pas de 0 en 1re, pas de 0 en 2e, et un 0 en 3e : B = Z̄₁ ∩ Z̄₂ ∩ Z₃.",
+    "Propriété : card(A × B × C) = card(A) × card(B) × card(C). Application : B = ⟦1;9⟧ × ⟦1;9⟧ × {0}, donc card(B) = 9 × 9 × 1 = 81."
    ],
-   "resultat": "card(Ω) = 16 ; B = A₁∪A₂∪A₃∪A₄ et card(B) = 15 ; C = Ā₁∩Ā₂∩A₃ et card(C) = 2.",
-   "piege": "Écrire C = A₃ tout court : « le PREMIER pile au 3e lancer » impose aussi face aux lancers 1 et 2. Et pour « au moins un », passe toujours par le complémentaire, c'est beaucoup plus court."
+   "resultat": "card(Ω) = 1 000 ; card(A) = 729 ; 271 codes avec au moins un 0 ; card(B) = 81.",
+   "piege": "Compter « au moins un 0 » directement en additionnant card(Z₁) + card(Z₂) + card(Z₃) = 300 : on compte plusieurs fois les codes à deux ou trois 0. Passe par le contraire (ou par la formule du crible)."
   },
   {
-   "titre": "Ch.4 – Montrer qu'une suite est géométrique, puis sommer",
+   "titre": "Ch.4 – Récurrence sur une somme de puissances de 3",
    "niveau": 3,
-   "enonce": "Soit (uₙ) définie par u₀ = 3 et, pour tout n ∈ ℕ, uₙ₊₁ = 2uₙ − 5. On pose vₙ = uₙ − 5. 1) Montrer que (vₙ) est géométrique. 2) En déduire vₙ puis uₙ en fonction de n. 3) Calculer Sₙ = u₀ + u₁ + … + uₙ.",
+   "enonce": "Montrer par récurrence que, pour tout entier n ≥ 0 : 1 + 3 + 3² + … + 3ⁿ = (3ⁿ⁺¹ − 1)/2, c'est-à-dire Σ (k=0 à n) 3ᵏ = (3ⁿ⁺¹ − 1)/2. Vérifier ensuite le résultat avec la formule de la somme géométrique.",
    "etapes": [
-    "1) Propriété : (vₙ) est géométrique de raison q si, pour tout n, vₙ₊₁ = q × vₙ. Application : vₙ₊₁ = uₙ₊₁ − 5 = 2uₙ − 5 − 5 = 2uₙ − 10 = 2(uₙ − 5) = 2vₙ. Donc (vₙ) est géométrique de raison q = 2.",
-    "Premier terme : v₀ = u₀ − 5 = 3 − 5 = −2.",
-    "2) Formule : vₙ = v₀ × qⁿ. Application : vₙ = −2 × 2ⁿ = −2ⁿ⁺¹. Comme uₙ = vₙ + 5 : uₙ = 5 − 2ⁿ⁺¹.",
-    "3) Linéarité : Sₙ = ∑(k=0 à n) (5 − 2ᵏ⁺¹) = ∑(k=0 à n) 5 − ∑(k=0 à n) 2ᵏ⁺¹.",
-    "Somme constante : (n − p + 1) × a. Application : (n − 0 + 1) × 5 = 5(n + 1).",
-    "Somme géométrique : U_p × (1 − q^(n−p+1)) / (1 − q). Application : premier terme 2¹ = 2, q = 2, n + 1 termes : 2 × (1 − 2ⁿ⁺¹)/(1 − 2) = 2(2ⁿ⁺¹ − 1) = 2ⁿ⁺² − 2. Donc Sₙ = 5(n + 1) − 2ⁿ⁺² + 2 = 5n + 7 − 2ⁿ⁺². Vérification : S₀ = 7 − 4 = 3 = u₀ ✓."
+    "Propriété à démontrer : P(n) : « Σ (k=0 à n) 3ᵏ = (3ⁿ⁺¹ − 1)/2 ».",
+    "Initialisation (n = 0) : à gauche, Σ (k=0 à 0) 3ᵏ = 3⁰ = 1. À droite, (3¹ − 1)/2 = 2/2 = 1. Les deux côtés sont égaux, donc P(0) est vraie.",
+    "Hérédité : on suppose P(n) vraie pour un n ≥ 0 fixé, et on veut P(n+1) : Σ (k=0 à n+1) 3ᵏ = (3ⁿ⁺² − 1)/2. Propriété clé : on sort le dernier terme, Σ (k=0 à n+1) 3ᵏ = Σ (k=0 à n) 3ᵏ + 3ⁿ⁺¹.",
+    "Application de l'hypothèse de récurrence : Σ (k=0 à n+1) 3ᵏ = (3ⁿ⁺¹ − 1)/2 + 3ⁿ⁺¹ = (3ⁿ⁺¹ − 1 + 2 × 3ⁿ⁺¹)/2 = (3 × 3ⁿ⁺¹ − 1)/2 = (3ⁿ⁺² − 1)/2. C'est P(n+1).",
+    "Conclusion : P(0) est vraie et P est héréditaire, donc P(n) est vraie pour tout n ≥ 0.",
+    "Vérification, formule géométrique : Σ (k=p à n) qᵏ = Up × (1 − q^(n−p+1))/(1 − q). Application avec p = 0, Up = 3⁰ = 1, q = 3 : 1 × (1 − 3ⁿ⁺¹)/(1 − 3) = (1 − 3ⁿ⁺¹)/(−2) = (3ⁿ⁺¹ − 1)/2. Même résultat."
    ],
-   "resultat": "vₙ = −2ⁿ⁺¹ ; uₙ = 5 − 2ⁿ⁺¹ ; Sₙ = 5n + 7 − 2ⁿ⁺².",
-   "piege": "Calculer vₙ₊₁/vₙ sans vérifier que vₙ ≠ 0 : passe plutôt par vₙ₊₁ = 2vₙ, c'est propre. Et dans la somme, ne pas oublier qu'il y a n + 1 termes (de 0 à n), pas n."
+   "resultat": "Pour tout n ≥ 0, Σ (k=0 à n) 3ᵏ = (3ⁿ⁺¹ − 1)/2.",
+   "piege": "Dans l'hérédité, ne pas « sortir le dernier terme » et essayer de tout redévelopper. Le réflexe : somme jusqu'à n+1 = somme jusqu'à n + terme n+1, puis on remplace la somme jusqu'à n par l'hypothèse. Et 2 × 3ⁿ⁺¹ + 3ⁿ⁺¹ = 3 × 3ⁿ⁺¹ = 3ⁿ⁺², pas 3²ⁿ⁺²."
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "question": "La BCE relève son taux d'intérêt à 2,75 % pour contenir l'inflation. Selon Keynes, quel effet peut aussi avoir cette hausse ?",
+   "question": "Le budget 2027 gèle les APL. Dans le circuit économique, quel est l'effet direct pour les ménages concernés ?",
    "choix": [
-    "Aucun effet sur la production : la monnaie est neutre",
-    "Un recul de l'investissement, donc de l'activité",
-    "Une hausse automatique de la consommation",
-    "Une baisse de l'épargne qui relance la croissance"
+    "Leur revenu disponible progresse moins, car une prestation sociale (opération de répartition) n'augmente pas",
+    "Aucun effet : les APL sont une opération financière",
+    "Leur revenu disponible augmente, car l'État dépense moins",
+    "Leur épargne augmente mécaniquement"
    ],
-   "bonne": 1,
-   "explication": "Pour Keynes, l'entreprise compare le taux d'intérêt au rendement attendu de son investissement. Un taux plus élevé rend moins de projets rentables : l'investissement recule, et avec lui la production. La monnaie n'est donc pas neutre.",
-   "id": "a67",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/17/en-europe-en-rehaussant-les-taux-la-bce-prend-le-risque-d-etouffer-peu-a-peu-l-economie-on-dirait-don-quichotte-qui-se-bat-contre-les-moulins-a-vent_6822585_3234.html"
+   "bonne": 0,
+   "explication": "Le revenu disponible = revenus primaires − impôts et cotisations + prestations sociales. Les APL sont une prestation sociale, donc une opération de répartition. Les geler, c'est freiner le revenu disponible de ceux qui les touchent, et donc potentiellement leur consommation.",
+   "id": "a17",
+   "lien": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "droit",
-   "question": "Après une condamnation de la France par la CEDH, le Parlement modifie le Code civil sur le « devoir conjugal ». Quelle règle explique que la Convention européenne des droits de l'homme s'impose à la loi française ?",
+   "question": "Dans l'affaire Takata, les victimes ont un accord de médiation. Qu'est-ce qui distingue la médiation d'un procès ?",
    "choix": [
-    "L'article 34 de la Constitution",
-    "L'article 55 de la Constitution",
-    "L'article 9 du Code civil",
-    "L'article 37 de la Constitution"
+    "Le médiateur rend un jugement susceptible d'appel",
+    "Un tiers aide les parties à trouver elles-mêmes un accord, sans décision imposée par un juge",
+    "La médiation est réservée aux litiges entre commerçants",
+    "La médiation oblige le juge à suivre l'avis d'une partie"
    ],
    "bonne": 1,
-   "explication": "L'article 55 de la Constitution donne aux traités régulièrement ratifiés une autorité supérieure à celle des lois. La CESDH étant un traité, la loi française doit la respecter : c'est le contrôle de conventionnalité. L'article 34 fixe le domaine de la loi, pas sa place face aux traités.",
-   "id": "a80",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/17/le-parlement-met-fin-au-devoir-conjugal-et-inscrit-dans-le-code-civil-que-le-mariage-n-implique-aucune-obligation-d-avoir-des-relations-sexuelles_6822565_823448.html"
+   "explication": "La médiation est un mode alternatif de règlement des litiges : le médiateur ne tranche pas, il aide les parties à négocier. Avantage : rapidité et coût. Limite, visible ici : la solution dépend du rapport de force, et peut être moins favorable que ce qu'un juge aurait accordé.",
+   "id": "a68",
+   "lien": "https://www.lemonde.fr/argent/article/2026/12/18/airbags-takata-l-accord-de-mediation-conteste_6822870_1657007.html"
   },
   {
    "matiere": "mgmt",
-   "question": "Amazon et Walmart investissent des milliards pour livrer plus vite. Dans un diagnostic externe, la rapidité de livraison est surtout…",
+   "question": "Amazon se lance dans la livraison de produits frais. Dans le modèle des 5 forces de M. Porter, pour les plateformes déjà présentes, Amazon représente surtout :",
    "choix": [
-    "Une barrière à la sortie",
-    "Un facteur clé de succès du secteur",
-    "Une menace du macro-environnement (PESTEL)",
-    "Un produit de substitution"
+    "Un client au pouvoir de négociation fort",
+    "Un produit de substitution",
+    "Un fournisseur au pouvoir de négociation fort",
+    "Un nouvel entrant qui renforce la rivalité"
    ],
-   "bonne": 1,
-   "explication": "Un FCS est un élément que toute entreprise du secteur doit maîtriser pour réussir face à ses concurrents. La rapidité de livraison est attendue par les clients, d'où la course entre les deux rivaux. Elle relève du micro-environnement, pas du PESTEL.",
-   "id": "a13",
-   "lien": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+   "bonne": 3,
+   "explication": "Amazon n'était pas sur ce marché en région parisienne : c'est un nouvel entrant. Sa capacité logistique lui permet de franchir des barrières à l'entrée qui arrêteraient une petite entreprise. Pour les plateformes en place, la rivalité s'intensifie.",
+   "id": "a29",
+   "lien": "https://www.franceinfo.fr/economie/les-plateformes-se-battent-sur-le-marche-de-la-livraison-de-produits-frais-a-domicile_8335824.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ]
 }

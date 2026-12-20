@@ -463,3 +463,91 @@ textarea.search { resize: vertical; min-height: 64px; line-height: 1.4; }
 .ch-res b small { font-weight: 500; color: var(--muted); }
 .ch-res > span:last-child { font-size: 14.5px; color: var(--muted); display: block; }
 .fiches .gh a { color: inherit; text-decoration: none; }
+
+/* =====================================================================
+   Refonte visuelle (20/12/2026) : style « bulletin de poche »
+   Papier clair, encre, bleu-vert profond ; Libre Caslon pour les titres, Inter pour le texte.
+   Pas d'ombres : des filets fins. L'orange est réservé aux pièges.
+   ===================================================================== */
+@font-face { font-family: "Inter"; src: url(vendor/fonts/inter.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Libre Caslon Text"; src: url(vendor/fonts/caslon-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Libre Caslon Text"; src: url(vendor/fonts/caslon-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+:root {
+  --bg: #faf9f6; --surface: #ffffff; --fill: #f0eee8; --ink: #14161a; --muted: #5b6470; --line: #e2dfd7;
+  --accent: #0b5d63; --accent-soft: #e7f2f2; --good: #1f7a4d; --bad: #c0392b;
+  --eco: #0b6e6e; --droit: #3d3a9e; --mgmt: #8e3566; --monde: #1d6a96; --maths: #b3263e; --warn-bg: #fdf1ea; --warn-fg: #b84a12;
+  --shadow: 0 0 0 1px var(--line); --bar: rgba(250,249,246,.9); --seg: #ffffff;
+  --serif: "Libre Caslon Text", Georgia, "Times New Roman", serif;
+  --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --r: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d1416; --surface: #131c1f; --fill: #1b272b; --ink: #e6ecec; --muted: #9aa8aa; --line: #24343a;
+    --accent: #5cc3c9; --accent-soft: #13282a; --good: #4cc38a; --bad: #ff6b5c;
+    --eco: #5cc3c9; --droit: #a3a0ff; --mgmt: #e58bbd; --monde: #6cb8e6; --maths: #ff7d93; --warn-bg: #2a1a12; --warn-fg: #ff9a5c;
+    --shadow: 0 0 0 1px var(--line); --bar: rgba(13,20,22,.9); --seg: #24343a;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0d1416; --surface: #131c1f; --fill: #1b272b; --ink: #e6ecec; --muted: #9aa8aa; --line: #24343a;
+  --accent: #5cc3c9; --accent-soft: #13282a; --good: #4cc38a; --bad: #ff6b5c;
+  --eco: #5cc3c9; --droit: #a3a0ff; --mgmt: #e58bbd; --monde: #6cb8e6; --maths: #ff7d93; --warn-bg: #2a1a12; --warn-fg: #ff9a5c;
+  --shadow: 0 0 0 1px var(--line); --bar: rgba(13,20,22,.9); --seg: #24343a;
+}
+body { font-family: var(--sans); font-size: 16.5px; letter-spacing: 0; }
+h1 { font: 700 30px/1.05 var(--serif); letter-spacing: -.01em; }
+.top { border-bottom: 1px solid var(--line); }
+.section-title { font: 700 21px/1.2 var(--serif); text-transform: none; letter-spacing: 0; color: var(--ink);
+  padding: 14px 2px 0; margin: 30px 0 12px; border-top: 1px solid var(--line); }
+.section-title:first-child { border-top: 0; padding-top: 0; }
+.section-title span:last-child { font: 600 13px var(--sans); color: var(--muted); }
+.lead { color: var(--muted); }
+.chip { box-shadow: 0 0 0 1px var(--line); font-weight: 600; color: var(--accent); }
+.chip small { font-weight: 500; }
+.chip.on { background: var(--accent); color: #fff; box-shadow: none; }
+:root[data-theme="dark"] .chip.on { color: #0d1416; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .chip.on { color: #0d1416; } }
+a.chip { color: var(--accent); }
+.chips.seg { background: var(--fill); border-radius: 12px; }
+.chips.seg .chip { color: var(--muted); }
+.chips.seg .chip.on { color: var(--ink); background: var(--seg); box-shadow: 0 0 0 1px var(--line); }
+.read-btn { background: transparent; box-shadow: 0 0 0 1px var(--line); color: var(--accent); font-weight: 600; }
+.tabs button.on { color: var(--accent); }
+.stat b, .kpi-val, .final b { font-family: var(--serif); letter-spacing: -.01em; }
+.notion { background: var(--accent); }
+.notion h3 { font-family: var(--serif); }
+.ch-pg b { color: var(--warn-fg); }
+.choice { border-radius: 10px; }
+
+/* page chapitre : bandeau couleur de la matière */
+.ch-hero { background: var(--c, var(--accent)); color: #fff; border-radius: var(--r); padding: 18px 18px 16px; margin: 0 0 14px; }
+.ch-hero .ch-kick { color: rgba(255,255,255,.85); }
+.ch-hero .ch-t { color: #fff; margin: 6px 0 8px; }
+.ch-hero p { margin: 0; font-size: 15px; opacity: .92; }
+:root[data-theme="dark"] .ch-hero { color: #0d1416; } :root[data-theme="dark"] .ch-hero .ch-t, :root[data-theme="dark"] .ch-hero .ch-kick { color: #0d1416; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .ch-hero, :root:not([data-theme="light"]) .ch-hero .ch-t, :root:not([data-theme="light"]) .ch-hero .ch-kick { color: #0d1416; } }
+.ch-t { font-family: var(--serif); letter-spacing: -.01em; }
+.ch-h { font: 700 23px/1.15 var(--serif); padding-top: 18px; border-top: 1px solid var(--line); }
+.ch-card { box-shadow: 0 0 0 1px var(--line) !important; border-left: 4px solid var(--c); }
+.ch-card b { font-family: var(--serif); font-size: 18px; }
+
+/* munitions : une ligne par jurisprudence, chiffre ou exemple */
+.muns { background: var(--surface); border-radius: var(--r); box-shadow: var(--shadow); padding: 2px 14px; }
+.muns .gh { margin: 14px 0 2px; }
+.mun { padding: 11px 0; border-top: 1px solid var(--line); }
+.muns .mun:first-child, .muns .gh + .mun { border-top: 0; }
+.mun b { display: block; font-size: 15.5px; line-height: 1.3; }
+.mun p { margin: 3px 0 0; font-size: 15px; }
+.mun a { display: inline-block; margin-top: 4px; font-size: 13px; font-weight: 600; color: var(--c, var(--accent)); text-decoration: none; }
+.mun.new b::after { content: "nouveau"; margin-left: 8px; font: 600 11px var(--sans); color: var(--c, var(--accent)); background: color-mix(in srgb, var(--c, var(--accent)) 14%, transparent); padding: 1px 7px; border-radius: 99px; vertical-align: 2px; }
+.mun-jour { display: block; text-decoration: none; color: var(--ink); background: var(--surface); box-shadow: var(--shadow);
+  border-left: 4px solid var(--c); border-radius: var(--r); padding: 13px 15px; margin: 12px 0 0; }
+.mun-jour b { display: block; font: 700 18px/1.25 var(--serif); margin: 4px 0 3px; }
+.mun-jour span:last-child { font-size: 15px; color: var(--muted); }
+.mun-th { background: var(--surface); box-shadow: var(--shadow); border-radius: var(--r); padding: 14px 14px 4px; margin-bottom: 12px; }
+.mun-th h3 { font: 700 19px var(--serif); margin: 0 0 8px; color: var(--monde); }
+.mun-vo { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 4px; }
+.mun-vo span { font-size: 14px; background: var(--fill); border-radius: 8px; padding: 4px 9px; }
+.mun-vo b { font-weight: 700; }
+.mun-th .mun { --c: var(--monde); }

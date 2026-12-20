@@ -37,7 +37,7 @@ let state = {
 // anciennes rubriques retirées -> on retombe sur une rubrique existante
 if (!["jour", "exemples"].includes(state.sub.actu)) state.sub.actu = "jour";
 if (!["", "kholle", "erreurs", "theo"].includes(state.sub.chap)) state.sub.chap = "";
-if (!["vocab", "trous", "pieges"].includes(state.sub.langues)) state.sub.langues = "vocab";
+if (!["vocab", "trous", "pieges", "mun"].includes(state.sub.langues)) state.sub.langues = "vocab";
 const actif = () => { const a = store.get("actif", {}); a[today()] = true; store.set("actif", a); };
 mxInit({ store, esc, today, actif, addErreur: (e) => addErreur(e), title: (...a) => title(...a) });
 
@@ -302,6 +302,7 @@ function aujourdhui() {
       <div class="stat"><b>${serieJours()}</b><span>jour${serieJours() > 1 ? "s" : ""} d'affilée 🔥</span></div>
     </div>
     ${next ? `<a href="#" class="next-ev" data-goto="${next.type === "kholle" && next.key ? `reviser:kholle:${next.key}` : next.perso ? "moi:agenda" : "reviser:erreurs:relecture"}"><b>${nextTxt}</b> <span>${quand(next.date)}</span></a>` : ""}
+    ${munDuJour()}
     ${title("Ta séance du jour")}
     <div class="progress"><div class="row"><span>${done === items.length && done ? "Séance terminée, bravo !" : "Progression"}</span><span>${done}/${items.length}</span></div>
       <div class="track"><div class="fill" style="width:${pct}%"></div></div></div>
@@ -861,8 +862,9 @@ const CH_MAT = { eco: "Éco", droit: "Droit", mgmt: "Mgmt", maths: "Maths", lang
 async function loadChap() {
   if (state.chapData) return;
   state.chapData = "loading";
-  const [c, o] = await Promise.all([loadJSON("data/chapitres.json").catch(() => ({})), loadJSON("data/oral.json").catch(() => ({ questions: [] }))]);
-  state.chapData = c; state.oral = o.questions || []; render();
+  const [c, o, mu] = await Promise.all([loadJSON("data/chapitres.json").catch(() => ({})), loadJSON("data/oral.json").catch(() => ({ questions: [] })),
+    loadJSON("data/munitions.json").catch(() => ({}))]);
+  state.chapData = c; state.oral = o.questions || []; state.mun = mu; render();
 }
 const chapReady = () => { const f = fichesReady(); if (!state.chapData) loadChap(); return f && state.chapData && state.chapData !== "loading"; };
 const oralKey = (k) => k.replace(/\s*·\s*/g, " ").replace(/^Ch\.\s*(\d+)/, "C$1");
@@ -881,6 +883,42 @@ function chapArticles(m, ch) {
 const actuMini = (a) => `<div class="ch-act"><div class="d">${fmtDate(a.date, { day: "numeric", month: "short" })} · ${esc(a.source)}</div><b>${esc(a.titre)}</b>
   <p>${esc(a.copie)}</p><a href="${esc(a.lien)}" target="_blank" rel="noopener">Lire l'article ↗</a></div>`;
 
+// ---------- munitions : une ligne par jurisprudence, chiffre ou exemple, rattachée à son chapitre ----------
+const chapMun = (m, ch) => (state.mun?.[m] || []).filter((x) => x.ch === ch.k).sort((a, b) => (b.d || "").localeCompare(a.d || ""));
+const munNew = (x) => x.auto && x.d && (Date.now() - new Date(x.d + "T12:00")) / 864e5 < 3;
+const munLine = (x) => `<div class="mun${munNew(x) ? " new" : ""}"><b>${esc(x.k)}</b><p>${esc(x.r)}</p>${x.lien ? `<a href="${esc(x.lien)}" target="_blank" rel="noopener">${x.d ? fmtDate(x.d + "T12:00", { day: "numeric", month: "short" }) + " · " : ""}${esc(x.src || "source")} ↗</a>` : ""}</div>`;
+const MUN_NOM = { droit: "Jurisprudences et affaires", eco: "Chiffres et actus pour tes QRA", mgmt: "Exemples d'entreprises" };
+function munPage(m) {
+  const F = state.fiches[m];
+  const body = F.chapters.map((ch, i) => ({ ch, i })).reverse().map(({ ch, i }) => {
+    const L = chapMun(m, ch);
+    return L.length ? `<h4 class="gh"><a href="#" data-chopen="${m}.${i}">${ch.k} · ${ch.title} ›</a></h4>` + L.map(munLine).join("") : "";
+  }).join("");
+  const n = (state.mun?.[m] || []).length;
+  return `<button class="read-btn ch-back" data-chback>‹ ${CH_MAT[m]}</button><div class="ch-kick" style="--c:${chapCouleur(m)}">${CH_MAT[m]} · ${n} munitions</div>
+    <h1 class="ch-t">${MUN_NOM[m]}</h1>
+    <p class="lead">Une ligne chacune, rangée dans son chapitre. L'édition du matin en ajoute toute seule (elles restent ici au lieu de disparaître avec l'actu). Avant un DS : retiens-en 2 ou 3 par chapitre, pas toutes.</p>
+    <div class="muns" style="--c:${chapCouleur(m)}">${body || `<p class="lead">Rien pour l'instant.</p>`}</div>`;
+}
+function munLangues() {
+  const T = state.mun?.langues?.[state.lang] || [];
+  if (!T.length) return langChips() + loading("Pas encore de munitions pour cette langue.");
+  return langChips() + `<p class="lead">Par thème : 5 mots et 3 faits récents à recaser dans un essay ou une synthèse. L'édition du matin remplace le plus vieux fait par un neuf.</p>` +
+    T.map((t) => `<div class="mun-th"><h3>${esc(t.t)}</h3><div class="mun-vo">${t.vocab.map(([w, f]) => `<span><b>${esc(w)}</b> ${esc(f)}</span>`).join("")}</div>
+      ${t.ex.map((x) => `<div class="mun"><p>${esc(x.r)}</p>${x.lien ? `<a href="${esc(x.lien)}" target="_blank" rel="noopener">${x.d ? fmtDate(x.d + "T12:00", { day: "numeric", month: "short" }) + " · " : ""}${esc(x.src || "")} ↗</a>` : ""}</div>`).join("")}</div>`).join("");
+}
+// la munition du jour (écran Aujourd'hui) : tirage fixe pour la date, sur les 2 derniers chapitres de chaque matière
+function munDuJour() {
+  if (!state.mun) { if (!state.chapData) loadChap(); return ""; }
+  if (!fichesReady()) return "";
+  const pool = [];
+  ["droit", "eco", "mgmt"].forEach((m) => state.fiches[m]?.chapters.forEach((ch, i) => { if (i >= state.fiches[m].chapters.length - 2) chapMun(m, ch).forEach((x) => pool.push({ x, m, i, ch })); }));
+  if (!pool.length) return "";
+  let h = 0; for (const c of today()) h = (h * 31 + c.charCodeAt(0)) | 0;
+  const { x, m, i, ch } = pool[Math.abs(h) % pool.length];
+  return `<a href="#" class="mun-jour" data-chopen="${m}.${i}" style="--c:${chapCouleur(m)}"><span class="ch-kick">Munition du jour · ${CH_MAT[m]} ${ch.k}</span><b>${esc(x.k)}</b><span>${esc(x.r)}</span></a>`;
+}
+
 function chapPage(m, i) {
   const F = state.fiches[m], ch = F?.chapters[i];
   if (!ch) { state.chapOpen = null; return chapHome(); }
@@ -889,12 +927,12 @@ function chapPage(m, i) {
   let notions = (ch.maj || []).map((g) => `<h4 class="gh">${g.h}</h4>` + g.items.map((it) => `<div class="it mj" data-it><div class="k"><span class="ref">${it.k}</span></div><p class="t">${it.r}</p></div>`).join("")).join("");
   notions += ch.groups.filter((g) => !isCas(g)).map((g) => `<h4 class="gh">${g.h}</h4>` + g.items.map((it) => ficheItem(it, F.uLabel, m, false)).join("")).join("");
   const cas = ch.groups.filter(isCas);
-  const arts = ACTU.includes(m) ? (bankReady() ? chapArticles(m, ch) : null) : [];
+  const arts = ACTU.includes(m) ? (bankReady() ? chapArticles(m, ch) : null) : [], mun = chapMun(m, ch);
   const sec = (id, t, right = "") => `<h2 class="ch-h" id="${id}">${t}${right ? `<small>${right}</small>` : ""}</h2>`;
-  const nav = [["ch-fil", "Fil rouge", X.fil], ["ch-not", "Notions", 1], ["ch-pg", "Pièges", X.pieges], ["ch-act", "Actu", arts?.length], ["ch-col", "Colleur", qs.length]].filter((x) => x[2]);
+  const nav = [["ch-fil", "Fil rouge", X.fil], ["ch-not", "Notions", 1], ["ch-pg", "Pièges", X.pieges], ["ch-mun", "Munitions", mun.length || arts?.length], ["ch-col", "Colleur", qs.length]].filter((x) => x[2]);
   return `<div class="ch-page" style="--c:${chapCouleur(m)}">
     <button class="read-btn ch-back" data-chback>‹ ${CH_MAT[m]}</button>
-    <div class="ch-kick">${ch.k}</div><h1 class="ch-t">${ch.title}</h1><p class="lead">${ch.sub}</p>
+    <header class="ch-hero"><div class="ch-kick">${CH_MAT[m]} · ${ch.k}</div><h1 class="ch-t">${ch.title}</h1><p>${ch.sub}</p></header>
     <div class="chips">${nav.map(([id, t]) => `<a class="chip" href="#${id}" data-chjump="${id}">${t}</a>`).join("")}</div>
     ${X.fil ? sec("ch-fil", "Le chapitre en 1 minute") + `<ol class="ch-fil">${X.fil.map((l) => `<li>${l}</li>`).join("")}</ol>` : ""}
     ${sec("ch-not", "Les notions")}
@@ -905,7 +943,9 @@ function chapPage(m, i) {
       ${cas.length ? `<details class="corr ch-cas"><summary>Cas pratiques types (${cas.reduce((n, g) => n + g.items.length, 0)})</summary>${cas.map((g) => `<h4 class="gh">${g.h}</h4>` + g.items.map((it) => ficheItem(it, F.uLabel, m, false)).join("")).join("")}</details>` : ""}
     </div>
     ${X.pieges ? sec("ch-pg", "Les pièges") + X.pieges.map(([t, x]) => `<div class="ch-pg"><b>${t}</b><p>${x}</p></div>`).join("") : ""}
-    ${arts === null ? sec("ch-act", "L'actu à placer") + loading("Chargement des actus…") : arts.length ? sec("ch-act", "L'actu à placer", `${arts.length}`) + `<p class="lead">Retiens-en 2 ou 3, avec la date. Une notion sans exemple récent, c'est des points perdus.</p>` + arts.map(actuMini).join("") : ""}
+    ${mun.length || arts?.length ? sec("ch-mun", "Tes munitions", mun.length ? `${mun.length}` : "") + `<p class="lead">${{ droit: "Les arrêts et affaires à citer", eco: "Les chiffres et actus à placer en QRA", mgmt: "Les entreprises à citer en application" }[m] || "À placer en copie"}. Retiens-en 2 ou 3, avec la date.</p>`
+      + `<div class="muns">${mun.map(munLine).join("")}</div>`
+      + (arts === null ? "" : arts.length ? `<details class="corr ch-cas"><summary>Les articles complets (${arts.length})</summary>${arts.map(actuMini).join("")}</details>` : "") : ""}
     ${qs.length ? sec("ch-col", "Le colleur te demande…", `${sus}/${qs.length} sues`) + `<p class="lead">Réponds à voix haute <b>avant</b> d'ouvrir. Ce que tu rates part dans ton carnet d'erreurs.</p>
       <div class="ch-qs">${qs.map((q, j) => `<details class="ch-q" data-s="${S[q.id] || ""}" ${state.chapQ1 === q.id ? "open" : ""}><summary><span>${j + 1}. ${esc(q.q)}</span><em>${S[q.id] === "ok" ? "su" : S[q.id] === "ko" ? "à revoir" : ""}</em></summary>
         <div class="expl">${esc(q.rep)}</div><div class="flash-btns"><button class="choice ko" data-colq="${q.id}" data-v="ko">✗ Raté</button><button class="choice ok" data-colq="${q.id}" data-v="ok">✓ Je l'avais</button></div></details>`).join("")}</div>
@@ -920,6 +960,8 @@ function chapRecherche(q) {
     (ch.maj || []).forEach((g) => g.items.forEach((it) => { if (norm(it.k + " " + it.r).includes(q)) out.push({ m, i, ch, k: it.k, t: it.r }); }));
     ch.groups.forEach((g) => g.items.forEach((it) => { if (norm([it.k, it.a, it.th, it.t, it.pd, it.f, it.c].join(" ")).includes(q)) out.push({ m, i, ch, k: it.k, a: it.a, t: it.th || it.t || it.pd || it.c, tex: m === "maths" }); }));
   }));
+  ["droit", "eco", "mgmt"].forEach((m) => (state.mun?.[m] || []).forEach((x) => { const i = (state.fiches[m]?.chapters || []).findIndex((c) => c.k === x.ch);
+    if (i >= 0 && norm(x.k + " " + x.r).includes(q)) out.push({ m, i, ch: state.fiches[m].chapters[i], k: "🎯 " + esc(x.k), t: esc(x.r) }); }));
   if (Array.isArray(state.bank)) state.bank.filter((a) => ACTU.includes(a.rub) && norm([a.titre, a.copie, ...(a.notions || [])].join(" ")).includes(q)).slice(0, 15).forEach((a) => arts.push(a));
   return title("Notions", `${out.length}`) + (out.slice(0, 40).map((r) => `<a href="#" class="ch-res" data-chopen="${r.m}.${r.i}" style="--c:${chapCouleur(r.m)}"><span class="ch-kick">${CH_MAT[r.m]} · ${r.ch.k}</span><b>${r.k}${r.a ? ` <small>${r.a}</small>` : ""}</b><span class="${r.tex ? "tex" : ""}">${r.t || ""}</span></a>`).join("") || `<p class="lead">Aucune notion.</p>`)
     + title("Articles", Array.isArray(state.bank) ? `${arts.length}` : "…") + (arts.map(actuMini).join("") || `<p class="lead">${Array.isArray(state.bank) ? "Aucun article." : "Chargement…"}</p>`);
@@ -955,6 +997,7 @@ function chapHome() {
   return search + chips + cards + title("Outils") + `<div class="chips wrap">
     <button class="chip" data-sub="chap:kholle">🎤 Mode khôlle</button>
     <button class="chip" data-sub="chap:erreurs">📒 Carnet d'erreurs${E ? ` <small>${E}</small>` : ""}</button>
+    ${state.mun?.[m]?.length ? `<button class="chip" data-sub="chap:mun">🎯 Munitions <small>${state.mun[m].length}</small></button>` : ""}
     ${m !== "maths" ? `<button class="chip" data-sub="chap:theo">${m === "droit" ? "Toutes les majeures" : "Toutes les théorisations"}</button>` : ""}
     <button class="chip" data-goto="actu:exemples">Tous les articles</button></div>`;
 }
@@ -964,6 +1007,7 @@ function chapitres() {
   const s = state.sub.chap, m = CH_MAT[state.chapMat] && state.chapMat !== "langues" ? state.chapMat : "eco";
   if (s === "kholle" || s === "erreurs") return `<button class="read-btn ch-back" data-chback>‹ Chapitres</button>` + (s === "kholle" ? kholle() : erreurs());
   if (s === "theo") return chapTheo(m);
+  if (s === "mun" && state.mun?.[m]) return munPage(m);
   if (state.chapOpen) { const [cm, ci] = state.chapOpen.split("."); return chapPage(cm, +ci); }
   return chapHome();
 }
@@ -1150,9 +1194,9 @@ function vocab() {
 function langues() {
   const s = state.sub.langues, wd = wdIdx(today());
   if (s === "vocab" && !Array.isArray(state.bank)) loadBank();
-  const body = s === "vocab" ? vocab() : !state.ed ? loading("Pas d'édition disponible.") : s === "pieges" ? pieges() : trous();
+  const body = s === "vocab" ? vocab() : s === "mun" ? munLangues() : !state.ed ? loading("Pas d'édition disponible.") : s === "pieges" ? pieges() : trous();
   const seanceTxt = wd === 0 ? "Lundi soir : anglais, 25 min." : wd === 3 ? "Jeudi soir : espagnol, 20 min." : "Séances : anglais le lundi soir (25 min), espagnol le jeudi soir (20 min).";
-  return subtabs("langues", { vocab: "1. Vocabulaire", trous: "2. Texte à trous", pieges: "3. Grammaire" }) +
+  return subtabs("langues", { vocab: "Vocabulaire", trous: "Texte à trous", pieges: "Grammaire", mun: "🎯 Munitions" }) +
     `<p class="lead"><b style="color:var(--ink)">${seanceTxt}</b> Dans l'ordre : vocabulaire d'abord, puis le texte à trous, puis la grammaire s'il te reste du temps.</p>` + body;
 }
 

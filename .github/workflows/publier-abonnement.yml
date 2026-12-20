@@ -1,0 +1,52 @@
+name: Publier l'édition rédigée via l'abonnement Claude
+
+# La tâche planifiée Claude Code pousse edition/reponse.json sur une branche claude/…
+# Ce workflow vérifie la réponse, l'écrit sur main, republie le site et supprime la branche.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["edition/reponse.json"]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: edition
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Récupérer la réponse rédigée
+        run: |
+          git fetch --depth=1 origin "$GITHUB_SHA"
+          git show "$GITHUB_SHA:edition/reponse.json" > "$RUNNER_TEMP/reponse.json"
+
+      - name: Vérifier et écrire l'édition
+        run: node scripts/update.mjs --publier "$RUNNER_TEMP/reponse.json"
+
+      - name: Enregistrer sur main
+        run: |
+          git config user.name "journal-bot"
+          git config user.email "journal-bot@users.noreply.github.com"
+          git add public/data
+          git diff --cached --quiet || git commit -m "Édition du $(date -u +%F) (abonnement Claude)"
+          git push origin HEAD:main
+
+      - name: Republier le site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run daily.yml --ref main -f deployer_seulement=true
+
+      - name: Supprimer la branche de la tâche
+        run: git push origin --delete "$GITHUB_REF_NAME" || true

@@ -2,8 +2,13 @@ name: Édition quotidienne
 
 on:
   schedule:
-    - cron: "30 4 * * *"   # tous les jours à 4h30 UTC (5h30 l'hiver / 6h30 l'été à Paris)
+    - cron: "30 3 * * *"   # 3h30 UTC (4h30 Paris l'hiver) : laisse le temps à la tâche Claude de 5h17 (Paris)
   workflow_dispatch:         # bouton « Run workflow » pour lancer à la main
+    inputs:
+      deployer_seulement:
+        description: "Republier le site sans générer d'édition"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -32,25 +37,31 @@ jobs:
       - run: npm install --no-audit --no-fund
 
       - name: Indicateurs clés (PIB, dette, inflation…)
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && !inputs.deployer_seulement
         continue-on-error: true
         run: node scripts/indicators.mjs
 
       # Génère l'édition (sauf lors d'un simple push de code)
       - name: Générer l'édition du jour
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && !inputs.deployer_seulement
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
         continue-on-error: true
-        run: node scripts/update.mjs
+        # Avec une clé API : édition générée ici (payant).
+        # Sans clé : on collecte seulement les articles (gratuit) ; la tâche planifiée
+        # Claude Code (abonnement Claude) rédige l'édition vers 5h17 (heure de Paris) et la publie.
+        run: |
+          if [ -n "$ANTHROPIC_API_KEY" ] && node scripts/update.mjs; then exit 0; fi
+          # pas de clé, ou API en échec (crédit épuisé…) : on prépare la rédaction par l'abonnement
+          node scripts/update.mjs --collecter
 
       - name: Enregistrer l'édition dans le dépôt
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && !inputs.deployer_seulement
         run: |
           git config user.name "journal-bot"
           git config user.email "journal-bot@users.noreply.github.com"
-          git add public/data
+          git add public/data edition
           git diff --cached --quiet || git commit -m "Édition du $(date -u +%F)"
           git push
 

@@ -1,0 +1,913 @@
+{
+ "maj": "2026-12-20",
+ "droit": [
+  {
+   "ch": "T1 · C1",
+   "k": "Cass. soc., 2 oct. 2001, Nikon",
+   "r": "L'employeur ne peut pas lire les messages perso du salarié, même envoyés depuis l'ordi du boulot."
+  },
+  {
+   "ch": "T1 · C1",
+   "k": "CEDH, 5 sept. 2017, Bărbulescu",
+   "r": "Surveiller les messages d'un salarié : il doit être prévenu avant, et la mesure doit rester proportionnée."
+  },
+  {
+   "ch": "T1 · C1",
+   "k": "CEDH, 17 oct. 2019, López Ribalda",
+   "r": "Caméras cachées admises dans un supermarché : vols importants soupçonnés, surveillance courte, donc proportionnée."
+  },
+  {
+   "ch": "T1 · C1",
+   "k": "Restaurateurs et vidéosurveillance",
+   "r": "Des restaurateurs publient les images des clients partis sans payer : atteinte à l'image et à la vie privée (art. 9).",
+   "d": "2026-12-01",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/restaurants-ils-partent-sans-payer_8310129.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Cass. ch. mixte, 24 mai 1975, Jacques Vabre",
+   "r": "Taxe sur le café soluble importé des Pays-Bas : la loi de 1966, contraire au traité de Rome, est écartée."
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "CE Ass., 20 oct. 1989, Nicolo",
+   "r": "Le Conseil d'État accepte enfin d'écarter une loi postérieure contraire à un traité (élections européennes)."
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "CJCE, 15 juil. 1964, Costa c/ ENEL",
+   "r": "Primauté du droit européen : une loi nationale, même postérieure, ne peut pas le contredire."
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "CC, 28 mai 2010 : 1re QPC",
+   "r": "Pensions « cristallisées » des anciens combattants des ex-colonies : loi abrogée, la QPC fait ses preuves."
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Fin du « devoir conjugal »",
+   "r": "Le Parlement modifie le Code civil après une condamnation de la France par la CEDH : le contrôle de conventionnalité en vrai.",
+   "d": "2026-12-17",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/17/le-parlement-met-fin-au-devoir-conjugal-et-inscrit-dans-le-code-civil-que-le-mariage-n-implique-aucune-obligation-d-avoir-des-relations-sexuelles_6822565_823448.html"
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Remorqueurs et Commission européenne",
+   "r": "Procédure d'infraction contre la France sur le pavillon national : le droit de l'UE s'impose à la loi.",
+   "d": "2026-12-05",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "T1 · C3",
+   "k": "Cass. Ass. plén., 7 janv. 2011",
+   "r": "Enregistrements téléphoniques clandestins écartés devant l'Autorité de la concurrence : preuve déloyale."
+  },
+  {
+   "ch": "T1 · C3",
+   "k": "Affaire libyenne : appel puis cassation",
+   "r": "Sarkozy condamné en appel le 30/11/2026 et pourvoi annoncé : les 3 degrés de juridiction en direct.",
+   "d": "2026-11-30",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-affaire-du-financement-libyen-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-d-emprisonnement-ferme-souhaite-se-pourvoir-en-cassation-selon-ses-avocats_6816615_3224.html"
+  },
+  {
+   "ch": "T1 · C3",
+   "k": "Airbags Takata : médiation contestée",
+   "r": "Accord de médiation avec Stellantis jugé moins favorable que ce qu'a imposé un juge italien : limite des modes alternatifs.",
+   "d": "2026-12-18",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/argent/article/2026/12/18/airbags-takata-l-accord-de-mediation-conteste_6822870_1657007.html"
+  },
+  {
+   "ch": "T1 · C3",
+   "k": "Lanceuse d'alerte : cassation",
+   "r": "La Cour de cassation (10/11/2026) casse l'arrêt d'appel et renvoie : elle juge le droit, pas les faits.",
+   "d": "2026-11-18",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/politique/article/2026/11/18/le-rejet-du-statut-de-lanceuse-d-alerte-de-l-ex-directrice-nationale-du-regime-de-garantie-des-salaires-annule-par-la-cour-de-cassation_6813189_823448.html"
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "CC, 16 janv. 1982, Nationalisations",
+   "r": "La liberté d'entreprendre a valeur constitutionnelle (art. 4 DDHC)."
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "Autorité de la concurrence, 2020 : Apple",
+   "r": "Amende de 1,1 Md€ contre Apple (ententes avec ses grossistes), record en France à l'époque."
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "Autorité de la concurrence, 2014 : cartel de l'hygiène",
+   "r": "951 M€ d'amende pour une entente sur les prix des produits d'hygiène et d'entretien (Colgate, Henkel, Unilever…)."
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "Commission, 2017 : Google Shopping",
+   "r": "2,42 Md€ pour abus de position dominante : Google favorisait son propre comparateur de prix (confirmé par la CJUE en 2024)."
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "Rachat de SFR",
+   "r": "Bouygues, Free et Orange se partagent SFR : contrôle des concentrations et marché pertinent à surveiller.",
+   "d": "2026-12-19",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html"
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "Matelas chinois à moins de 100 €",
+   "r": "Les fabricants européens crient à la concurrence déloyale : distinguer prix bas légal et faute (art. 1240).",
+   "d": "2026-12-04",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/il-y-a-quelque-chose-qui-ne-va-pas-des-matelas-chinois-vendus-a-des-prix-imbattables-font-polemique_8314890.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "T2 · C2",
+   "k": "Castel : guerre de pouvoir",
+   "r": "Holdings, fonds et trusts : la structure capitalistique protège le DG face à l'héritière.",
+   "d": "2026-11-22",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/11/22/au-sein-du-geant-des-boissons-castel-une-crise-de-gouvernance-amplifiee-par-une-architecture-complexe-de-holdings-de-fonds-et-de-trusts_6814144_3234.html"
+  },
+  {
+   "ch": "T2 · C2",
+   "k": "L'Oréal et EssilorLuxottica chez Armani",
+   "r": "Les deux groupes prennent 12 % du capital d'Armani : entrée au capital d'une société de capitaux.",
+   "d": "2026-12-16",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/16/l-oreal-et-essilorluxottica-entrent-au-capital-d-armani_6822271_3234.html"
+  },
+  {
+   "ch": "T2 · C2",
+   "k": "Loi du 14 février 2022",
+   "r": "L'entrepreneur individuel a deux patrimoines séparés d'office : fini l'EIRL pour les nouveaux."
+  }
+ ],
+ "eco": [
+  {
+   "ch": "Intro",
+   "k": "Nobel d'économie",
+   "r": "Tirole (2014, régulation), Duflo (2019, expérimental), Kahneman (2002, biais) : 3 noms qui datent ta copie."
+  },
+  {
+   "ch": "Intro",
+   "k": "Tirole sur la réindustrialisation",
+   "r": "Tribune : l'argent public doit viser l'innovation de rupture, pas réindustrialiser à tout prix.",
+   "d": "2026-12-04",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/04/jean-tirole-et-karine-van-der-straeten-la-reindustrialisation-n-est-pas-un-objectif-en-soi_6818184_3232.html"
+  },
+  {
+   "ch": "T1 · C1",
+   "k": "Croissance 2025",
+   "r": "+0,9 % en France (ton poly)."
+  },
+  {
+   "ch": "T1 · C1",
+   "k": "Récession technique 2026",
+   "r": "PIB en baisse sur les 3 premiers trimestres 2026 selon l'Insee.",
+   "d": "2026-11-27",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/croissance/un-calcul-technique-qui-illustre-un-decrochage-economique-que-signifie-l-annonce-de-l-entree-en-recession-de-la-france_8303169.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "T1 · C1",
+   "k": "Insee, décembre 2026",
+   "r": "Seulement +0,1 % de croissance prévu au T1 et au T2 2027 : « morosité persistante ».",
+   "d": "2026-12-16",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/croissance/l-insee-prevoit-une-morosite-persistante-pour-l-economie-francaise-debut-2027_8332569.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "T1 · C1",
+   "k": "OCDE, décembre 2026",
+   "r": "Croissance mondiale 2026 relevée à 3,2 %, celle de la France abaissée.",
+   "d": "2026-12-04",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/croissance/l-ocde-releve-sa-prevision-de-croissance-mondiale-pour-2026-mais-l-abaisse-pour-la-france_8314209.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "T1 · C1",
+   "k": "Limite du PIB",
+   "r": "Le travail domestique vaudrait 15 à 70 % du PIB selon la méthode : il n'est pas compté."
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Tissu productif concentré",
+   "r": "~300 grandes entreprises = 32 % de la VA ; près de 5 millions de microentreprises = 19 % (2023)."
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Tertiarisation",
+   "r": "76,6 % de l'emploi dans le tertiaire en 2024."
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Désindustrialisation",
+   "r": "Industrie manufacturière = 10,4 % de la VA fin 2024 ; plus de 3 000 usines fermées depuis 2009.",
+   "d": "2026-11-20",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/11/20/comment-la-france-a-echoue-a-enrayer-sa-desindustrialisation-plus-de-3-000-usines-ont-ferme-depuis-2009_6813580_3234.html"
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Ford quitte Cologne (2028)",
+   "r": "L'Allemagne jugée « pays le plus cher du monde » pour produire des voitures : même le Mittelstand décroche.",
+   "d": "2026-12-02",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/02/ford-ferme-son-usine-historique-de-cologne-en-allemagne_6817494_3234.html"
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Ouverture",
+   "r": "Taux de couverture de la France : 98,6 % en 2025 (on importe plus qu'on exporte)."
+  },
+  {
+   "ch": "T1 · C3",
+   "k": "Livret A 2026",
+   "r": "Près de 10 Md€ de retraits nets, pire année depuis 2008 : les ménages désépargnent.",
+   "d": "2026-11-24",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/votre-argent/livret-a/la-baisse-de-l-encours-du-livret-a-en-2026-est-un-signal-reel-de-la-baisse-du-pouvoir-d-achat-des-francais-explique-un-economiste_8297811.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "T1 · C3",
+   "k": "BCE, décembre 2026",
+   "r": "3e hausse de l'année, taux à 2,75 % pour contenir l'inflation, au risque de freiner l'activité.",
+   "d": "2026-12-17",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/17/en-europe-en-rehaussant-les-taux-la-bce-prend-le-risque-d-etouffer-peu-a-peu-l-economie-on-dirait-don-quichotte-qui-se-bat-contre-les-moulins-a-vent_6822585_3234.html"
+  },
+  {
+   "ch": "T1 · C3",
+   "k": "Budget 2027",
+   "r": "Près de 60 Md€ d'économies pour ramener le déficit public à 5 % du PIB.",
+   "d": "2026-12-18",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "T1 · C3",
+   "k": "Euro numérique",
+   "r": "La BCE présente espèces et euro numérique comme « deux faces d'une même pièce ».",
+   "d": "2026-11-10",
+   "src": "BCE",
+   "lien": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261110~9422461bad.en.html"
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "SMIC au 1er déc. 2026",
+   "r": "+1,6 %, 1 502 € net : prix plancher fixé par l'État sur le marché du travail.",
+   "d": "2026-12-01",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/tous-les-mois-on-se-prive-de-plus-en-plus-que-change-l-augmentation-du-smic_8308086.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "Encadrement des loyers",
+   "r": "Prolongé de 2 ans fin 2026 : prix plafond, critiqué par la Cour des comptes.",
+   "d": "2026-11-20",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/encadrement-des-loyers-est-ce-que-ca-fonctionne_8292497.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "Prix près des bons collèges",
+   "r": "+12 % au m² en moyenne : le prix intègre l'info sur la qualité (Hayek).",
+   "d": "2026-12-07",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/pouvoir-achat/logement/info-franceinfo-habiter-pres-d-un-college-public-repute-coute-en-moyenne-12-plus-cher-au-m2_8199326.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "Seconde main à Shanghaï",
+   "r": "Les jeunes Chinois lâchent le luxe neuf : l'effet Veblen recule quand le revenu baisse.",
+   "d": "2026-11-27",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/11/27/a-shanghai-le-boom-de-la-seconde-main-bouscule-le-marche-du-luxe_6815800_3234.html"
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "Contribution des grandes entreprises",
+   "r": "Même le Sénat de droite vote 5 Md€ demandés aux grandes boîtes : capitalisme mixte.",
+   "d": "2026-11-25",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/politique/article/2026/11/26/budget-2027-le-senat-approuve-l-effort-de-cinq-milliards-d-euros-demande-aux-grandes-entreprises_6815197_823448.html"
+  }
+ ],
+ "mgmt": [
+  {
+   "ch": "C1",
+   "k": "Danone, 1re société à mission cotée (2020)",
+   "r": "Raison d'être inscrite dans les statuts (loi PACTE)… et Emmanuel Faber évincé un an plus tard par les actionnaires."
+  },
+  {
+   "ch": "C1",
+   "k": "Kodak",
+   "r": "Invente l'appareil photo numérique en 1975 mais le délaisse pour protéger l'argentique : biais et rationalité limitée."
+  },
+  {
+   "ch": "C1",
+   "k": "Air France-KLM devient Aravel Group",
+   "r": "La holding change de nom pour porter la croissance du groupe : décision stratégique de niveau corporate.",
+   "d": "2026-12-03",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/03/pourquoi-air-france-klm-change-de-nom-et-devient-aravel-group_6817945_3234.html"
+  },
+  {
+   "ch": "C2",
+   "k": "Rana Plaza (2013)",
+   "r": "Plus de 1 100 morts au Bangladesh chez des sous-traitants textiles, d'où la loi française sur le devoir de vigilance (2017)."
+  },
+  {
+   "ch": "C2",
+   "k": "Patagonia (2022)",
+   "r": "Le fondateur cède l'entreprise à un trust et une ONG : les profits vont au climat. RSE au sommet de la pyramide de Carroll."
+  },
+  {
+   "ch": "C2",
+   "k": "Nvidia : chute de Jensen Huang",
+   "r": "PDG poussé à la démission, contrôles internes défaillants : le conseil d'administration reprend la main (gouvernance).",
+   "d": "2026-12-05",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html"
+  },
+  {
+   "ch": "C2",
+   "k": "Airbus à Cornebarrieu",
+   "r": "Projet d'usine qui divise les riverains : une partie prenante qui peut bloquer la stratégie.",
+   "d": "2026-12-19",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html"
+  },
+  {
+   "ch": "C2",
+   "k": "Enjoué",
+   "r": "15 000 jouets reconditionnés par an et 50 anciens chômeurs embauchés : RSE et ESS.",
+   "d": "2026-11-21",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/entreprises/reportage-on-fait-meme-des-shampoings-aux-barbie-a-l-approche-de-noel-des-jouets-sont-recycles-puis-revendus-moitie-prix-a-villeurbanne_8292893.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "C3",
+   "k": "Amazon dans les produits frais",
+   "r": "Nouvel entrant puissant sur un marché dont le CA a été multiplié par 4 en 10 ans.",
+   "d": "2026-12-18",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/les-plateformes-se-battent-sur-le-marche-de-la-livraison-de-produits-frais-a-domicile_8335824.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "C3",
+   "k": "Négociations commerciales annuelles",
+   "r": "Industriels contre grande distribution jusqu'à fin février : pouvoir de négociation des clients (Porter).",
+   "d": "2026-12-01",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/commerce/les-negociations-debutent-entre-industriels-et-grandes-enseignes-et-elles-risquent-d-etre-intenses_8308110.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "C3",
+   "k": "SK Hynix et TSMC",
+   "r": "Près d'1/5 de leurs revenus vient de Nvidia : un client trop puissant, ils diversifient.",
+   "d": "2026-12-06",
+   "src": "Financial Times",
+   "lien": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1"
+  },
+  {
+   "ch": "C3",
+   "k": "ASML et la guerre des puces",
+   "r": "Les restrictions américaines menacent ses ventes en Chine : le P (politique) du PESTEL.",
+   "d": "2026-12-01",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html"
+  },
+  {
+   "ch": "C3",
+   "k": "BYD à Hambach",
+   "r": "Produire en Moselle pour contourner les droits de douane européens : franchir une barrière à l'entrée.",
+   "d": "2026-11-26",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/automobile/pourquoi-le-constructeur-chinois-byd-veut-il-s-implanter-en-france-alors-que-le-marche-automobile-europeen-est-en-panne_8299377.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "C4",
+   "k": "Airbus à l'étroit",
+   "r": "9 436 avions à livrer en 10 ans : la capacité de production (ressource tangible) devient le goulot.",
+   "d": "2026-12-19",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html"
+  },
+  {
+   "ch": "C4",
+   "k": "Stellantis à Eisenach",
+   "r": "Usine Opel sous-utilisée qu'il pourrait partager avec un chinois : une ressource devenue faiblesse.",
+   "d": "2026-12-03",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/03/stellantis-pret-a-partager-une-usine-allemande-en-difficulte-avec-un-constructeur-chinois_6817825_3234.html"
+  },
+  {
+   "ch": "C4",
+   "k": "Armor-Lux",
+   "r": "PME bretonne qui décroche une commande d'Air France malgré la concurrence étrangère : compétences distinctives.",
+   "d": "2026-11-13",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/entreprises/la-poste-air-france-les-secrets-de-la-vitalite-du-breton-armor-lux-qui-habille-les-entreprises-francaises_8281685.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "C4",
+   "k": "Amazon contre Walmart",
+   "r": "Des milliards pour livrer plus vite : le délai de livraison, FCS du secteur.",
+   "d": "2026-12-18",
+   "src": "BBC",
+   "lien": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "ch": "C5",
+   "k": "Uber vend des billets de train",
+   "r": "Sortir du VTC pour devenir une appli à tout faire : diversification et écosystème.",
+   "d": "2026-11-28",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/replay-radio/nouveau-monde/vente-de-billets-de-train-la-strategie-d-uber-pour-devenir-incontournable_8281853.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "C5",
+   "k": "Orange revend OCS à Canal+",
+   "r": "Recentrage sur le métier d'opérateur (ton poly)."
+  },
+  {
+   "ch": "C5",
+   "k": "Bricolage à petits prix",
+   "r": "Marché en berne depuis 3 ans, les enseignes et Lidl cassent les prix : domination par les coûts.",
+   "d": "2026-11-11",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/bricolage-face-a-la-baisse-des-ventes-les-enseignes-misent-sur-les-petits-prix_8277962.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "C5",
+   "k": "Malongo se relocalise",
+   "r": "5 M€ investis en Vendée pour fabriquer ses machines : jouer le made in France plutôt que le prix.",
+   "d": "2026-11-12",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/entreprises/ca-va-dynamiser-et-faire-revenir-les-jeunes-se-relocaliser-en-vendee-le-pari-gagnant-de-malongo_8279435.html#xtor=RSS-3-%5Beconomie%5D"
+  }
+ ],
+ "langues": {
+  "en": [
+   {
+    "t": "Economy & cost of living",
+    "vocab": [
+     [
+      "growth",
+      "croissance"
+     ],
+     [
+      "downturn",
+      "ralentissement"
+     ],
+     [
+      "cost of living",
+      "coût de la vie"
+     ],
+     [
+      "wages",
+      "salaires"
+     ],
+     [
+      "to hike rates",
+      "relever les taux"
+     ]
+    ],
+    "ex": [
+     {
+      "r": "Australia: wages are rising at their fastest pace since 2023, yet prices are rising even faster.",
+      "d": "2026-11-18",
+      "src": "The Guardian",
+      "lien": "https://www.theguardian.com/australia-news/2026/nov/18/wages-grow-at-fastest-pace-since-2023-but-prices-are-climbing-even-more-quickly"
+     },
+     {
+      "r": "Wall Street expects corporate earnings growth to halve next year.",
+      "d": "2026-11-18",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/74fdac03-bd9b-4e68-9e6e-dc023eb47be9?syn-25a6b1a6=1"
+     },
+     {
+      "r": "Australia's unemployment rate rose to 4.9 %, its highest in five years.",
+      "d": "2026-11-19",
+      "src": "The Guardian",
+      "lien": "https://www.theguardian.com/business/2026/nov/19/unemployment-rate-jumps-highest-level-five-years-job-figures"
+     }
+    ]
+   },
+   {
+    "t": "Brexit & Europe",
+    "vocab": [
+     [
+      "to rejoin",
+      "réintégrer"
+     ],
+     [
+      "single market",
+      "marché unique"
+     ],
+     [
+      "youth mobility",
+      "mobilité des jeunes"
+     ],
+     [
+      "trade deal",
+      "accord commercial"
+     ],
+     [
+      "summit",
+      "sommet"
+     ]
+    ],
+    "ex": [
+     {
+      "r": "PM Andy Burnham: « the Brexit we were given has not worked ».",
+      "d": "2026-11-16",
+      "src": "BBC",
+      "lien": "https://www.bbc.co.uk/news/articles/crp3e1n5kezpo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "r": "A UK–EU youth mobility scheme was expected to be approved at the summit.",
+      "d": "2026-11-20",
+      "src": "BBC",
+      "lien": "https://www.bbc.co.uk/news/articles/c623j4kpg94go?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "r": "Tony Blair: the UK should only rejoin the EU if the EU gets serious about innovation.",
+      "d": "2026-11-21",
+      "src": "BBC",
+      "lien": "https://www.bbc.co.uk/news/articles/c893r4923wngo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "t": "Tech & AI",
+    "vocab": [
+     [
+      "data centre",
+      "centre de données"
+     ],
+     [
+      "chipmaker",
+      "fabricant de puces"
+     ],
+     [
+      "bubble",
+      "bulle"
+     ],
+     [
+      "IPO (initial public offering)",
+      "introduction en Bourse"
+     ],
+     [
+      "bear market",
+      "marché baissier"
+     ]
+    ],
+    "ex": [
+     {
+      "r": "Trump threatened a « huge » tax on US firms building data centres abroad.",
+      "d": "2026-11-20",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/ae564e09-eb0d-42c6-b61f-50a4e61d0240?syn-25a6b1a6=1"
+     },
+     {
+      "r": "SK Hynix and TSMC get nearly a fifth of their revenue from Nvidia and want to cut that dependence.",
+      "d": "2026-12-06",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1"
+     },
+     {
+      "r": "US tech stocks entered a bear market.",
+      "d": "2026-11-20",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/9f3c6ed6-c08f-4710-9683-ee2f5eb25841?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "t": "Business & corporate governance",
+    "vocab": [
+     [
+      "board of directors",
+      "conseil d'administration"
+     ],
+     [
+      "shareholder",
+      "actionnaire"
+     ],
+     [
+      "CEO",
+      "PDG"
+     ],
+     [
+      "to step down",
+      "démissionner"
+     ],
+     [
+      "internal controls",
+      "contrôles internes"
+     ]
+    ],
+    "ex": [
+     {
+      "r": "Nvidia's board ruled out reinstating Jensen Huang despite strong results.",
+      "d": "2026-11-18",
+      "src": "BBC",
+      "lien": "https://www.bbc.co.uk/news/articles/cm2kl50vkwkdo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "r": "Amazon and Walmart are pouring billions into faster delivery.",
+      "d": "2026-12-18",
+      "src": "BBC",
+      "lien": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "r": "UK discount chain Poundland sought protection from creditors while looking for a buyer.",
+      "d": "2026-11-11",
+      "src": "BBC",
+      "lien": "https://www.bbc.co.uk/news/videos/cm4gndjd4nnno?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "t": "Work & jobs",
+    "vocab": [
+     [
+      "unemployment",
+      "chômage"
+     ],
+     [
+      "to hire",
+      "embaucher"
+     ],
+     [
+      "layoffs",
+      "licenciements"
+     ],
+     [
+      "low fire, low hire",
+      "peu de licenciements, peu d'embauches"
+     ],
+     [
+      "productivity",
+      "productivité"
+     ]
+    ],
+    "ex": [
+     {
+      "r": "A « low fire, low hire » labour market is holding back productivity.",
+      "d": "2026-11-15",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/44c1fdc6-bc51-46e5-8a7c-c10096a25496?syn-25a6b1a6=1"
+     },
+     {
+      "r": "UK: a report wants to get a million young people out of inactivity and back to work.",
+      "d": "2026-11-17",
+      "src": "franceinfo",
+      "lien": "https://www.franceinfo.fr/monde/royaume-uni/les-entreprises-doivent-accorder-la-priorite-aux-jeunes-le-royaume-uni-veut-remettre-au-travail-un-million-de-jeunes-sans-emploi_8286671.html#xtor=RSS-3-%5Beconomie%5D"
+     },
+     {
+      "r": "Nearly 4 in 10 French employers already use or test AI.",
+      "d": "2026-11-17",
+      "src": "franceinfo",
+      "lien": "https://www.franceinfo.fr/economie/emploi/selon-france-travail-pres-de-4-employeurs-sur-10-utilisent-ou-testent-l-ia-70-d-entre-eux-attendent-que-leurs-salaries-fassent-de-meme_8285537.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   }
+  ],
+  "es": [
+   {
+    "t": "Vivienda",
+    "vocab": [
+     [
+      "la vivienda",
+      "le logement"
+     ],
+     [
+      "el alquiler",
+      "le loyer"
+     ],
+     [
+      "el desahucio",
+      "l'expulsion"
+     ],
+     [
+      "el inquilino",
+      "le locataire"
+     ],
+     [
+      "regular / construir",
+      "réguler / construire"
+     ]
+    ],
+    "ex": [
+     {
+      "r": "La crisis de la vivienda amenaza el dinamismo económico de España, según la Comisión Europea.",
+      "d": "2026-11-19",
+      "src": "El País",
+      "lien": "https://elpais.com/economia/2026-11-19/menos-consumo-trabas-laborales-y-mas-desigualdad-la-crisis-de-la-vivienda-amenaza-con-enfriar-el-auge-economico-espanol.html"
+     },
+     {
+      "r": "Construir o regular: el debate sobre la vivienda entra en la campaña.",
+      "d": "2026-11-13",
+      "src": "El País",
+      "lien": "https://elpais.com/economia/vivienda/2026-11-13/construir-o-regular-mas-el-debate-de-la-vivienda-entra-en-la-urna-del-29-n.html"
+     },
+     {
+      "r": "Cientos de miles de personas se manifestaron por la vivienda y el poder adquisitivo.",
+      "d": "2026-11-11",
+      "src": "franceinfo",
+      "lien": "https://www.franceinfo.fr/monde/espagne/en-espagne-une-greve-generale-pour-defendre-l-acces-au-logement-et-le-pouvoir-d-achat_8277731.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "t": "Economía y crisis",
+    "vocab": [
+     [
+      "el PIB",
+      "le PIB"
+     ],
+     [
+      "la inflación",
+      "l'inflation"
+     ],
+     [
+      "el paro",
+      "le chômage"
+     ],
+     [
+      "la austeridad",
+      "l'austérité"
+     ],
+     [
+      "el ajuste",
+      "la cure d'économies"
+     ]
+    ],
+    "ex": [
+     {
+      "r": "Chile: el paro llegó al 9,6 % pese a la austeridad del Gobierno de Kast.",
+      "d": "2026-11-19",
+      "src": "BBC Mundo",
+      "lien": "https://www.bbc.com/mundo/watch/cm5y192jyee5o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "r": "Argentina: los precios subieron un 2,2 % en octubre, 26,3 % en diez meses.",
+      "d": "2026-11-12",
+      "src": "El País América",
+      "lien": "https://elpais.com/argentina/2026-11-12/la-inflacion-acelera-en-argentina-por-encima-de-las-expectativas-del-mercado.html"
+     },
+     {
+      "r": "Brasil: el Gobierno de Lula aprobó un ajuste de unos 10.000 millones de dólares.",
+      "d": "2026-11-13",
+      "src": "El País América",
+      "lien": "https://elpais.com/america/2026-11-13/el-gobierno-de-lula-anuncia-un-plan-para-ahorrar-unos-10000-millones-de-gasto-publico.html"
+     }
+    ]
+   },
+   {
+    "t": "Banca y finanzas",
+    "vocab": [
+     [
+      "el banco central",
+      "la banque centrale"
+     ],
+     [
+      "los tipos de interés",
+      "les taux d'intérêt"
+     ],
+     [
+      "el blanqueo",
+      "le blanchiment"
+     ],
+     [
+      "la divisa / el peso",
+      "la devise / le peso"
+     ],
+     [
+      "la sanción",
+      "la sanction"
+     ]
+    ],
+    "ex": [
+     {
+      "r": "España propone a Hernández de Cos para presidir el BCE.",
+      "d": "2026-11-22",
+      "src": "El País",
+      "lien": "https://elpais.com/economia/2026-11-22/tenemos-el-mejor-candidato-asi-lanzo-espana-la-carrera-por-la-presidencia-del-bce.html"
+     },
+     {
+      "r": "Revolut, N26 o Monzo, sancionados por fallos en sus sistemas contra el blanqueo.",
+      "d": "2026-11-22",
+      "src": "El País",
+      "lien": "https://elpais.com/economia/2026-11-22/los-fallos-en-los-sistemas-antiblanqueo-ponen-a-revolut-y-otros-neobancos-en-el-punto-de-mira.html"
+     },
+     {
+      "r": "El peso mexicano cayó por debajo de 19 por dólar, su nivel más bajo desde junio de 2025.",
+      "d": "2026-11-19",
+      "src": "El País América",
+      "lien": "https://elpais.com/mexico/economia/2026-11-19/el-peso-mexicano-cae-por-debajo-de-las-19-unidades-por-dolar-su-peor-nivel-desde-junio-de-2025.html"
+     }
+    ]
+   },
+   {
+    "t": "Trabajo y política",
+    "vocab": [
+     [
+      "el registro horario",
+      "l'enregistrement des heures"
+     ],
+     [
+      "la huelga general",
+      "la grève générale"
+     ],
+     [
+      "las elecciones",
+      "les élections"
+     ],
+     [
+      "el sindicato",
+      "le syndicat"
+     ],
+     [
+      "el Gobierno",
+      "le gouvernement"
+     ]
+    ],
+    "ex": [
+     {
+      "r": "El Gobierno renuncia por ahora al registro horario antes de las elecciones.",
+      "d": "2026-11-18",
+      "src": "El País",
+      "lien": "https://elpais.com/economia/2026-11-18/el-gobierno-entierra-el-registro-horario-pese-a-las-promesas-de-aprobarlo-antes-de-las-elecciones.html"
+     },
+     {
+      "r": "España: una huelga general revela el desfase entre crecimiento y vida cotidiana.",
+      "d": "2026-11-11",
+      "src": "Le Monde",
+      "lien": "https://www.lemonde.fr/international/article/2026/11/11/espagne-une-greve-generale-sur-fond-de-crise-du-logement-et-de-colere-sur-le-pouvoir-d-achat_6809018_3210.html"
+     },
+     {
+      "r": "PSOE y PP endurecen la campaña antes de las elecciones del 29 de noviembre.",
+      "d": "2026-11-15",
+      "src": "El País",
+      "lien": "https://elpais.com/espana/elecciones-generales/2026-11-15/psoe-y-pp-recrudecen-la-pelea-por-el-primer-puesto-en-la-recta-final-hacia-el-29-n.html"
+     }
+    ]
+   },
+   {
+    "t": "Tecnología e IA",
+    "vocab": [
+     [
+      "la inteligencia artificial",
+      "l'IA"
+     ],
+     [
+      "el crecimiento",
+      "la croissance"
+     ],
+     [
+      "el empleo",
+      "l'emploi"
+     ],
+     [
+      "la adopción",
+      "l'adoption"
+     ],
+     [
+      "la década",
+      "la décennie"
+     ]
+    ],
+    "ex": [
+     {
+      "r": "Según el BID, la IA podría sumar un 5,1 % de crecimiento a América Latina en una década.",
+      "d": "2026-11-16",
+      "src": "El País América",
+      "lien": "https://elpais.com/us/2026-11-16/el-bid-calcula-que-latinoamerica-crecera-un-51-mas-en-la-decada-si-logra-subirse-a-la-ola-de-la-ia.html"
+     },
+     {
+      "r": "La caída de Microsoft muestra una economía demasiado dependiente de pocos actores.",
+      "d": "2026-11-13",
+      "src": "El País América",
+      "lien": "https://elpais.com/opinion/2026-11-13/demasiado-vulnerables.html"
+     },
+     {
+      "r": "El lado oscuro del liderazgo de Jensen Huang en Nvidia.",
+      "d": "2026-11-20",
+      "src": "El País América",
+      "lien": "https://elpais.com/us/2026-11-20/amenazas-de-muerte-insultos-y-humillaciones-el-lado-oscuro-del-liderazgo-de-jensen-huang-en-nvidia.html"
+     }
+    ]
+   }
+  ]
+ }
+}

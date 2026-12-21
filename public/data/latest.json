@@ -1,71 +1,70 @@
 {
  "quiz_version": 2,
- "date": "2026-12-20",
- "genere_le": "2026-12-20T04:21:51.299Z",
+ "date": "2026-12-21",
+ "genere_le": "2026-12-21T04:21:41.846Z",
  "modele": "abonnement Claude",
  "notion_du_jour": {
-  "titre": "Marché pertinent",
-  "definition": "Le marché pertinent est le lieu (réel ou virtuel) où se rencontrent l'offre et la demande pour des produits ou services que les clients considèrent comme substituables entre eux. On le délimite selon deux dimensions : les produits (qu'est-ce que le client accepte d'acheter à la place ?) et la zone géographique (où peut-il s'approvisionner ?). C'est la première étape de tout raisonnement en droit de la concurrence : on ne peut pas dire qu'une entreprise est en position dominante, ni mesurer l'effet d'une entente, sans savoir sur quel marché on raisonne. Plus le marché retenu est étroit, plus la part de marché d'une entreprise paraît forte.",
-  "exemple": "Le rachat de SFR par Bouygues Telecom, Free et Orange concerne le marché de la téléphonie mobile et de l'internet en France : c'est sur ce marché (et non sur « les télécoms dans le monde ») qu'on mesure combien d'opérateurs restent en concurrence pour le client français.",
-  "matiere": "Droit"
+  "titre": "Partie prenante",
+  "matiere": "Management",
+  "definition": "Pour R. E. Freeman (1984), une partie prenante est tout individu ou groupe qui peut affecter la réalisation des objectifs de l'entreprise ou être affecté par elle. On distingue les parties prenantes internes (salariés, dirigeants, actionnaires) et externes (clients, fournisseurs, État, collectivités, riverains, associations). Leurs attentes sont souvent contradictoires, et l'entreprise doit arbitrer entre elles. C'est le point de départ de la RSE et de la réflexion sur la gouvernance.",
+  "exemple": "Quand Airbus veut construire une nouvelle usine près de Toulouse, les riverains, les élus locaux et les salariés sont des parties prenantes aux intérêts opposés : emplois et production d'un côté, nuisances et usage des terres de l'autre."
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a63",
+    "id": "a71",
     "theme": "Finances publiques et rôle de l'État",
-    "titre": "Les budgets 2027 de l'État et de la Sécurité sociale définitivement adoptés",
-    "resume": "Le marathon budgétaire est terminé : les budgets de l'État et de la Sécurité sociale pour 2027 ont été définitivement adoptés le vendredi 18 décembre. Le vote final est intervenu après l'examen des dernières motions de censure déposées par la gauche. Selon Le Monde, ces budgets prévoient notamment des économies sur les politiques de l'emploi et une taxation plus forte de certaines indemnités.",
-    "contexte": "Le budget de l'État et celui de la Sécurité sociale décident chaque année de ce que les administrations prélèvent (impôts, cotisations) et de ce qu'elles redistribuent (prestations, services publics). C'est le cœur des opérations de répartition du circuit économique, et un bon révélateur du caractère mixte du capitalisme français.",
+    "titre": "L'IA menace les recettes fiscales des États européens",
+    "resume": "Des experts avertissent les gouvernements européens : si l'automatisation par l'intelligence artificielle remplace de nombreux emplois, les recettes fiscales tirées du travail pourraient fondre. Ils appellent les États à préparer « d'urgence » des solutions pour remplacer ces revenus. Le travail est aujourd'hui une base fiscale centrale (impôts et cotisations sur les salaires).",
+    "contexte": "C'est un cas concret de substitution du capital au travail dans la combinaison productive. Si la valeur ajoutée est de plus en plus produite par des machines, la part qui revient aux salaires baisse, et avec elle ce que l'État prélève dessus.",
     "notions": [
-     "Opérations de répartition",
-     "Capitalisme français : mixte",
-     "Libéralisme / interventionnisme",
-     "Revenu disponible"
+     "Facteurs de production",
+     "Combinaison productive",
+     "Productivité",
+     "Valeur ajoutée"
     ],
-    "copie": "En QRA sur l'économie de marché, cet exemple montre que l'État reste un acteur central en France : il prélève et redistribue une part importante des revenus, ce qui illustre le capitalisme mixte. Tu peux aussi l'utiliser dans le circuit économique : impôts et cotisations font baisser le revenu primaire, les prestations le complètent, d'où le revenu disponible.",
-    "niveau": 1,
-    "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/economie/budget/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes_8336331.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-12-19T09:49:13.000Z",
-    "titre_original": "Les budgets de l'&#xC9;tat et de la S&#xE9;curit&#xE9; sociale pour 2027 d&#xE9;finitivement adopt&#xE9;s"
+    "copie": "En QRA sur la création de richesse, utilise cet exemple pour montrer qu'une hausse de productivité grâce au capital (IA) ne profite pas automatiquement à tous les agents : le partage de la valeur ajoutée change. Bonne accroche aussi pour une question sur les transformations du système productif (numérisation).",
+    "niveau": 2,
+    "source": "Financial Times",
+    "lien": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+    "date": "2026-12-20T05:00:02.000Z",
+    "titre_original": "Europe warned of threat to tax revenues from AI revolution"
    }
   ],
   "droit": [
    {
-    "id": "a68",
-    "theme": "Concurrence et marchés",
-    "titre": "Bouygues Telecom, Free et Orange concluent l'accord final pour racheter SFR",
-    "resume": "Bouygues Telecom, Free et Orange ont conclu un accord final avec Patrick Drahi pour racheter l'opérateur SFR. Cet accord arrive juste après une entente trouvée, au terme de six mois de bras de fer, avec les syndicats de SFR sur le volet social de la vente. Le trio d'acheteurs se partagerait ainsi les activités d'un de leurs concurrents.",
-    "contexte": "Aujourd'hui, quatre grands opérateurs se disputent les clients français. Si SFR est absorbé par ses trois rivaux, le marché pertinent de la téléphonie et de l'internet en France compte un concurrent de moins : c'est exactement le type d'opération que le droit de la concurrence surveille, car moins de concurrents peut vouloir dire moins de pression sur les prix.",
+    "id": "a24",
+    "theme": "Droit des entreprises et des sociétés",
+    "titre": "Serruriers : 60 % des contrôles révèlent des infractions ou anomalies",
+    "resume": "Selon la direction de la répression des fraudes (DGCCRF), environ 60 % des contrôles menés chez les professionnels du dépannage de serrures font apparaître des infractions ou des anomalies. Une enquête de franceinfo décrit des escroqueries et les signaux d'alerte pour les clients. Le secteur est marqué par l'urgence : le client bloqué dehors est en position de faiblesse.",
+    "contexte": "La liberté d'entreprendre permet à chacun d'ouvrir un commerce, mais elle n'est pas absolue. L'État la limite au nom de l'ordre public, notamment pour protéger la partie faible au contrat, ici le consommateur.",
     "notions": [
-     "Marché pertinent",
      "Liberté d'entreprendre",
-     "Abus de position dominante",
-     "Concentration"
+     "Ordre public de protection",
+     "Preuve entre commerçant et particulier (acte mixte)"
     ],
-    "copie": "En veille juridique sur les libertés économiques, c'est un exemple parfait de la tension entre liberté d'entreprendre (racheter une entreprise, c'est l'exercer) et ordre public de direction (protéger la concurrence sur le marché). Accroche possible : « Passer de quatre à trois opérateurs : liberté des entreprises ou menace pour le consommateur ? ».",
-    "niveau": 2,
-    "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
-    "date": "2026-12-19T08:54:10.000Z",
-    "titre_original": "Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR"
+    "copie": "En veille juridique sur les libertés économiques, c'est un exemple récent de contrôle de l'activité des entreprises par l'administration au nom de l'ordre public de protection. En cas pratique, ça te rappelle aussi le régime de l'acte mixte : contre un particulier, le commerçant doit respecter les règles de preuve du Code civil.",
+    "niveau": 1,
+    "source": "franceinfo",
+    "lien": "https://www.franceinfo.fr/economie/fraude/il-a-commence-a-attaquer-avec-la-visseuse-attention-aux-arnaques-avec-les-serruriers_8337867.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-20T19:47:41.000Z",
+    "titre_original": "\"Il a commenc&#xE9; &#xE0; attaquer avec la visseuse\" : attention aux arnaques avec les serruriers"
    }
   ],
   "mgmt": [
    {
-    "id": "a52",
+    "id": "a99",
     "theme": "Gouvernance et parties prenantes",
     "titre": "Airbus veut une nouvelle usine près de Toulouse et divise les riverains",
-    "resume": "Airbus, à l'étroit dans ses sites de l'agglomération toulousaine, veut construire une nouvelle usine à Cornebarrieu, baptisée « Saint-Eloi du futur ». Le géant européen de l'aéronautique doit construire 9 436 avions dans les dix prochaines années et cherche donc à étendre ses capacités. Le projet divise les riverains.",
-    "contexte": "Une entreprise peut avoir un carnet de commandes énorme mais buter sur ses ressources tangibles : terrains, bâtiments, capacité de production. Et étendre ses capacités suppose de composer avec des parties prenantes qui ne sont ni clients ni actionnaires, comme les riverains.",
+    "resume": "Airbus, à l'étroit sur ses sites de l'agglomération toulousaine, doit construire 9 436 avions dans les dix prochaines années. Pour augmenter ses capacités, le groupe veut bâtir une nouvelle usine. Le projet divise les riverains.",
+    "contexte": "Le cas montre une entreprise qui croît sur son métier (spécialisation) et qui doit gérer des parties prenantes externes aux attentes opposées. Une décision d'investissement industriel n'est jamais seulement technique : elle engage la légitimité de l'entreprise sur son territoire.",
     "notions": [
-     "Partie prenante",
-     "Ressources tangibles",
-     "Capacité stratégique",
+     "Partie prenante (Freeman)",
+     "Spécialisation",
+     "Pénétration de marché (Ansoff)",
      "RSE"
     ],
-    "copie": "En étude de cas, applique la méthode TAC : Théorie (une partie prenante, selon Freeman, est tout acteur qui peut affecter ou être affecté par l'entreprise), Application (les riverains de Cornebarrieu sont affectés par la future usine et peuvent freiner le projet), Conclusion (Airbus doit intégrer leurs attentes, sinon son extension de capacité est menacée). Tu peux aussi l'utiliser en diagnostic interne : les sites actuels sont une faiblesse (manque de ressources tangibles) face à une forte demande.",
+    "copie": "En étude de cas : Théorie = Freeman (1984), une partie prenante est un acteur qui affecte ou est affecté par l'entreprise ; Application = les riverains de la future usine Airbus ; Conclusion = Airbus doit intégrer leurs attentes pour garder son ancrage local. Tu peux aussi l'utiliser pour illustrer une stratégie de spécialisation qui exige d'augmenter les capacités.",
     "niveau": 1,
     "source": "Le Monde",
     "lien": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html",
@@ -77,170 +76,170 @@
  "langues": {
   "vocab": [
    {
-    "mot": "spill",
+    "mot": "tax revenue",
     "langue": "en",
-    "traduction": "déversement, fuite (de produit polluant)",
-    "exemple": "The copper mine was ordered to halt work after a toxic spill."
+    "traduction": "recettes fiscales",
+    "exemple": "Automation could erode tax revenue from labour."
    },
    {
-    "mot": "watchdog",
+    "mot": "to game-plan",
     "langue": "en",
-    "traduction": "organisme de contrôle, régulateur",
-    "exemple": "Chile's environmental watchdog suspended the mine's operations for ten days."
+    "traduction": "planifier, préparer une stratégie",
+    "exemple": "Governments must game-plan how to replace lost income."
    },
    {
-    "mot": "to halt",
+    "mot": "house prices",
     "langue": "en",
-    "traduction": "arrêter, suspendre",
-    "exemple": "The company had to halt production while the leak was investigated."
+    "traduction": "prix de l'immobilier",
+    "exemple": "Plunging house prices worry Australian households."
    },
    {
-    "mot": "pensioner",
+    "mot": "lender",
     "langue": "en",
-    "traduction": "retraité",
-    "exemple": "The former prime minister wants to limit spending on pensioners."
+    "traduction": "prêteur, créancier",
+    "exemple": "Lenders are demanding stricter terms from OpenAI."
    },
    {
-    "mot": "el derrame",
+    "mot": "el comercio electrónico",
     "langue": "es",
-    "traduction": "le déversement, la fuite",
-    "exemple": "El derrame en el río Mapocho obligó al Gobierno a decretar la alerta sanitaria."
+    "traduction": "le commerce en ligne",
+    "exemple": "Muchos clientes han migrado al comercio electrónico."
    },
    {
-    "mot": "la empresa minera",
+    "mot": "desplomarse",
     "langue": "es",
-    "traduction": "la compagnie minière",
-    "exemple": "La empresa minera reconoció que no había logrado controlar la emergencia."
+    "traduction": "s'effondrer",
+    "exemple": "Las ventas se desploman en el centro de Bogotá."
    },
    {
-    "mot": "disculparse",
+    "mot": "el robo de datos",
     "langue": "es",
-    "traduction": "s'excuser",
-    "exemple": "Anglo American se disculpó con los habitantes de Santiago."
+    "traduction": "le vol de données",
+    "exemple": "Los robos masivos de datos alimentan las estafas."
    },
    {
-    "mot": "el dispositivo",
+    "mot": "la estafa",
     "langue": "es",
-    "traduction": "l'appareil",
-    "exemple": "Los dispositivos con inteligencia artificial que siempre escuchan se están extendiendo."
+    "traduction": "l'escroquerie, l'arnaque",
+    "exemple": "La industria de estafas es cada vez más sofisticada."
    }
   ],
   "trous": {
    "en": {
-    "texte": "Chile's environmental watchdog has ordered a copper mine owned by Anglo American to suspend operations {1} ten days. The decision came {2} a spill near the capital, Santiago. The company admitted it {3} not yet controlled the emergency and apologised to residents. {4} mining is vital to Chile's economy, the authorities insisted that public health came first. Environmental groups say the firm {5} have acted faster, and they want stricter {6}.",
+    "texte": "Experts have warned European governments that the AI revolution {1} threaten their tax revenues. Today, a large part of public income {2} from taxes on labour. If more jobs {3} automated, states will need new sources of revenue. {4}, they should act now rather than wait. Some economists suggest taxing capital {5} heavily. The debate is likely to grow {6} the coming years.",
     "blancs": [
      {
       "choix": [
-       "since",
-       "during",
-       "for"
+       "is able",
+       "should to",
+       "could"
       ],
       "bonne": 2,
-      "explication": "« for » + durée (pendant dix jours) ; « since » + point de départ."
+      "explication": "Modal « could » + base verbale : possibilité. « should to » n'existe pas."
      },
      {
       "choix": [
-       "after",
-       "before",
-       "until"
+       "come",
+       "is coming of",
+       "comes"
+      ],
+      "bonne": 2,
+      "explication": "Sujet singulier « a large part » → présent simple en -s."
+     },
+     {
+      "choix": [
+       "are",
+       "have",
+       "will"
       ],
       "bonne": 0,
-      "explication": "La suspension arrive après le déversement : « after »."
+      "explication": "Passif au présent après « if » : are + participe passé (are automated)."
      },
      {
       "choix": [
-       "has",
-       "was",
-       "had"
-      ],
-      "bonne": 2,
-      "explication": "Concordance au passé : « admitted that it had not controlled » (pluperfect)."
-     },
-     {
-      "choix": [
-       "Because",
        "Although",
+       "Therefore",
        "Unless"
       ],
       "bonne": 1,
-      "explication": "Concession : bien que la mine soit vitale, la santé passe d'abord."
+      "explication": "Connecteur de conséquence : « therefore » = donc."
      },
      {
       "choix": [
-       "should",
-       "must",
-       "can"
+       "more",
+       "most",
+       "much"
       ],
       "bonne": 0,
-      "explication": "« should have + participe » = reproche sur le passé (aurait dû)."
+      "explication": "Comparatif de l'adverbe « heavily » : more heavily."
      },
      {
       "choix": [
-       "rules",
-       "rulers",
-       "rulings"
+       "in",
+       "at",
+       "on"
       ],
       "bonne": 0,
-      "explication": "« rules » = règles ; « rulers » = dirigeants ; ici on veut des règles plus strictes."
+      "explication": "« in the coming years » : dans les années à venir."
      }
     ]
    },
    "es": {
-    "texte": "Las pulseras con inteligencia artificial que {1} escuchando todo el tiempo se están extendiendo. Una periodista llevó una {2} varias semanas y descubrió que el aparato grababa sus conversaciones privadas. {3} muchos usuarios no lo saben, sus amigos también pueden ser grabados. Los expertos piden que las empresas {4} más transparentes y que la ley {5} mejor la vida privada. {6} ahora, no estamos preparados para las consecuencias.",
+    "texte": "Esta Navidad, las ventas {1} desplomado en el corazón comercial de Bogotá. Muchos clientes {2} migrado a plataformas como Shein y Temu, {3} permiten comprar desde casa y a precios más bajos. Los comerciantes tradicionales {4} preocupados. {5} bajen sus precios, será difícil competir. Algunos piden {6} gobierno medidas de apoyo.",
     "blancs": [
      {
       "choix": [
-       "son",
-       "están",
-       "hay"
+       "se ha",
+       "se han",
+       "han se"
       ],
       "bonne": 1,
-      "explication": "« estar + gérondif » pour une action en cours : « están escuchando »."
+      "explication": "Verbe pronominal au passé composé : se han desplomado (sujet pluriel)."
      },
      {
       "choix": [
-       "desde",
-       "durante",
-       "hacia"
+       "ha",
+       "han",
+       "hayan"
       ],
       "bonne": 1,
-      "explication": "« durante » + durée = pendant plusieurs semaines."
+      "explication": "Sujet pluriel « muchos clientes » → han migrado."
+     },
+     {
+      "choix": [
+       "cuyo",
+       "que",
+       "quien"
+      ],
+      "bonne": 1,
+      "explication": "Relatif sujet pour une chose : que."
+     },
+     {
+      "choix": [
+       "están",
+       "son",
+       "hay"
+      ],
+      "bonne": 0,
+      "explication": "État passager → estar : están preocupados."
      },
      {
       "choix": [
        "Porque",
-       "Sino",
-       "Aunque"
+       "Ya que",
+       "A menos que"
       ],
       "bonne": 2,
-      "explication": "Concession : même si beaucoup l'ignorent, leurs amis peuvent être enregistrés."
+      "explication": "« A menos que » (à moins que) + subjonctif : bajen."
      },
      {
       "choix": [
-       "sean",
-       "son",
-       "están"
+       "del",
+       "al",
+       "a el"
       ],
-      "bonne": 0,
-      "explication": "« pedir que » + subjonctif présent : « que sean »."
-     },
-     {
-      "choix": [
-       "proteja",
-       "protege",
-       "protegerá"
-      ],
-      "bonne": 0,
-      "explication": "Même structure : « pedir que la ley proteja » (subjonctif)."
-     },
-     {
-      "choix": [
-       "Para",
-       "En",
-       "Por"
-      ],
-      "bonne": 2,
-      "explication": "« Por ahora » = pour l'instant, expression figée."
+      "bonne": 1,
+      "explication": "Contraction obligatoire a + el = al."
      }
     ]
    }
@@ -248,186 +247,235 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Faux-ami : « The company wants to control the emergency » : que signifie « control » ici ?",
+    "question": "Faux-ami : « actually » signifie…",
     "choix": [
-     "vérifier",
-     "contrôler une pièce d'identité",
-     "inspecter",
-     "maîtriser"
-    ],
-    "bonne": 3,
-    "explication": "« to control » = maîtriser, avoir sous contrôle. « Vérifier » se dit « to check »."
-   },
-   {
-    "langue": "en",
-    "question": "Choisis la bonne forme : « Budgets for 2027 ___ adopted last Friday. »",
-    "choix": [
-     "have been",
-     "are",
-     "were",
-     "has been"
-    ],
-    "bonne": 2,
-    "explication": "Date passée précise (last Friday) : prétérit, ici au passif « were adopted ». Le present perfect est interdit avec un repère daté."
-   },
-   {
-    "langue": "en",
-    "question": "Faux-ami : « Airbus wants to build a new plant » : « plant » veut dire…",
-    "choix": [
-     "une plante uniquement",
-     "une usine",
-     "un plan",
-     "une planche"
+     "actuellement",
+     "en fait",
+     "à l'heure actuelle",
+     "activement"
     ],
     "bonne": 1,
-    "explication": "En contexte industriel, « plant » = usine (« power plant » = centrale électrique). « Un plan » se dit « a plan » ou « a map »."
+    "explication": "« Actually » = en fait. « Actuellement » se dit « currently »."
    },
    {
-    "langue": "es",
-    "question": "Faux-ami : « La empresa reconoce que no ha logrado controlar la emergencia » : « lograr » signifie…",
+    "langue": "en",
+    "question": "Choisis la bonne forme : « Prices ___ for three years. »",
     "choix": [
-     "réussir à",
-     "loger",
-     "louer",
-     "lier"
+     "have been rising",
+     "rose since",
+     "rise",
+     "are rising since"
     ],
     "bonne": 0,
-    "explication": "« lograr + infinitif » = réussir à. « No ha logrado » = elle n'a pas réussi."
+    "explication": "Action commencée dans le passé et qui dure : present perfect (continu) + for."
    },
    {
-    "langue": "es",
-    "question": "Choisis la bonne forme : « Es necesario que el Gobierno ___ medidas. »",
+    "langue": "en",
+    "question": "« Dépendre de » se traduit par…",
     "choix": [
-     "toma",
-     "tomará",
-     "tomaba",
-     "tome"
+     "depend from",
+     "depend to",
+     "depend of",
+     "depend on"
     ],
     "bonne": 3,
-    "explication": "« Es necesario que » + subjonctif présent : « que tome »."
+    "explication": "La préposition est « on » : to depend on something."
    },
    {
     "langue": "es",
-    "question": "« Ser » ou « estar » ? « La situación ___ de extrema gravedad. »",
+    "question": "Faux-ami : « el éxito » signifie…",
     "choix": [
-     "está",
-     "es",
-     "hay",
-     "tiene"
+     "le succès",
+     "la sortie",
+     "l'exil",
+     "l'excès"
+    ],
+    "bonne": 0,
+    "explication": "« Éxito » = succès. La sortie se dit « la salida »."
+   },
+   {
+    "langue": "es",
+    "question": "Choisis : « Cuando ___ el gobierno, bajarán los impuestos. »",
+    "choix": [
+     "llega",
+     "llegue",
+     "llegaría",
+     "llegará"
     ],
     "bonne": 1,
-    "explication": "« Ser de + nom » pour caractériser : « es de extrema gravedad ». « Estar » s'emploie avec un adjectif d'état (« está grave »)."
+    "explication": "« Cuando » + futur dans le sens → subjonctif présent : cuando llegue."
+   },
+   {
+    "langue": "es",
+    "question": "Ser ou estar : « La economía ___ en crisis. »",
+    "choix": [
+     "es",
+     "está",
+     "ser",
+     "hay"
+    ],
+    "bonne": 1,
+    "explication": "« Estar en crisis » : situation, état du moment → estar."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Économie (QRA)",
-  "sujet": "En quoi le capitalisme français est-il un capitalisme mixte ?",
-  "analyse": "Le capitalisme est un système fondé sur la propriété privée des moyens de production, la recherche du profit et la coordination par le marché. Il est dit « mixte » quand l'État y joue aussi un rôle important (prélèvements, redistribution, entreprises publiques, régulation). La tension : la France est bien une économie de marché, mais l'État y corrige et encadre fortement le marché, comme le montre le vote des budgets 2027.",
-  "problematique": "Comment la France combine-t-elle la coordination par le marché et une forte intervention de l'État ?",
+  "matiere": "Droit (veille juridique)",
+  "sujet": "La liberté d'entreprendre face à la protection des clients de l'entreprise",
+  "analyse": "La liberté d'entreprendre est le droit de créer une entreprise et de l'exploiter librement ; elle vient du décret d'Allarde (1791) et a valeur constitutionnelle depuis la décision du Conseil constitutionnel de 1982. L'ordre public de protection regroupe les règles impératives qui protègent la partie faible d'un contrat. La tension : laisser les entreprises libres, tout en empêchant qu'elles abusent de clients en position de faiblesse.",
+  "problematique": "Dans quelle mesure la protection des clients justifie-t-elle de limiter la liberté d'entreprendre ?",
   "parties": [
    {
-    "titre": "I. Une économie de marché : le marché reste le mode principal de coordination",
+    "titre": "I. Une liberté d'entreprendre fortement protégée",
     "sous": [
-     "A. Propriété privée et recherche du profit : les entreprises produisent et fixent leurs prix (main invisible de Smith)",
-     "B. Les prix coordonnent les décisions : ils informent, incitent et rémunèrent (les 3 rôles du prix selon Hayek)"
+     "A. Une liberté ancienne et de valeur constitutionnelle (décret d'Allarde, CC 1982)",
+     "B. Une liberté qui protège aussi l'entrepreneur contre ses concurrents (art. 1240 C. civ., concurrence déloyale)"
     ]
    },
    {
-    "titre": "II. Un État très présent qui corrige et encadre le marché",
+    "titre": "II. Une liberté encadrée par l'ordre public",
     "sous": [
-     "A. Un État redistributeur : impôts, cotisations et prestations (opérations de répartition) modifient le revenu disponible des ménages",
-     "B. Un interventionnisme justifié par les limites du marché : prix rigides et risque de sous-emploi chez Keynes"
+     "A. L'ordre public de protection : des règles impératives au profit de la partie faible",
+     "B. L'ordre public de direction et le contrôle de l'administration (droit de la concurrence, contrôles de la répression des fraudes)"
     ]
    }
   ],
   "exemples": [
-   "A. Smith (1776) : main invisible, l'intérêt individuel sert l'intérêt général via le marché",
-   "F. Hayek : les trois rôles du prix (information, incitation, rémunération)",
-   "J. M. Keynes : l'économie de marché peut rester durablement en sous-emploi, l'État doit intervenir"
+   "Décret d'Allarde (1791) et décision du Conseil constitutionnel de 1982 sur les nationalisations",
+   "Lois impératives (ordre public) contre lois supplétives : on ne peut pas y déroger par contrat",
+   "Serruriers : la répression des fraudes relève des infractions ou anomalies dans environ 60 % de ses contrôles"
   ]
  },
  "cas_pratique": {
-  "faits": "Karim est vendeur de vélos électriques, inscrit au registre du commerce. En septembre, il vend à Léa, enseignante, un vélo à 2 400 €. Léa verse 600 € comptant et promet oralement de payer le reste plus tard. Aucun contrat n'est signé. En novembre, Karim réclame les 1 800 € restants. Léa conteste devoir quoi que ce soit. Karim ne dispose que d'un SMS de Léa envoyé en octobre : « Je sais que je te dois encore pour le vélo, je règle ça dès que je peux. » Un client présent dans la boutique le jour de la vente se dit prêt à témoigner.",
-  "question": "Karim peut-il prouver sa créance contre Léa ?",
-  "qualification": "Un commerçant a conclu un contrat de vente d'une valeur supérieure à 1 500 € avec un particulier non commerçant : c'est un acte mixte. Le commerçant veut prouver contre le particulier l'existence de l'obligation de payer le solde. Il ne dispose d'aucun contrat écrit et signé, mais d'un message électronique émanant du particulier et d'un témoin.",
-  "probleme": "Comment un commerçant peut-il prouver un acte juridique de plus de 1 500 € contre un non-commerçant lorsqu'il ne dispose pas d'un écrit signé ?",
-  "majeure": "Art. 1353 C. civ. : celui qui réclame l'exécution d'une obligation doit la prouver.\nArt. 1359 C. civ. : un acte juridique de plus de 1 500 € se prouve par écrit ; dans un acte mixte, ces règles civiles s'appliquent quand on prouve contre le non-commerçant (la preuve est libre seulement contre le commerçant, art. L. 110-3 C. com.).\nArt. 1361-1362 C. civ. : à défaut d'écrit, on peut utiliser un commencement de preuve par écrit (écrit émanant de celui qui conteste, rendant le fait vraisemblable), complété par un autre moyen de preuve, comme un témoignage.",
-  "conclusion": "C'est à Karim, qui réclame le paiement, de prouver la vente et le solde dû. La vente dépasse 1 500 € et Karim agit contre Léa, non commerçante : il ne bénéficie donc pas de la liberté de la preuve et doit en principe produire un écrit. Il n'a pas de contrat signé, mais le SMS émane de Léa et rend vraisemblable sa dette : il peut valoir commencement de preuve par écrit. Complété par le témoignage du client présent, il permet à Karim de prouver sa créance. Léa pourra être condamnée à payer les 1 800 €."
+  "faits": "Un soir, Mme Leroy, enseignante, reste bloquée devant sa porte. Elle appelle M. Duval, serrurier inscrit au registre du commerce, qui lui annonce oralement « environ 150 € ». Elle lui répond par SMS : « D'accord, venez vite. » Après l'intervention, M. Duval lui remet une facture qu'il a lui-même rédigée, d'un montant de 1 900 €. Mme Leroy refuse de payer plus de 150 € et conteste avoir accepté un tel prix. M. Duval l'assigne en paiement des 1 900 € et produit sa facture et le SMS.",
+  "question": "M. Duval pourra-t-il prouver que Mme Leroy s'est engagée à payer 1 900 € ?",
+  "qualification": "Un commerçant (le serrurier) et un non-commerçant (une particulière) ont conclu un contrat de prestation : c'est un acte mixte. Le commerçant veut prouver contre la particulière un acte juridique d'un montant supérieur à 1 500 €, avec un document qu'il a établi lui-même et un SMS émanant de la cliente.",
+  "probleme": "Comment un commerçant peut-il prouver, contre un non-commerçant, un acte juridique d'un montant supérieur à 1 500 € ?",
+  "majeure": "Art. 1359 C. civ. : l'acte juridique portant sur une somme supérieure à 1 500 € se prouve par écrit ; dans un acte mixte, la preuve contre le non-commerçant obéit à cette règle civile (la preuve libre de l'art. L. 110-3 C. com. ne joue que contre un commerçant).\nArt. 1363 C. civ. : nul ne peut se constituer de titre à soi-même.\nArt. 1362 C. civ. : le commencement de preuve par écrit est un écrit émanant de celui qui conteste l'acte et qui rend vraisemblable ce qui est allégué ; il doit être complété par un autre moyen de preuve.",
+  "conclusion": "Mme Leroy n'est pas commerçante : M. Duval doit donc prouver par écrit un engagement de 1 900 €, supérieur à 1 500 €. Sa facture ne vaut rien comme preuve car il l'a rédigée lui-même. Le SMS émane bien de Mme Leroy, mais il rend vraisemblable un accord sur une intervention, pas sur 1 900 € : au mieux un commencement de preuve par écrit, à compléter, qui ne prouve pas le montant. M. Duval ne pourra donc pas prouver l'engagement à 1 900 € ; Mme Leroy ne sera tenue que de ce qu'elle reconnaît."
  },
  "maths": [
   {
-   "titre": "Ch.5 – Crible et lancers de dé : dénombrer proprement",
+   "titre": "Ch.5 – Codes de cadenas : cardinal, complémentaire et crible",
    "niveau": 2,
-   "enonce": "1) Dans une classe de 30 élèves, 18 suivent l'option anglais renforcé (événement A), 12 l'option espagnol renforcé (événement E) et 5 suivent les deux. Combien d'élèves suivent au moins une option ? Combien n'en suivent aucune ?\n2) On lance un dé à 6 faces 3 fois de suite et on note les résultats dans l'ordre. Déterminer card(Ω), puis le nombre de résultats sans aucun 6, puis le nombre de résultats avec au moins un 6.\n3) On note S_k l'événement « obtenir 6 au k-ième lancer ». Écrire avec S_1, S_2, S_3 l'événement « le premier 6 apparaît au 3e lancer ».",
+   "enonce": "Un code de cadenas est une suite de 4 chiffres pris entre 0 et 9 (les répétitions sont permises, l'ordre compte). On note Ω l'ensemble des codes.\n1) Déterminer card(Ω).\n2) Combien de codes ne contiennent aucun 0 ? En déduire le nombre de codes contenant au moins un 0.\n3) On note Z_k l'événement « le k-ième chiffre est 0 ». Écrire avec les Z_k l'événement F : « le premier 0 apparaît en 3e position », puis calculer card(F).\n4) A : « le code commence par 1 » ; B : « le code finit par 9 ». Calculer card(A ∪ B).",
    "etapes": [
-    "1) Formule du crible : card(A ∪ E) = card(A) + card(E) − card(A ∩ E). Application : card(A ∪ E) = 18 + 12 − 5 = 25 élèves suivent au moins une option.",
-    "Complémentaire : card(complémentaire de A ∪ E) = card(Ω) − card(A ∪ E). Application : 30 − 25 = 5 élèves ne suivent aucune option.",
-    "2) Les tirages sont successifs et ordonnés : Ω = ⟦1;6⟧³, et card(Eⁿ) = (card E)ⁿ. Application : card(Ω) = 6³ = 216.",
-    "Sans aucun 6 : chaque lancer prend une valeur dans ⟦1;5⟧, donc l'ensemble est ⟦1;5⟧³ et card = 5³ = 125.",
-    "Au moins un 6 = complémentaire de « aucun 6 » : card = card(Ω) − card(aucun 6). Application : 216 − 125 = 91.",
-    "3) « Le premier 6 au 3e lancer » = pas de 6 au 1er, pas de 6 au 2e, et 6 au 3e : S̄_1 ∩ S̄_2 ∩ S_3."
+    "1) Formule : card(Eⁿ) = (card E)ⁿ. Application : Ω = E⁴ avec E = ⟦0;9⟧ et card E = 9 − 0 + 1 = 10, donc card(Ω) = 10⁴ = 10 000.",
+    "2) Même formule avec E' = ⟦1;9⟧, card E' = 9 : codes sans 0 = 9⁴ = 6 561. Formule du complémentaire : card(Ā) = card(Ω) − card(A). Application : au moins un 0 = 10 000 − 6 561 = 3 439.",
+    "3) Traduction : pas de 0 en 1re position, pas en 2e, 0 en 3e : F = Z̄₁ ∩ Z̄₂ ∩ Z₃ (la 4e position est libre). Formule : card(A×B×C×D) = card A × card B × card C × card D. Application : card(F) = 9 × 9 × 1 × 10 = 810.",
+    "4) card(A) : 1 choix pour le 1er chiffre, 10 pour les trois autres : 1 × 10³ = 1 000. De même card(B) = 1 000. A ∩ B : 1 × 10 × 10 × 1 = 100.",
+    "Formule du crible : card(A ∪ B) = card(A) + card(B) − card(A ∩ B). Application : card(A ∪ B) = 1 000 + 1 000 − 100 = 1 900."
    ],
-   "resultat": "25 élèves au moins une option, 5 aucune ; card(Ω) = 216, 125 sans 6, 91 avec au moins un 6 ; événement S̄_1 ∩ S̄_2 ∩ S_3.",
-   "piege": "Additionner 18 + 12 = 30 en oubliant de retirer les 5 élèves comptés deux fois. Et pour « au moins un », passer par le complémentaire au lieu de compter les cas un par un."
+   "resultat": "card(Ω) = 10 000 ; 3 439 codes avec au moins un 0 ; F = Z̄₁ ∩ Z̄₂ ∩ Z₃ et card(F) = 810 ; card(A ∪ B) = 1 900.",
+   "piege": "Calculer « au moins un 0 » directement (en comptant 4 × 10³) : on compte plusieurs fois les codes avec deux 0 ou plus. « Au moins un » se fait par le complémentaire. Et dans le crible, ne pas oublier de retirer card(A ∩ B)."
   },
   {
-   "titre": "Ch.4 – Montrer qu'une suite est géométrique",
+   "titre": "Ch.4 – Récurrence sur une somme : Σ(2k − 1) = n²",
    "niveau": 2,
-   "enonce": "Soit (u_n) définie par u_0 = 5 et, pour tout n ∈ ℕ, u_(n+1) = 2u_n − 3. On pose v_n = u_n − 3.\n1) Montrer que (v_n) est géométrique et préciser sa raison et son premier terme.\n2) En déduire v_n puis u_n en fonction de n.\n3) Calculer S = v_0 + v_1 + … + v_9.",
+   "enonce": "1) Montrer par récurrence que pour tout entier n ≥ 1 : Σ_{k=1}^{n} (2k − 1) = n² (la somme des n premiers nombres impairs vaut n²).\n2) En utilisant la linéarité de la somme, en déduire la valeur de Σ_{k=1}^{n} k.",
    "etapes": [
-    "1) Propriété : (v_n) est géométrique de raison q si, pour tout n, v_(n+1) = q × v_n. On exprime v_(n+1) avec u_(n+1) : v_(n+1) = u_(n+1) − 3 = (2u_n − 3) − 3 = 2u_n − 6.",
-    "On factorise pour faire apparaître v_n : 2u_n − 6 = 2(u_n − 3) = 2v_n. Donc pour tout n, v_(n+1) = 2v_n : (v_n) est géométrique de raison q = 2. Premier terme : v_0 = u_0 − 3 = 5 − 3 = 2.",
-    "2) Formule : si (v_n) est géométrique, v_n = v_0 × qⁿ. Application : v_n = 2 × 2ⁿ = 2^(n+1). Puis u_n = v_n + 3 = 2^(n+1) + 3.",
-    "Vérification : u_0 = 2¹ + 3 = 5 ✓ ; u_1 = 2u_0 − 3 = 7 et 2² + 3 = 7 ✓.",
-    "3) Formule : somme géométrique de v_p à v_n = v_p × (1 − q^(n−p+1)) / (1 − q). Application avec p = 0, n = 9, q = 2 : S = 2 × (1 − 2^10) / (1 − 2) = 2 × (1 − 1024) / (−1) = 2 × 1023 = 2046."
+    "On pose P(n) : « Σ_{k=1}^{n} (2k − 1) = n² ». Initialisation (n = 1) : Σ_{k=1}^{1} (2k − 1) = 2×1 − 1 = 1 et 1² = 1, donc P(1) est vraie.",
+    "Hérédité : on suppose P(n) vraie pour un n ≥ 1 fixé, c'est-à-dire Σ_{k=1}^{n} (2k − 1) = n². On veut montrer Σ_{k=1}^{n+1} (2k − 1) = (n+1)².",
+    "Propriété utilisée : on sort le dernier terme, Σ_{k=1}^{n+1} u_k = Σ_{k=1}^{n} u_k + u_{n+1}. Application : Σ_{k=1}^{n+1} (2k − 1) = Σ_{k=1}^{n} (2k − 1) + (2(n+1) − 1) = n² + 2n + 1 (on a utilisé l'hypothèse de récurrence).",
+    "Or n² + 2n + 1 = (n+1)² (identité remarquable). Donc P(n+1) est vraie. Conclusion : par récurrence, P(n) est vraie pour tout n ≥ 1.",
+    "2) Linéarité : Σ (a·u_k + b·v_k) = a·Σ u_k + b·Σ v_k, et somme constante : Σ_{k=1}^{n} 1 = (n − 1 + 1) × 1 = n. Application : n² = Σ_{k=1}^{n} (2k − 1) = 2·Σ_{k=1}^{n} k − n, donc Σ_{k=1}^{n} k = (n² + n)/2 = n(n+1)/2."
    ],
-   "resultat": "(v_n) géométrique de raison 2 et v_0 = 2 ; v_n = 2^(n+1), u_n = 2^(n+1) + 3 ; S = 2046.",
-   "piege": "Écrire v_(n+1) = u_n + 1 − 3 (confondre u_(n+1) et u_n + 1), ou oublier de factoriser : il faut ARRIVER à « v_(n+1) = 2 × v_n » écrit en toutes lettres. Dans la somme, il y a n − p + 1 = 10 termes, pas 9."
+   "resultat": "Σ_{k=1}^{n} (2k − 1) = n² pour tout n ≥ 1, et Σ_{k=1}^{n} k = n(n+1)/2.",
+   "piege": "Dans l'hérédité, le dernier terme ajouté est 2(n+1) − 1 = 2n + 1, et non 2n − 1 : on remplace k par n+1 dans 2k − 1. Et Σ_{k=1}^{n} 1 vaut n, pas 1."
+  }
+ ],
+ "munitions": [
+  {
+   "m": "eco",
+   "ch": "T1 · C1",
+   "k": "IA et recettes fiscales, déc. 2026",
+   "r": "Des experts alertent l'Europe : l'IA, en substituant du capital au travail, menace les recettes fiscales assises sur les revenus du travail.",
+   "d": "2026-12-20",
+   "src": "Financial Times",
+   "lien": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+   "auto": true
+  },
+  {
+   "m": "droit",
+   "ch": "T2 · C1",
+   "k": "Serruriers contrôlés, déc. 2026",
+   "r": "Selon la répression des fraudes, environ 60 % des contrôles de serruriers révèlent des infractions : la liberté d'entreprendre est limitée par l'ordre public de protection.",
+   "d": "2026-12-20",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/fraude/il-a-commence-a-attaquer-avec-la-visseuse-attention-aux-arnaques-avec-les-serruriers_8337867.html#xtor=RSS-3-%5Beconomie%5D",
+   "auto": true
+  },
+  {
+   "m": "mgmt",
+   "ch": "C2",
+   "k": "Nouvelle usine Airbus, Toulouse",
+   "r": "Airbus, qui doit produire 9 436 avions en dix ans, veut une nouvelle usine près de Toulouse qui divise les riverains : parties prenantes (Freeman).",
+   "d": "2026-12-19",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html",
+   "auto": true
+  }
+ ],
+ "munitions_langues": [
+  {
+   "langue": "en",
+   "theme": "Economy & cost of living",
+   "r": "Australia faces a grim 2027: inflation, rising interest rates, plunging house prices and low productivity.",
+   "d": "2026-12-21",
+   "src": "Financial Times",
+   "lien": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1"
+  },
+  {
+   "langue": "es",
+   "theme": "Economía y crisis",
+   "r": "En Bogotá, las ventas navideñas se desploman porque los clientes migran a Shein y Temu, más baratos.",
+   "d": "2026-12-20",
+   "src": "El País América",
+   "lien": "https://elpais.com/america-colombia/2026-12-20/una-navidad-aguada-por-shein-y-temu-las-ventas-se-desploman-en-el-corazon-comercial-de-bogota.html"
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "question": "Les budgets 2027 de l'État et de la Sécurité sociale fixent impôts, cotisations et prestations. Dans le circuit économique, ces flux relèvent de quelles opérations ?",
+   "id": "a71",
+   "question": "Des experts craignent que l'IA réduise les recettes fiscales tirées du travail. Quel mécanisme du cours est en jeu ?",
    "choix": [
-    "Les opérations sur biens et services",
-    "Les opérations de répartition",
-    "Les opérations financières",
-    "La création monétaire"
+    "L'effet revenu",
+    "La loi d'Engel",
+    "La maladie des coûts de Baumol",
+    "La substitution du capital au travail dans la combinaison productive"
    ],
-   "bonne": 1,
-   "explication": "Prélever (impôts, cotisations) et redistribuer (prestations sociales) modifie la répartition des revenus : ce sont des opérations de répartition. Elles font passer du revenu primaire au revenu disponible.",
-   "id": "a63",
-   "lien": "https://www.franceinfo.fr/economie/budget/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes_8336331.html#xtor=RSS-3-%5Beconomie%5D"
+   "bonne": 3,
+   "explication": "La combinaison productive associe capital et travail. Si l'IA (capital) remplace des emplois, la part du travail baisse, et donc les impôts et cotisations prélevés sur les salaires aussi.",
+   "lien": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1"
   },
   {
    "matiere": "droit",
-   "question": "Pour apprécier les effets du rachat de SFR par ses trois concurrents sur la concurrence, quelle est la première chose à déterminer ?",
+   "id": "a24",
+   "question": "La répression des fraudes relève des infractions dans environ 60 % des contrôles de serruriers. Quelle notion justifie de limiter ainsi la liberté d'entreprendre ?",
    "choix": [
-    "La nationalité des acheteurs",
-    "Le montant des dividendes de SFR",
-    "Le marché pertinent",
-    "Le nombre de salariés de SFR"
+    "L'affectio societatis",
+    "La hiérarchie des normes de Kelsen",
+    "Le principe in mitius",
+    "L'ordre public de protection"
    ],
-   "bonne": 2,
-   "explication": "On commence toujours par délimiter le marché pertinent (produits substituables et zone géographique). C'est seulement ensuite qu'on peut mesurer les parts de marché et dire si la concurrence reste suffisante.",
-   "id": "a68",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html"
+   "bonne": 3,
+   "explication": "La liberté d'entreprendre n'est pas absolue. L'ordre public de protection impose des règles impératives pour protéger la partie faible au contrat, ici le client en situation d'urgence.",
+   "lien": "https://www.franceinfo.fr/economie/fraude/il-a-commence-a-attaquer-avec-la-visseuse-attention-aux-arnaques-avec-les-serruriers_8337867.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "mgmt",
-   "question": "Les riverains qui s'opposent au projet de nouvelle usine d'Airbus près de Toulouse sont, au sens de Freeman (1984) :",
+   "id": "a99",
+   "question": "Le projet de nouvelle usine d'Airbus divise les riverains. Selon Freeman (1984), ces riverains sont…",
    "choix": [
-    "Des parties prenantes",
-    "Des actionnaires",
-    "Des nouveaux entrants",
-    "Des substituts"
+    "des parties prenantes externes",
+    "des actionnaires",
+    "un domaine d'activité stratégique",
+    "des nouveaux entrants au sens de Porter"
    ],
    "bonne": 0,
-   "explication": "Pour Freeman, une partie prenante est tout individu ou groupe qui peut affecter ou être affecté par la réalisation des objectifs de l'entreprise. Les riverains sont affectés par l'usine et peuvent freiner le projet.",
-   "id": "a52",
+   "explication": "Pour Freeman, une partie prenante est un acteur qui peut affecter l'entreprise ou être affecté par elle. Les riverains, extérieurs à l'entreprise, subissent les effets de l'usine : ce sont des parties prenantes externes.",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html"
   }
  ]

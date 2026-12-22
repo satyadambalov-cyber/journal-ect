@@ -497,6 +497,46 @@
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html",
    "auto": true
+  },
+  {
+   "ch": "C6",
+   "k": "Amazon Prime",
+   "r": "Innovation de procédé : changer la façon de livrer et fidéliser, pas le produit (exemple du poly)."
+  },
+  {
+   "ch": "C6",
+   "k": "Michelin",
+   "r": "Différenciation par la qualité : absence de défaut + durée de vie (exemple du poly)."
+  },
+  {
+   "ch": "C6",
+   "k": "Blablacar",
+   "r": "Innovation du business model : la valeur vient de la mise en relation, pas d'un produit (exemple du poly)."
+  },
+  {
+   "ch": "C6",
+   "k": "La photo numérique",
+   "r": "Innovation radicale (Markides et Geroski) : nouvelles habitudes ET nouvelles compétences, a balayé l'argentique."
+  },
+  {
+   "ch": "C7",
+   "k": "Stellantis",
+   "r": "PSA rachète Opel puis fusionne avec Fiat Chrysler : croissance externe pour atteindre la taille critique (exemple du poly)."
+  },
+  {
+   "ch": "C7",
+   "k": "Bayer-Monsanto",
+   "r": "Croissance externe ratée : rachat très cher, puis litiges sur le glyphosate (exemple d'échec du poly)."
+  },
+  {
+   "ch": "C7",
+   "k": "Fnac-Darty",
+   "r": "Absorption où Darty garde son existence juridique et sa marque, comme filiale (exemple du poly)."
+  },
+  {
+   "ch": "C7",
+   "k": "GIE des cartes bancaires",
+   "r": "Croissance conjointe entre banques concurrentes : un GIE pour un réseau commun (exemple du poly)."
   }
  ],
  "langues": {

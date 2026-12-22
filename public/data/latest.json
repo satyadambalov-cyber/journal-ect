@@ -1,245 +1,245 @@
 {
  "quiz_version": 2,
- "date": "2026-12-21",
- "genere_le": "2026-12-21T04:21:41.846Z",
+ "date": "2026-12-22",
+ "genere_le": "2026-12-22T04:22:41.544Z",
  "modele": "abonnement Claude",
  "notion_du_jour": {
-  "titre": "Partie prenante",
-  "matiere": "Management",
-  "definition": "Pour R. E. Freeman (1984), une partie prenante est tout individu ou groupe qui peut affecter la réalisation des objectifs de l'entreprise ou être affecté par elle. On distingue les parties prenantes internes (salariés, dirigeants, actionnaires) et externes (clients, fournisseurs, État, collectivités, riverains, associations). Leurs attentes sont souvent contradictoires, et l'entreprise doit arbitrer entre elles. C'est le point de départ de la RSE et de la réflexion sur la gouvernance.",
-  "exemple": "Quand Airbus veut construire une nouvelle usine près de Toulouse, les riverains, les élus locaux et les salariés sont des parties prenantes aux intérêts opposés : emplois et production d'un côté, nuisances et usage des terres de l'autre."
+  "titre": "Contrôle de constitutionnalité",
+  "matiere": "Droit",
+  "definition": "Le contrôle de constitutionnalité consiste à vérifier qu'une loi respecte la Constitution et le bloc de constitutionnalité (Préambule de 1946, DDHC de 1789, Charte de l'environnement). En France, il est confié au Conseil constitutionnel. Il peut avoir lieu a priori, avant la promulgation de la loi, sur saisine notamment du président de la République, du Premier ministre, des présidents des assemblées ou de 60 députés ou 60 sénateurs (art. 61 de la Constitution). Il peut aussi avoir lieu a posteriori, au cours d'un procès, par une question prioritaire de constitutionnalité (QPC, art. 61-1, issue de la révision du 23 juillet 2008).",
+  "exemple": "Le budget 2027, à peine voté, est contesté devant le Conseil constitutionnel avant sa promulgation : c'est un contrôle a priori. Si certaines dispositions sont jugées contraires à la Constitution, elles seront censurées et ne pourront pas entrer en vigueur."
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a71",
-    "theme": "Finances publiques et rôle de l'État",
-    "titre": "L'IA menace les recettes fiscales des États européens",
-    "resume": "Des experts avertissent les gouvernements européens : si l'automatisation par l'intelligence artificielle remplace de nombreux emplois, les recettes fiscales tirées du travail pourraient fondre. Ils appellent les États à préparer « d'urgence » des solutions pour remplacer ces revenus. Le travail est aujourd'hui une base fiscale centrale (impôts et cotisations sur les salaires).",
-    "contexte": "C'est un cas concret de substitution du capital au travail dans la combinaison productive. Si la valeur ajoutée est de plus en plus produite par des machines, la part qui revient aux salaires baisse, et avec elle ce que l'État prélève dessus.",
+    "id": "a34",
+    "theme": "Inflation et monnaie",
+    "titre": "Cyberattaques bancaires : la BCE conseille de garder des espèces chez soi",
+    "resume": "Face à la hausse des cyberattaques visant les banques, la Banque centrale européenne recommande aux ménages de conserver suffisamment d'argent liquide pour faire face aux urgences. Selon une responsable de la BCE, les incidents informatiques signalés par les banques ont doublé en 2026, passant de 45 à 90. L'idée : si les paiements électroniques sont bloqués, les billets permettent de continuer à acheter l'essentiel.",
+    "contexte": "La quasi-totalité de la monnaie en circulation est aujourd'hui scripturale (des écritures sur des comptes bancaires) et passe par des systèmes informatiques. Le conseil de la BCE rappelle que la monnaie fiduciaire (billets et pièces) reste un moyen de paiement de secours, qui ne dépend ni d'une banque ni d'un réseau.",
     "notions": [
-     "Facteurs de production",
-     "Combinaison productive",
-     "Productivité",
-     "Valeur ajoutée"
+     "Monnaie (Aristote (3 fonctions))",
+     "Formes et cryptos",
+     "Demande de monnaie (J. M. Keynes)"
     ],
-    "copie": "En QRA sur la création de richesse, utilise cet exemple pour montrer qu'une hausse de productivité grâce au capital (IA) ne profite pas automatiquement à tous les agents : le partage de la valeur ajoutée change. Bonne accroche aussi pour une question sur les transformations du système productif (numérisation).",
-    "niveau": 2,
-    "source": "Financial Times",
-    "lien": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
-    "date": "2026-12-20T05:00:02.000Z",
-    "titre_original": "Europe warned of threat to tax revenues from AI revolution"
+    "copie": "Exemple parfait pour illustrer le motif de précaution de Keynes : on garde de la monnaie liquide pour faire face à l'imprévu. Utilisable aussi pour montrer que la forme de la monnaie compte : la monnaie scripturale est pratique mais vulnérable, la monnaie fiduciaire reste un recours.",
+    "niveau": 1,
+    "source": "franceinfo",
+    "lien": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-21T21:13:17.000Z",
+    "titre_original": "\"Suffisamment d'argent liquide pour les urgences\"&#xA0;: face &#xE0; la hausse des cyberattaques bancaires, la BCE conseille d'avoir des esp&#xE8;ces chez soi"
    }
   ],
   "droit": [
    {
-    "id": "a24",
-    "theme": "Droit des entreprises et des sociétés",
-    "titre": "Serruriers : 60 % des contrôles révèlent des infractions ou anomalies",
-    "resume": "Selon la direction de la répression des fraudes (DGCCRF), environ 60 % des contrôles menés chez les professionnels du dépannage de serrures font apparaître des infractions ou des anomalies. Une enquête de franceinfo décrit des escroqueries et les signaux d'alerte pour les clients. Le secteur est marqué par l'urgence : le client bloqué dehors est en position de faiblesse.",
-    "contexte": "La liberté d'entreprendre permet à chacun d'ouvrir un commerce, mais elle n'est pas absolue. L'État la limite au nom de l'ordre public, notamment pour protéger la partie faible au contrat, ici le consommateur.",
+    "id": "a75",
+    "theme": "Sources et institutions du droit",
+    "titre": "Budget 2027 : plusieurs mesures menacées de censure par le Conseil constitutionnel",
+    "resume": "À peine adopté, le budget 2027 est déjà contesté devant le Conseil constitutionnel. Plusieurs dispositions, notamment sur les indemnités de rupture de contrat et les contrats de rachat d'électricité photovoltaïque, pourraient être censurées. En cause : leur caractère rétroactif.",
+    "contexte": "La loi de finances est une loi : avant sa promulgation, elle peut être déférée au Conseil constitutionnel, qui vérifie sa conformité à la Constitution. Une disposition rétroactive s'applique à des situations passées, ce qui heurte la sécurité juridique des entreprises qui ont signé des contrats en se fiant au droit en vigueur.",
     "notions": [
-     "Liberté d'entreprendre",
-     "Ordre public de protection",
-     "Preuve entre commerçant et particulier (acte mixte)"
+     "Contrôle de constitutionnalité",
+     "Contrôle d'une loi avant sa promulgation (Art. 61 Constitution)",
+     "Sécurité juridique",
+     "Loi nouvelle et contrat en cours (Art. 2 C. civ.)"
     ],
-    "copie": "En veille juridique sur les libertés économiques, c'est un exemple récent de contrôle de l'activité des entreprises par l'administration au nom de l'ordre public de protection. En cas pratique, ça te rappelle aussi le régime de l'acte mixte : contre un particulier, le commerçant doit respecter les règles de preuve du Code civil.",
-    "niveau": 1,
+    "copie": "En veille juridique, exemple concret du contrôle a priori (art. 61) et de son rôle de garde-fou contre le législateur. En cas pratique, il rappelle le principe de l'art. 2 C. civ. : la loi ne dispose que pour l'avenir, ce qui protège les contrats en cours et la sécurité juridique.",
+    "niveau": 2,
     "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/economie/fraude/il-a-commence-a-attaquer-avec-la-visseuse-attention-aux-arnaques-avec-les-serruriers_8337867.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-12-20T19:47:41.000Z",
-    "titre_original": "\"Il a commenc&#xE9; &#xE0; attaquer avec la visseuse\" : attention aux arnaques avec les serruriers"
+    "lien": "https://www.franceinfo.fr/economie/budget/pourquoi-plusieurs-mesures-du-budget-2027-risquent-d-etre-retoquees_8338586.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-21T13:57:14.000Z",
+    "titre_original": "Pourquoi plusieurs mesures du budget 2027 risquent d'&#xEA;tre retoqu&#xE9;es ?"
    }
   ],
   "mgmt": [
    {
-    "id": "a99",
-    "theme": "Gouvernance et parties prenantes",
-    "titre": "Airbus veut une nouvelle usine près de Toulouse et divise les riverains",
-    "resume": "Airbus, à l'étroit sur ses sites de l'agglomération toulousaine, doit construire 9 436 avions dans les dix prochaines années. Pour augmenter ses capacités, le groupe veut bâtir une nouvelle usine. Le projet divise les riverains.",
-    "contexte": "Le cas montre une entreprise qui croît sur son métier (spécialisation) et qui doit gérer des parties prenantes externes aux attentes opposées. Une décision d'investissement industriel n'est jamais seulement technique : elle engage la légitimité de l'entreprise sur son territoire.",
+    "id": "a33",
+    "theme": "Stratégie d'entreprise",
+    "titre": "Après la hausse de la TVA, Canal+ menace de revoir son financement du cinéma",
+    "resume": "Dans une lettre datée du 21 décembre, le groupe Canal+ donne rendez-vous en janvier aux organisations professionnelles du cinéma. Après une hausse de la TVA, il pourrait revenir sur son engagement d'investir 980 millions d'euros dans le septième art sur la période 2028-2032. Une remise en cause des accords de financement du cinéma est donc sur la table.",
+    "contexte": "Une décision fiscale de l'État modifie l'environnement de l'entreprise, qui réagit en revoyant sa stratégie. Canal+ est un financeur majeur du cinéma français : sa décision touche directement d'autres parties prenantes (producteurs, réalisateurs, salles).",
     "notions": [
-     "Partie prenante (Freeman)",
-     "Spécialisation",
-     "Pénétration de marché (Ansoff)",
-     "RSE"
+     "PESTEL",
+     "Opportunités et menaces",
+     "Partie prenante (R. E. Freeman (1984))",
+     "Pouvoir de négociation des clients"
     ],
-    "copie": "En étude de cas : Théorie = Freeman (1984), une partie prenante est un acteur qui affecte ou est affecté par l'entreprise ; Application = les riverains de la future usine Airbus ; Conclusion = Airbus doit intégrer leurs attentes pour garder son ancrage local. Tu peux aussi l'utiliser pour illustrer une stratégie de spécialisation qui exige d'augmenter les capacités.",
-    "niveau": 1,
+    "copie": "Dans une étude de cas, la hausse de la TVA est un facteur politique/légal du PESTEL qui constitue une menace pour Canal+. On peut aussi montrer le rapport de force : Canal+, gros acheteur de films, a un fort pouvoir de négociation face aux producteurs, qui dépendent de son financement.",
+    "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html",
-    "date": "2026-12-19T12:00:00.000Z",
-    "titre_original": "Airbus, à l’étroit dans ses sites de l’agglomération de Toulouse, divise les riverains avec son projet de nouvelle usine"
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html",
+    "date": "2026-12-21T21:16:04.000Z",
+    "titre_original": "Après la hausse de la TVA, Canal+ ouvre la voie à une remise en cause des accords de financement du cinéma"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "tax revenue",
+    "mot": "export controls",
     "langue": "en",
-    "traduction": "recettes fiscales",
-    "exemple": "Automation could erode tax revenue from labour."
+    "traduction": "contrôles / restrictions à l'exportation",
+    "exemple": "US lawmakers voted for sweeping export controls on AI chips."
    },
    {
-    "mot": "to game-plan",
+    "mot": "bipartisan",
     "langue": "en",
-    "traduction": "planifier, préparer une stratégie",
-    "exemple": "Governments must game-plan how to replace lost income."
+    "traduction": "soutenu par les deux partis",
+    "exemple": "The bill received bipartisan support in Congress."
    },
    {
-    "mot": "house prices",
+    "mot": "a rebuke",
     "langue": "en",
-    "traduction": "prix de l'immobilier",
-    "exemple": "Plunging house prices worry Australian households."
+    "traduction": "un désaveu, un camouflet",
+    "exemple": "The vote is a rebuke to the administration's handling of the scandal."
    },
    {
-    "mot": "lender",
+    "mot": "cash on hand",
     "langue": "en",
-    "traduction": "prêteur, créancier",
-    "exemple": "Lenders are demanding stricter terms from OpenAI."
+    "traduction": "argent liquide disponible",
+    "exemple": "Canada is asking citizens to keep cash on hand in case of cyber-attacks."
    },
    {
-    "mot": "el comercio electrónico",
+    "mot": "el ERE (expediente de regulación de empleo)",
     "langue": "es",
-    "traduction": "le commerce en ligne",
-    "exemple": "Muchos clientes han migrado al comercio electrónico."
+    "traduction": "le plan social, plan de licenciements collectifs",
+    "exemple": "El Santander rebaja otra vez el ERE en sus filiales tecnológicas."
    },
    {
-    "mot": "desplomarse",
+    "mot": "los despidos",
     "langue": "es",
-    "traduction": "s'effondrer",
-    "exemple": "Las ventas se desploman en el centro de Bogotá."
+    "traduction": "les licenciements",
+    "exemple": "La propuesta inicial contemplaba 2.308 despidos."
    },
    {
-    "mot": "el robo de datos",
+    "mot": "la recesión",
     "langue": "es",
-    "traduction": "le vol de données",
-    "exemple": "Los robos masivos de datos alimentan las estafas."
+    "traduction": "la récession",
+    "exemple": "La Argentina de Milei cayó en recesión."
    },
    {
-    "mot": "la estafa",
+    "mot": "la huelga",
     "langue": "es",
-    "traduction": "l'escroquerie, l'arnaque",
-    "exemple": "La industria de estafas es cada vez más sofisticada."
+    "traduction": "la grève",
+    "exemple": "La principal central obrera argentina cumple una huelga de cuatro horas."
    }
   ],
   "trous": {
    "en": {
-    "texte": "Experts have warned European governments that the AI revolution {1} threaten their tax revenues. Today, a large part of public income {2} from taxes on labour. If more jobs {3} automated, states will need new sources of revenue. {4}, they should act now rather than wait. Some economists suggest taxing capital {5} heavily. The debate is likely to grow {6} the coming years.",
+    "texte": "On Monday, the US Congress {1} a bill restricting exports of AI chips to China. The law received bipartisan support, {2} is unusual in Washington. Lawmakers say they acted {3} the Nvidia scandal. {4}, the European Commission criticised the text, arguing it runs counter {5} shared goals of economic security. Beijing has promised a \"vigorous\" response. The bill still {6} to be signed by Donald Trump.",
     "blancs": [
      {
       "choix": [
-       "is able",
-       "should to",
-       "could"
-      ],
-      "bonne": 2,
-      "explication": "Modal « could » + base verbale : possibilité. « should to » n'existe pas."
-     },
-     {
-      "choix": [
-       "come",
-       "is coming of",
-       "comes"
-      ],
-      "bonne": 2,
-      "explication": "Sujet singulier « a large part » → présent simple en -s."
-     },
-     {
-      "choix": [
-       "are",
-       "have",
-       "will"
-      ],
-      "bonne": 0,
-      "explication": "Passif au présent après « if » : are + participe passé (are automated)."
-     },
-     {
-      "choix": [
-       "Although",
-       "Therefore",
-       "Unless"
+       "has passed",
+       "passed",
+       "was passing"
       ],
       "bonne": 1,
-      "explication": "Connecteur de conséquence : « therefore » = donc."
+      "explication": "Moment précis du passé (« On Monday ») : prétérit simple, pas de present perfect."
      },
      {
       "choix": [
-       "more",
-       "most",
-       "much"
+       "what",
+       "that",
+       "which"
       ],
-      "bonne": 0,
-      "explication": "Comparatif de l'adverbe « heavily » : more heavily."
+      "bonne": 2,
+      "explication": "« which » reprend toute la proposition précédente après une virgule ; « that » est impossible après une virgule."
      },
      {
       "choix": [
-       "in",
-       "at",
-       "on"
+       "in the wake of",
+       "despite of",
+       "in spite"
       ],
       "bonne": 0,
-      "explication": "« in the coming years » : dans les années à venir."
+      "explication": "« in the wake of » = à la suite de. « despite » ne prend jamais « of »."
+     },
+     {
+      "choix": [
+       "Therefore",
+       "However",
+       "Moreover"
+      ],
+      "bonne": 1,
+      "explication": "Opposition entre le soutien américain et la critique européenne : « However » (cependant)."
+     },
+     {
+      "choix": [
+       "to",
+       "against",
+       "with"
+      ],
+      "bonne": 0,
+      "explication": "Expression figée : « to run counter to something » = aller à l'encontre de."
+     },
+     {
+      "choix": [
+       "needs",
+       "need",
+       "is needing"
+      ],
+      "bonne": 0,
+      "explication": "Sujet singulier (« The bill ») au présent simple : « needs ». « need » n'est pas un verbe d'action à mettre en forme progressive ici."
      }
     ]
    },
    "es": {
-    "texte": "Esta Navidad, las ventas {1} desplomado en el corazón comercial de Bogotá. Muchos clientes {2} migrado a plataformas como Shein y Temu, {3} permiten comprar desde casa y a precios más bajos. Los comerciantes tradicionales {4} preocupados. {5} bajen sus precios, será difícil competir. Algunos piden {6} gobierno medidas de apoyo.",
+    "texte": "El Santander {1} otra vez el ERE en sus filiales tecnológicas. Ahora afectará {2} 1.730 empleados, un 25% menos que en la propuesta inicial del 1 de diciembre, {3} contemplaba 2.308 despidos. Los sindicatos {4} que el ajuste sigue siendo excesivo, {5} el banco defiende la necesidad de reducir costes. La negociación podría continuar {6} las próximas semanas.",
     "blancs": [
      {
       "choix": [
-       "se ha",
-       "se han",
-       "han se"
-      ],
-      "bonne": 1,
-      "explication": "Verbe pronominal au passé composé : se han desplomado (sujet pluriel)."
-     },
-     {
-      "choix": [
-       "ha",
-       "han",
-       "hayan"
-      ],
-      "bonne": 1,
-      "explication": "Sujet pluriel « muchos clientes » → han migrado."
-     },
-     {
-      "choix": [
-       "cuyo",
-       "que",
-       "quien"
-      ],
-      "bonne": 1,
-      "explication": "Relatif sujet pour une chose : que."
-     },
-     {
-      "choix": [
-       "están",
-       "son",
-       "hay"
+       "ha rebajado",
+       "rebajó ayer",
+       "rebajaba"
       ],
       "bonne": 0,
-      "explication": "État passager → estar : están preocupados."
+      "explication": "Hecho reciente con consecuencias en el presente, sin marcador temporal preciso : pretérito perfecto « ha rebajado »."
      },
      {
       "choix": [
-       "Porque",
-       "Ya que",
-       "A menos que"
+       "a",
+       "en",
+       "por"
       ],
-      "bonne": 2,
-      "explication": "« A menos que » (à moins que) + subjonctif : bajen."
+      "bonne": 0,
+      "explication": "« afectar a » + personas : la préposition « a » est obligatoire."
      },
      {
       "choix": [
-       "del",
-       "al",
-       "a el"
+       "que",
+       "la que",
+       "cual"
+      ],
+      "bonne": 0,
+      "explication": "Relatif simple après une virgule renvoyant à « la propuesta » : « que » (« cual » seul exige l'article : « la cual »)."
+     },
+     {
+      "choix": [
+       "consideran",
+       "consideren",
+       "considerando"
+      ],
+      "bonne": 0,
+      "explication": "Simple constat à l'indicatif : « consideran ». Le subjonctif n'a pas de raison d'être ici."
+     },
+     {
+      "choix": [
+       "sino",
+       "mientras que",
+       "porque"
       ],
       "bonne": 1,
-      "explication": "Contraction obligatoire a + el = al."
+      "explication": "« mientras que » marque l'opposition entre deux positions (alors que). « sino » ne s'emploie qu'après une négation."
+     },
+     {
+      "choix": [
+       "durante",
+       "desde",
+       "hasta"
+      ],
+      "bonne": 0,
+      "explication": "« durante las próximas semanas » = pendant les prochaines semaines."
      }
     ]
    }
@@ -247,236 +247,237 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Faux-ami : « actually » signifie…",
+    "question": "Faux-ami : comment traduire « une économie » au sens de « argent épargné » ?",
     "choix": [
-     "actuellement",
-     "en fait",
-     "à l'heure actuelle",
-     "activement"
+     "an economy",
+     "a saving",
+     "an economics",
+     "a spare"
     ],
     "bonne": 1,
-    "explication": "« Actually » = en fait. « Actuellement » se dit « currently »."
+    "explication": "« an economy » = l'économie d'un pays. Une somme économisée = « a saving » (souvent au pluriel : « savings »)."
    },
    {
     "langue": "en",
-    "question": "Choisis la bonne forme : « Prices ___ for three years. »",
+    "question": "Choisir la bonne forme : « The number of cyber-incidents ___ doubled in 2026. »",
     "choix": [
-     "have been rising",
-     "rose since",
-     "rise",
-     "are rising since"
+     "have",
+     "has",
+     "are",
+     "were"
     ],
-    "bonne": 0,
-    "explication": "Action commencée dans le passé et qui dure : present perfect (continu) + for."
+    "bonne": 1,
+    "explication": "Le sujet est « the number » (singulier) : « has doubled ». Attention : « a number of incidents have… » prend le pluriel."
    },
    {
     "langue": "en",
-    "question": "« Dépendre de » se traduit par…",
+    "question": "Préposition : « The bill was criticised ___ the European Commission. »",
     "choix": [
-     "depend from",
-     "depend to",
-     "depend of",
-     "depend on"
+     "from",
+     "of",
+     "by",
+     "with"
     ],
-    "bonne": 3,
-    "explication": "La préposition est « on » : to depend on something."
+    "bonne": 2,
+    "explication": "Le complément d'agent au passif s'introduit par « by »."
    },
    {
     "langue": "es",
-    "question": "Faux-ami : « el éxito » signifie…",
+    "question": "Faux-ami : que signifie « la crisis » dans « la economía está en crisis » ?",
     "choix": [
-     "le succès",
-     "la sortie",
-     "l'exil",
-     "l'excès"
-    ],
-    "bonne": 0,
-    "explication": "« Éxito » = succès. La sortie se dit « la salida »."
-   },
-   {
-    "langue": "es",
-    "question": "Choisis : « Cuando ___ el gobierno, bajarán los impuestos. »",
-    "choix": [
-     "llega",
-     "llegue",
-     "llegaría",
-     "llegará"
+     "la colère",
+     "la crise",
+     "le cri",
+     "la critique"
     ],
     "bonne": 1,
-    "explication": "« Cuando » + futur dans le sens → subjonctif présent : cuando llegue."
+    "explication": "« la crisis » = la crise (invariable : « las crisis »). Ne pas confondre avec « la crítica » (la critique)."
    },
    {
     "langue": "es",
-    "question": "Ser ou estar : « La economía ___ en crisis. »",
+    "question": "Choisir la bonne forme : « Es necesario que el banco ___ menos despidos. »",
     "choix": [
-     "es",
-     "está",
-     "ser",
-     "hay"
+     "hace",
+     "haga",
+     "hará",
+     "hizo"
     ],
     "bonne": 1,
-    "explication": "« Estar en crisis » : situation, état du moment → estar."
+    "explication": "« Es necesario que » exprime une nécessité : il impose le subjonctif présent « haga »."
+   },
+   {
+    "langue": "es",
+    "question": "Traduire « depuis deux ans » : « La ley está en vigor ___ dos años. »",
+    "choix": [
+     "desde",
+     "hace",
+     "durante",
+     "por"
+    ],
+    "bonne": 1,
+    "explication": "Avec une durée, « depuis » se traduit par « desde hace » ou ici « hace » (« está en vigor desde hace dos años »). « desde » seul s'emploie avec une date : « desde 2024 »."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Droit (veille juridique)",
-  "sujet": "La liberté d'entreprendre face à la protection des clients de l'entreprise",
-  "analyse": "La liberté d'entreprendre est le droit de créer une entreprise et de l'exploiter librement ; elle vient du décret d'Allarde (1791) et a valeur constitutionnelle depuis la décision du Conseil constitutionnel de 1982. L'ordre public de protection regroupe les règles impératives qui protègent la partie faible d'un contrat. La tension : laisser les entreprises libres, tout en empêchant qu'elles abusent de clients en position de faiblesse.",
-  "problematique": "Dans quelle mesure la protection des clients justifie-t-elle de limiter la liberté d'entreprendre ?",
+  "matiere": "Économie (QRA)",
+  "sujet": "Pourquoi les agents économiques détiennent-ils de la monnaie ?",
+  "analyse": "La monnaie est un actif parfaitement liquide, accepté par tous en paiement, qui remplit selon Aristote trois fonctions : intermédiaire des échanges, unité de compte et réserve de valeur. La détenir a pourtant un coût d'opportunité, puisqu'elle ne rapporte rien contrairement à un placement : la tension est donc de comprendre pourquoi les agents la gardent quand même, comme le rappelle la BCE qui conseille de conserver des espèces face aux cyberattaques bancaires.",
+  "problematique": "La monnaie n'est-elle détenue que pour échanger, ou aussi pour elle-même, comme une réserve face à l'incertitude ?",
   "parties": [
    {
-    "titre": "I. Une liberté d'entreprendre fortement protégée",
+    "titre": "I. La monnaie est d'abord détenue pour faciliter les échanges",
     "sous": [
-     "A. Une liberté ancienne et de valeur constitutionnelle (décret d'Allarde, CC 1982)",
-     "B. Une liberté qui protège aussi l'entrepreneur contre ses concurrents (art. 1240 C. civ., concurrence déloyale)"
+     "A. Un intermédiaire des échanges et une unité de compte (Aristote) qui évitent les coûts du troc",
+     "B. Le motif de transaction (Keynes) : on garde de la monnaie pour régler les dépenses courantes, et cette demande dépend du revenu"
     ]
    },
    {
-    "titre": "II. Une liberté encadrée par l'ordre public",
+    "titre": "II. Mais la monnaie est aussi détenue pour elle-même, comme réserve de valeur",
     "sous": [
-     "A. L'ordre public de protection : des règles impératives au profit de la partie faible",
-     "B. L'ordre public de direction et le contrôle de l'administration (droit de la concurrence, contrôles de la répression des fraudes)"
+     "A. Le motif de précaution (Keynes) : faire face aux imprévus (actu : la BCE conseille de garder des espèces face aux cyberattaques)",
+     "B. Le motif de spéculation (Keynes) : garder de la liquidité en attendant de meilleurs placements, ce qui remet en cause la neutralité de la monnaie défendue par les classiques et Friedman"
     ]
    }
   ],
   "exemples": [
-   "Décret d'Allarde (1791) et décision du Conseil constitutionnel de 1982 sur les nationalisations",
-   "Lois impératives (ordre public) contre lois supplétives : on ne peut pas y déroger par contrat",
-   "Serruriers : la répression des fraudes relève des infractions ou anomalies dans environ 60 % de ses contrôles"
+   "Aristote : les trois fonctions de la monnaie (intermédiaire des échanges, unité de compte, réserve de valeur).",
+   "J. M. Keynes : la demande de monnaie repose sur trois motifs (transaction, précaution, spéculation) ; la monnaie n'est pas neutre.",
+   "Actualité : selon la BCE, les incidents informatiques signalés par les banques ont doublé en 2026 (de 45 à 90), d'où son conseil de garder des espèces."
   ]
  },
  "cas_pratique": {
-  "faits": "Un soir, Mme Leroy, enseignante, reste bloquée devant sa porte. Elle appelle M. Duval, serrurier inscrit au registre du commerce, qui lui annonce oralement « environ 150 € ». Elle lui répond par SMS : « D'accord, venez vite. » Après l'intervention, M. Duval lui remet une facture qu'il a lui-même rédigée, d'un montant de 1 900 €. Mme Leroy refuse de payer plus de 150 € et conteste avoir accepté un tel prix. M. Duval l'assigne en paiement des 1 900 € et produit sa facture et le SMS.",
-  "question": "M. Duval pourra-t-il prouver que Mme Leroy s'est engagée à payer 1 900 € ?",
-  "qualification": "Un commerçant (le serrurier) et un non-commerçant (une particulière) ont conclu un contrat de prestation : c'est un acte mixte. Le commerçant veut prouver contre la particulière un acte juridique d'un montant supérieur à 1 500 €, avec un document qu'il a établi lui-même et un SMS émanant de la cliente.",
-  "probleme": "Comment un commerçant peut-il prouver, contre un non-commerçant, un acte juridique d'un montant supérieur à 1 500 € ?",
-  "majeure": "Art. 1359 C. civ. : l'acte juridique portant sur une somme supérieure à 1 500 € se prouve par écrit ; dans un acte mixte, la preuve contre le non-commerçant obéit à cette règle civile (la preuve libre de l'art. L. 110-3 C. com. ne joue que contre un commerçant).\nArt. 1363 C. civ. : nul ne peut se constituer de titre à soi-même.\nArt. 1362 C. civ. : le commencement de preuve par écrit est un écrit émanant de celui qui conteste l'acte et qui rend vraisemblable ce qui est allégué ; il doit être complété par un autre moyen de preuve.",
-  "conclusion": "Mme Leroy n'est pas commerçante : M. Duval doit donc prouver par écrit un engagement de 1 900 €, supérieur à 1 500 €. Sa facture ne vaut rien comme preuve car il l'a rédigée lui-même. Le SMS émane bien de Mme Leroy, mais il rend vraisemblable un accord sur une intervention, pas sur 1 900 € : au mieux un commencement de preuve par écrit, à compléter, qui ne prouve pas le montant. M. Duval ne pourra donc pas prouver l'engagement à 1 900 € ; Mme Leroy ne sera tenue que de ce qu'elle reconnaît."
+  "faits": "M. Benali exploite un garage automobile en nom propre. En novembre, Mme Roche, enseignante, lui confie sa voiture en panne. M. Benali lui annonce oralement un prix de 2 400 € ; son apprenti, présent, a entendu la conversation. Le soir même, Mme Roche lui envoie un SMS : « Merci pour le devis, allez-y pour la réparation. » La voiture réparée, Mme Roche refuse de payer plus de 1 200 €, affirmant que c'est le prix convenu. M. Benali n'a fait signer aucun document.",
+  "question": "M. Benali peut-il prouver que Mme Roche s'est engagée à payer 2 400 € ?",
+  "qualification": "Un commerçant, créancier d'une somme de 2 400 €, veut prouver contre un non-commerçant l'existence et le montant d'un contrat conclu oralement (acte mixte, acte juridique). Il dispose d'un écrit électronique émanant de sa cliente, qui ne mentionne pas le prix, et d'un témoin.",
+  "probleme": "Comment un commerçant peut-il prouver contre un non-commerçant un acte juridique d'un montant supérieur à 1 500 € en l'absence d'écrit signé ?",
+  "majeure": "Art. 1353 C. civ. : celui qui réclame l'exécution d'une obligation doit la prouver.\nActe mixte : contre le non-commerçant, on applique les règles civiles ; or l'art. 1359 C. civ. impose un écrit pour prouver un acte juridique de plus de 1 500 €.\nArt. 1361-1362 C. civ. : à défaut d'écrit, un commencement de preuve par écrit (écrit émanant de celui qui conteste et rendant vraisemblable ce qui est allégué), complété par un autre moyen de preuve comme un témoignage, suffit.",
+  "conclusion": "M. Benali réclame le paiement : c'est à lui de prouver. Mme Roche n'étant pas commerçante, il doit en principe produire un écrit, le contrat dépassant 1 500 €. Il n'a pas d'écrit signé, mais le SMS émane de Mme Roche et rend vraisemblable son accord sur le devis : c'est un commencement de preuve par écrit. Complété par le témoignage de l'apprenti qui a entendu le prix de 2 400 €, il permet à M. Benali de prouver le contrat et d'obtenir le paiement des 2 400 €."
  },
  "maths": [
   {
-   "titre": "Ch.5 – Codes de cadenas : cardinal, complémentaire et crible",
+   "titre": "Ch.5 – Trois lancers de dé : événements, complémentaire et crible",
    "niveau": 2,
-   "enonce": "Un code de cadenas est une suite de 4 chiffres pris entre 0 et 9 (les répétitions sont permises, l'ordre compte). On note Ω l'ensemble des codes.\n1) Déterminer card(Ω).\n2) Combien de codes ne contiennent aucun 0 ? En déduire le nombre de codes contenant au moins un 0.\n3) On note Z_k l'événement « le k-ième chiffre est 0 ». Écrire avec les Z_k l'événement F : « le premier 0 apparaît en 3e position », puis calculer card(F).\n4) A : « le code commence par 1 » ; B : « le code finit par 9 ». Calculer card(A ∪ B).",
+   "enonce": "On lance trois fois de suite un dé équilibré à 6 faces et on note les résultats dans l'ordre. On note Ω = ⟦1;6⟧³ l'univers.\nPour k ∈ {1, 2, 3}, on note A_k l'événement « obtenir 6 au k-ième lancer ».\n1) Déterminer card(Ω).\n2) Écrire avec les A_k l'événement E : « n'obtenir aucun 6 », puis calculer card(E). En déduire le nombre d'issues où l'on obtient au moins un 6.\n3) Écrire avec les A_k l'événement G : « le premier 6 apparaît au 3e lancer », puis calculer card(G).\n4) Calculer card(A₁ ∪ A₂).",
    "etapes": [
-    "1) Formule : card(Eⁿ) = (card E)ⁿ. Application : Ω = E⁴ avec E = ⟦0;9⟧ et card E = 9 − 0 + 1 = 10, donc card(Ω) = 10⁴ = 10 000.",
-    "2) Même formule avec E' = ⟦1;9⟧, card E' = 9 : codes sans 0 = 9⁴ = 6 561. Formule du complémentaire : card(Ā) = card(Ω) − card(A). Application : au moins un 0 = 10 000 − 6 561 = 3 439.",
-    "3) Traduction : pas de 0 en 1re position, pas en 2e, 0 en 3e : F = Z̄₁ ∩ Z̄₂ ∩ Z₃ (la 4e position est libre). Formule : card(A×B×C×D) = card A × card B × card C × card D. Application : card(F) = 9 × 9 × 1 × 10 = 810.",
-    "4) card(A) : 1 choix pour le 1er chiffre, 10 pour les trois autres : 1 × 10³ = 1 000. De même card(B) = 1 000. A ∩ B : 1 × 10 × 10 × 1 = 100.",
-    "Formule du crible : card(A ∪ B) = card(A) + card(B) − card(A ∩ B). Application : card(A ∪ B) = 1 000 + 1 000 − 100 = 1 900."
+    "1) Propriété : card(Eⁿ) = (card E)ⁿ et card ⟦p;q⟧ = q − p + 1.\nApplication : card ⟦1;6⟧ = 6 − 1 + 1 = 6, donc card(Ω) = 6³ = 216.",
+    "2) « Aucun 6 » = pas de 6 au 1er ET pas au 2e ET pas au 3e : E = Ā₁ ∩ Ā₂ ∩ Ā₃.\nChaque lancer a 5 résultats possibles (1 à 5) : card(E) = 5 × 5 × 5 = 125.",
+    "2) suite. Propriété : card(Ē) = card(Ω) − card(E). « Au moins un 6 » est le contraire de « aucun 6 ».\nApplication : card(Ē) = 216 − 125 = 91.",
+    "3) « Le premier 6 au 3e lancer » = pas de 6 au 1er, pas de 6 au 2e, 6 au 3e : G = Ā₁ ∩ Ā₂ ∩ A₃.\ncard(G) = 5 × 5 × 1 = 25.",
+    "4) Formule du crible : card(A ∪ B) = card(A) + card(B) − card(A ∩ B).\nA₁ : 1er lancer fixé à 6, les deux autres libres : card(A₁) = 1 × 6 × 6 = 36 ; de même card(A₂) = 36.\nA₁ ∩ A₂ : deux premiers fixés à 6 : card(A₁ ∩ A₂) = 1 × 1 × 6 = 6.\nApplication : card(A₁ ∪ A₂) = 36 + 36 − 6 = 66.",
+    "Vérification par Morgan : le contraire de A₁ ∪ A₂ est Ā₁ ∩ Ā₂, de cardinal 5 × 5 × 6 = 150, et 216 − 150 = 66. ✓"
    ],
-   "resultat": "card(Ω) = 10 000 ; 3 439 codes avec au moins un 0 ; F = Z̄₁ ∩ Z̄₂ ∩ Z₃ et card(F) = 810 ; card(A ∪ B) = 1 900.",
-   "piege": "Calculer « au moins un 0 » directement (en comptant 4 × 10³) : on compte plusieurs fois les codes avec deux 0 ou plus. « Au moins un » se fait par le complémentaire. Et dans le crible, ne pas oublier de retirer card(A ∩ B)."
+   "resultat": "card(Ω) = 216 ; E = Ā₁ ∩ Ā₂ ∩ Ā₃, card(E) = 125 et 91 issues avec au moins un 6 ; G = Ā₁ ∩ Ā₂ ∩ A₃, card(G) = 25 ; card(A₁ ∪ A₂) = 66.",
+   "piege": "Additionner card(A₁) + card(A₂) = 72 sans retirer l'intersection : les issues qui commencent par 6 puis 6 sont comptées deux fois. Et « au moins un 6 » se calcule presque toujours par le complémentaire « aucun 6 »."
   },
   {
-   "titre": "Ch.4 – Récurrence sur une somme : Σ(2k − 1) = n²",
-   "niveau": 2,
-   "enonce": "1) Montrer par récurrence que pour tout entier n ≥ 1 : Σ_{k=1}^{n} (2k − 1) = n² (la somme des n premiers nombres impairs vaut n²).\n2) En utilisant la linéarité de la somme, en déduire la valeur de Σ_{k=1}^{n} k.",
+   "titre": "Ch.4 – Somme géométrique : formule, puis récurrence",
+   "niveau": 3,
+   "enonce": "Pour tout n ∈ ℕ, on pose S_n = Σ_{k=0}^{n} 3^k = 1 + 3 + 3² + … + 3^n.\n1) À l'aide de la formule de la somme des termes d'une suite géométrique, exprimer S_n en fonction de n.\n2) Démontrer ce résultat par récurrence : pour tout n ∈ ℕ, S_n = (3^(n+1) − 1)/2.\n3) Calculer T = Σ_{k=2}^{6} 3^k.",
    "etapes": [
-    "On pose P(n) : « Σ_{k=1}^{n} (2k − 1) = n² ». Initialisation (n = 1) : Σ_{k=1}^{1} (2k − 1) = 2×1 − 1 = 1 et 1² = 1, donc P(1) est vraie.",
-    "Hérédité : on suppose P(n) vraie pour un n ≥ 1 fixé, c'est-à-dire Σ_{k=1}^{n} (2k − 1) = n². On veut montrer Σ_{k=1}^{n+1} (2k − 1) = (n+1)².",
-    "Propriété utilisée : on sort le dernier terme, Σ_{k=1}^{n+1} u_k = Σ_{k=1}^{n} u_k + u_{n+1}. Application : Σ_{k=1}^{n+1} (2k − 1) = Σ_{k=1}^{n} (2k − 1) + (2(n+1) − 1) = n² + 2n + 1 (on a utilisé l'hypothèse de récurrence).",
-    "Or n² + 2n + 1 = (n+1)² (identité remarquable). Donc P(n+1) est vraie. Conclusion : par récurrence, P(n) est vraie pour tout n ≥ 1.",
-    "2) Linéarité : Σ (a·u_k + b·v_k) = a·Σ u_k + b·Σ v_k, et somme constante : Σ_{k=1}^{n} 1 = (n − 1 + 1) × 1 = n. Application : n² = Σ_{k=1}^{n} (2k − 1) = 2·Σ_{k=1}^{n} k − n, donc Σ_{k=1}^{n} k = (n² + n)/2 = n(n+1)/2."
+    "1) Formule : Σ_{k=p}^{n} u_k = u_p × (1 − q^(n−p+1))/(1 − q) pour une suite géométrique de raison q ≠ 1.\nApplication : u_k = 3^k, q = 3, p = 0, u_0 = 1, n − p + 1 = n + 1 termes.\nS_n = 1 × (1 − 3^(n+1))/(1 − 3) = (1 − 3^(n+1))/(−2) = (3^(n+1) − 1)/2.",
+    "2) Initialisation (n = 0) : S_0 = 3⁰ = 1 et (3¹ − 1)/2 = 2/2 = 1. La propriété est vraie au rang 0.",
+    "2) Hérédité : on suppose, pour un n ∈ ℕ fixé, que S_n = (3^(n+1) − 1)/2 (hypothèse de récurrence). On veut montrer S_(n+1) = (3^(n+2) − 1)/2.\nClé : on sépare le dernier terme de la somme : S_(n+1) = Σ_{k=0}^{n} 3^k + 3^(n+1) = S_n + 3^(n+1).",
+    "2) suite. Par hypothèse de récurrence : S_(n+1) = (3^(n+1) − 1)/2 + 3^(n+1) = (3^(n+1) − 1)/2 + 2 × 3^(n+1)/2 = (3 × 3^(n+1) − 1)/2 = (3^(n+2) − 1)/2.\nConclusion : la propriété est vraie au rang 0 et héréditaire, donc vraie pour tout n ∈ ℕ.",
+    "3) Même formule avec p = 2, n = 6 : premier terme u_2 = 3² = 9, nombre de termes 6 − 2 + 1 = 5, q = 3.\nT = 9 × (1 − 3⁵)/(1 − 3) = 9 × (1 − 243)/(−2) = 9 × 121 = 1089.\nVérification : 9 + 27 + 81 + 243 + 729 = 1089. ✓"
    ],
-   "resultat": "Σ_{k=1}^{n} (2k − 1) = n² pour tout n ≥ 1, et Σ_{k=1}^{n} k = n(n+1)/2.",
-   "piege": "Dans l'hérédité, le dernier terme ajouté est 2(n+1) − 1 = 2n + 1, et non 2n − 1 : on remplace k par n+1 dans 2k − 1. Et Σ_{k=1}^{n} 1 vaut n, pas 1."
+   "resultat": "S_n = (3^(n+1) − 1)/2 pour tout n ∈ ℕ ; T = 1089.",
+   "piege": "Dans l'hérédité, ne pas remplacer directement n par n+1 dans la formule (c'est ce qu'on veut démontrer !) : il faut écrire S_(n+1) = S_n + dernier terme, puis utiliser l'hypothèse. Et compter les termes : de k = 0 à n il y en a n + 1, pas n."
   }
  ],
  "munitions": [
   {
    "m": "eco",
-   "ch": "T1 · C1",
-   "k": "IA et recettes fiscales, déc. 2026",
-   "r": "Des experts alertent l'Europe : l'IA, en substituant du capital au travail, menace les recettes fiscales assises sur les revenus du travail.",
-   "d": "2026-12-20",
-   "src": "Financial Times",
-   "lien": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+   "ch": "T1 · C3",
+   "k": "BCE et espèces, décembre 2026",
+   "r": "Les incidents informatiques signalés par les banques à la BCE ont doublé en 2026 (45 à 90) : elle conseille de garder des espèces, motif de précaution (Keynes).",
+   "d": "2026-12-21",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
   },
   {
    "m": "droit",
-   "ch": "T2 · C1",
-   "k": "Serruriers contrôlés, déc. 2026",
-   "r": "Selon la répression des fraudes, environ 60 % des contrôles de serruriers révèlent des infractions : la liberté d'entreprendre est limitée par l'ordre public de protection.",
-   "d": "2026-12-20",
+   "ch": "T1 · C2",
+   "k": "Budget 2027 devant le Conseil constitutionnel",
+   "r": "À peine adopté, le budget 2027 est déféré au Conseil constitutionnel, qui pourrait censurer des mesures rétroactives : contrôle a priori (art. 61).",
+   "d": "2026-12-21",
    "src": "franceinfo",
-   "lien": "https://www.franceinfo.fr/economie/fraude/il-a-commence-a-attaquer-avec-la-visseuse-attention-aux-arnaques-avec-les-serruriers_8337867.html#xtor=RSS-3-%5Beconomie%5D",
+   "lien": "https://www.franceinfo.fr/economie/budget/pourquoi-plusieurs-mesures-du-budget-2027-risquent-d-etre-retoquees_8338586.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
   },
   {
    "m": "mgmt",
-   "ch": "C2",
-   "k": "Nouvelle usine Airbus, Toulouse",
-   "r": "Airbus, qui doit produire 9 436 avions en dix ans, veut une nouvelle usine près de Toulouse qui divise les riverains : parties prenantes (Freeman).",
-   "d": "2026-12-19",
+   "ch": "C3",
+   "k": "Canal+ et le financement du cinéma",
+   "r": "Après une hausse de TVA, Canal+ pourrait revenir sur ses 980 M€ promis au cinéma (2028-2032) : un facteur politique du PESTEL devenu menace.",
+   "d": "2026-12-21",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html",
    "auto": true
   }
  ],
  "munitions_langues": [
   {
    "langue": "en",
-   "theme": "Economy & cost of living",
-   "r": "Australia faces a grim 2027: inflation, rising interest rates, plunging house prices and low productivity.",
-   "d": "2026-12-21",
+   "theme": "Tech & AI",
+   "r": "In December 2026, US lawmakers voted with bipartisan support for sweeping controls on AI chip exports to China after the Nvidia scandal.",
+   "d": "2026-12-22",
    "src": "Financial Times",
-   "lien": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1"
+   "lien": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1"
   },
   {
    "langue": "es",
-   "theme": "Economía y crisis",
-   "r": "En Bogotá, las ventas navideñas se desploman porque los clientes migran a Shein y Temu, más baratos.",
-   "d": "2026-12-20",
-   "src": "El País América",
-   "lien": "https://elpais.com/america-colombia/2026-12-20/una-navidad-aguada-por-shein-y-temu-las-ventas-se-desploman-en-el-corazon-comercial-de-bogota.html"
+   "theme": "Banca y finanzas",
+   "r": "El Santander rebajó su ERE en las filiales tecnológicas a 1.730 empleados, un 25% menos que los 2.308 despidos propuestos inicialmente.",
+   "d": "2026-12-21",
+   "src": "El País",
+   "lien": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html"
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "id": "a71",
-   "question": "Des experts craignent que l'IA réduise les recettes fiscales tirées du travail. Quel mécanisme du cours est en jeu ?",
+   "question": "La BCE conseille de garder des espèces chez soi face aux cyberattaques bancaires. À quel motif de demande de monnaie de Keynes cela correspond-il ?",
    "choix": [
-    "L'effet revenu",
-    "La loi d'Engel",
-    "La maladie des coûts de Baumol",
-    "La substitution du capital au travail dans la combinaison productive"
+    "Le motif de transaction",
+    "Le motif de précaution",
+    "Le motif de spéculation",
+    "Le motif d'unité de compte"
    ],
-   "bonne": 3,
-   "explication": "La combinaison productive associe capital et travail. Si l'IA (capital) remplace des emplois, la part du travail baisse, et donc les impôts et cotisations prélevés sur les salaires aussi.",
-   "lien": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1"
+   "bonne": 1,
+   "explication": "Garder de la monnaie liquide pour faire face à un imprévu (ici, un blocage des paiements électroniques), c'est le motif de précaution. Le motif de transaction concerne les dépenses courantes prévues ; « unité de compte » est une fonction de la monnaie (Aristote), pas un motif de Keynes.",
+   "id": "a34",
+   "lien": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "droit",
-   "id": "a24",
-   "question": "La répression des fraudes relève des infractions dans environ 60 % des contrôles de serruriers. Quelle notion justifie de limiter ainsi la liberté d'entreprendre ?",
+   "question": "Le budget 2027, adopté mais pas encore promulgué, est contesté devant le Conseil constitutionnel. De quel type de contrôle s'agit-il ?",
    "choix": [
-    "L'affectio societatis",
-    "La hiérarchie des normes de Kelsen",
-    "Le principe in mitius",
-    "L'ordre public de protection"
+    "Un contrôle de conventionnalité par le juge ordinaire",
+    "Une QPC (art. 61-1)",
+    "Un contrôle de constitutionnalité a priori (art. 61)",
+    "Un recours pour excès de pouvoir"
    ],
-   "bonne": 3,
-   "explication": "La liberté d'entreprendre n'est pas absolue. L'ordre public de protection impose des règles impératives pour protéger la partie faible au contrat, ici le client en situation d'urgence.",
-   "lien": "https://www.franceinfo.fr/economie/fraude/il-a-commence-a-attaquer-avec-la-visseuse-attention-aux-arnaques-avec-les-serruriers_8337867.html#xtor=RSS-3-%5Beconomie%5D"
+   "bonne": 2,
+   "explication": "Avant la promulgation, la loi peut être déférée au Conseil constitutionnel (art. 61) : c'est le contrôle a priori. La QPC intervient a posteriori, au cours d'un procès, contre une loi déjà en vigueur ; le REP vise les actes administratifs, pas les lois.",
+   "id": "a75",
+   "lien": "https://www.franceinfo.fr/economie/budget/pourquoi-plusieurs-mesures-du-budget-2027-risquent-d-etre-retoquees_8338586.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "mgmt",
-   "id": "a99",
-   "question": "Le projet de nouvelle usine d'Airbus divise les riverains. Selon Freeman (1984), ces riverains sont…",
+   "question": "Pour Canal+, la hausse de la TVA décidée par l'État est, dans un diagnostic externe, :",
    "choix": [
-    "des parties prenantes externes",
-    "des actionnaires",
-    "un domaine d'activité stratégique",
-    "des nouveaux entrants au sens de Porter"
+    "Une faiblesse issue du diagnostic interne",
+    "Un facteur politique/légal du PESTEL qui constitue une menace",
+    "Une ressource intangible",
+    "Une barrière à l'entrée créée par Canal+"
    ],
-   "bonne": 0,
-   "explication": "Pour Freeman, une partie prenante est un acteur qui peut affecter l'entreprise ou être affecté par elle. Les riverains, extérieurs à l'entreprise, subissent les effets de l'usine : ce sont des parties prenantes externes.",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html"
+   "bonne": 1,
+   "explication": "Une décision fiscale de l'État relève du macro-environnement (facteur politique/légal du PESTEL). Comme elle pèse sur la rentabilité de Canal+, c'est une menace, qui l'amène à revoir ses engagements envers le cinéma. Une faiblesse, elle, viendrait de l'intérieur de l'entreprise.",
+   "id": "a33",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html"
   }
  ]
 }

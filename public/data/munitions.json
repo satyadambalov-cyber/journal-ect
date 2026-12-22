@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20",
+ "maj": "2026-12-22",
  "droit": [
   {
    "ch": "T1 · C1",
@@ -145,6 +145,24 @@
    "ch": "T2 · C2",
    "k": "Loi du 14 février 2022",
    "r": "L'entrepreneur individuel a deux patrimoines séparés d'office : fini l'EIRL pour les nouveaux."
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "Serruriers contrôlés, déc. 2026",
+   "r": "Selon la répression des fraudes, environ 60 % des contrôles de serruriers révèlent des infractions : la liberté d'entreprendre est limitée par l'ordre public de protection.",
+   "d": "2026-12-20",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/fraude/il-a-commence-a-attaquer-avec-la-visseuse-attention-aux-arnaques-avec-les-serruriers_8337867.html#xtor=RSS-3-%5Beconomie%5D",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Budget 2027 devant le Conseil constitutionnel",
+   "r": "À peine adopté, le budget 2027 est déféré au Conseil constitutionnel, qui pourrait censurer des mesures rétroactives : contrôle a priori (art. 61).",
+   "d": "2026-12-21",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/budget/pourquoi-plusieurs-mesures-du-budget-2027-risquent-d-etre-retoquees_8338586.html#xtor=RSS-3-%5Beconomie%5D",
+   "auto": true
   }
  ],
  "eco": [
@@ -297,6 +315,24 @@
    "d": "2026-11-25",
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/politique/article/2026/11/26/budget-2027-le-senat-approuve-l-effort-de-cinq-milliards-d-euros-demande-aux-grandes-entreprises_6815197_823448.html"
+  },
+  {
+   "ch": "T1 · C1",
+   "k": "IA et recettes fiscales, déc. 2026",
+   "r": "Des experts alertent l'Europe : l'IA, en substituant du capital au travail, menace les recettes fiscales assises sur les revenus du travail.",
+   "d": "2026-12-20",
+   "src": "Financial Times",
+   "lien": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C3",
+   "k": "BCE et espèces, décembre 2026",
+   "r": "Les incidents informatiques signalés par les banques à la BCE ont doublé en 2026 (45 à 90) : elle conseille de garder des espèces, motif de précaution (Keynes).",
+   "d": "2026-12-21",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-%5Beconomie%5D",
+   "auto": true
   }
  ],
  "mgmt": [
@@ -452,6 +488,55 @@
    "d": "2026-11-12",
    "src": "franceinfo",
    "lien": "https://www.franceinfo.fr/economie/entreprises/ca-va-dynamiser-et-faire-revenir-les-jeunes-se-relocaliser-en-vendee-le-pari-gagnant-de-malongo_8279435.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "ch": "C3",
+   "k": "Canal+ et le financement du cinéma",
+   "r": "Après une hausse de TVA, Canal+ pourrait revenir sur ses 980 M€ promis au cinéma (2028-2032) : un facteur politique du PESTEL devenu menace.",
+   "d": "2026-12-21",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html",
+   "auto": true
+  },
+  {
+   "ch": "C6",
+   "k": "Amazon Prime",
+   "r": "Innovation de procédé : changer la façon de livrer et fidéliser, pas le produit (exemple du poly)."
+  },
+  {
+   "ch": "C6",
+   "k": "Michelin",
+   "r": "Différenciation par la qualité : absence de défaut + durée de vie (exemple du poly)."
+  },
+  {
+   "ch": "C6",
+   "k": "Blablacar",
+   "r": "Innovation du business model : la valeur vient de la mise en relation, pas d'un produit (exemple du poly)."
+  },
+  {
+   "ch": "C6",
+   "k": "La photo numérique",
+   "r": "Innovation radicale (Markides et Geroski) : nouvelles habitudes ET nouvelles compétences, a balayé l'argentique."
+  },
+  {
+   "ch": "C7",
+   "k": "Stellantis",
+   "r": "PSA rachète Opel puis fusionne avec Fiat Chrysler : croissance externe pour atteindre la taille critique (exemple du poly)."
+  },
+  {
+   "ch": "C7",
+   "k": "Bayer-Monsanto",
+   "r": "Croissance externe ratée : rachat très cher, puis litiges sur le glyphosate (exemple d'échec du poly)."
+  },
+  {
+   "ch": "C7",
+   "k": "Fnac-Darty",
+   "r": "Absorption où Darty garde son existence juridique et sa marque, comme filiale (exemple du poly)."
+  },
+  {
+   "ch": "C7",
+   "k": "GIE des cartes bancaires",
+   "r": "Croissance conjointe entre banques concurrentes : un GIE pour un réseau commun (exemple du poly)."
   }
  ],
  "langues": {
@@ -482,6 +567,12 @@
     ],
     "ex": [
      {
+      "r": "Australia faces a grim 2027: inflation, rising interest rates, plunging house prices and low productivity.",
+      "d": "2026-12-21",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1"
+     },
+     {
       "r": "Australia: wages are rising at their fastest pace since 2023, yet prices are rising even faster.",
       "d": "2026-11-18",
       "src": "The Guardian",
@@ -492,12 +583,6 @@
       "d": "2026-11-18",
       "src": "Financial Times",
       "lien": "https://www.ft.com/content/74fdac03-bd9b-4e68-9e6e-dc023eb47be9?syn-25a6b1a6=1"
-     },
-     {
-      "r": "Australia's unemployment rate rose to 4.9 %, its highest in five years.",
-      "d": "2026-11-19",
-      "src": "The Guardian",
-      "lien": "https://www.theguardian.com/business/2026/nov/19/unemployment-rate-jumps-highest-level-five-years-job-figures"
      }
     ]
    },
@@ -572,6 +657,12 @@
     ],
     "ex": [
      {
+      "r": "In December 2026, US lawmakers voted with bipartisan support for sweeping controls on AI chip exports to China after the Nvidia scandal.",
+      "d": "2026-12-22",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1"
+     },
+     {
       "r": "Trump threatened a « huge » tax on US firms building data centres abroad.",
       "d": "2026-11-20",
       "src": "Financial Times",
@@ -582,12 +673,6 @@
       "d": "2026-12-06",
       "src": "Financial Times",
       "lien": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1"
-     },
-     {
-      "r": "US tech stocks entered a bear market.",
-      "d": "2026-11-20",
-      "src": "Financial Times",
-      "lien": "https://www.ft.com/content/9f3c6ed6-c08f-4710-9683-ee2f5eb25841?syn-25a6b1a6=1"
      }
     ]
    },
@@ -754,6 +839,12 @@
     ],
     "ex": [
      {
+      "r": "En Bogotá, las ventas navideñas se desploman porque los clientes migran a Shein y Temu, más baratos.",
+      "d": "2026-12-20",
+      "src": "El País América",
+      "lien": "https://elpais.com/america-colombia/2026-12-20/una-navidad-aguada-por-shein-y-temu-las-ventas-se-desploman-en-el-corazon-comercial-de-bogota.html"
+     },
+     {
       "r": "Chile: el paro llegó al 9,6 % pese a la austeridad del Gobierno de Kast.",
       "d": "2026-11-19",
       "src": "BBC Mundo",
@@ -764,12 +855,6 @@
       "d": "2026-11-12",
       "src": "El País América",
       "lien": "https://elpais.com/argentina/2026-11-12/la-inflacion-acelera-en-argentina-por-encima-de-las-expectativas-del-mercado.html"
-     },
-     {
-      "r": "Brasil: el Gobierno de Lula aprobó un ajuste de unos 10.000 millones de dólares.",
-      "d": "2026-11-13",
-      "src": "El País América",
-      "lien": "https://elpais.com/america/2026-11-13/el-gobierno-de-lula-anuncia-un-plan-para-ahorrar-unos-10000-millones-de-gasto-publico.html"
      }
     ]
    },
@@ -799,6 +884,12 @@
     ],
     "ex": [
      {
+      "r": "El Santander rebajó su ERE en las filiales tecnológicas a 1.730 empleados, un 25% menos que los 2.308 despidos propuestos inicialmente.",
+      "d": "2026-12-21",
+      "src": "El País",
+      "lien": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html"
+     },
+     {
       "r": "España propone a Hernández de Cos para presidir el BCE.",
       "d": "2026-11-22",
       "src": "El País",
@@ -809,12 +900,6 @@
       "d": "2026-11-22",
       "src": "El País",
       "lien": "https://elpais.com/economia/2026-11-22/los-fallos-en-los-sistemas-antiblanqueo-ponen-a-revolut-y-otros-neobancos-en-el-punto-de-mira.html"
-     },
-     {
-      "r": "El peso mexicano cayó por debajo de 19 por dólar, su nivel más bajo desde junio de 2025.",
-      "d": "2026-11-19",
-      "src": "El País América",
-      "lien": "https://elpais.com/mexico/economia/2026-11-19/el-peso-mexicano-cae-por-debajo-de-las-19-unidades-por-dolar-su-peor-nivel-desde-junio-de-2025.html"
      }
     ]
    },

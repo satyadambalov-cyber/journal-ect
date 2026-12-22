@@ -396,6 +396,70 @@
      "Croissance interne/externe et internationalisation, c'est le C7. Pas ici."
     ]
    ]
+  },
+  "C6": {
+   "fil": [
+    "La <b>stratégie de domaine</b> se décide DAS par DAS : comment y gagner un avantage concurrentiel (valeur de l'offre − coûts engagés).",
+    "<b>Porter</b> : coûts faibles ou caractère unique, sur tout le secteur ou un segment → domination par les coûts, différenciation, focalisation.",
+    "L'<b>innovation</b> (Schumpeter, ≠ invention) nourrit chaque stratégie : procédé pour les coûts, produit pour la différenciation, rupture pour l'océan bleu.",
+    "<b>Coûts</b> : économies d'échelle (CF absorbés), effet d'expérience, chaîne de valeur, lowcost, pouvoir de marché (price maker).",
+    "<b>Différenciation</b> : offre perçue unique (marque, services, qualité), valeur perçue = usage + signe + hédonique, prix plus élevé.",
+    "<b>Focalisation</b> : une niche servie mieux que les généralistes. Ne pas s'enliser dans la voie médiane ; horloge de Bowman."
+   ],
+   "pieges": [
+    [
+     "Innovation ≠ invention",
+     "L'invention est une découverte ; l'innovation, c'est sa mise sur le marché (Schumpeter)."
+    ],
+    [
+     "Lowcost ≠ domination par les coûts",
+     "Domination par les coûts : même valeur, prix bas. Lowcost : valeur perçue <b>inférieure</b> et prix bas (Bowman)."
+    ],
+    [
+     "Baisse des coûts ≠ baisse des prix",
+     "On peut baisser ses coûts et garder ses prix pour gonfler la marge."
+    ],
+    [
+     "CU au-delà de la capacité",
+     "Dans l'exemple des vêtements, le CU remonte à 500 pièces (4,30 €) : il faut un nouvel investissement, les CF sautent à 1 400 €. Et en avril c'est 2,75 €, pas 2,8."
+    ],
+    [
+     "Différenciation pas perçue",
+     "Si le client ne la voit pas, il ne paie pas plus : c'est une surpromesse, pas une stratégie."
+    ]
+   ]
+  },
+  "C7": {
+   "fil": [
+    "Une fois l'axe choisi (C5, C6), reste la <b>modalité</b> : interne, externe, conjointe, internationalisation.",
+    "<b>Interne</b> (Penrose) : grandir avec ses propres ressources. Contrôle total, mais lent et parfois endettant.",
+    "<b>Externe</b> : racheter, fusionner, prendre des participations. Rapide (compétences, PDM, coûts de transaction Williamson), mais coûteux et risqué (intégration, Bayer-Monsanto).",
+    "<b>Conjointe</b> : alliances, JV, GIE, sous-traitance. Complémentarité des compétences, mais risque d'opportunisme.",
+    "<b>Start-up</b> : survivre (1 sur 2 meurt en 5 ans) puis changer d'échelle (structurer + financer).",
+    "<b>Internationalisation</b> : de l'export à l'IDE ; stratégie globale (Levitt) ou multidomestique, souvent glocale."
+   ],
+   "pieges": [
+    [
+     "Absorption ≠ disparition de la marque",
+     "B peut survivre juridiquement comme filiale : Darty dans Fnac, Conforama chez But."
+    ],
+    [
+     "IDE = interne OU externe",
+     "Créer une usine à l'étranger = interne ; racheter une entreprise étrangère = externe."
+    ],
+    [
+     "Fusion ≠ absorption",
+     "Fusion : A + B → C (société nouvelle). Absorption : A absorbe B."
+    ],
+    [
+     "Franchise",
+     "C'est une forme intermédiaire (coopération) dans l'internationalisation progressive, pas un IDE."
+    ],
+    [
+     "Glocal",
+     "Ne dis pas « global » pour L'Oréal : composition standard mais marketing adapté. Coca-Cola, lui, est global."
+    ]
+   ]
   }
  },
  "maths": {
@@ -511,6 +575,64 @@
     [
      "Conditionnelle",
      "P_B(A) ≠ P_A(B). Bayes sert justement à passer de l'un à l'autre."
+    ]
+   ]
+  },
+  "Ch. 7": {
+   "fil": [
+    "Une <b>fonction</b> donne à chaque x de son ensemble de définition une seule image.",
+    "<b>Ensemble de définition</b> : dénominateur non nul, racine d'un nombre positif ; pour une composée g∘f, x ∈ D_f et f(x) ∈ D_g.",
+    "<b>Bijection</b> : chaque y a un seul antécédent ; on trouve f⁻¹ en résolvant f(x) = y.",
+    "Le <b>tableau de variations</b> donne monotonie, bornes, extrema et des inégalités.",
+    "<b>Parité</b> : domaine symétrique d'abord, puis on calcule f(−x)."
+   ],
+   "pieges": [
+    [
+     "Notation",
+     "On écrit ℝ∖{7} avec des accolades, pas ℝ∖7."
+    ],
+    [
+     "Simplification",
+     "x³ × 1/x = x², mais seulement sur ℝ* : simplifier ne change pas le domaine."
+    ],
+    [
+     "√(x²) = |x|",
+     "√(x²) = x est faux pour x &lt; 0 : √((−3)²) = 3."
+    ],
+    [
+     "Minimum atteint",
+     "Si h(0) = −2 est le minimum, « ∀x, h(x) &gt; −2 » est FAUX : c'est ≥."
+    ],
+    [
+     "Domaine non symétrique",
+     "Sur ℝ₊*, une fonction n'est ni paire ni impaire : inutile de calculer f(−x)."
+    ]
+   ]
+  },
+  "Ch. 8": {
+   "fil": [
+    "Une <b>limite</b> : la valeur dont on se rapproche, sans forcément l'atteindre.",
+    "On part des <b>limites usuelles</b> (qⁿ, puissances, inverses, racine).",
+    "On combine avec les <b>règles</b> (somme, produit, quotient), en repérant les 4 <b>formes indéterminées</b>.",
+    "Pour lever une FI : terme dominant en ±∞, division par x en 0, √x = x^(1/2).",
+    "Limite infinie en un point → <b>asymptote verticale</b> ; limite finie en ±∞ → <b>asymptote horizontale</b>."
+   ],
+   "pieges": [
+    [
+     "Signe du coefficient",
+     "−3n + 2 → −∞, pas +∞ : le coefficient de n est négatif."
+    ],
+    [
+     "Terme dominant en 0",
+     "Le terme de plus haut degré ne marche qu'en ±∞. En 0, on divise par x."
+    ],
+    [
+     "a / 0",
+     "Il faut le signe : 0⁺ ou 0⁻, donc souvent deux limites (à droite et à gauche)."
+    ],
+    [
+     "FI",
+     "∞ − ∞ et ∞/∞ ne valent ni 0 ni 1 : il faut transformer l'expression."
     ]
    ]
   }

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22",
+ "maj": "2026-12-23",
  "droit": [
   {
    "ch": "T1 · C1",
@@ -162,6 +162,15 @@
    "d": "2026-12-21",
    "src": "franceinfo",
    "lien": "https://www.franceinfo.fr/economie/budget/pourquoi-plusieurs-mesures-du-budget-2027-risquent-d-etre-retoquees_8338586.html#xtor=RSS-3-%5Beconomie%5D",
+   "auto": true
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "Brompton copié en ligne",
+   "r": "Les vélos pliants Brompton sont de plus en plus copiés et vendus en ligne : l'imitation est une limite à la liberté de concurrencer.",
+   "d": "2026-12-22",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/22/les-velos-anglais-brompton-cibles-par-les-contrefacons-asiatiques_6824512_3234.html",
    "auto": true
   }
  ],
@@ -332,6 +341,15 @@
    "d": "2026-12-21",
    "src": "franceinfo",
    "lien": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-%5Beconomie%5D",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C3",
+   "k": "BCE, décembre 2026 : 100 € en liquide",
+   "r": "Face aux cyberattaques contre les banques, la BCE conseille de garder environ 100 € en liquide chez soi : un motif de précaution au sens de Keynes.",
+   "d": "2026-12-22",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/argent-liquide-pourquoi-la-bce-recommande-t-elle-d-en-garder-chez-soi_8340662.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
   }
  ],
@@ -537,6 +555,15 @@
    "ch": "C7",
    "k": "GIE des cartes bancaires",
    "r": "Croissance conjointe entre banques concurrentes : un GIE pour un réseau commun (exemple du poly)."
+  },
+  {
+   "ch": "C6",
+   "k": "SpaceX récupère les 2 étages de Starship",
+   "r": "SpaceX a récupéré les deux étages de Starship pour réutiliser ses fusées : innovation de procédé visant à réduire le coût des lancements (domination par les coûts).",
+   "d": "2026-12-22",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html",
+   "auto": true
   }
  ],
  "langues": {
@@ -567,6 +594,12 @@
     ],
     "ex": [
      {
+      "r": "While most things are getting more expensive, TV prices are beating inflation, making televisions better value for consumers.",
+      "d": "2026-12-23",
+      "src": "BBC",
+      "lien": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+     },
+     {
       "r": "Australia faces a grim 2027: inflation, rising interest rates, plunging house prices and low productivity.",
       "d": "2026-12-21",
       "src": "Financial Times",
@@ -577,12 +610,6 @@
       "d": "2026-11-18",
       "src": "The Guardian",
       "lien": "https://www.theguardian.com/australia-news/2026/nov/18/wages-grow-at-fastest-pace-since-2023-but-prices-are-climbing-even-more-quickly"
-     },
-     {
-      "r": "Wall Street expects corporate earnings growth to halve next year.",
-      "d": "2026-11-18",
-      "src": "Financial Times",
-      "lien": "https://www.ft.com/content/74fdac03-bd9b-4e68-9e6e-dc023eb47be9?syn-25a6b1a6=1"
      }
     ]
    },
@@ -929,6 +956,12 @@
     ],
     "ex": [
      {
+      "r": "Los trabajadores de seguridad del aeropuerto de Barcelona desconvocaron su huelga tras un acuerdo entre la empresa y el sindicato antes de Navidad.",
+      "d": "2026-12-22",
+      "src": "El País",
+      "lien": "https://elpais.com/espana/catalunya/2026-12-22/largas-colas-en-la-segunda-jornada-de-huelga-en-el-prat-he-venido-con-mas-de-cinco-horas-de-antelacion.html"
+     },
+     {
       "r": "El Gobierno renuncia por ahora al registro horario antes de las elecciones.",
       "d": "2026-11-18",
       "src": "El País",
@@ -939,12 +972,6 @@
       "d": "2026-11-11",
       "src": "Le Monde",
       "lien": "https://www.lemonde.fr/international/article/2026/11/11/espagne-une-greve-generale-sur-fond-de-crise-du-logement-et-de-colere-sur-le-pouvoir-d-achat_6809018_3210.html"
-     },
-     {
-      "r": "PSOE y PP endurecen la campaña antes de las elecciones del 29 de noviembre.",
-      "d": "2026-11-15",
-      "src": "El País",
-      "lien": "https://elpais.com/espana/elecciones-generales/2026-11-15/psoe-y-pp-recrudecen-la-pelea-por-el-primer-puesto-en-la-recta-final-hacia-el-29-n.html"
      }
     ]
    },

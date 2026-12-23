@@ -1,141 +1,160 @@
 {
  "quiz_version": 2,
- "date": "2026-12-22",
- "genere_le": "2026-12-22T04:22:41.544Z",
+ "date": "2026-12-23",
+ "genere_le": "2026-12-23T04:22:02.473Z",
  "modele": "abonnement Claude",
  "notion_du_jour": {
-  "titre": "Contrôle de constitutionnalité",
-  "matiere": "Droit",
-  "definition": "Le contrôle de constitutionnalité consiste à vérifier qu'une loi respecte la Constitution et le bloc de constitutionnalité (Préambule de 1946, DDHC de 1789, Charte de l'environnement). En France, il est confié au Conseil constitutionnel. Il peut avoir lieu a priori, avant la promulgation de la loi, sur saisine notamment du président de la République, du Premier ministre, des présidents des assemblées ou de 60 députés ou 60 sénateurs (art. 61 de la Constitution). Il peut aussi avoir lieu a posteriori, au cours d'un procès, par une question prioritaire de constitutionnalité (QPC, art. 61-1, issue de la révision du 23 juillet 2008).",
-  "exemple": "Le budget 2027, à peine voté, est contesté devant le Conseil constitutionnel avant sa promulgation : c'est un contrôle a priori. Si certaines dispositions sont jugées contraires à la Constitution, elles seront censurées et ne pourront pas entrer en vigueur."
+  "titre": "Effet d'expérience",
+  "matiere": "Management",
+  "definition": "L'effet d'expérience, c'est l'idée que plus une entreprise a produit en cumulé, moins chaque unité lui coûte : à chaque doublement de la production cumulée, le coût unitaire baisse d'un pourcentage à peu près constant (souvent 20 à 30 %), selon les travaux du Boston Consulting Group. La baisse vient de l'apprentissage des salariés, de l'amélioration des procédés et de la standardisation. À ne pas confondre avec les économies d'échelle, qui dépendent du volume produit sur une période donnée, alors que l'effet d'expérience dépend du volume cumulé depuis le début. C'est l'un des leviers de la stratégie de domination par les coûts de M. Porter.",
+  "exemple": "Une entreprise qui récupère et réutilise ses fusées, comme SpaceX avec Starship, apprend à chaque vol à remettre les étages en état plus vite et moins cher : plus elle enchaîne les lancements, plus le coût par lancement peut baisser."
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a34",
+    "id": "a43",
     "theme": "Inflation et monnaie",
-    "titre": "Cyberattaques bancaires : la BCE conseille de garder des espèces chez soi",
-    "resume": "Face à la hausse des cyberattaques visant les banques, la Banque centrale européenne recommande aux ménages de conserver suffisamment d'argent liquide pour faire face aux urgences. Selon une responsable de la BCE, les incidents informatiques signalés par les banques ont doublé en 2026, passant de 45 à 90. L'idée : si les paiements électroniques sont bloqués, les billets permettent de continuer à acheter l'essentiel.",
-    "contexte": "La quasi-totalité de la monnaie en circulation est aujourd'hui scripturale (des écritures sur des comptes bancaires) et passe par des systèmes informatiques. Le conseil de la BCE rappelle que la monnaie fiduciaire (billets et pièces) reste un moyen de paiement de secours, qui ne dépend ni d'une banque ni d'un réseau.",
+    "titre": "La BCE conseille de garder environ 100 € en liquide chez soi",
+    "resume": "Face à la multiplication des cyberattaques contre les banques, la Banque centrale européenne recommande aux ménages de garder une petite réserve d'argent liquide à domicile, environ 100 euros par personne. L'objectif est de pouvoir continuer à payer si le système bancaire est perturbé. La question posée est aussi celle de la solidité des banques si tout le monde retire cette somme en même temps.",
+    "contexte": "La monnaie scripturale (les dépôts sur les comptes) représente l'essentiel de la masse monétaire, mais elle dépend du bon fonctionnement des banques et des réseaux informatiques. La recommandation rappelle que les billets restent la seule monnaie qui fonctionne sans intermédiaire, et que la confiance est au cœur de toute monnaie.",
     "notions": [
-     "Monnaie (Aristote (3 fonctions))",
-     "Formes et cryptos",
-     "Demande de monnaie (J. M. Keynes)"
+     "Monnaie (3 fonctions d'Aristote)",
+     "Formes de la monnaie",
+     "Demande de monnaie (motif de précaution, Keynes)",
+     "Monnaie : créance et dette"
     ],
-    "copie": "Exemple parfait pour illustrer le motif de précaution de Keynes : on garde de la monnaie liquide pour faire face à l'imprévu. Utilisable aussi pour montrer que la forme de la monnaie compte : la monnaie scripturale est pratique mais vulnérable, la monnaie fiduciaire reste un recours.",
+    "copie": "En QRA sur la monnaie, c'est un exemple parfait du motif de précaution de Keynes : on détient de la monnaie liquide pour faire face à un imprévu. Tu peux aussi l'utiliser pour montrer que la monnaie scripturale est une créance sur une banque, donc qu'elle repose sur la confiance, alors que le billet est directement accepté.",
     "niveau": 1,
     "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-12-21T21:13:17.000Z",
-    "titre_original": "\"Suffisamment d'argent liquide pour les urgences\"&#xA0;: face &#xE0; la hausse des cyberattaques bancaires, la BCE conseille d'avoir des esp&#xE8;ces chez soi"
+    "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/argent-liquide-pourquoi-la-bce-recommande-t-elle-d-en-garder-chez-soi_8340662.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-22T20:41:21.000Z",
+    "titre_original": "Argent liquide&#xA0;: pourquoi la BCE recommande-t-elle d'en garder chez soi&#xA0;?"
    }
   ],
   "droit": [
    {
-    "id": "a75",
-    "theme": "Sources et institutions du droit",
-    "titre": "Budget 2027 : plusieurs mesures menacées de censure par le Conseil constitutionnel",
-    "resume": "À peine adopté, le budget 2027 est déjà contesté devant le Conseil constitutionnel. Plusieurs dispositions, notamment sur les indemnités de rupture de contrat et les contrats de rachat d'électricité photovoltaïque, pourraient être censurées. En cause : leur caractère rétroactif.",
-    "contexte": "La loi de finances est une loi : avant sa promulgation, elle peut être déférée au Conseil constitutionnel, qui vérifie sa conformité à la Constitution. Une disposition rétroactive s'applique à des situations passées, ce qui heurte la sécurité juridique des entreprises qui ont signé des contrats en se fiant au droit en vigueur.",
+    "id": "a82",
+    "theme": "Concurrence et marchés",
+    "titre": "Les vélos pliants Brompton de plus en plus copiés et vendus en ligne",
+    "resume": "La marque londonienne Brompton voit ses vélos pliants de plus en plus souvent copiés par des fabricants asiatiques et revendus sur Internet. Ce n'est pas nouveau : par le passé, le droit européen lui a déjà donné raison face à un fabricant coréen, sur le fondement du droit d'auteur. L'entreprise doit défendre son produit phare face à ces imitations.",
+    "contexte": "La liberté d'entreprendre et la libre concurrence permettent à chacun de vendre des vélos pliants, mais pas de copier le produit d'un concurrent au point de créer une confusion chez les clients. En droit français, en plus des actions spécifiques (droit d'auteur, contrefaçon), l'entreprise copiée peut agir en concurrence déloyale sur le fondement de la responsabilité pour faute (art. 1240 C. civ.).",
     "notions": [
-     "Contrôle de constitutionnalité",
-     "Contrôle d'une loi avant sa promulgation (Art. 61 Constitution)",
-     "Sécurité juridique",
-     "Loi nouvelle et contrat en cours (Art. 2 C. civ.)"
+     "Liberté d'entreprendre",
+     "Concurrence déloyale (imitation)",
+     "Parasitisme",
+     "Art. 1240 C. civ."
     ],
-    "copie": "En veille juridique, exemple concret du contrôle a priori (art. 61) et de son rôle de garde-fou contre le législateur. En cas pratique, il rappelle le principe de l'art. 2 C. civ. : la loi ne dispose que pour l'avenir, ce qui protège les contrats en cours et la sécurité juridique.",
+    "copie": "En veille juridique sur les limites de la liberté d'entreprendre, c'est un bon exemple réel : la concurrence est libre, mais l'imitation qui crée un risque de confusion est une faute. En cas pratique « packaging copié », tu cites l'art. 1240 C. civ. (faute, préjudice, lien de causalité) et l'imitation comme forme de concurrence déloyale.",
     "niveau": 2,
-    "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/economie/budget/pourquoi-plusieurs-mesures-du-budget-2027-risquent-d-etre-retoquees_8338586.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-12-21T13:57:14.000Z",
-    "titre_original": "Pourquoi plusieurs mesures du budget 2027 risquent d'&#xEA;tre retoqu&#xE9;es ?"
+    "source": "Le Monde",
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/22/les-velos-anglais-brompton-cibles-par-les-contrefacons-asiatiques_6824512_3234.html",
+    "date": "2026-12-22T14:00:09.000Z",
+    "titre_original": "Les vélos anglais Brompton ciblés par les contrefaçons asiatiques"
    }
   ],
   "mgmt": [
    {
-    "id": "a33",
-    "theme": "Stratégie d'entreprise",
-    "titre": "Après la hausse de la TVA, Canal+ menace de revoir son financement du cinéma",
-    "resume": "Dans une lettre datée du 21 décembre, le groupe Canal+ donne rendez-vous en janvier aux organisations professionnelles du cinéma. Après une hausse de la TVA, il pourrait revenir sur son engagement d'investir 980 millions d'euros dans le septième art sur la période 2028-2032. Une remise en cause des accords de financement du cinéma est donc sur la table.",
-    "contexte": "Une décision fiscale de l'État modifie l'environnement de l'entreprise, qui réagit en revoyant sa stratégie. Canal+ est un financeur majeur du cinéma français : sa décision touche directement d'autres parties prenantes (producteurs, réalisateurs, salles).",
+    "id": "a38",
+    "theme": "Innovation et numérique",
+    "titre": "SpaceX récupère les deux étages de Starship, vers des fusées réutilisables",
+    "resume": "SpaceX, l'entreprise d'Elon Musk, a réussi à récupérer les deux étages de sa mégafusée Starship. C'est une étape majeure vers une fusée entièrement réutilisable. Cette double récupération pourrait permettre de réduire le coût des lancements et d'en augmenter la fréquence, à condition que les étages puissent être remis en état et réutilisés rapidement.",
+    "contexte": "Dans le spatial, la fusée était traditionnellement perdue après chaque lancement, ce qui rendait chaque vol très coûteux. Réutiliser le lanceur change la façon de produire le service : c'est une innovation de procédé qui peut donner un avantage concurrentiel par les coûts.",
     "notions": [
-     "PESTEL",
-     "Opportunités et menaces",
-     "Partie prenante (R. E. Freeman (1984))",
-     "Pouvoir de négociation des clients"
+     "Innovation de procédé (Schumpeter)",
+     "Domination par les coûts (M. Porter)",
+     "Effet d'expérience",
+     "Avantage concurrentiel"
     ],
-    "copie": "Dans une étude de cas, la hausse de la TVA est un facteur politique/légal du PESTEL qui constitue une menace pour Canal+. On peut aussi montrer le rapport de force : Canal+, gros acheteur de films, a un fort pouvoir de négociation face aux producteurs, qui dépendent de son financement.",
-    "niveau": 2,
+    "copie": "En étude de cas, utilise-le pour illustrer la domination par les coûts : T = Porter, la domination par les coûts consiste à proposer une offre comparable à un coût inférieur à celui des concurrents ; A = SpaceX réutilise les deux étages de Starship pour réduire le coût de ses lancements ; C = l'entreprise peut baisser ses prix ou augmenter ses marges, si la remise en état est rapide.",
+    "niveau": 1,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html",
-    "date": "2026-12-21T21:16:04.000Z",
-    "titre_original": "Après la hausse de la TVA, Canal+ ouvre la voie à une remise en cause des accords de financement du cinéma"
+    "lien": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html",
+    "date": "2026-12-22T20:55:29.000Z",
+    "titre_original": "SpaceX réussit à récupérer les deux étages de sa mégafusée Starship, une étape majeure vers des fusées entièrement réutilisables"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
+    "mot": "better value",
+    "langue": "en",
+    "traduction": "meilleur rapport qualité-prix",
+    "exemple": "Televisions have become better value while most goods are getting more expensive."
+   },
+   {
+    "mot": "to beat inflation",
+    "langue": "en",
+    "traduction": "augmenter moins vite que l'inflation / battre l'inflation",
+    "exemple": "TV prices are beating inflation this year."
+   },
+   {
     "mot": "export controls",
     "langue": "en",
-    "traduction": "contrôles / restrictions à l'exportation",
-    "exemple": "US lawmakers voted for sweeping export controls on AI chips."
+    "traduction": "contrôles à l'exportation",
+    "exemple": "Congress has tightened export controls on chips."
    },
    {
-    "mot": "bipartisan",
+    "mot": "capital requirement",
     "langue": "en",
-    "traduction": "soutenu par les deux partis",
-    "exemple": "The bill received bipartisan support in Congress."
-   },
-   {
-    "mot": "a rebuke",
-    "langue": "en",
-    "traduction": "un désaveu, un camouflet",
-    "exemple": "The vote is a rebuke to the administration's handling of the scandal."
-   },
-   {
-    "mot": "cash on hand",
-    "langue": "en",
-    "traduction": "argent liquide disponible",
-    "exemple": "Canada is asking citizens to keep cash on hand in case of cyber-attacks."
-   },
-   {
-    "mot": "el ERE (expediente de regulación de empleo)",
-    "langue": "es",
-    "traduction": "le plan social, plan de licenciements collectifs",
-    "exemple": "El Santander rebaja otra vez el ERE en sus filiales tecnológicas."
-   },
-   {
-    "mot": "los despidos",
-    "langue": "es",
-    "traduction": "les licenciements",
-    "exemple": "La propuesta inicial contemplaba 2.308 despidos."
-   },
-   {
-    "mot": "la recesión",
-    "langue": "es",
-    "traduction": "la récession",
-    "exemple": "La Argentina de Milei cayó en recesión."
+    "traduction": "exigence de fonds propres",
+    "exemple": "The Fed will keep its capital requirement for the largest banks unchanged."
    },
    {
     "mot": "la huelga",
     "langue": "es",
     "traduction": "la grève",
-    "exemple": "La principal central obrera argentina cumple una huelga de cuatro horas."
+    "exemple": "Los trabajadores han desconvocado la huelga antes de Navidad."
+   },
+   {
+    "mot": "el sindicato",
+    "langue": "es",
+    "traduction": "le syndicat",
+    "exemple": "El sindicato y la empresa han llegado a un acuerdo."
+   },
+   {
+    "mot": "la fusión",
+    "langue": "es",
+    "traduction": "la fusion (d'entreprises)",
+    "exemple": "El Gobierno mexicano aprueba la fusión de dos aerolíneas."
+   },
+   {
+    "mot": "el crecimiento",
+    "langue": "es",
+    "traduction": "la croissance",
+    "exemple": "Milei asegura que 2027 debería ser un año de crecimiento."
    }
   ],
   "trous": {
    "en": {
-    "texte": "On Monday, the US Congress {1} a bill restricting exports of AI chips to China. The law received bipartisan support, {2} is unusual in Washington. Lawmakers say they acted {3} the Nvidia scandal. {4}, the European Commission criticised the text, arguing it runs counter {5} shared goals of economic security. Beijing has promised a \"vigorous\" response. The bill still {6} to be signed by Donald Trump.",
+    "texte": "When most things are getting more expensive, televisions {1} become better value. Prices of TVs are rising more slowly {2} inflation, so consumers can buy a bigger screen for the same money. {3} wages have not kept up with prices, households are happy to find a product that is cheaper than before. Manufacturers produce more and more screens, {4} lowers the cost of each unit. Competition is {5} fierce that firms must cut prices to sell. For buyers, this is a rare piece of good news {6} Christmas.",
     "blancs": [
      {
       "choix": [
-       "has passed",
-       "passed",
-       "was passing"
+       "have",
+       "has",
+       "are"
+      ],
+      "bonne": 0,
+      "explication": "Present perfect avec un sujet pluriel (televisions) : have become."
+     },
+     {
+      "choix": [
+       "than",
+       "that",
+       "as"
+      ],
+      "bonne": 0,
+      "explication": "Comparatif de supériorité/infériorité : more slowly than."
+     },
+     {
+      "choix": [
+       "Although",
+       "Since",
+       "Despite"
       ],
       "bonne": 1,
-      "explication": "Moment précis du passé (« On Monday ») : prétérit simple, pas de present perfect."
+      "explication": "Since = puisque (cause). Despite ne peut pas être suivi d'une proposition avec verbe conjugué."
      },
      {
       "choix": [
@@ -144,102 +163,84 @@
        "which"
       ],
       "bonne": 2,
-      "explication": "« which » reprend toute la proposition précédente après une virgule ; « that » est impossible après une virgule."
+      "explication": "Which reprend toute la proposition précédente après une virgule ; that est impossible après une virgule."
      },
      {
       "choix": [
-       "in the wake of",
-       "despite of",
-       "in spite"
+       "so",
+       "such",
+       "too"
       ],
       "bonne": 0,
-      "explication": "« in the wake of » = à la suite de. « despite » ne prend jamais « of »."
+      "explication": "So + adjectif + that (si… que) ; such s'emploie devant un nom (such fierce competition)."
      },
      {
       "choix": [
-       "Therefore",
-       "However",
-       "Moreover"
+       "in",
+       "on",
+       "before"
       ],
-      "bonne": 1,
-      "explication": "Opposition entre le soutien américain et la critique européenne : « However » (cependant)."
-     },
-     {
-      "choix": [
-       "to",
-       "against",
-       "with"
-      ],
-      "bonne": 0,
-      "explication": "Expression figée : « to run counter to something » = aller à l'encontre de."
-     },
-     {
-      "choix": [
-       "needs",
-       "need",
-       "is needing"
-      ],
-      "bonne": 0,
-      "explication": "Sujet singulier (« The bill ») au présent simple : « needs ». « need » n'est pas un verbe d'action à mettre en forme progressive ici."
+      "bonne": 2,
+      "explication": "Before Christmas = avant Noël ; on s'emploie pour un jour précis (on Christmas Day)."
      }
     ]
    },
    "es": {
-    "texte": "El Santander {1} otra vez el ERE en sus filiales tecnológicas. Ahora afectará {2} 1.730 empleados, un 25% menos que en la propuesta inicial del 1 de diciembre, {3} contemplaba 2.308 despidos. Los sindicatos {4} que el ajuste sigue siendo excesivo, {5} el banco defiende la necesidad de reducir costes. La negociación podría continuar {6} las próximas semanas.",
+    "texte": "Los trabajadores de los controles de seguridad del aeropuerto de Barcelona {1} desconvocado la huelga. La empresa gestora y el sindicato {2} un acuerdo antes de Navidad, {3} que los viajeros podrán pasar los controles con normalidad. Los empleados {4} mejores condiciones desde hace semanas. Si no hubiera habido acuerdo, miles de pasajeros {5} sufrido largas colas. {6} embargo, el sindicato advierte que vigilará el cumplimiento del pacto.",
     "blancs": [
      {
       "choix": [
-       "ha rebajado",
-       "rebajó ayer",
-       "rebajaba"
+       "han",
+       "son",
+       "están"
       ],
       "bonne": 0,
-      "explication": "Hecho reciente con consecuencias en el presente, sin marcador temporal preciso : pretérito perfecto « ha rebajado »."
+      "explication": "Pretérito perfecto : haber + participe (han desconvocado)."
      },
      {
       "choix": [
-       "a",
-       "en",
-       "por"
+       "llegaron a",
+       "llegaron en",
+       "llegaron de"
       ],
       "bonne": 0,
-      "explication": "« afectar a » + personas : la préposition « a » est obligatoire."
+      "explication": "Llegar a un acuerdo = parvenir à un accord."
      },
      {
       "choix": [
-       "que",
-       "la que",
-       "cual"
-      ],
-      "bonne": 0,
-      "explication": "Relatif simple après une virgule renvoyant à « la propuesta » : « que » (« cual » seul exige l'article : « la cual »)."
-     },
-     {
-      "choix": [
-       "consideran",
-       "consideren",
-       "considerando"
-      ],
-      "bonne": 0,
-      "explication": "Simple constat à l'indicatif : « consideran ». Le subjonctif n'a pas de raison d'être ici."
-     },
-     {
-      "choix": [
-       "sino",
-       "mientras que",
-       "porque"
+       "por eso",
+       "así",
+       "pero"
       ],
       "bonne": 1,
-      "explication": "« mientras que » marque l'opposition entre deux positions (alors que). « sino » ne s'emploie qu'après une négation."
+      "explication": "Así que = si bien que, donc (conséquence)."
      },
      {
       "choix": [
-       "durante",
-       "desde",
-       "hasta"
+       "reclaman",
+       "reclamaron",
+       "reclamarán"
       ],
       "bonne": 0,
-      "explication": "« durante las próximas semanas » = pendant les prochaines semaines."
+      "explication": "Desde hace + présent pour une action qui dure encore (ils réclament depuis des semaines)."
+     },
+     {
+      "choix": [
+       "habrían",
+       "habían",
+       "hubieran"
+      ],
+      "bonne": 0,
+      "explication": "Irréel du passé : si + plus-que-parfait du subjonctif, puis conditionnel passé (habrían sufrido)."
+     },
+     {
+      "choix": [
+       "Sin",
+       "Con",
+       "En"
+      ],
+      "bonne": 0,
+      "explication": "Sin embargo = cependant."
      }
     ]
    }
@@ -247,237 +248,236 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Faux-ami : comment traduire « une économie » au sens de « argent épargné » ?",
+    "question": "Faux-ami : comment traduire « une grève » ?",
     "choix": [
-     "an economy",
-     "a saving",
-     "an economics",
-     "a spare"
+     "a strike",
+     "a grave",
+     "a greve",
+     "a strife"
     ],
-    "bonne": 1,
-    "explication": "« an economy » = l'économie d'un pays. Une somme économisée = « a saving » (souvent au pluriel : « savings »)."
+    "bonne": 0,
+    "explication": "Une grève = a strike ; to go on strike = faire grève. A grave = une tombe."
    },
    {
     "langue": "en",
-    "question": "Choisir la bonne forme : « The number of cyber-incidents ___ doubled in 2026. »",
+    "question": "Choisir la bonne forme : « Prices have risen ___ 2020. »",
     "choix": [
-     "have",
-     "has",
-     "are",
-     "were"
+     "since",
+     "for",
+     "during",
+     "from"
     ],
-    "bonne": 1,
-    "explication": "Le sujet est « the number » (singulier) : « has doubled ». Attention : « a number of incidents have… » prend le pluriel."
+    "bonne": 0,
+    "explication": "Since + point de départ (date) ; for + durée (for six years)."
    },
    {
     "langue": "en",
-    "question": "Préposition : « The bill was criticised ___ the European Commission. »",
+    "question": "« Les informations sont rassurantes » se dit :",
     "choix": [
-     "from",
-     "of",
-     "by",
-     "with"
+     "The news is reassuring.",
+     "The news are reassuring.",
+     "The new are reassuring.",
+     "The newses are reassuring."
     ],
-    "bonne": 2,
-    "explication": "Le complément d'agent au passif s'introduit par « by »."
+    "bonne": 0,
+    "explication": "News est indénombrable et se construit au singulier : the news is."
    },
    {
     "langue": "es",
-    "question": "Faux-ami : que signifie « la crisis » dans « la economía está en crisis » ?",
+    "question": "Faux-ami : que veut dire « la carrera » ?",
     "choix": [
-     "la colère",
-     "la crise",
-     "le cri",
-     "la critique"
+     "la carrière / la course",
+     "la carrière de pierre",
+     "le carré",
+     "la carrure"
     ],
-    "bonne": 1,
-    "explication": "« la crisis » = la crise (invariable : « las crisis »). Ne pas confondre avec « la crítica » (la critique)."
+    "bonne": 0,
+    "explication": "La carrera = la carrière (professionnelle) ou la course. La carrière de pierre se dit la cantera."
    },
    {
     "langue": "es",
-    "question": "Choisir la bonne forme : « Es necesario que el banco ___ menos despidos. »",
+    "question": "Choisir la bonne forme : « Es necesario que el Gobierno ___ medidas. »",
     "choix": [
-     "hace",
-     "haga",
-     "hará",
-     "hizo"
+     "tome",
+     "toma",
+     "tomará",
+     "tomaría"
     ],
-    "bonne": 1,
-    "explication": "« Es necesario que » exprime une nécessité : il impose le subjonctif présent « haga »."
+    "bonne": 0,
+    "explication": "Es necesario que + subjonctif présent : tome."
    },
    {
     "langue": "es",
-    "question": "Traduire « depuis deux ans » : « La ley está en vigor ___ dos años. »",
+    "question": "Ser ou estar : « La situación económica ___ difícil este año. »",
     "choix": [
-     "desde",
-     "hace",
-     "durante",
-     "por"
+     "está",
+     "es",
+     "esta",
+     "ha"
     ],
-    "bonne": 1,
-    "explication": "Avec une durée, « depuis » se traduit par « desde hace » ou ici « hace » (« está en vigor desde hace dos años »). « desde » seul s'emploie avec une date : « desde 2024 »."
+    "bonne": 0,
+    "explication": "Estar pour un état passager (este año). Attention à l'accent : está (verbe) ≠ esta (démonstratif)."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Économie (QRA)",
-  "sujet": "Pourquoi les agents économiques détiennent-ils de la monnaie ?",
-  "analyse": "La monnaie est un actif parfaitement liquide, accepté par tous en paiement, qui remplit selon Aristote trois fonctions : intermédiaire des échanges, unité de compte et réserve de valeur. La détenir a pourtant un coût d'opportunité, puisqu'elle ne rapporte rien contrairement à un placement : la tension est donc de comprendre pourquoi les agents la gardent quand même, comme le rappelle la BCE qui conseille de conserver des espèces face aux cyberattaques bancaires.",
-  "problematique": "La monnaie n'est-elle détenue que pour échanger, ou aussi pour elle-même, comme une réserve face à l'incertitude ?",
+  "matiere": "Droit (veille juridique)",
+  "sujet": "La liberté d'entreprendre permet-elle d'imiter les produits d'un concurrent ?",
+  "analyse": "La liberté d'entreprendre, issue du décret d'Allarde (1791) et reconnue valeur constitutionnelle par le Conseil constitutionnel en 1982, permet à chacun de créer une activité et de concurrencer les autres. Imiter, c'est reproduire les caractéristiques du produit d'un concurrent (forme, emballage, nom). La tension : la libre concurrence suppose qu'on puisse fabriquer des produits proches, mais l'imitation qui trompe le client fausse la concurrence et prive l'entreprise copiée du fruit de ses efforts.",
+  "problematique": "Dans quelle mesure le droit concilie-t-il la liberté de concurrencer et la protection des entreprises contre l'imitation de leurs produits ?",
   "parties": [
    {
-    "titre": "I. La monnaie est d'abord détenue pour faciliter les échanges",
+    "titre": "I. Une liberté de principe : concurrencer, c'est pouvoir proposer des produits proches",
     "sous": [
-     "A. Un intermédiaire des échanges et une unité de compte (Aristote) qui évitent les coûts du troc",
-     "B. Le motif de transaction (Keynes) : on garde de la monnaie pour régler les dépenses courantes, et cette demande dépend du revenu"
+     "A. La liberté d'entreprendre, principe à valeur constitutionnelle (Allarde 1791, CC 1982)",
+     "B. La libre concurrence : attirer la clientèle d'un concurrent n'est pas en soi une faute"
     ]
    },
    {
-    "titre": "II. Mais la monnaie est aussi détenue pour elle-même, comme réserve de valeur",
+    "titre": "II. Une liberté encadrée : l'imitation fautive est sanctionnée",
     "sous": [
-     "A. Le motif de précaution (Keynes) : faire face aux imprévus (actu : la BCE conseille de garder des espèces face aux cyberattaques)",
-     "B. Le motif de spéculation (Keynes) : garder de la liquidité en attendant de meilleurs placements, ce qui remet en cause la neutralité de la monnaie défendue par les classiques et Friedman"
+     "A. L'imitation créant un risque de confusion, forme de concurrence déloyale (art. 1240 C. civ.)",
+     "B. Le parasitisme : profiter sans frais des efforts et de la réputation d'autrui"
     ]
    }
   ],
   "exemples": [
-   "Aristote : les trois fonctions de la monnaie (intermédiaire des échanges, unité de compte, réserve de valeur).",
-   "J. M. Keynes : la demande de monnaie repose sur trois motifs (transaction, précaution, spéculation) ; la monnaie n'est pas neutre.",
-   "Actualité : selon la BCE, les incidents informatiques signalés par les banques ont doublé en 2026 (de 45 à 90), d'où son conseil de garder des espèces."
+   "Décret d'Allarde (1791) et décision du Conseil constitutionnel de 1982 sur la liberté d'entreprendre",
+   "Art. 1240 C. civ. : faute, préjudice, lien de causalité, fondement de l'action en concurrence déloyale",
+   "Brompton (déc. 2026) : ses vélos pliants sont de plus en plus copiés et vendus en ligne ; le droit européen lui a déjà donné raison face à un fabricant coréen"
   ]
  },
  "cas_pratique": {
-  "faits": "M. Benali exploite un garage automobile en nom propre. En novembre, Mme Roche, enseignante, lui confie sa voiture en panne. M. Benali lui annonce oralement un prix de 2 400 € ; son apprenti, présent, a entendu la conversation. Le soir même, Mme Roche lui envoie un SMS : « Merci pour le devis, allez-y pour la réparation. » La voiture réparée, Mme Roche refuse de payer plus de 1 200 €, affirmant que c'est le prix convenu. M. Benali n'a fait signer aucun document.",
-  "question": "M. Benali peut-il prouver que Mme Roche s'est engagée à payer 2 400 € ?",
-  "qualification": "Un commerçant, créancier d'une somme de 2 400 €, veut prouver contre un non-commerçant l'existence et le montant d'un contrat conclu oralement (acte mixte, acte juridique). Il dispose d'un écrit électronique émanant de sa cliente, qui ne mentionne pas le prix, et d'un témoin.",
-  "probleme": "Comment un commerçant peut-il prouver contre un non-commerçant un acte juridique d'un montant supérieur à 1 500 € en l'absence d'écrit signé ?",
-  "majeure": "Art. 1353 C. civ. : celui qui réclame l'exécution d'une obligation doit la prouver.\nActe mixte : contre le non-commerçant, on applique les règles civiles ; or l'art. 1359 C. civ. impose un écrit pour prouver un acte juridique de plus de 1 500 €.\nArt. 1361-1362 C. civ. : à défaut d'écrit, un commencement de preuve par écrit (écrit émanant de celui qui conteste et rendant vraisemblable ce qui est allégué), complété par un autre moyen de preuve comme un témoignage, suffit.",
-  "conclusion": "M. Benali réclame le paiement : c'est à lui de prouver. Mme Roche n'étant pas commerçante, il doit en principe produire un écrit, le contrat dépassant 1 500 €. Il n'a pas d'écrit signé, mais le SMS émane de Mme Roche et rend vraisemblable son accord sur le devis : c'est un commencement de preuve par écrit. Complété par le témoignage de l'apprenti qui a entendu le prix de 2 400 €, il permet à M. Benali de prouver le contrat et d'obtenir le paiement des 2 400 €."
+  "faits": "Lucas, 24 ans, est salarié à mi-temps dans une banque. Depuis un an, il achète chaque semaine des sneakers de collection sur des sites étrangers pour les revendre plus cher sur une plateforme en ligne. Il en vend une trentaine par mois et en tire environ 900 € de bénéfice mensuel. Il ne s'est immatriculé nulle part. Un fournisseur, à qui Lucas doit 3 000 € de paires livrées, veut l'attaquer devant le tribunal de commerce. Lucas affirme qu'il n'est « pas commerçant, puisqu'il est salarié et qu'il n'a rien déclaré ».",
+  "question": "Lucas a-t-il la qualité de commerçant ?",
+  "qualification": "Lucas, personne physique, achète régulièrement des biens meubles (des paires de sneakers) dans le but de les revendre avec un bénéfice. Il le fait de façon répétée depuis un an et en tire un revenu régulier, en parallèle d'un emploi salarié, sans aucune immatriculation.",
+  "probleme": "Une personne qui accomplit de façon habituelle des achats de biens meubles pour les revendre, sans immatriculation et en parallèle d'une activité salariée, a-t-elle la qualité de commerçant ?",
+  "majeure": "Art. L. 121-1 C. com. : sont commerçants ceux qui exercent des actes de commerce et en font leur profession habituelle.\nArt. L. 110-1 C. com. : l'achat de biens meubles pour les revendre est un acte de commerce par nature.\nL'immatriculation n'est pas une condition de la qualité de commerçant : celui qui remplit les conditions sans être immatriculé est un commerçant de fait.",
+  "conclusion": "Lucas achète des sneakers pour les revendre : ce sont des actes de commerce par nature. Il le fait chaque semaine depuis un an et en tire un revenu régulier : c'est une profession habituelle, même si elle s'ajoute à son emploi salarié. Il a donc la qualité de commerçant, et l'absence d'immatriculation n'y change rien : c'est un commerçant de fait. Il ne peut pas se prévaloir de son défaut d'immatriculation pour échapper aux règles commerciales : le fournisseur peut l'assigner devant le tribunal de commerce."
  },
  "maths": [
   {
-   "titre": "Ch.5 – Trois lancers de dé : événements, complémentaire et crible",
+   "titre": "Ch5 : lancers de dé, traduire en événements et dénombrer",
    "niveau": 2,
-   "enonce": "On lance trois fois de suite un dé équilibré à 6 faces et on note les résultats dans l'ordre. On note Ω = ⟦1;6⟧³ l'univers.\nPour k ∈ {1, 2, 3}, on note A_k l'événement « obtenir 6 au k-ième lancer ».\n1) Déterminer card(Ω).\n2) Écrire avec les A_k l'événement E : « n'obtenir aucun 6 », puis calculer card(E). En déduire le nombre d'issues où l'on obtient au moins un 6.\n3) Écrire avec les A_k l'événement G : « le premier 6 apparaît au 3e lancer », puis calculer card(G).\n4) Calculer card(A₁ ∪ A₂).",
+   "enonce": "On lance 4 fois de suite un dé équilibré à 6 faces et on note la suite des résultats. Pour k ∈ ⟦1;4⟧, on note Bk l'événement « le k-ième lancer donne 6 ». 1) Décrire Ω et donner card(Ω). 2) Écrire avec les Bk l'événement C « le premier 6 apparaît au 3e lancer », puis calculer card(C). 3) Écrire avec les Bk l'événement A « on obtient au moins un 6 », puis calculer card(A).",
    "etapes": [
-    "1) Propriété : card(Eⁿ) = (card E)ⁿ et card ⟦p;q⟧ = q − p + 1.\nApplication : card ⟦1;6⟧ = 6 − 1 + 1 = 6, donc card(Ω) = 6³ = 216.",
-    "2) « Aucun 6 » = pas de 6 au 1er ET pas au 2e ET pas au 3e : E = Ā₁ ∩ Ā₂ ∩ Ā₃.\nChaque lancer a 5 résultats possibles (1 à 5) : card(E) = 5 × 5 × 5 = 125.",
-    "2) suite. Propriété : card(Ē) = card(Ω) − card(E). « Au moins un 6 » est le contraire de « aucun 6 ».\nApplication : card(Ē) = 216 − 125 = 91.",
-    "3) « Le premier 6 au 3e lancer » = pas de 6 au 1er, pas de 6 au 2e, 6 au 3e : G = Ā₁ ∩ Ā₂ ∩ A₃.\ncard(G) = 5 × 5 × 1 = 25.",
-    "4) Formule du crible : card(A ∪ B) = card(A) + card(B) − card(A ∩ B).\nA₁ : 1er lancer fixé à 6, les deux autres libres : card(A₁) = 1 × 6 × 6 = 36 ; de même card(A₂) = 36.\nA₁ ∩ A₂ : deux premiers fixés à 6 : card(A₁ ∩ A₂) = 1 × 1 × 6 = 6.\nApplication : card(A₁ ∪ A₂) = 36 + 36 − 6 = 66.",
-    "Vérification par Morgan : le contraire de A₁ ∪ A₂ est Ā₁ ∩ Ā₂, de cardinal 5 × 5 × 6 = 150, et 216 − 150 = 66. ✓"
+    "1) Formule : card(Eⁿ) = card(E)ⁿ. Ici une issue est une suite (un 4-uplet) de résultats, donc Ω = ⟦1;6⟧⁴. Avec card ⟦1;6⟧ = 6 − 1 + 1 = 6 : card(Ω) = 6⁴ = 1296.",
+    "2) « Le premier 6 au 3e lancer » = pas de 6 au 1er, pas de 6 au 2e, un 6 au 3e (le 4e est libre) : C = B̄1 ∩ B̄2 ∩ B3.",
+    "Formule : card(A×B×…) = card(A) × card(B) × … Les issues de C sont les 4-uplets dont les 2 premiers termes sont dans ⟦1;5⟧, le 3e vaut 6 et le 4e est dans ⟦1;6⟧ : card(C) = 5 × 5 × 1 × 6 = 150.",
+    "3) « Au moins un 6 » = B1 ∪ B2 ∪ B3 ∪ B4. Son contraire « aucun 6 » s'écrit, par les lois de Morgan, Ā = B̄1 ∩ B̄2 ∩ B̄3 ∩ B̄4.",
+    "Formule : card(A) = card(Ω) − card(Ā). Ici Ā = ⟦1;5⟧⁴ donc card(Ā) = 5⁴ = 625, et card(A) = 1296 − 625 = 671."
    ],
-   "resultat": "card(Ω) = 216 ; E = Ā₁ ∩ Ā₂ ∩ Ā₃, card(E) = 125 et 91 issues avec au moins un 6 ; G = Ā₁ ∩ Ā₂ ∩ A₃, card(G) = 25 ; card(A₁ ∪ A₂) = 66.",
-   "piege": "Additionner card(A₁) + card(A₂) = 72 sans retirer l'intersection : les issues qui commencent par 6 puis 6 sont comptées deux fois. Et « au moins un 6 » se calcule presque toujours par le complémentaire « aucun 6 »."
+   "resultat": "card(Ω) = 1296 ; C = B̄1 ∩ B̄2 ∩ B3 et card(C) = 150 ; A = B1 ∪ B2 ∪ B3 ∪ B4 et card(A) = 671.",
+   "piege": "Ne pas écrire C = B3 tout seul : « le PREMIER 6 au 3e lancer » impose qu'il n'y ait pas de 6 avant. Et pour « au moins un », passer par le contraire plutôt que de compter cas par cas."
   },
   {
-   "titre": "Ch.4 – Somme géométrique : formule, puis récurrence",
+   "titre": "Ch4 : récurrence sur une somme géométrique",
    "niveau": 3,
-   "enonce": "Pour tout n ∈ ℕ, on pose S_n = Σ_{k=0}^{n} 3^k = 1 + 3 + 3² + … + 3^n.\n1) À l'aide de la formule de la somme des termes d'une suite géométrique, exprimer S_n en fonction de n.\n2) Démontrer ce résultat par récurrence : pour tout n ∈ ℕ, S_n = (3^(n+1) − 1)/2.\n3) Calculer T = Σ_{k=2}^{6} 3^k.",
+   "enonce": "Montrer par récurrence que pour tout n ∈ ℕ : Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2. Vérifier ensuite le résultat avec la formule de la somme géométrique du cours.",
    "etapes": [
-    "1) Formule : Σ_{k=p}^{n} u_k = u_p × (1 − q^(n−p+1))/(1 − q) pour une suite géométrique de raison q ≠ 1.\nApplication : u_k = 3^k, q = 3, p = 0, u_0 = 1, n − p + 1 = n + 1 termes.\nS_n = 1 × (1 − 3^(n+1))/(1 − 3) = (1 − 3^(n+1))/(−2) = (3^(n+1) − 1)/2.",
-    "2) Initialisation (n = 0) : S_0 = 3⁰ = 1 et (3¹ − 1)/2 = 2/2 = 1. La propriété est vraie au rang 0.",
-    "2) Hérédité : on suppose, pour un n ∈ ℕ fixé, que S_n = (3^(n+1) − 1)/2 (hypothèse de récurrence). On veut montrer S_(n+1) = (3^(n+2) − 1)/2.\nClé : on sépare le dernier terme de la somme : S_(n+1) = Σ_{k=0}^{n} 3^k + 3^(n+1) = S_n + 3^(n+1).",
-    "2) suite. Par hypothèse de récurrence : S_(n+1) = (3^(n+1) − 1)/2 + 3^(n+1) = (3^(n+1) − 1)/2 + 2 × 3^(n+1)/2 = (3 × 3^(n+1) − 1)/2 = (3^(n+2) − 1)/2.\nConclusion : la propriété est vraie au rang 0 et héréditaire, donc vraie pour tout n ∈ ℕ.",
-    "3) Même formule avec p = 2, n = 6 : premier terme u_2 = 3² = 9, nombre de termes 6 − 2 + 1 = 5, q = 3.\nT = 9 × (1 − 3⁵)/(1 − 3) = 9 × (1 − 243)/(−2) = 9 × 121 = 1089.\nVérification : 9 + 27 + 81 + 243 + 729 = 1089. ✓"
+    "On pose P(n) : « Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2 ». Initialisation (n = 0) : à gauche Σ (k=0 à 0) 3^k = 3⁰ = 1 ; à droite (3¹ − 1)/2 = 2/2 = 1. Donc P(0) est vraie.",
+    "Hérédité : soit n ∈ ℕ, on suppose P(n) vraie, et on veut montrer Σ (k=0 à n+1) 3^k = (3^(n+2) − 1)/2. Propriété utilisée : on sépare le dernier terme, Σ (k=0 à n+1) 3^k = Σ (k=0 à n) 3^k + 3^(n+1).",
+    "On applique l'hypothèse de récurrence : Σ (k=0 à n+1) 3^k = (3^(n+1) − 1)/2 + 3^(n+1) = (3^(n+1) − 1 + 2 × 3^(n+1))/2 = (3 × 3^(n+1) − 1)/2 = (3^(n+2) − 1)/2. Donc P(n+1) est vraie.",
+    "Conclusion : P(0) est vraie et P est héréditaire, donc par récurrence P(n) est vraie pour tout n ∈ ℕ.",
+    "Vérification, formule du cours : Σ (k=p à n) q^k = q^p × (1 − q^(n−p+1))/(1 − q). Application avec q = 3, p = 0 : 3⁰ × (1 − 3^(n+1))/(1 − 3) = (1 − 3^(n+1))/(−2) = (3^(n+1) − 1)/2. On retrouve le même résultat."
    ],
-   "resultat": "S_n = (3^(n+1) − 1)/2 pour tout n ∈ ℕ ; T = 1089.",
-   "piege": "Dans l'hérédité, ne pas remplacer directement n par n+1 dans la formule (c'est ce qu'on veut démontrer !) : il faut écrire S_(n+1) = S_n + dernier terme, puis utiliser l'hypothèse. Et compter les termes : de k = 0 à n il y en a n + 1, pas n."
+   "resultat": "Pour tout n ∈ ℕ, Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2.",
+   "piege": "Dans l'hérédité, ne pas remplacer n par n+1 dans la formule et dire « donc c'est vrai » : il faut partir de la somme jusqu'à n+1, isoler le dernier terme 3^(n+1), puis utiliser l'hypothèse. Le calcul clé : 3^(n+1) + 2 × 3^(n+1) = 3 × 3^(n+1) = 3^(n+2)."
   }
  ],
  "munitions": [
   {
    "m": "eco",
    "ch": "T1 · C3",
-   "k": "BCE et espèces, décembre 2026",
-   "r": "Les incidents informatiques signalés par les banques à la BCE ont doublé en 2026 (45 à 90) : elle conseille de garder des espèces, motif de précaution (Keynes).",
-   "d": "2026-12-21",
+   "k": "BCE, décembre 2026 : 100 € en liquide",
+   "r": "Face aux cyberattaques contre les banques, la BCE conseille de garder environ 100 € en liquide chez soi : un motif de précaution au sens de Keynes.",
+   "d": "2026-12-22",
    "src": "franceinfo",
-   "lien": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-%5Beconomie%5D",
+   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/argent-liquide-pourquoi-la-bce-recommande-t-elle-d-en-garder-chez-soi_8340662.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
   },
   {
    "m": "droit",
-   "ch": "T1 · C2",
-   "k": "Budget 2027 devant le Conseil constitutionnel",
-   "r": "À peine adopté, le budget 2027 est déféré au Conseil constitutionnel, qui pourrait censurer des mesures rétroactives : contrôle a priori (art. 61).",
-   "d": "2026-12-21",
-   "src": "franceinfo",
-   "lien": "https://www.franceinfo.fr/economie/budget/pourquoi-plusieurs-mesures-du-budget-2027-risquent-d-etre-retoquees_8338586.html#xtor=RSS-3-%5Beconomie%5D",
+   "ch": "T2 · C1",
+   "k": "Brompton copié en ligne",
+   "r": "Les vélos pliants Brompton sont de plus en plus copiés et vendus en ligne : l'imitation est une limite à la liberté de concurrencer.",
+   "d": "2026-12-22",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/22/les-velos-anglais-brompton-cibles-par-les-contrefacons-asiatiques_6824512_3234.html",
    "auto": true
   },
   {
    "m": "mgmt",
-   "ch": "C3",
-   "k": "Canal+ et le financement du cinéma",
-   "r": "Après une hausse de TVA, Canal+ pourrait revenir sur ses 980 M€ promis au cinéma (2028-2032) : un facteur politique du PESTEL devenu menace.",
-   "d": "2026-12-21",
+   "ch": "C6",
+   "k": "SpaceX récupère les 2 étages de Starship",
+   "r": "SpaceX a récupéré les deux étages de Starship pour réutiliser ses fusées : innovation de procédé visant à réduire le coût des lancements (domination par les coûts).",
+   "d": "2026-12-22",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html",
    "auto": true
   }
  ],
  "munitions_langues": [
   {
    "langue": "en",
-   "theme": "Tech & AI",
-   "r": "In December 2026, US lawmakers voted with bipartisan support for sweeping controls on AI chip exports to China after the Nvidia scandal.",
-   "d": "2026-12-22",
-   "src": "Financial Times",
-   "lien": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1"
+   "theme": "Economy & cost of living",
+   "r": "While most things are getting more expensive, TV prices are beating inflation, making televisions better value for consumers.",
+   "d": "2026-12-23",
+   "src": "BBC",
+   "lien": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
   },
   {
    "langue": "es",
-   "theme": "Banca y finanzas",
-   "r": "El Santander rebajó su ERE en las filiales tecnológicas a 1.730 empleados, un 25% menos que los 2.308 despidos propuestos inicialmente.",
-   "d": "2026-12-21",
+   "theme": "Trabajo y política",
+   "r": "Los trabajadores de seguridad del aeropuerto de Barcelona desconvocaron su huelga tras un acuerdo entre la empresa y el sindicato antes de Navidad.",
+   "d": "2026-12-22",
    "src": "El País",
-   "lien": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html"
+   "lien": "https://elpais.com/espana/catalunya/2026-12-22/largas-colas-en-la-segunda-jornada-de-huelga-en-el-prat-he-venido-con-mas-de-cinco-horas-de-antelacion.html"
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "question": "La BCE conseille de garder des espèces chez soi face aux cyberattaques bancaires. À quel motif de demande de monnaie de Keynes cela correspond-il ?",
+   "question": "La BCE conseille de garder environ 100 € en liquide chez soi en cas de cyberattaque contre les banques. Selon Keynes, cette détention de monnaie relève de quel motif ?",
    "choix": [
     "Le motif de transaction",
     "Le motif de précaution",
     "Le motif de spéculation",
-    "Le motif d'unité de compte"
+    "Le motif d'épargne forcée"
    ],
    "bonne": 1,
-   "explication": "Garder de la monnaie liquide pour faire face à un imprévu (ici, un blocage des paiements électroniques), c'est le motif de précaution. Le motif de transaction concerne les dépenses courantes prévues ; « unité de compte » est une fonction de la monnaie (Aristote), pas un motif de Keynes.",
-   "id": "a34",
-   "lien": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-%5Beconomie%5D"
+   "explication": "Keynes distingue trois motifs de demande de monnaie : transaction, précaution et spéculation. Garder du liquide pour faire face à un imprévu (ici une panne du système bancaire), c'est le motif de précaution.",
+   "id": "a43",
+   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/argent-liquide-pourquoi-la-bce-recommande-t-elle-d-en-garder-chez-soi_8340662.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "droit",
-   "question": "Le budget 2027, adopté mais pas encore promulgué, est contesté devant le Conseil constitutionnel. De quel type de contrôle s'agit-il ?",
+   "question": "Un concurrent vend des vélos pliants copiés sur ceux de Brompton, au point que les clients les confondent. En droit français, sur quel fondement l'entreprise copiée peut-elle agir en concurrence déloyale ?",
    "choix": [
-    "Un contrôle de conventionnalité par le juge ordinaire",
-    "Une QPC (art. 61-1)",
-    "Un contrôle de constitutionnalité a priori (art. 61)",
-    "Un recours pour excès de pouvoir"
+    "Art. L. 420-1 C. com. (entente illicite)",
+    "Art. 1240 C. civ. (responsabilité pour faute)",
+    "Art. L. 420-2 C. com. (abus de position dominante)",
+    "Art. 9 C. civ. (vie privée)"
    ],
-   "bonne": 2,
-   "explication": "Avant la promulgation, la loi peut être déférée au Conseil constitutionnel (art. 61) : c'est le contrôle a priori. La QPC intervient a posteriori, au cours d'un procès, contre une loi déjà en vigueur ; le REP vise les actes administratifs, pas les lois.",
-   "id": "a75",
-   "lien": "https://www.franceinfo.fr/economie/budget/pourquoi-plusieurs-mesures-du-budget-2027-risquent-d-etre-retoquees_8338586.html#xtor=RSS-3-%5Beconomie%5D"
+   "bonne": 1,
+   "explication": "La concurrence déloyale repose sur l'art. 1240 C. civ. : une faute (ici l'imitation créant un risque de confusion), un préjudice et un lien de causalité. Les articles L. 420-1 et L. 420-2 visent les pratiques anticoncurrentielles, pas l'imitation.",
+   "id": "a82",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/22/les-velos-anglais-brompton-cibles-par-les-contrefacons-asiatiques_6824512_3234.html"
   },
   {
    "matiere": "mgmt",
-   "question": "Pour Canal+, la hausse de la TVA décidée par l'État est, dans un diagnostic externe, :",
+   "question": "SpaceX récupère les deux étages de Starship pour réutiliser ses fusées et réduire le coût des lancements. Selon Schumpeter, de quel type d'innovation s'agit-il principalement ?",
    "choix": [
-    "Une faiblesse issue du diagnostic interne",
-    "Un facteur politique/légal du PESTEL qui constitue une menace",
-    "Une ressource intangible",
-    "Une barrière à l'entrée créée par Canal+"
+    "Une innovation de procédé",
+    "Une invention sans application",
+    "Une innovation de commercialisation",
+    "Un recentrage"
    ],
-   "bonne": 1,
-   "explication": "Une décision fiscale de l'État relève du macro-environnement (facteur politique/légal du PESTEL). Comme elle pèse sur la rentabilité de Canal+, c'est une menace, qui l'amène à revoir ses engagements envers le cinéma. Une faiblesse, elle, viendrait de l'intérieur de l'entreprise.",
-   "id": "a33",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html"
+   "bonne": 0,
+   "explication": "L'innovation de procédé modifie la manière de produire (ici, réutiliser le lanceur au lieu de le perdre) pour baisser les coûts. Elle peut nourrir une stratégie de domination par les coûts au sens de Porter.",
+   "id": "a38",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html"
   }
  ]
 }

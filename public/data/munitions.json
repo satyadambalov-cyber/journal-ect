@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23",
+ "maj": "2026-12-24",
  "droit": [
   {
    "ch": "T1 · C1",
@@ -171,6 +171,15 @@
    "d": "2026-12-22",
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/22/les-velos-anglais-brompton-cibles-par-les-contrefacons-asiatiques_6824512_3234.html",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Garantie « émeutes », décret au JO",
+   "r": "Le décret d'application de la garantie « émeutes », publié au JO en décembre 2026, illustre le règlement qui précise une loi (hiérarchie des normes).",
+   "d": "2026-12-23",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
    "auto": true
   }
  ],
@@ -350,6 +359,15 @@
    "d": "2026-12-22",
    "src": "franceinfo",
    "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/argent-liquide-pourquoi-la-bce-recommande-t-elle-d-en-garder-chez-soi_8340662.html#xtor=RSS-3-%5Beconomie%5D",
+   "auto": true
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "Livret A, novembre 2026",
+   "r": "En novembre 2026, les Français ont retiré 590 M€ de plus qu'ils n'ont déposé sur le Livret A : l'épargne se déplace vers l'assurance-vie.",
+   "d": "2026-12-23",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html",
    "auto": true
   }
  ],
@@ -564,6 +582,15 @@
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html",
    "auto": true
+  },
+  {
+   "ch": "C6",
+   "k": "Ouigo Train classique (SNCF)",
+   "r": "Ouigo Train classique (SNCF, 2022) vend des billets de 10 à 59 € grâce à de vieux trains Corail : domination par les coûts version low cost.",
+   "d": "2026-12-23",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/23/ouigo-train-classique-l-arme-ultra-low-cost-de-la-sncf-pour-arracher-des-clients-a-la-voiture-et-aux-voyages-en-bus_6824884_3234.html",
+   "auto": true
   }
  ],
  "langues": {
@@ -594,6 +621,12 @@
     ],
     "ex": [
      {
+      "r": "In Tokyo, inflation and growing abstinence among salarymen are forcing many izakaya to close.",
+      "d": "2026-12-24",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1"
+     },
+     {
       "r": "While most things are getting more expensive, TV prices are beating inflation, making televisions better value for consumers.",
       "d": "2026-12-23",
       "src": "BBC",
@@ -604,12 +637,6 @@
       "d": "2026-12-21",
       "src": "Financial Times",
       "lien": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1"
-     },
-     {
-      "r": "Australia: wages are rising at their fastest pace since 2023, yet prices are rising even faster.",
-      "d": "2026-11-18",
-      "src": "The Guardian",
-      "lien": "https://www.theguardian.com/australia-news/2026/nov/18/wages-grow-at-fastest-pace-since-2023-but-prices-are-climbing-even-more-quickly"
      }
     ]
    },
@@ -866,6 +893,12 @@
     ],
     "ex": [
      {
+      "r": "La inflación en México se disparó al 4,68 %, el mayor salto quincenal desde 1988, por el alza de los productos del campo.",
+      "d": "2026-12-23",
+      "src": "El País América",
+      "lien": "https://elpais.com/mexico/economia/2026-12-23/la-inflacion-en-mexico-se-dispara-a-468-por-el-alza-de-los-productos-del-campo.html"
+     },
+     {
       "r": "En Bogotá, las ventas navideñas se desploman porque los clientes migran a Shein y Temu, más baratos.",
       "d": "2026-12-20",
       "src": "El País América",
@@ -876,12 +909,6 @@
       "d": "2026-11-19",
       "src": "BBC Mundo",
       "lien": "https://www.bbc.com/mundo/watch/cm5y192jyee5o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "r": "Argentina: los precios subieron un 2,2 % en octubre, 26,3 % en diez meses.",
-      "d": "2026-11-12",
-      "src": "El País América",
-      "lien": "https://elpais.com/argentina/2026-11-12/la-inflacion-acelera-en-argentina-por-encima-de-las-expectativas-del-mercado.html"
      }
     ]
    },

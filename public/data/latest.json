@@ -1,246 +1,246 @@
 {
  "quiz_version": 2,
- "date": "2026-12-23",
- "genere_le": "2026-12-23T04:22:02.473Z",
+ "date": "2026-12-24",
+ "genere_le": "2026-12-24T04:21:57.767Z",
  "modele": "abonnement Claude",
  "notion_du_jour": {
-  "titre": "Effet d'expérience",
-  "matiere": "Management",
-  "definition": "L'effet d'expérience, c'est l'idée que plus une entreprise a produit en cumulé, moins chaque unité lui coûte : à chaque doublement de la production cumulée, le coût unitaire baisse d'un pourcentage à peu près constant (souvent 20 à 30 %), selon les travaux du Boston Consulting Group. La baisse vient de l'apprentissage des salariés, de l'amélioration des procédés et de la standardisation. À ne pas confondre avec les économies d'échelle, qui dépendent du volume produit sur une période donnée, alors que l'effet d'expérience dépend du volume cumulé depuis le début. C'est l'un des leviers de la stratégie de domination par les coûts de M. Porter.",
-  "exemple": "Une entreprise qui récupère et réutilise ses fusées, comme SpaceX avec Starship, apprend à chaque vol à remettre les étages en état plus vite et moins cher : plus elle enchaîne les lancements, plus le coût par lancement peut baisser."
+  "titre": "Non-rétroactivité de la loi (art. 2 C. civ.)",
+  "matiere": "Droit",
+  "definition": "L'article 2 du Code civil pose que « la loi ne dispose que pour l'avenir ; elle n'a point d'effet rétroactif ». Une règle nouvelle s'applique donc aux situations qui naissent après son entrée en vigueur, pas à celles qui sont déjà terminées. C'est une garantie de sécurité juridique : on doit pouvoir connaître la règle au moment où l'on agit. Exception à connaître : en matière pénale, la loi plus douce s'applique immédiatement, même aux faits commis avant (art. 112-1 C. pén., rétroactivité in mitius).",
+  "exemple": "La garantie « émeutes » entre en vigueur le 1er janvier 2027 : en principe, elle jouera pour les dommages survenus à partir de cette date, pas pour des dégâts subis avant."
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a43",
-    "theme": "Inflation et monnaie",
-    "titre": "La BCE conseille de garder environ 100 € en liquide chez soi",
-    "resume": "Face à la multiplication des cyberattaques contre les banques, la Banque centrale européenne recommande aux ménages de garder une petite réserve d'argent liquide à domicile, environ 100 euros par personne. L'objectif est de pouvoir continuer à payer si le système bancaire est perturbé. La question posée est aussi celle de la solidité des banques si tout le monde retire cette somme en même temps.",
-    "contexte": "La monnaie scripturale (les dépôts sur les comptes) représente l'essentiel de la masse monétaire, mais elle dépend du bon fonctionnement des banques et des réseaux informatiques. La recommandation rappelle que les billets restent la seule monnaie qui fonctionne sans intermédiaire, et que la confiance est au cœur de toute monnaie.",
+    "id": "a84",
+    "theme": "Banques et marchés financiers",
+    "titre": "Livret A : les Français retirent plus qu'ils ne déposent",
+    "resume": "En novembre, les Français ont retiré 590 millions d'euros de plus qu'ils n'en ont déposé sur leurs Livrets A. Cette « décollecte nette » touche désormais presque chaque mois ce produit d'épargne réglementée, pourtant le plus populaire. Les épargnants se tournent davantage vers l'assurance-vie, jugée plus rémunératrice.",
+    "contexte": "L'épargne ne disparaît pas forcément : elle change de support. C'est un bel exemple de ménages qui arbitrent entre placements selon leur rendement, donc d'un comportement rationnel et d'un coût d'opportunité.",
     "notions": [
-     "Monnaie (3 fonctions d'Aristote)",
-     "Formes de la monnaie",
-     "Demande de monnaie (motif de précaution, Keynes)",
-     "Monnaie : créance et dette"
+     "Épargne",
+     "Rationalité",
+     "Coût d'opportunité",
+     "Opérations financières"
     ],
-    "copie": "En QRA sur la monnaie, c'est un exemple parfait du motif de précaution de Keynes : on détient de la monnaie liquide pour faire face à un imprévu. Tu peux aussi l'utiliser pour montrer que la monnaie scripturale est une créance sur une banque, donc qu'elle repose sur la confiance, alors que le billet est directement accepté.",
+    "copie": "Dans une QRA sur l'épargne, utilise-le pour montrer que les ménages ne choisissent pas seulement combien épargner (Keynes, Friedman, Modigliani) mais aussi où placer leur épargne. Garder son argent sur un Livret A moins rémunérateur a un coût d'opportunité : le rendement perdu ailleurs.",
     "niveau": 1,
-    "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/argent-liquide-pourquoi-la-bce-recommande-t-elle-d-en-garder-chez-soi_8340662.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-12-22T20:41:21.000Z",
-    "titre_original": "Argent liquide&#xA0;: pourquoi la BCE recommande-t-elle d'en garder chez soi&#xA0;?"
+    "source": "Le Monde",
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html",
+    "date": "2026-12-23T10:23:50.000Z",
+    "titre_original": "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie"
    }
   ],
   "droit": [
    {
-    "id": "a82",
-    "theme": "Concurrence et marchés",
-    "titre": "Les vélos pliants Brompton de plus en plus copiés et vendus en ligne",
-    "resume": "La marque londonienne Brompton voit ses vélos pliants de plus en plus souvent copiés par des fabricants asiatiques et revendus sur Internet. Ce n'est pas nouveau : par le passé, le droit européen lui a déjà donné raison face à un fabricant coréen, sur le fondement du droit d'auteur. L'entreprise doit défendre son produit phare face à ces imitations.",
-    "contexte": "La liberté d'entreprendre et la libre concurrence permettent à chacun de vendre des vélos pliants, mais pas de copier le produit d'un concurrent au point de créer une confusion chez les clients. En droit français, en plus des actions spécifiques (droit d'auteur, contrefaçon), l'entreprise copiée peut agir en concurrence déloyale sur le fondement de la responsabilité pour faute (art. 1240 C. civ.).",
+    "id": "a64",
+    "theme": "Sources et institutions du droit",
+    "titre": "Garantie « émeutes » : le décret d'application publié, entrée en vigueur au 1er janvier 2027",
+    "resume": "Un nouveau dispositif d'indemnisation des dommages liés aux émeutes, financé par les assureurs, entrera en vigueur le 1er janvier 2027. Son décret d'application, attendu depuis l'adoption du budget 2026 en février, a été publié mercredi au Journal officiel. Il fixe les règles de saisine de la commission qui décidera des indemnisations, financées par une contribution pouvant atteindre 1,5 % des cotisations d'assurances de dommages.",
+    "contexte": "Le cas illustre parfaitement la hiérarchie des normes : une loi pose le principe, puis un règlement (le décret) vient préciser comment l'appliquer. Sans décret, la loi reste souvent inapplicable en pratique, d'où des mois d'attente.",
     "notions": [
-     "Liberté d'entreprendre",
-     "Concurrence déloyale (imitation)",
-     "Parasitisme",
-     "Art. 1240 C. civ."
+     "Hiérarchie des normes",
+     "Loi / règlement",
+     "Sécurité juridique",
+     "Loi nouvelle (art. 2 C. civ.)"
     ],
-    "copie": "En veille juridique sur les limites de la liberté d'entreprendre, c'est un bon exemple réel : la concurrence est libre, mais l'imitation qui crée un risque de confusion est une faute. En cas pratique « packaging copié », tu cites l'art. 1240 C. civ. (faute, préjudice, lien de causalité) et l'imitation comme forme de concurrence déloyale.",
-    "niveau": 2,
+    "copie": "En veille juridique, c'est un exemple récent de règlement d'application subordonné à la loi, à placer dans une partie sur la hiérarchie des normes (Kelsen). Tu peux aussi l'utiliser sur l'application de la loi dans le temps : le dispositif ne vaut que pour l'avenir, à partir du 1er janvier 2027.",
+    "niveau": 1,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/22/les-velos-anglais-brompton-cibles-par-les-contrefacons-asiatiques_6824512_3234.html",
-    "date": "2026-12-22T14:00:09.000Z",
-    "titre_original": "Les vélos anglais Brompton ciblés par les contrefaçons asiatiques"
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
+    "date": "2026-12-23T14:51:27.000Z",
+    "titre_original": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027"
    }
   ],
   "mgmt": [
    {
-    "id": "a38",
-    "theme": "Innovation et numérique",
-    "titre": "SpaceX récupère les deux étages de Starship, vers des fusées réutilisables",
-    "resume": "SpaceX, l'entreprise d'Elon Musk, a réussi à récupérer les deux étages de sa mégafusée Starship. C'est une étape majeure vers une fusée entièrement réutilisable. Cette double récupération pourrait permettre de réduire le coût des lancements et d'en augmenter la fréquence, à condition que les étages puissent être remis en état et réutilisés rapidement.",
-    "contexte": "Dans le spatial, la fusée était traditionnellement perdue après chaque lancement, ce qui rendait chaque vol très coûteux. Réutiliser le lanceur change la façon de produire le service : c'est une innovation de procédé qui peut donner un avantage concurrentiel par les coûts.",
+    "id": "a62",
+    "theme": "Stratégie d'entreprise",
+    "titre": "Ouigo Train classique : l'ultra-low cost de la SNCF",
+    "resume": "Lancée en 2022, neuf ans après les TGV Ouigo, l'offre Ouigo Train classique utilise de vieux trains Corail. Elle permet de vendre des billets entre 10 et 59 euros l'aller simple. L'objectif est d'attirer de nouveaux voyageurs, en les prenant à la voiture et aux voyages en bus.",
+    "contexte": "C'est un cas d'école de stratégie de domination par les coûts (Porter) en version low cost : on réutilise un matériel déjà amorti pour casser les prix. La SNCF vise des clients sensibles au prix, en concurrence avec des substituts (voiture, bus).",
     "notions": [
-     "Innovation de procédé (Schumpeter)",
-     "Domination par les coûts (M. Porter)",
-     "Effet d'expérience",
-     "Avantage concurrentiel"
+     "Domination par les coûts",
+     "LowCost",
+     "Substituts",
+     "Horloge de Bowman"
     ],
-    "copie": "En étude de cas, utilise-le pour illustrer la domination par les coûts : T = Porter, la domination par les coûts consiste à proposer une offre comparable à un coût inférieur à celui des concurrents ; A = SpaceX réutilise les deux étages de Starship pour réduire le coût de ses lancements ; C = l'entreprise peut baisser ses prix ou augmenter ses marges, si la remise en état est rapide.",
+    "copie": "En étude de cas, applique la méthode TAC : Porter définit la domination par les coûts comme le fait d'avoir des coûts plus bas que les concurrents pour pratiquer des prix bas ; ici, la SNCF fait rouler de vieux trains Corail pour vendre des billets dès 10 euros. Tu peux aussi le relier aux 5 forces : la voiture et le bus sont des produits de substitution.",
     "niveau": 1,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html",
-    "date": "2026-12-22T20:55:29.000Z",
-    "titre_original": "SpaceX réussit à récupérer les deux étages de sa mégafusée Starship, une étape majeure vers des fusées entièrement réutilisables"
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/23/ouigo-train-classique-l-arme-ultra-low-cost-de-la-sncf-pour-arracher-des-clients-a-la-voiture-et-aux-voyages-en-bus_6824884_3234.html",
+    "date": "2026-12-23T15:00:02.000Z",
+    "titre_original": "Ouigo Train classique, l’arme ultra-low cost de la SNCF pour arracher des clients à la voiture et aux voyages en bus"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "better value",
+    "mot": "trade truce",
     "langue": "en",
-    "traduction": "meilleur rapport qualité-prix",
-    "exemple": "Televisions have become better value while most goods are getting more expensive."
+    "traduction": "trêve commerciale",
+    "exemple": "The US and China agreed to extend their trade truce by six months."
    },
    {
-    "mot": "to beat inflation",
+    "mot": "bubble",
     "langue": "en",
-    "traduction": "augmenter moins vite que l'inflation / battre l'inflation",
-    "exemple": "TV prices are beating inflation this year."
+    "traduction": "bulle (spéculative)",
+    "exemple": "Concerns of a bubble are emerging in China's robot industry."
    },
    {
-    "mot": "export controls",
+    "mot": "to divest from",
     "langue": "en",
-    "traduction": "contrôles à l'exportation",
-    "exemple": "Congress has tightened export controls on chips."
+    "traduction": "se désengager de, céder ses parts",
+    "exemple": "Investors decided to divest from the crypto firm."
    },
    {
-    "mot": "capital requirement",
+    "mot": "work permit",
     "langue": "en",
-    "traduction": "exigence de fonds propres",
-    "exemple": "The Fed will keep its capital requirement for the largest banks unchanged."
+    "traduction": "permis de travail",
+    "exemple": "Many graduates are waiting for their work permits to be processed."
    },
    {
-    "mot": "la huelga",
+    "mot": "la tregua comercial",
     "langue": "es",
-    "traduction": "la grève",
-    "exemple": "Los trabajadores han desconvocado la huelga antes de Navidad."
+    "traduction": "la trêve commerciale",
+    "exemple": "Estados Unidos y China acuerdan extender la tregua comercial."
    },
    {
-    "mot": "el sindicato",
+    "mot": "dispararse",
     "langue": "es",
-    "traduction": "le syndicat",
-    "exemple": "El sindicato y la empresa han llegado a un acuerdo."
+    "traduction": "s'envoler, monter en flèche",
+    "exemple": "La inflación en México se dispara a 4,68 %."
    },
    {
-    "mot": "la fusión",
+    "mot": "el vertido",
     "langue": "es",
-    "traduction": "la fusion (d'entreprises)",
-    "exemple": "El Gobierno mexicano aprueba la fusión de dos aerolíneas."
+    "traduction": "le déversement (de polluants)",
+    "exemple": "El vertido tóxico ha contaminado el río Mapocho."
    },
    {
-    "mot": "el crecimiento",
+    "mot": "la recesión",
     "langue": "es",
-    "traduction": "la croissance",
-    "exemple": "Milei asegura que 2027 debería ser un año de crecimiento."
+    "traduction": "la récession",
+    "exemple": "El presidente minimiza la recesión que atraviesa el país."
    }
   ],
   "trous": {
    "en": {
-    "texte": "When most things are getting more expensive, televisions {1} become better value. Prices of TVs are rising more slowly {2} inflation, so consumers can buy a bigger screen for the same money. {3} wages have not kept up with prices, households are happy to find a product that is cheaper than before. Manufacturers produce more and more screens, {4} lowers the cost of each unit. Competition is {5} fierce that firms must cut prices to sell. For buyers, this is a rare piece of good news {6} Christmas.",
+    "texte": "The United States and China have agreed {1} extend their trade truce by six months. Treasury secretary Scott Bessent said the two nations would move the expiration of the Busan Agreement {2} July. The move comes {3} President Trump considers tighter restrictions on chips, a decision Beijing has {4}. In China, {5}, the government is betting heavily on robots, {6} some fear a bubble.",
     "blancs": [
      {
       "choix": [
-       "have",
-       "has",
-       "are"
+       "to",
+       "for",
+       "at"
       ],
       "bonne": 0,
-      "explication": "Present perfect avec un sujet pluriel (televisions) : have become."
+      "explication": "agree to + verbe : se mettre d'accord pour faire."
      },
      {
       "choix": [
-       "than",
-       "that",
-       "as"
-      ],
-      "bonne": 0,
-      "explication": "Comparatif de supériorité/infériorité : more slowly than."
-     },
-     {
-      "choix": [
-       "Although",
-       "Since",
-       "Despite"
+       "at",
+       "to",
+       "on"
       ],
       "bonne": 1,
-      "explication": "Since = puisque (cause). Despite ne peut pas être suivi d'une proposition avec verbe conjugué."
+      "explication": "move something to + date : repousser à."
      },
      {
       "choix": [
-       "what",
-       "that",
-       "which"
-      ],
-      "bonne": 2,
-      "explication": "Which reprend toute la proposition précédente après une virgule ; that est impossible après une virgule."
-     },
-     {
-      "choix": [
-       "so",
-       "such",
-       "too"
+       "as",
+       "like",
+       "so"
       ],
       "bonne": 0,
-      "explication": "So + adjectif + that (si… que) ; such s'emploie devant un nom (such fierce competition)."
+      "explication": "as = alors que (simultanéité)."
      },
      {
       "choix": [
-       "in",
-       "on",
-       "before"
+       "criticise",
+       "criticised",
+       "criticising"
       ],
-      "bonne": 2,
-      "explication": "Before Christmas = avant Noël ; on s'emploie pour un jour précis (on Christmas Day)."
+      "bonne": 1,
+      "explication": "Present perfect : has + participe passé."
+     },
+     {
+      "choix": [
+       "however",
+       "therefore",
+       "besides"
+      ],
+      "bonne": 0,
+      "explication": "however marque l'opposition, ici le contraste avec le paragraphe précédent."
+     },
+     {
+      "choix": [
+       "because",
+       "although",
+       "unless"
+      ],
+      "bonne": 1,
+      "explication": "although = bien que : concession."
      }
     ]
    },
    "es": {
-    "texte": "Los trabajadores de los controles de seguridad del aeropuerto de Barcelona {1} desconvocado la huelga. La empresa gestora y el sindicato {2} un acuerdo antes de Navidad, {3} que los viajeros podrán pasar los controles con normalidad. Los empleados {4} mejores condiciones desde hace semanas. Si no hubiera habido acuerdo, miles de pasajeros {5} sufrido largas colas. {6} embargo, el sindicato advierte que vigilará el cumplimiento del pacto.",
+    "texte": "La inflación en México {1} disparado a 4,68 % {2} el alza de los productos del campo. Es el salto más profundo en una quincena {3} 1988. {4} los precios suben, los hogares pierden poder adquisitivo. Los economistas temen que el banco central {5} subir los tipos, {6} eso podría frenar el crecimiento.",
     "blancs": [
      {
       "choix": [
-       "han",
-       "son",
-       "están"
-      ],
-      "bonne": 0,
-      "explication": "Pretérito perfecto : haber + participe (han desconvocado)."
-     },
-     {
-      "choix": [
-       "llegaron a",
-       "llegaron en",
-       "llegaron de"
-      ],
-      "bonne": 0,
-      "explication": "Llegar a un acuerdo = parvenir à un accord."
-     },
-     {
-      "choix": [
-       "por eso",
-       "así",
-       "pero"
+       "ha",
+       "se ha",
+       "es"
       ],
       "bonne": 1,
-      "explication": "Así que = si bien que, donc (conséquence)."
+      "explication": "Verbe pronominal au passé composé : se ha disparado."
      },
      {
       "choix": [
-       "reclaman",
-       "reclamaron",
-       "reclamarán"
+       "por",
+       "para",
+       "a"
       ],
       "bonne": 0,
-      "explication": "Desde hace + présent pour une action qui dure encore (ils réclament depuis des semaines)."
+      "explication": "por exprime la cause."
      },
      {
       "choix": [
-       "habrían",
-       "habían",
-       "hubieran"
+       "desde",
+       "hace",
+       "de"
       ],
       "bonne": 0,
-      "explication": "Irréel du passé : si + plus-que-parfait du subjonctif, puis conditionnel passé (habrían sufrido)."
+      "explication": "desde + date : depuis."
      },
      {
       "choix": [
-       "Sin",
-       "Con",
-       "En"
+       "Cuando",
+       "Cuanto",
+       "Quien"
       ],
       "bonne": 0,
-      "explication": "Sin embargo = cependant."
+      "explication": "Cuando = quand (indicatif pour un fait général)."
+     },
+     {
+      "choix": [
+       "tiene",
+       "tenga",
+       "tendrá"
+      ],
+      "bonne": 1,
+      "explication": "temer que + subjonctif."
+     },
+     {
+      "choix": [
+       "aunque",
+       "porque",
+       "sin embargo"
+      ],
+      "bonne": 0,
+      "explication": "aunque = même si / bien que."
      }
     ]
    }
@@ -248,173 +248,172 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Faux-ami : comment traduire « une grève » ?",
+    "question": "Choisis la bonne traduction de « actuellement ».",
     "choix": [
-     "a strike",
-     "a grave",
-     "a greve",
-     "a strife"
+     "actually",
+     "currently",
+     "eventually",
+     "lately"
     ],
-    "bonne": 0,
-    "explication": "Une grève = a strike ; to go on strike = faire grève. A grave = une tombe."
+    "bonne": 1,
+    "explication": "actually = en fait (faux-ami). Actuellement = currently."
    },
    {
     "langue": "en",
-    "question": "Choisir la bonne forme : « Prices have risen ___ 2020. »",
+    "question": "« Inflation has risen ___ two years. » Quelle préposition ?",
     "choix": [
      "since",
      "for",
      "during",
-     "from"
+     "ago"
     ],
-    "bonne": 0,
-    "explication": "Since + point de départ (date) ; for + durée (for six years)."
+    "bonne": 1,
+    "explication": "for + durée, since + point de départ."
    },
    {
     "langue": "en",
-    "question": "« Les informations sont rassurantes » se dit :",
+    "question": "Quel est le sens de « to raise » dans « to raise prices » ?",
     "choix": [
-     "The news is reassuring.",
-     "The news are reassuring.",
-     "The new are reassuring.",
-     "The newses are reassuring."
+     "baisser",
+     "augmenter",
+     "maintenir",
+     "fixer"
     ],
-    "bonne": 0,
-    "explication": "News est indénombrable et se construit au singulier : the news is."
+    "bonne": 1,
+    "explication": "to raise (transitif) = augmenter quelque chose ; to rise (intransitif) = augmenter tout seul."
    },
    {
     "langue": "es",
-    "question": "Faux-ami : que veut dire « la carrera » ?",
+    "question": "Que veut dire « la carpeta » ?",
     "choix": [
-     "la carrière / la course",
-     "la carrière de pierre",
-     "le carré",
-     "la carrure"
+     "le tapis",
+     "le dossier",
+     "la carte",
+     "la caisse"
     ],
-    "bonne": 0,
-    "explication": "La carrera = la carrière (professionnelle) ou la course. La carrière de pierre se dit la cantera."
+    "bonne": 1,
+    "explication": "Faux-ami : la carpeta = le dossier ; le tapis = la alfombra."
    },
    {
     "langue": "es",
-    "question": "Choisir la bonne forme : « Es necesario que el Gobierno ___ medidas. »",
+    "question": "« Es necesario que el Gobierno ___ medidas. »",
     "choix": [
-     "tome",
      "toma",
+     "tome",
      "tomará",
-     "tomaría"
+     "tomaba"
     ],
-    "bonne": 0,
-    "explication": "Es necesario que + subjonctif présent : tome."
+    "bonne": 1,
+    "explication": "Es necesario que + subjonctif présent."
    },
    {
     "langue": "es",
-    "question": "Ser ou estar : « La situación económica ___ difícil este año. »",
+    "question": "Traduction de « il y a trois ans » :",
     "choix": [
-     "está",
-     "es",
-     "esta",
-     "ha"
+     "hay tres años",
+     "hace tres años",
+     "desde tres años",
+     "tiene tres años"
     ],
-    "bonne": 0,
-    "explication": "Estar pour un état passager (este año). Attention à l'accent : está (verbe) ≠ esta (démonstratif)."
+    "bonne": 1,
+    "explication": "hace + durée = il y a (dans le passé)."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Droit (veille juridique)",
-  "sujet": "La liberté d'entreprendre permet-elle d'imiter les produits d'un concurrent ?",
-  "analyse": "La liberté d'entreprendre, issue du décret d'Allarde (1791) et reconnue valeur constitutionnelle par le Conseil constitutionnel en 1982, permet à chacun de créer une activité et de concurrencer les autres. Imiter, c'est reproduire les caractéristiques du produit d'un concurrent (forme, emballage, nom). La tension : la libre concurrence suppose qu'on puisse fabriquer des produits proches, mais l'imitation qui trompe le client fausse la concurrence et prive l'entreprise copiée du fruit de ses efforts.",
-  "problematique": "Dans quelle mesure le droit concilie-t-il la liberté de concurrencer et la protection des entreprises contre l'imitation de leurs produits ?",
+  "matiere": "Économie (QRA)",
+  "sujet": "L'épargne des ménages est-elle une vertu pour l'économie ?",
+  "analyse": "L'épargne est la part du revenu disponible qui n'est pas consommée. Être une « vertu », c'est favoriser la croissance (en finançant l'investissement) ; mais épargner, c'est aussi moins consommer, donc moins de débouchés pour les entreprises. Toute la tension est là : l'épargne finance l'avenir mais peut freiner l'activité présente.",
+  "problematique": "Dans quelle mesure l'épargne des ménages soutient-elle ou freine-t-elle l'activité économique ?",
   "parties": [
    {
-    "titre": "I. Une liberté de principe : concurrencer, c'est pouvoir proposer des produits proches",
+    "titre": "I. Pour les classiques et néoclassiques, l'épargne est une vertu",
     "sous": [
-     "A. La liberté d'entreprendre, principe à valeur constitutionnelle (Allarde 1791, CC 1982)",
-     "B. La libre concurrence : attirer la clientèle d'un concurrent n'est pas en soi une faute"
+     "A. L'épargne finance l'investissement : I = S, l'égalité étant assurée par le taux d'intérêt",
+     "B. Les ménages épargnent pour lisser leur consommation (revenu permanent de Friedman, cycle de vie de Modigliani) : l'épargne est un choix rationnel"
     ]
    },
    {
-    "titre": "II. Une liberté encadrée : l'imitation fautive est sanctionnée",
+    "titre": "II. Pour Keynes, l'excès d'épargne peut être un vice",
     "sous": [
-     "A. L'imitation créant un risque de confusion, forme de concurrence déloyale (art. 1240 C. civ.)",
-     "B. Le parasitisme : profiter sans frais des efforts et de la réputation d'autrui"
+     "A. Loi psychologique fondamentale : quand le revenu augmente, la consommation augmente moins vite, donc l'épargne pèse sur la demande",
+     "B. Moins de demande, c'est moins d'investissement (Keynes : l'investissement dépend des débouchés anticipés) : épargner plus peut réduire l'activité"
     ]
    }
   ],
   "exemples": [
-   "Décret d'Allarde (1791) et décision du Conseil constitutionnel de 1982 sur la liberté d'entreprendre",
-   "Art. 1240 C. civ. : faute, préjudice, lien de causalité, fondement de l'action en concurrence déloyale",
-   "Brompton (déc. 2026) : ses vélos pliants sont de plus en plus copiés et vendus en ligne ; le droit européen lui a déjà donné raison face à un fabricant coréen"
+   "Keynes : loi psychologique fondamentale et épargne comme fuite hors du circuit",
+   "Friedman (revenu permanent) et Modigliani (cycle de vie)",
+   "Actu : décollecte nette du Livret A en novembre (590 millions d'euros), l'épargne se déplace vers l'assurance-vie"
   ]
  },
  "cas_pratique": {
-  "faits": "Lucas, 24 ans, est salarié à mi-temps dans une banque. Depuis un an, il achète chaque semaine des sneakers de collection sur des sites étrangers pour les revendre plus cher sur une plateforme en ligne. Il en vend une trentaine par mois et en tire environ 900 € de bénéfice mensuel. Il ne s'est immatriculé nulle part. Un fournisseur, à qui Lucas doit 3 000 € de paires livrées, veut l'attaquer devant le tribunal de commerce. Lucas affirme qu'il n'est « pas commerçant, puisqu'il est salarié et qu'il n'a rien déclaré ».",
-  "question": "Lucas a-t-il la qualité de commerçant ?",
-  "qualification": "Lucas, personne physique, achète régulièrement des biens meubles (des paires de sneakers) dans le but de les revendre avec un bénéfice. Il le fait de façon répétée depuis un an et en tire un revenu régulier, en parallèle d'un emploi salarié, sans aucune immatriculation.",
-  "probleme": "Une personne qui accomplit de façon habituelle des achats de biens meubles pour les revendre, sans immatriculation et en parallèle d'une activité salariée, a-t-elle la qualité de commerçant ?",
-  "majeure": "Art. L. 121-1 C. com. : sont commerçants ceux qui exercent des actes de commerce et en font leur profession habituelle.\nArt. L. 110-1 C. com. : l'achat de biens meubles pour les revendre est un acte de commerce par nature.\nL'immatriculation n'est pas une condition de la qualité de commerçant : celui qui remplit les conditions sans être immatriculé est un commerçant de fait.",
-  "conclusion": "Lucas achète des sneakers pour les revendre : ce sont des actes de commerce par nature. Il le fait chaque semaine depuis un an et en tire un revenu régulier : c'est une profession habituelle, même si elle s'ajoute à son emploi salarié. Il a donc la qualité de commerçant, et l'absence d'immatriculation n'y change rien : c'est un commerçant de fait. Il ne peut pas se prévaloir de son défaut d'immatriculation pour échapper aux règles commerciales : le fournisseur peut l'assigner devant le tribunal de commerce."
+  "faits": "Mme Roux, professeure, commande en septembre une cuisine équipée à 4 200 euros auprès de M. Lefort, commerçant en ameublement, lors d'un rendez-vous dans son magasin. Rien n'est signé : ils se serrent la main. En décembre, M. Lefort livre la cuisine, mais Mme Roux affirme n'avoir jamais passé commande et refuse de payer. Pour prouver la vente, M. Lefort ne dispose que du témoignage de son vendeur, présent lors du rendez-vous. Il veut saisir le tribunal.",
+  "question": "M. Lefort peut-il prouver la vente par le témoignage de son vendeur ?",
+  "qualification": "Un commerçant agissant pour son activité et une particulière ont conclu un acte juridique (une vente) d'un montant supérieur à 1 500 euros : c'est un acte mixte. Le commerçant veut prouver contre la non-commerçante, sans écrit, par un témoignage.",
+  "probleme": "Dans un acte mixte, comment le commerçant peut-il prouver, contre le non-commerçant, un acte juridique d'un montant supérieur à 1 500 euros ?",
+  "majeure": "Art. 1353 C. civ. : celui qui réclame l'exécution d'une obligation doit la prouver.\nArt. 1359 C. civ. : un acte juridique portant sur plus de 1 500 € se prouve par écrit.\nArt. L. 110-3 C. com. : contre un commerçant, les actes de commerce se prouvent par tous moyens ; dans un acte mixte, le commerçant doit respecter les règles du droit civil contre le non-commerçant.",
+  "conclusion": "C'est M. Lefort qui réclame le paiement, c'est donc à lui de prouver la vente. La vente porte sur 4 200 euros, plus de 1 500 euros, et Mme Roux n'est pas commerçante : il doit appliquer la règle civile et produire un écrit. Le témoignage de son vendeur ne suffit pas. Sauf autre élément écrit, M. Lefort ne pourra pas prouver la vente. À l'inverse, si Mme Roux voulait prouver contre lui, elle pourrait le faire par tous moyens."
  },
  "maths": [
   {
-   "titre": "Ch5 : lancers de dé, traduire en événements et dénombrer",
-   "niveau": 2,
-   "enonce": "On lance 4 fois de suite un dé équilibré à 6 faces et on note la suite des résultats. Pour k ∈ ⟦1;4⟧, on note Bk l'événement « le k-ième lancer donne 6 ». 1) Décrire Ω et donner card(Ω). 2) Écrire avec les Bk l'événement C « le premier 6 apparaît au 3e lancer », puis calculer card(C). 3) Écrire avec les Bk l'événement A « on obtient au moins un 6 », puis calculer card(A).",
+   "titre": "Ch5 : options d'une classe, crible et lois de Morgan",
+   "niveau": 1,
+   "enonce": "Une classe compte 40 élèves. 25 suivent l'option A, 18 suivent l'option B et 8 suivent les deux. On note Ω l'ensemble des élèves, A l'ensemble de ceux qui suivent l'option A et B ceux qui suivent l'option B. 1) Traduire avec A et B : « l'élève suit au moins une option », « l'élève ne suit aucune option », « l'élève suit exactement une option ». 2) Calculer le cardinal de chacun de ces ensembles.",
    "etapes": [
-    "1) Formule : card(Eⁿ) = card(E)ⁿ. Ici une issue est une suite (un 4-uplet) de résultats, donc Ω = ⟦1;6⟧⁴. Avec card ⟦1;6⟧ = 6 − 1 + 1 = 6 : card(Ω) = 6⁴ = 1296.",
-    "2) « Le premier 6 au 3e lancer » = pas de 6 au 1er, pas de 6 au 2e, un 6 au 3e (le 4e est libre) : C = B̄1 ∩ B̄2 ∩ B3.",
-    "Formule : card(A×B×…) = card(A) × card(B) × … Les issues de C sont les 4-uplets dont les 2 premiers termes sont dans ⟦1;5⟧, le 3e vaut 6 et le 4e est dans ⟦1;6⟧ : card(C) = 5 × 5 × 1 × 6 = 150.",
-    "3) « Au moins un 6 » = B1 ∪ B2 ∪ B3 ∪ B4. Son contraire « aucun 6 » s'écrit, par les lois de Morgan, Ā = B̄1 ∩ B̄2 ∩ B̄3 ∩ B̄4.",
-    "Formule : card(A) = card(Ω) − card(Ā). Ici Ā = ⟦1;5⟧⁴ donc card(Ā) = 5⁴ = 625, et card(A) = 1296 − 625 = 671."
+    "1) Au moins une option : A ∪ B. Aucune option : Ā ∩ B̄. Exactement une option : (A ∖ B) ∪ (B ∖ A), c'est-à-dire (A ∩ B̄) ∪ (Ā ∩ B).",
+    "Formule du crible : card(A ∪ B) = card(A) + card(B) − card(A ∩ B). Application : card(A ∪ B) = 25 + 18 − 8 = 35.",
+    "Loi de Morgan : Ā ∩ B̄ = complémentaire de (A ∪ B), donc card(Ā ∩ B̄) = card(Ω) − card(A ∪ B). Application : 40 − 35 = 5.",
+    "Exactement une option = au moins une, privé de « les deux » : card = card(A ∪ B) − card(A ∩ B). Application : 35 − 8 = 27 (vérif : A ∖ B = 25 − 8 = 17 et B ∖ A = 18 − 8 = 10, 17 + 10 = 27)."
    ],
-   "resultat": "card(Ω) = 1296 ; C = B̄1 ∩ B̄2 ∩ B3 et card(C) = 150 ; A = B1 ∪ B2 ∪ B3 ∪ B4 et card(A) = 671.",
-   "piege": "Ne pas écrire C = B3 tout seul : « le PREMIER 6 au 3e lancer » impose qu'il n'y ait pas de 6 avant. Et pour « au moins un », passer par le contraire plutôt que de compter cas par cas."
+   "resultat": "card(A ∪ B) = 35 ; card(Ā ∩ B̄) = 5 ; exactement une option : 27.",
+   "piege": "Additionner 25 + 18 = 43 sans retirer les 8 élèves comptés deux fois (on dépasse même l'effectif de la classe !). Et ne pas confondre « aucune » (Ā ∩ B̄) avec « pas les deux » (Ā ∪ B̄)."
   },
   {
-   "titre": "Ch4 : récurrence sur une somme géométrique",
+   "titre": "Ch4 : montrer qu'une suite auxiliaire est géométrique, puis sommer",
    "niveau": 3,
-   "enonce": "Montrer par récurrence que pour tout n ∈ ℕ : Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2. Vérifier ensuite le résultat avec la formule de la somme géométrique du cours.",
+   "enonce": "Soit (uₙ) définie par u₀ = 5 et, pour tout n ∈ ℕ, uₙ₊₁ = 3uₙ − 4. On pose vₙ = uₙ − 2. 1) Montrer que (vₙ) est géométrique. 2) En déduire vₙ puis uₙ en fonction de n. 3) Calculer Sₙ = v₀ + v₁ + … + vₙ.",
    "etapes": [
-    "On pose P(n) : « Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2 ». Initialisation (n = 0) : à gauche Σ (k=0 à 0) 3^k = 3⁰ = 1 ; à droite (3¹ − 1)/2 = 2/2 = 1. Donc P(0) est vraie.",
-    "Hérédité : soit n ∈ ℕ, on suppose P(n) vraie, et on veut montrer Σ (k=0 à n+1) 3^k = (3^(n+2) − 1)/2. Propriété utilisée : on sépare le dernier terme, Σ (k=0 à n+1) 3^k = Σ (k=0 à n) 3^k + 3^(n+1).",
-    "On applique l'hypothèse de récurrence : Σ (k=0 à n+1) 3^k = (3^(n+1) − 1)/2 + 3^(n+1) = (3^(n+1) − 1 + 2 × 3^(n+1))/2 = (3 × 3^(n+1) − 1)/2 = (3^(n+2) − 1)/2. Donc P(n+1) est vraie.",
-    "Conclusion : P(0) est vraie et P est héréditaire, donc par récurrence P(n) est vraie pour tout n ∈ ℕ.",
-    "Vérification, formule du cours : Σ (k=p à n) q^k = q^p × (1 − q^(n−p+1))/(1 − q). Application avec q = 3, p = 0 : 3⁰ × (1 − 3^(n+1))/(1 − 3) = (1 − 3^(n+1))/(−2) = (3^(n+1) − 1)/2. On retrouve le même résultat."
+    "1) Pour montrer qu'une suite est géométrique, on exprime vₙ₊₁ en fonction de vₙ et on trouve vₙ₊₁ = q × vₙ avec q constant. Application : vₙ₊₁ = uₙ₊₁ − 2 = 3uₙ − 4 − 2 = 3uₙ − 6 = 3(uₙ − 2) = 3vₙ. Donc (vₙ) est géométrique de raison q = 3.",
+    "Premier terme : v₀ = u₀ − 2 = 5 − 2 = 3.",
+    "2) Terme général d'une suite géométrique : vₙ = v₀ × qⁿ. Application : vₙ = 3 × 3ⁿ = 3ⁿ⁺¹. Comme uₙ = vₙ + 2 : uₙ = 3ⁿ⁺¹ + 2.",
+    "3) Somme géométrique : Σ (k=p à n) vₖ = vₚ × (1 − q^(n−p+1)) / (1 − q). Application avec p = 0, vₚ = 3, q = 3 : Sₙ = 3 × (1 − 3ⁿ⁺¹) / (1 − 3) = 3(3ⁿ⁺¹ − 1)/2.",
+    "Vérification pour n = 0 : S₀ = 3 × (3 − 1)/2 = 3 = v₀. ✓"
    ],
-   "resultat": "Pour tout n ∈ ℕ, Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2.",
-   "piege": "Dans l'hérédité, ne pas remplacer n par n+1 dans la formule et dire « donc c'est vrai » : il faut partir de la somme jusqu'à n+1, isoler le dernier terme 3^(n+1), puis utiliser l'hypothèse. Le calcul clé : 3^(n+1) + 2 × 3^(n+1) = 3 × 3^(n+1) = 3^(n+2)."
+   "resultat": "(vₙ) géométrique de raison 3, vₙ = 3ⁿ⁺¹, uₙ = 3ⁿ⁺¹ + 2, Sₙ = 3(3ⁿ⁺¹ − 1)/2.",
+   "piege": "Écrire vₙ₊₁ = uₙ₊₁ − 2 puis remplacer uₙ₊₁ par 3uₙ − 4 et s'arrêter à 3uₙ − 6 : il faut factoriser pour faire réapparaître vₙ. Autre piège : le nombre de termes de v₀ à vₙ est n + 1, pas n."
   }
  ],
  "munitions": [
   {
    "m": "eco",
-   "ch": "T1 · C3",
-   "k": "BCE, décembre 2026 : 100 € en liquide",
-   "r": "Face aux cyberattaques contre les banques, la BCE conseille de garder environ 100 € en liquide chez soi : un motif de précaution au sens de Keynes.",
-   "d": "2026-12-22",
-   "src": "franceinfo",
-   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/argent-liquide-pourquoi-la-bce-recommande-t-elle-d-en-garder-chez-soi_8340662.html#xtor=RSS-3-%5Beconomie%5D",
+   "ch": "T2 · C1",
+   "k": "Livret A, novembre 2026",
+   "r": "En novembre 2026, les Français ont retiré 590 M€ de plus qu'ils n'ont déposé sur le Livret A : l'épargne se déplace vers l'assurance-vie.",
+   "d": "2026-12-23",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html",
    "auto": true
   },
   {
    "m": "droit",
-   "ch": "T2 · C1",
-   "k": "Brompton copié en ligne",
-   "r": "Les vélos pliants Brompton sont de plus en plus copiés et vendus en ligne : l'imitation est une limite à la liberté de concurrencer.",
-   "d": "2026-12-22",
+   "ch": "T1 · C2",
+   "k": "Garantie « émeutes », décret au JO",
+   "r": "Le décret d'application de la garantie « émeutes », publié au JO en décembre 2026, illustre le règlement qui précise une loi (hiérarchie des normes).",
+   "d": "2026-12-23",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/22/les-velos-anglais-brompton-cibles-par-les-contrefacons-asiatiques_6824512_3234.html",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
    "auto": true
   },
   {
    "m": "mgmt",
    "ch": "C6",
-   "k": "SpaceX récupère les 2 étages de Starship",
-   "r": "SpaceX a récupéré les deux étages de Starship pour réutiliser ses fusées : innovation de procédé visant à réduire le coût des lancements (domination par les coûts).",
-   "d": "2026-12-22",
+   "k": "Ouigo Train classique (SNCF)",
+   "r": "Ouigo Train classique (SNCF, 2022) vend des billets de 10 à 59 € grâce à de vieux trains Corail : domination par les coûts version low cost.",
+   "d": "2026-12-23",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/23/ouigo-train-classique-l-arme-ultra-low-cost-de-la-sncf-pour-arracher-des-clients-a-la-voiture-et-aux-voyages-en-bus_6824884_3234.html",
    "auto": true
   }
  ],
@@ -422,62 +421,62 @@
   {
    "langue": "en",
    "theme": "Economy & cost of living",
-   "r": "While most things are getting more expensive, TV prices are beating inflation, making televisions better value for consumers.",
-   "d": "2026-12-23",
-   "src": "BBC",
-   "lien": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+   "r": "In Tokyo, inflation and growing abstinence among salarymen are forcing many izakaya to close.",
+   "d": "2026-12-24",
+   "src": "Financial Times",
+   "lien": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1"
   },
   {
    "langue": "es",
-   "theme": "Trabajo y política",
-   "r": "Los trabajadores de seguridad del aeropuerto de Barcelona desconvocaron su huelga tras un acuerdo entre la empresa y el sindicato antes de Navidad.",
-   "d": "2026-12-22",
-   "src": "El País",
-   "lien": "https://elpais.com/espana/catalunya/2026-12-22/largas-colas-en-la-segunda-jornada-de-huelga-en-el-prat-he-venido-con-mas-de-cinco-horas-de-antelacion.html"
+   "theme": "Economía y crisis",
+   "r": "La inflación en México se disparó al 4,68 %, el mayor salto quincenal desde 1988, por el alza de los productos del campo.",
+   "d": "2026-12-23",
+   "src": "El País América",
+   "lien": "https://elpais.com/mexico/economia/2026-12-23/la-inflacion-en-mexico-se-dispara-a-468-por-el-alza-de-los-productos-del-campo.html"
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "question": "La BCE conseille de garder environ 100 € en liquide chez soi en cas de cyberattaque contre les banques. Selon Keynes, cette détention de monnaie relève de quel motif ?",
+   "question": "Les Français retirent leur argent du Livret A pour le placer sur l'assurance-vie, jugée plus rémunératrice. Quelle notion explique le mieux ce choix ?",
    "choix": [
-    "Le motif de transaction",
-    "Le motif de précaution",
-    "Le motif de spéculation",
-    "Le motif d'épargne forcée"
+    "La maladie des coûts de Baumol",
+    "Le coût d'opportunité : rester sur le Livret A fait renoncer à un meilleur rendement",
+    "La loi d'Engel",
+    "La neutralité de la monnaie"
    ],
    "bonne": 1,
-   "explication": "Keynes distingue trois motifs de demande de monnaie : transaction, précaution et spéculation. Garder du liquide pour faire face à un imprévu (ici une panne du système bancaire), c'est le motif de précaution.",
-   "id": "a43",
-   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/argent-liquide-pourquoi-la-bce-recommande-t-elle-d-en-garder-chez-soi_8340662.html#xtor=RSS-3-%5Beconomie%5D"
+   "explication": "Le coût d'opportunité est ce à quoi on renonce en faisant un choix. Laisser son épargne sur un placement moins rémunérateur fait perdre le rendement d'une autre option : des ménages rationnels arbitrent donc vers l'assurance-vie.",
+   "id": "a84",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html"
   },
   {
    "matiere": "droit",
-   "question": "Un concurrent vend des vélos pliants copiés sur ceux de Brompton, au point que les clients les confondent. En droit français, sur quel fondement l'entreprise copiée peut-elle agir en concurrence déloyale ?",
+   "question": "La garantie « émeutes » a besoin d'un décret d'application pour fonctionner. Où se situe ce décret dans la hiérarchie des normes ?",
    "choix": [
-    "Art. L. 420-1 C. com. (entente illicite)",
-    "Art. 1240 C. civ. (responsabilité pour faute)",
-    "Art. L. 420-2 C. com. (abus de position dominante)",
-    "Art. 9 C. civ. (vie privée)"
+    "Au-dessus de la loi",
+    "Au même niveau que la Constitution",
+    "Sous la loi : c'est un règlement qui doit la respecter",
+    "Au niveau des traités internationaux"
    ],
-   "bonne": 1,
-   "explication": "La concurrence déloyale repose sur l'art. 1240 C. civ. : une faute (ici l'imitation créant un risque de confusion), un préjudice et un lien de causalité. Les articles L. 420-1 et L. 420-2 visent les pratiques anticoncurrentielles, pas l'imitation.",
-   "id": "a82",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/22/les-velos-anglais-brompton-cibles-par-les-contrefacons-asiatiques_6824512_3234.html"
+   "bonne": 2,
+   "explication": "Selon la hiérarchie des normes (Kelsen), un règlement comme un décret est inférieur à la loi et doit la respecter. Un décret d'application précise les modalités concrètes d'une loi ; s'il était illégal, on pourrait le contester (recours pour excès de pouvoir).",
+   "id": "a64",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html"
   },
   {
    "matiere": "mgmt",
-   "question": "SpaceX récupère les deux étages de Starship pour réutiliser ses fusées et réduire le coût des lancements. Selon Schumpeter, de quel type d'innovation s'agit-il principalement ?",
+   "question": "La SNCF vend des billets Ouigo Train classique dès 10 euros en utilisant de vieux trains Corail. Quelle stratégie générique de Porter reconnaît-on ?",
    "choix": [
-    "Une innovation de procédé",
-    "Une invention sans application",
-    "Une innovation de commercialisation",
-    "Un recentrage"
+    "La différenciation",
+    "La domination par les coûts",
+    "La diversification conglomérale",
+    "La croissance externe"
    ],
-   "bonne": 0,
-   "explication": "L'innovation de procédé modifie la manière de produire (ici, réutiliser le lanceur au lieu de le perdre) pour baisser les coûts. Elle peut nourrir une stratégie de domination par les coûts au sens de Porter.",
-   "id": "a38",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html"
+   "bonne": 1,
+   "explication": "La domination par les coûts consiste à obtenir des coûts plus bas que les concurrents pour proposer des prix bas. Réutiliser un matériel ancien réduit les coûts et permet des prix très bas : c'est la version low cost de cette stratégie.",
+   "id": "a62",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/23/ouigo-train-classique-l-arme-ultra-low-cost-de-la-sncf-pour-arracher-des-clients-a-la-voiture-et-aux-voyages-en-bus_6824884_3234.html"
   }
  ]
 }

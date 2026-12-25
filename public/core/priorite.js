@@ -1,0 +1,60 @@
+// « Qu'est-ce que je dois travailler maintenant ? »
+// Rend UNE action précise, chiffrée en minutes, justifiée en une phrase, avec un lien direct.
+// Pur : ctx = { today, minutes, chapitres:[{m,ch,titre,maitrise}], echeances:[{date,m,type,ch?}],
+//               lacunes:{}, srsDues: nombre, srsDuesParMat:{m:n}, journalLu: bool }
+
+import { COEF, MATIERES, prochaineEtape } from "./profil.js";
+
+const jours = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
+
+export function candidats(ctx) {
+  const { today } = ctx, out = [];
+  const coefMax = Math.max(...Object.values(COEF));
+  const echeance = (m, ch) => {
+    const e = ctx.echeances.filter((x) => x.m === m && x.date >= today && (!x.ch || !ch || x.ch === ch)).sort((a, b) => a.date.localeCompare(b.date))[0];
+    return e ? { e, j: jours(today, e.date) } : null;
+  };
+  const urgence = (ech) => (ech ? (ech.j <= 1 ? 3 : ech.j <= 3 ? 2 : ech.j <= 7 ? 1.4 : 1) : 1);
+
+  // 1) Lacunes en cours de cycle : ce qui rapporte le plus, parce que ciblé.
+  for (const l of Object.values(ctx.lacunes || {})) {
+    const etape = prochaineEtape(l, today); if (!etape) continue;
+    const ech = echeance(l.m, l.ch), w = (COEF[l.m] || 2) / coefMax;
+    const base = { fiche: 70, exo: 80, verif: 60 }[etape];
+    out.push({
+      score: base * (0.6 + 0.4 * w) * urgence(ech) * (1 + 0.15 * Math.min(l.n - 1, 4)),
+      type: etape, m: l.m, ch: l.ch, minutes: { fiche: 5, exo: 15, verif: 8 }[etape], lacune: l.id,
+      action: { fiche: `Relis la partie du cours sur « ${l.notion} » puis valide la fiche créée`, exo: `Fais l'exercice ciblé sur « ${l.notion} »`, verif: `Vérifie que « ${l.notion} » est acquis : une question sans aide` }[etape],
+      pourquoi: `${l.n > 1 ? `Raté ${l.n} fois` : "Raté"} (${l.sources.join(", ")})${ech ? `, ${ech.e.type} de ${MATIERES[l.m]} dans ${ech.j} j` : ""}.`,
+    });
+  }
+
+  // 2) Cartes SRS en retard : coût faible, oubli garanti si on attend.
+  if (ctx.srsDues > 0) out.push({
+    score: Math.min(90, 35 + ctx.srsDues * 1.5), type: "srs", minutes: Math.min(20, Math.max(5, Math.round(ctx.srsDues * 0.4))),
+    action: `Révise tes ${ctx.srsDues} cartes du jour`, pourquoi: "Elles arrivent à l'échéance d'oubli : les sauter aujourd'hui, c'est les réapprendre plus tard.",
+  });
+
+  // 3) Chapitres faibles pondérés par coefficient et échéance.
+  for (const c of ctx.chapitres) {
+    const ech = echeance(c.m, c.ch), w = (COEF[c.m] || 2) / coefMax;
+    const faiblesse = c.maitrise == null ? 0.7 : 1 - c.maitrise;
+    if (faiblesse < 0.25 && !ech) continue;
+    out.push({
+      score: 55 * faiblesse * (0.5 + 0.5 * w) * urgence(ech), type: "chapitre", m: c.m, ch: c.ch, minutes: 25,
+      action: `${MATIERES[c.m]} ${c.ch} : questions du colleur puis refais les points ratés`,
+      pourquoi: `${c.maitrise == null ? "Jamais travaillé dans l'appli" : `Maîtrise ${Math.round(c.maitrise * 100)} %`}, coef ${COEF[c.m]}${ech ? `, ${ech.e.type} dans ${ech.j} j` : ""}.`,
+    });
+  }
+
+  // 4) Journal du matin s'il n'est pas lu (avant midi seulement).
+  if (ctx.journalLu === false && (ctx.heure ?? 8) < 12) out.push({ score: 30, type: "journal", minutes: 8, action: "Lis le journal du matin et garde une actu pour ta copie", pourquoi: "Les QCM d'actu de droit-éco t'ont coûté des points (4/10 et 6/10)." });
+
+  return out.sort((a, b) => b.score - a.score);
+}
+
+// minutes = temps dispo. Garde la meilleure action qui tient dans ce temps.
+export function quoiMaintenant(ctx) {
+  const c = candidats(ctx), dispo = ctx.minutes ?? 25;
+  return c.find((x) => x.minutes <= dispo) || c[0] || { type: "repos", minutes: 0, action: "Rien d'urgent : avance le prochain chapitre", pourquoi: "Aucune lacune ouverte, aucune carte due, aucune échéance proche." };
+}

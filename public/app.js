@@ -1,5 +1,6 @@
-import { profilDuCarnet, integrerBilan, lireBilan } from "./moteur.js";
-import { maitriseChapitre } from "./core/profil.js";
+import { actualiserCarnet, cartesDuCarnet, formats, noterLacune, typeCarte } from "./memoire.js";
+import { integrerBilan, lireBilan } from "./moteur.js";
+import { avancerLacune, cleNotion, maitriseChapitre } from "./core/profil.js";
 import { depuisLeitner, file, grade, maitrise } from "./core/srs.js";
 import { quoiMaintenant } from "./core/priorite.js";
 // ============ Prépa ECT — application ============
@@ -297,7 +298,8 @@ function seance(iso) {
 }
 
 function synchroniserProfil(erreurs) {
-  const profil = profilDuCarnet(erreurs, today());
+  const { profil, srs } = actualiserCarnet(erreurs, store.get("lacunes", {}), store.get("srs", {}), today());
+  store.set("srs", srs);
   store.set("lacunes", profil);
   return profil;
 }
@@ -326,7 +328,7 @@ function lireLienBilan() {
 }
 
 function cartesDues() {
-  const pool = [...deckPool("cours", ""), ...deckPool("vocab", "")];
+  const pool = [...cartesDuCarnet(store.get("lacunes", {})), ...deckPool("cours", ""), ...deckPool("vocab", "")];
   return file([...new Map(pool.map(c => [c.id, c])).values()], store.get("srs", {}), today(), { nouvelles:0 });
 }
 
@@ -336,7 +338,7 @@ function maintenant() {
   const lacunes = store.get("lacunes", {});
   const agenda = store.get("agenda", []), bilans = store.get("bilans", []);
   const srs = store.get("srs", {}), cartes = deckPool("cours", "");
-  if (state.revisionDue) return flashUI("dues", '<button class="read-btn" data-fin-dues>‹ Maintenant</button>');
+  if (state.revisionDue) return flashUI(state.revisionDue, '<button class="read-btn" data-fin-dues>‹ Maintenant</button>');
   if (!chapReady()) return loading("Préparation de ta séance…");
   const minutes = state.dispo || 25, scores = store.get("colleur", {});
   const chapitres = ["mgmt", "eco", "droit", "maths"].flatMap(m =>
@@ -369,6 +371,11 @@ function maintenant() {
     titre = "Revois ta correction";
     consigne = erreur.notion;
     cible = "chap:erreurs:relecture";
+  } else if (a.type === "exo" || a.type === "verif") {
+    titre = a.type === "verif" ? "Vérifie tes acquis" : "Retrouve la correction";
+    consigne = lacunes[a.lacune].notion;
+    cible = "cible";
+    duree = Math.min(minutes, a.minutes);
   } else if (a.type === "srs") cible = "dues";
   else if (a.type === "journal") cible = "actu:jour";
   return `<section class="now" aria-label="Maintenant">
@@ -509,6 +516,7 @@ function vocabEditions() {
 
 function deckPool(deck, filtre) {
   if (deck === "dues") return cartesDues();
+  if (deck === "cible") return cartesDuCarnet(store.get("lacunes", {})).filter(c => c.id === state.cible);
   if (!Array.isArray(state.cards)) return [];
   if (deck === "vocab") {
     const l = filtre ?? state.lang ?? "";
@@ -520,44 +528,74 @@ function deckPool(deck, filtre) {
 
 function fichesQueue(deck, filtre) {
   const prog = store.get("srs", {}), t = today(), pool = deckPool(deck, filtre);
-  if (deck === "dues") return pool;
+  if (deck === "dues" || deck === "cible") return decalerRatee(pool);
   const due = file(pool, prog, t, { nouvelles:0 });
   const nd = store.get("newDay", {}), left = Math.max(0, NEW_PER_DAY[deck] - (nd.d === t ? nd[deck] || 0 : 0));
   const groups = {}; pool.filter((c) => !prog[c.id]).forEach((c) => (groups[c.m] ||= []).push(c));
   const mixed = []; for (let i = 0; mixed.length < left && Object.values(groups).some((g) => g[i]); i++) Object.values(groups).forEach((g) => g[i] && mixed.push(g[i]));
-  return [...due, ...mixed.slice(0, left)];
+  return decalerRatee([...due, ...mixed.slice(0, left)]);
+}
+
+function decalerRatee(cartes) {
+  const i = cartes.findIndex(c => c.id === state.derniereRatee);
+  if (i >= 0) cartes.push(...cartes.splice(i, 1));
+  return cartes;
 }
 
 function flashUI(deck, chips) {
   if (!Array.isArray(state.cards)) { loadCards(); return loading("Chargement des fiches…"); }
-  const prog = store.get("srs", {}), pool = deckPool(deck), queue = fichesQueue(deck), c = queue[0];
-  const known = pool.filter((x) => prog[x.id]?.reps >= 3).length;
-  const col = { en: "var(--monde)", es: "var(--eco)", maths: "var(--accent)" };
-  return `${chips}
-    <div class="stats" style="grid-template-columns:repeat(3,1fr)">
-      <div class="stat"><b>${queue.length}</b><span>à réviser</span></div>
-      <div class="stat"><b>${known}</b><span>bien sues</span></div>
-      <div class="stat"><b>${pool.length}</b><span>fiches</span></div>
-    </div>
-    ${c ? `<div class="q flash" style="--c:${RUB[c.m]?.c || col[c.m]}">
-        <div class="meta"><span class="pill">${c.m === "en" ? "🇬🇧 " : c.m === "es" ? "🇪🇸 " : ""}${esc(c.ch)}</span><span class="lvl">${prog[c.id] ? "Intervalle · " + prog[c.id].int + " j" : "nouvelle"}</span></div>
-        <p class="qt">${esc(c.q)}</p>
-        ${state.showBack ? `<div class="expl">${esc(c.r)}</div>
-          <div class="flash-btns"><button class="choice ko" data-grade="0" data-deck="${deck}">✗ À revoir</button><button class="choice ok" data-grade="1" data-deck="${deck}">✓ Je savais</button></div>`
-        : bigBtn("Voir la réponse", "data-flip")}
-      </div>`
-    : `<div class="final"><div class="kicker">Bravo</div><b>✓</b><div class="trad">Plus rien à réviser aujourd'hui ici. Reviens demain.</div></div>`}`;
+  const prog = store.get("srs", {}), queue = fichesQueue(deck), c = queue[0];
+  if (deck === "vocab" || deck === "cours") {
+    const pool = deckPool(deck), connues = pool.filter(x => prog[x.id]?.reps >= 3).length;
+    chips += `<p class="lead">${connues} bien sues sur ${pool.length} fiches</p>`;
+  }
+  const retour = '<button class="read-btn" data-fin-dues>Retour à Maintenant</button>';
+  if (!c) return chips + `<section class="memo"><h2>Séance terminée</h2><p>Tu as revu toutes les cartes prévues ici.</p>${retour}</section>`;
+  const [type, aide] = formats[typeCarte(c)];
+  const visible = state.showBack && state.carteVisible === c.id;
+  const choix = ["Raté", "Difficile", "Bien", "Facile"].map((nom, note) => {
+    const jours = grade(prog[c.id], note, today()).int;
+    return `<button data-grade="${note}" data-deck="${deck}">${nom}<small>${jours ? jours === 1 ? "Demain" : "Dans " + jours + " j" : "À refaire"}</small></button>`;
+  }).join("");
+  return chips + `<section class="memo" aria-label="Révision">
+    <div class="now-head"><h2>Révision</h2><span>${queue.length} à revoir</span></div>
+    <div class="discipline" style="--c:${COUL_M(c.m)}">${esc(MATS_AG[c.m] || c.m)} · ${type}</div>
+    <small>${c.src ? "Carnet d’erreurs · " : ""}${esc(c.ch)}</small>
+    <h3>${esc(c.q)}</h3>
+    ${visible ? `<div class="reponse"><b>Réponse</b><p>${esc(c.r)}</p></div>
+      <p>Comment as-tu répondu ?</p><div class="notations">${choix}</div>`
+    : `<p>${c.src ? "Retrouve la correction sans regarder tes notes." : aide}</p>
+      <button class="go" data-flip="${esc(c.id)}">Voir la réponse <span aria-hidden="true">→</span></button>`}
+    <footer>${prog[c.id]?.reps ? "Intervalle actuel · " + prog[c.id].int + " j" : c.src ? "Créée depuis le carnet" : "Nouvelle carte"}</footer>
+  </section>`;
 }
 
-function gradeCard(deck, ok) {
-  const c = fichesQueue(deck)[0]; if (!c) return;
+function gradeCard(deck, note) {
+  const c = fichesQueue(deck)[0];
+  if (!c || !state.showBack || state.carteVisible !== c.id) return;
   const prog = store.get("srs", {}), t = today();
-  if (!prog[c.id]) { const nd = store.get("newDay", {}); const n = nd.d === t ? nd : { d: t }; n[deck] = (n[deck] || 0) + 1; store.set("newDay", n); }
-  prog[c.id] = grade(prog[c.id], ok ? 2 : 0, t);
-  if (!ok) { const i = state.cards.indexOf(c); if (i >= 0) state.cards.push(state.cards.splice(i, 1)[0]); }
-  store.set("srs", prog); actif();
+  if (!prog[c.id]) {
+    const nd = store.get("newDay", {}), n = nd.d === t ? nd : { d:t };
+    n[deck] = (n[deck] || 0) + 1;
+    store.set("newDay", n);
+  }
+  prog[c.id] = grade(prog[c.id], note, t);
+  if (c.src) {
+    const profil = noterLacune(store.get("lacunes", {}), c.src, note, t);
+    if (profil[c.src]?.etat === "verifiee") {
+      delete prog[c.id];
+      const liste = store.get("erreurs", []);
+      for (const e of liste) if (cleNotion(e.m, (e.chap || "").split(" · ")[0], e.erreur) === c.src) e.ok = true;
+      store.set("erreurs", liste);
+    } else store.set("lacunes", profil);
+  }
+  state.derniereRatee = note === 0 ? c.id : null;
+  if (note && deck === "cible") state.cible = null;
+  store.set("srs", prog);
+  actif();
   state.showBack = false;
 }
+
 
 function fiches() {
   const m = state.ficheMat || "";
@@ -864,6 +902,7 @@ function relecture(L) {
   return head + `<div class="q" style="--c:${COUL_M(e.m)}"><div class="meta"><span class="pill">${esc(MAT_ERR[e.m] || e.m)}${e.chap ? " · " + esc(e.chap) : ""}</span>${e.n > 1 ? `<span>raté ${e.n} fois</span>` : ""}</div>
     <p class="qt">✗ ${esc(e.erreur)}</p>
     ${state.relShow ? `<div class="expl"><b>Correction :</b> ${esc(e.correction)}${e.pourquoi ? `<br><b>Pourquoi je me suis trompé :</b> ${esc(e.pourquoi)}` : ""}</div>
+      <button class="read-btn" data-carte-erreur="${esc(e.id)}">Réviser cette carte</button>
       <div class="flash-btns"><button class="choice ko" data-rel="0">À revoir encore</button><button class="choice ok" data-rel="1">✓ Je maîtrise</button></div>`
     : bigBtn("Voir la correction", "data-rel-show")}</div>`;
 }
@@ -881,6 +920,7 @@ function erreurs() {
       <p class="trad">Pourquoi : ${e.pourquoi ? esc(e.pourquoi) : `<i>à compléter (touche Modifier)</i>`}</p>
       <div class="src"><button class="read-btn" data-er-edit="${e.id}">Modifier</button><button class="read-btn" data-er-ok="${e.id}">${e.ok ? "↺ À revoir" : "✓ Maîtrisée"}</button><button class="read-btn" data-er-del="${e.id}">✕</button></div></div>`;
   return `<p class="lead">Une ligne par erreur : l'erreur, la correction, et surtout <b>pourquoi</b> tu t'es trompé. Les erreurs des QCM, du quiz et du mode khôlle arrivent ici toutes seules. Relis-le la veille de chaque DS.</p>
+    <button class="read-btn" data-revoir-dues>Cartes dues · ${cartesDues().length}</button>
     ${bigBtn(`📖 Relecture avant DS · ${aRevoir} erreur${aRevoir > 1 ? "s" : ""}`, 'data-er-mode="relecture"')}
     <details class="card" ${ed || !L.length ? "open" : ""} style="margin-top:12px"><summary><h3>${ed ? "Modifier l'erreur" : "＋ Ajouter une erreur"}</h3></summary><div class="body">
       <div class="form">
@@ -1096,6 +1136,8 @@ function chapHome() {
       <b>${ch.title}</b><span class="ch-sub">${ch.sub}</span>${qs.length ? `<span class="ch-bar"><i style="width:${p}%"></i></span><small>${su}/${qs.length} questions du colleur sues</small>` : ""}</a>`;
   }).join("");
   return search + chips + cards + title("Outils") + `<div class="chips wrap">
+    <button class="chip" data-sub="chap:revision">Réviser le cours</button>
+    <button class="chip" data-revoir-dues>Cartes dues · ${cartesDues().length}</button>
     <button class="chip" data-sub="chap:kholle">🎤 Mode khôlle</button>
     <button class="chip" data-sub="chap:erreurs">📒 Carnet d'erreurs${E ? ` <small>${E}</small>` : ""}</button>
     ${state.mun?.[m]?.length ? `<button class="chip" data-sub="chap:mun">🎯 Munitions <small>${state.mun[m].length}</small></button>` : ""}
@@ -1106,6 +1148,7 @@ function chapHome() {
 function chapitres() {
   if (!chapReady()) return loading("Chargement des chapitres…");
   const s = state.sub.chap, m = CH_MAT[state.chapMat] && state.chapMat !== "langues" ? state.chapMat : "eco";
+  if (s === "revision") return '<button class="read-btn ch-back" data-chback>‹ Chapitres</button>' + fiches();
   if (s === "kholle" || s === "erreurs") return `<button class="read-btn ch-back" data-chback>‹ Chapitres</button>` + (s === "kholle" ? kholle() : erreurs());
   if (s === "theo") return chapTheo(m);
   if (s === "mun" && state.mun?.[m]) return munPage(m);
@@ -1419,6 +1462,15 @@ $("#tabs").onclick = (e) => { const b = e.target.closest("button"); if (b) goTo(
 $("#view").addEventListener("click", (e) => {
   const t = e.target, at = (a) => t.closest(`[${a}]`);
   let el;
+  if (at("data-revoir-dues")) { state.revisionDue = "dues"; return goTo("auj"); }
+  if ((el = at("data-carte-erreur"))) {
+    const e = store.get("erreurs", []).find(x => x.id === el.dataset.carteErreur);
+    if (!e) return;
+    const id = cleNotion(e.m, (e.chap || "").split(" · ")[0], e.erreur);
+    state.cible = "erreur:" + store.get("lacunes", {})[id]?.erreurId;
+    state.revisionDue = "cible";
+    return goTo("auj");
+  }
   if (at("data-fin-dues")) { state.revisionDue = false; return goTo("auj"); }
   if (at("data-fermer-bilan")) { state.messageBilan = ""; return render(); }
   if (at("data-import-bilan")) {
@@ -1443,7 +1495,11 @@ $("#view").addEventListener("click", (e) => {
   }
   if ((el = at("data-now"))) {
     const [tab, sub, x] = el.dataset.now.split(":");
-    if (tab === "dues") { state.revisionDue = true; return goTo("auj"); }
+    if (tab === "dues" || tab === "cible") {
+      state.cible = "erreur:" + el.dataset.errorId;
+      state.revisionDue = tab;
+      return goTo("auj");
+    }
     if (tab === "chap") state.sub.chap = "";
     if (sub === "erreurs") state.errMat = "";
     goTo(tab, sub, x);
@@ -1482,7 +1538,7 @@ $("#view").addEventListener("click", (e) => {
     const list = melange(khPool(cm).filter((x) => String(x.chNom || "").startsWith(ch.k))).slice(0, 10);
     state.khMat = cm; state.kh = { m: cm, list, i: 0, ok: 0, rates: [], show: false }; state.sub.chap = "kholle"; render(); return scrollTo(0, 0);
   }
-  if ((el = at("data-sub"))) { const [tab, sub] = el.dataset.sub.split(":"); state.sub[tab] = sub; store.set("subs", state.sub); if (sub === "erreurs") state.errMode = ""; state.showBack = false; return render(); }
+  if ((el = at("data-sub"))) { const [tab, sub] = el.dataset.sub.split(":"); state.sub[tab] = sub; store.set("subs", state.sub); if (sub === "erreurs") state.errMode = ""; state.showBack = false; render(); if (sub === "revision") scrollTo(0, 0); return; }
   if ((el = at("data-pday"))) { state.planDay = +el.dataset.pday; return keep(); }
   if ((el = at("data-pweek"))) { // le dimanche, « › » ouvre directement le lundi suivant
     const wk = (state.planWeek || 0) + +el.dataset.pweek; state.planWeek = wk;
@@ -1497,7 +1553,15 @@ $("#view").addEventListener("click", (e) => {
   // carnet d'erreurs
   if ((el = at("data-er-mode"))) { state.errMode = el.dataset.erMode; state.relIdx = 0; state.relShow = false; scrollTo(0, 0); return render(); }
   if (at("data-er-restart")) { state.relIdx = 0; state.relShow = false; return render(); }
-  if (at("data-rel-show")) { state.relShow = true; return keep(); }
+  if (at("data-rel-show")) {
+    const e = store.get("erreurs", []).filter(x => !x.ok && (!state.errMat || x.m === state.errMat))[state.relIdx || 0];
+    if (e) {
+      const id = cleNotion(e.m, (e.chap || "").split(" · ")[0], e.erreur);
+      store.set("lacunes", avancerLacune(store.get("lacunes", {}), id, "fiche", today()));
+    }
+    state.relShow = true;
+    return keep();
+  }
   if ((el = at("data-rel"))) {
     if (el.dataset.rel === "1") { const L = store.get("erreurs", []), f = state.errMat || "", e2 = L.filter((x) => !x.ok && (!f || x.m === f))[state.relIdx || 0]; if (e2) { e2.ok = true; store.set("erreurs", L); } }
     else state.relIdx = (state.relIdx || 0) + 1;
@@ -1526,8 +1590,8 @@ $("#view").addEventListener("click", (e) => {
   if ((el = at("data-fmat"))) { state.ficheMat = el.dataset.fmat; state.showBack = false; return render(); }
   if ((el = at("data-vlang"))) { state.vocabLang = el.dataset.vlang; state.showBack = false; return render(); }
   if ((el = at("data-lang"))) { state.lang = el.dataset.lang; store.set("lang", state.lang); return render(); }
-  if (at("data-flip")) { state.showBack = true; return render(); }
-  if ((el = at("data-grade"))) { gradeCard(el.dataset.deck, el.dataset.grade === "1"); return render(); }
+  if ((el = at("data-flip"))) { state.carteVisible = el.dataset.flip; state.showBack = true; return render(); }
+  if ((el = at("data-grade"))) { gradeCard(el.dataset.deck, Number(el.dataset.grade)); render(); $(".memo")?.scrollIntoView({ block:"start" }); return; }
   if ((el = at("data-show"))) { state.shown[el.dataset.show] = true; actif(); return keep(); }
   if ((el = at("data-vu"))) { const v = store.get("vus", {}); v[el.dataset.vu] = true; store.set("vus", v); actif(); return keep(); }
   if ((el = t.closest("[data-jeu-go],[data-jeu-quit],[data-jeu-c],[data-jeu-f],[data-jeu-next],[data-jeu-pl],[data-jeu-pr]")) && !el.disabled) return jeuClick(el);
@@ -1580,14 +1644,14 @@ $("#view").addEventListener("click", (e) => {
 
   if (t.id === "export") {
     const data = {};
-    for (const k of ["answers", "stats", "history", "read", "leitner", "srs", "bilans", "newDay", "agenda", "actif", "vus", "pieges", "concours", "qcmHist", ...Object.keys(QCMS).map((k) => `qcm:${k}`), "erreurs", "todo", "kholleHist", "relu", "jeuRec", "coursMat", "coursRev", "droitVue", "lang", "colleur", "chapMat"]) data[k] = store.get(k, null);
+    for (const k of ["answers", "stats", "history", "read", "leitner", "srs", "lacunes", "bilans", "newDay", "agenda", "actif", "vus", "pieges", "concours", "qcmHist", ...Object.keys(QCMS).map((k) => `qcm:${k}`), "erreurs", "todo", "kholleHist", "relu", "jeuRec", "coursMat", "coursRev", "droitVue", "lang", "colleur", "chapMat"]) data[k] = store.get(k, null);
     for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith("ect:trous:")) data[k.slice(4)] = store.get(k.slice(4)); }
     const txt = JSON.stringify(data);
     navigator.clipboard?.writeText(txt).then(() => alert("Progression copiée. Colle-la dans une note pour la sauvegarder."), () => prompt("Copie ce texte :", txt));
   }
   if (t.id === "import") {
     const txt = prompt("Colle ici ta sauvegarde :"); if (!txt) return;
-    try { const d = JSON.parse(txt); for (const k in d) if (d[k] != null) store.set(k, d[k]); location.reload(); }
+    try { const d = JSON.parse(txt); for (const k in d) if (d[k] != null && k !== "erreurs") store.set(k, d[k]); if (d.erreurs) store.set("erreurs", d.erreurs); location.reload(); }
     catch { alert("Sauvegarde invalide."); }
   }
 });

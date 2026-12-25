@@ -623,3 +623,4 @@ main { padding-inline:var(--gutter); max-width:720px }
 .tdb-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 14px 10px; padding: 4px; }
 .tdb-stats b { display: block; font: 700 24px/1.1 var(--serif); letter-spacing: -.03em; } .tdb-stats span { font-size: 12px; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { .tdb-bar i { transition: none; } }
+.dispo button { white-space: nowrap; }

@@ -21,6 +21,8 @@
 - Tableau de bord (Moi → Tableau de bord) : moyenne pondérée écoles vs objectif, matières, échéances, chapitres à reprendre, erreurs récurrentes, travail. `chapitresMaitrise()` partagé avec « Maintenant ».
 - Lot 7 v1 épreuve blanche : `artifacts/epreuve/` → https://claude.ai/artifact/MKMxmSoE72i1vUr9FrWZwc (formats calqués sur le DS1 droit-éco de Mme Bonval et le DS2 de maths ; correction sur copie tapée ou photos, `sample` avec images). Test : `node tests/ui/epreuve.cjs`. `scripts/build-kholleur.mjs` construit les deux pages.
 
+- « Maintenant » : khôlles du colloscope comptées comme échéances ; khôlle ≤ 2 j + 45 min → khôlle blanche ; DS ≤ 4 j + 1 h → épreuve blanche (core/priorite.js, testé). Temps dispo 10/25/45/60.
+
 ## À faire
 - Épreuve blanche : intégrer de vraies annales du concours dès qu'Adam les envoie (formats écrits BCE/Ecricome).
 

@@ -62,3 +62,14 @@ test("Maintenant : respecte le temps disponible", () => {
   const r = quoiMaintenant({ today: T, minutes: 10, lacunes: {}, srsDues: 12, journalLu: true, echeances: [], chapitres: [{ m: "mgmt", ch: "C6", maitrise: null }] });
   assert.ok(r.minutes <= 10);
 });
+
+test("Maintenant : khôlle demain + 45 min → khôlle blanche ; 25 min → autre chose de plus court", () => {
+  const ctx = { today: T, lacunes: {}, srsDues: 0, journalLu: true, chapitres: [{ m: "mgmt", ch: "C6", maitrise: 0.4 }], echeances: [{ date: "2026-12-26", m: "droit", type: "Khôlle" }] };
+  const r = quoiMaintenant({ ...ctx, minutes: 45 }); assert.equal(r.type, "kholle"); assert.match(r.pourquoi, /demain/);
+  assert.notEqual(quoiMaintenant({ ...ctx, minutes: 25 }).type, "kholle");
+});
+
+test("Maintenant : DS dans 3 jours + 1 h → épreuve blanche", () => {
+  const r = quoiMaintenant({ today: T, minutes: 60, lacunes: {}, srsDues: 0, journalLu: true, chapitres: [], echeances: [{ date: "2026-12-28", m: "maths", type: "DS" }] });
+  assert.equal(r.type, "epreuve");
+});

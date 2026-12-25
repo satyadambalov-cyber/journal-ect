@@ -1,3 +1,6 @@
+import { profilDuCarnet, integrerBilan, lireBilan } from "./moteur.js";
+import { maitriseChapitre } from "./core/profil.js";
+import { depuisLeitner, file, grade, maitrise } from "./core/srs.js";
 import { quoiMaintenant } from "./core/priorite.js";
 // ============ Prépa ECT — application ============
 import { mxInit, mxView, mxClick, mxSubmit, mxAfter, mxJour, mxDraft } from "./machine.js";
@@ -22,7 +25,7 @@ const daysUntil = (iso) => Math.round((new Date(iso + "T12:00") - new Date(today
 // ---------- stockage local (progression) ----------
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem("ect:" + k)) ?? d; } catch { return d; } },
-  set(k, v) { try { localStorage.setItem("ect:" + k, JSON.stringify(v)); } catch {} },
+  set(k, v) { try { localStorage.setItem("ect:" + k, JSON.stringify(v)); if (k === "erreurs") synchroniserProfil(v); } catch {} },
 };
 const TABS = ["auj", "chap", "actu", "moi"];
 let state = {
@@ -141,7 +144,12 @@ async function loadBank() {
     items.push({ ...a, rub, theme: a.theme || RUB[rub]?.nom || "Autres" });
   })));
   state.bank = items.sort((a, b) => new Date(b.date) - new Date(a.date));
+  // Les articles peuvent arriver après l’ouverture d’une question du colleur.
+  const ouvertes = new Set([...document.querySelectorAll(".ch-q[open] [data-colq]")].map(b => b.dataset.colq));
   render();
+  for (const bouton of document.querySelectorAll(".ch-q [data-colq]")) {
+    if (ouvertes.has(bouton.dataset.colq)) bouton.closest("details").open = true;
+  }
 }
 const bankReady = () => Array.isArray(state.bank) || (loadBank(), false);
 
@@ -288,22 +296,65 @@ function seance(iso) {
   return items;
 }
 
+function synchroniserProfil(erreurs) {
+  const profil = profilDuCarnet(erreurs, today());
+  store.set("lacunes", profil);
+  return profil;
+}
+
+function recevoirBilan(texte) {
+  state.revisionDue = false;
+  const b = lireBilan(texte);
+  const bilans = store.get("bilans", []);
+  if (!b) state.messageBilan = "Code bilan invalide. Vérifie le lien ou le code copié.";
+  else if (bilans.some(x => JSON.stringify(x) === JSON.stringify(b))) state.messageBilan = "Ce bilan a déjà été importé.";
+  else {
+    const liste = integrerBilan(store.get("erreurs", []), b, today(), () => crypto.randomUUID());
+    store.set("erreurs", liste);
+    store.set("bilans", [...bilans, b]);
+    state.messageBilan = "Bilan importé · " + MATS_AG[b.m] + " · " + b.lacunes.length + (b.lacunes.length > 1 ? " points à revoir" : " point à revoir") +
+      (b.note != null ? " · " + b.note + "/20" : "");
+  }
+  goTo("auj");
+}
+
+function lireLienBilan() {
+  if (!location.hash.startsWith("#bilan=")) return;
+  const lien = location.hash;
+  history.replaceState(history.state, "", location.pathname + location.search);
+  recevoirBilan(lien);
+}
+
+function cartesDues() {
+  const pool = [...deckPool("cours", ""), ...deckPool("vocab", "")];
+  return file([...new Map(pool.map(c => [c.id, c])).values()], store.get("srs", {}), today(), { nouvelles:0 });
+}
+
+
+
 function maintenant() {
+  const lacunes = store.get("lacunes", {});
+  const agenda = store.get("agenda", []), bilans = store.get("bilans", []);
+  const srs = store.get("srs", {}), cartes = deckPool("cours", "");
+  if (state.revisionDue) return flashUI("dues", '<button class="read-btn" data-fin-dues>‹ Maintenant</button>');
   if (!chapReady()) return loading("Préparation de ta séance…");
   const minutes = state.dispo || 25, scores = store.get("colleur", {});
   const chapitres = ["mgmt", "eco", "droit", "maths"].flatMap(m =>
     (state.fiches[m]?.chapters || []).map((c, i) => {
       const qs = chapQs(m, c);
-      const maitrise = qs.some(q => scores[q.id]) ? qs.filter(q => scores[q.id] === "ok").length / qs.length : null;
-      return { m, i, ch: c.k, titre: c.title, maitrise, oral: qs.length > 0 };
+      const correspond = nom => !!nom && [c.k, oralKey(c.k), c.title].some(t => norm(nom) === norm(t) || norm(nom).endsWith(" – " + norm(t)));
+      const notes = [...agenda.filter(e => e.matiere === m && correspond(e.titre)),
+        ...bilans.filter(b => b.m === m && correspond(b.ch))].map(e => e.note).filter(Number.isFinite);
+      const niveau = maitriseChapitre({
+        colleur:qs.some(q => scores[q.id]) ? [qs.filter(q => scores[q.id] === "ok").length, qs.length] : null,
+        srs:maitrise(cartes.filter(x => x.m === m && correspond(x.ch)), srs), notes,
+        lacunes:Object.values(lacunes).filter(l => l.m === m && correspond(l.ch)).length
+      });
+      return { m, i, ch: c.k, titre: c.title, maitrise:niveau, oral: qs.length > 0 };
     }));
-  const echeances = store.get("agenda", []).map(e => ({ m: e.matiere, date: e.date, type: e.type }));
-  // Projection temporaire du carnet, sans écrire dans le profil du lot 2.
-  const lacunes = store.get("erreurs", []).filter(e => !e.ok).map(e => ({
-    ...e, notion: e.erreur, ch: e.chap, n: e.n || 1, sources: ["carnet"], etat: "detectee"
-  }));
+  const echeances = agenda.map(e => ({ m:e.matiere, date:e.date, type:e.type }));
   const articles = ACTU.flatMap(k => state.ed?.rubriques?.[k] || []);
-  const a = quoiMaintenant({ today: today(), minutes, chapitres, echeances, lacunes,
+  const a = quoiMaintenant({ today: today(), minutes, chapitres, echeances, lacunes, srsDues:cartesDues().length,
     heure: new Date().getHours(), journalLu: !articles.some(x => !state.read[x.lien]) });
   const c = chapitres.find(x => x.m === a.m && x.ch === a.ch);
   let titre = a.action, consigne = "", duree = a.minutes, cible = "chap";
@@ -314,27 +365,29 @@ function maintenant() {
       "Réponds aux questions du colleur, puis reprends tes erreurs.") : "Relis les notions du chapitre.";
     cible = "chap:page:" + c.m + "." + c.i;
   } else if (a.type === "fiche") {
-    const erreur = lacunes.find(e => e.id === a.lacune);
+    const erreur = lacunes[a.lacune];
     titre = "Revois ta correction";
-    consigne = erreur.erreur;
+    consigne = erreur.notion;
     cible = "chap:erreurs:relecture";
-  } else if (a.type === "journal") cible = "actu:jour";
+  } else if (a.type === "srs") cible = "dues";
+  else if (a.type === "journal") cible = "actu:jour";
   return `<section class="now" aria-label="Maintenant">
     <div class="now-head"><h2>Maintenant</h2><span>${duree ? duree + " min" : "Libre"}</span></div>
     <div class="dispo" role="group" aria-label="Temps disponible"><span>Temps dispo</span>
       ${[10,25,45].map(n => `<button data-dispo="${n}" aria-pressed="${minutes === n}">${n} min</button>`).join("")}</div>
     <div aria-live="polite">
-      <div class="discipline" style="--c:${COUL_M(a.m)}">${esc(MATS_AG[a.m] || (a.type === "journal" ? "Actualité" : "Chapitres"))}${a.type === "chapitre" ? " · " + esc(a.ch) : ""}</div>
+      <div class="discipline" style="--c:${COUL_M(a.m)}">${esc(MATS_AG[a.m] || (a.type === "journal" ? "Actualité" : a.type === "srs" ? "Révision" : "Chapitres"))}${a.type === "chapitre" ? " · " + esc(a.ch) : ""}</div>
       <h3>${esc(titre)}</h3>${consigne ? `<p>${esc(consigne)}</p>` : ""}
-      <p class="why"><b>Pourquoi ?</b> ${esc(a.pourquoi.replace("dans 0 j", "aujourd’hui"))}</p>
+      <p class="why"><b>Pourquoi ?</b> ${esc(a.pourquoi.replace("dans 0 j", "aujourd’hui").replace("kholle", "khôlle").replace("(ds)", "(DS)"))}</p>
     </div>
-    <button class="go" data-now="${cible}" data-error-id="${esc(a.lacune || "")}" data-oral="${!!c?.oral}">Go <span aria-hidden="true">→</span></button>
+    <button class="go" data-now="${cible}" data-error-id="${esc(lacunes[a.lacune]?.erreurId || "")}" data-oral="${!!c?.oral}">Go <span aria-hidden="true">→</span></button>
   </section>`;
 }
 
 
 function aujourdhui() {
-  const accueil = maintenant();
+  const accueil = (state.messageBilan ? `<p class="bilan" role="status">${esc(state.messageBilan)} <button class="read-btn" data-fermer-bilan>Fermer</button></p>` : "") + maintenant();
+  if (state.revisionDue) return accueil;
   const ed = state.ed, n = ed?.notion_du_jour;
   const concours = store.get("concours", "2028-04-12");
   if (!state.plan) return accueil + loading(state.plan === null ? "Planning indisponible (connexion ?)." : "Chargement…");
@@ -427,9 +480,9 @@ function actu() {
 }
 
 // =====================================================================
-//  FICHES (révision espacée, méthode Leitner) — cours et vocabulaire
+//  FICHES (révision espacée, SRS) — cours et vocabulaire
 // =====================================================================
-const BOXES = [0, 1, 3, 7, 15, 30];
+
 const NEW_PER_DAY = { cours: 12, vocab: 8 };
 const cardId = (c) => { let h = 0; for (const ch of c.m + c.q) h = (h * 31 + ch.charCodeAt(0)) | 0; return "c" + (h >>> 0).toString(36); };
 
@@ -455,6 +508,7 @@ function vocabEditions() {
 }
 
 function deckPool(deck, filtre) {
+  if (deck === "dues") return cartesDues();
   if (!Array.isArray(state.cards)) return [];
   if (deck === "vocab") {
     const l = filtre ?? state.lang ?? "";
@@ -465,8 +519,9 @@ function deckPool(deck, filtre) {
 }
 
 function fichesQueue(deck, filtre) {
-  const prog = store.get("leitner", {}), t = today(), pool = deckPool(deck, filtre);
-  const due = pool.filter((c) => prog[c.id] && prog[c.id].due <= t);
+  const prog = store.get("srs", {}), t = today(), pool = deckPool(deck, filtre);
+  if (deck === "dues") return pool;
+  const due = file(pool, prog, t, { nouvelles:0 });
   const nd = store.get("newDay", {}), left = Math.max(0, NEW_PER_DAY[deck] - (nd.d === t ? nd[deck] || 0 : 0));
   const groups = {}; pool.filter((c) => !prog[c.id]).forEach((c) => (groups[c.m] ||= []).push(c));
   const mixed = []; for (let i = 0; mixed.length < left && Object.values(groups).some((g) => g[i]); i++) Object.values(groups).forEach((g) => g[i] && mixed.push(g[i]));
@@ -475,8 +530,8 @@ function fichesQueue(deck, filtre) {
 
 function flashUI(deck, chips) {
   if (!Array.isArray(state.cards)) { loadCards(); return loading("Chargement des fiches…"); }
-  const prog = store.get("leitner", {}), pool = deckPool(deck), queue = fichesQueue(deck), c = queue[0];
-  const known = pool.filter((x) => prog[x.id]?.box >= 3).length;
+  const prog = store.get("srs", {}), pool = deckPool(deck), queue = fichesQueue(deck), c = queue[0];
+  const known = pool.filter((x) => prog[x.id]?.reps >= 3).length;
   const col = { en: "var(--monde)", es: "var(--eco)", maths: "var(--accent)" };
   return `${chips}
     <div class="stats" style="grid-template-columns:repeat(3,1fr)">
@@ -485,7 +540,7 @@ function flashUI(deck, chips) {
       <div class="stat"><b>${pool.length}</b><span>fiches</span></div>
     </div>
     ${c ? `<div class="q flash" style="--c:${RUB[c.m]?.c || col[c.m]}">
-        <div class="meta"><span class="pill">${c.m === "en" ? "🇬🇧 " : c.m === "es" ? "🇪🇸 " : ""}${esc(c.ch)}</span><span class="lvl">${prog[c.id] ? "boîte " + prog[c.id].box : "nouvelle"}</span></div>
+        <div class="meta"><span class="pill">${c.m === "en" ? "🇬🇧 " : c.m === "es" ? "🇪🇸 " : ""}${esc(c.ch)}</span><span class="lvl">${prog[c.id] ? "Intervalle · " + prog[c.id].int + " j" : "nouvelle"}</span></div>
         <p class="qt">${esc(c.q)}</p>
         ${state.showBack ? `<div class="expl">${esc(c.r)}</div>
           <div class="flash-btns"><button class="choice ko" data-grade="0" data-deck="${deck}">✗ À revoir</button><button class="choice ok" data-grade="1" data-deck="${deck}">✓ Je savais</button></div>`
@@ -496,18 +551,17 @@ function flashUI(deck, chips) {
 
 function gradeCard(deck, ok) {
   const c = fichesQueue(deck)[0]; if (!c) return;
-  const prog = store.get("leitner", {}), t = today();
+  const prog = store.get("srs", {}), t = today();
   if (!prog[c.id]) { const nd = store.get("newDay", {}); const n = nd.d === t ? nd : { d: t }; n[deck] = (n[deck] || 0) + 1; store.set("newDay", n); }
-  const box = ok ? Math.min((prog[c.id]?.box ?? 0) + 1, BOXES.length - 1) : 0;
-  prog[c.id] = { box, due: ok ? addDays(BOXES[box]) : t };
+  prog[c.id] = grade(prog[c.id], ok ? 2 : 0, t);
   if (!ok) { const i = state.cards.indexOf(c); if (i >= 0) state.cards.push(state.cards.splice(i, 1)[0]); }
-  store.set("leitner", prog); actif();
+  store.set("srs", prog); actif();
   state.showBack = false;
 }
 
 function fiches() {
   const m = state.ficheMat || "";
-  return flashUI("cours", `<p class="lead">Les flashcards de ton cours, les auteurs, les grands arrêts et les formules de maths. Une carte ratée revient le jour même, une carte sue revient à J+1, J+3, J+7, J+15 puis J+30.</p>
+  return flashUI("cours", `<p class="lead">Les flashcards de ton cours, les auteurs, les grands arrêts et les formules de maths. Une carte ratée revient le jour même, les intervalles évoluent selon tes réponses.</p>
     <div class="chips">${Object.entries({ "": "Tout", ...MAT }).map(([k, v]) => `<button class="chip ${k === m ? "on" : ""}" data-fmat="${k}">${v}</button>`).join("")}</div>`);
 }
 
@@ -1259,6 +1313,7 @@ function agenda() {
   const line = (e, p) => `<div class="ev"><div><b>${esc(e.type)} · ${esc(MATS_AG[e.matiere] || "")}</b>${e.titre ? ` — ${esc(e.titre)}` : ""}
       <div class="trad">${fmtDate(e.date, { weekday: "short", day: "numeric", month: "short" })}${p ? "" : ` · ${daysUntil(e.date) === 0 ? "aujourd'hui" : "J-" + daysUntil(e.date)}`}</div></div>
       ${p ? `<input class="note" type="number" inputmode="decimal" min="0" max="20" step="0.25" placeholder="/20" value="${e.note ?? ""}" data-note="${e.id}">` : ""}
+      ${p ? `<button class="read-btn" data-lacune-agenda="${esc(e.id)}">À revoir</button>` : ""}
       <button class="read-btn" data-del="${e.id}">✕</button></div>`;
   return title("Ajouter un DS ou une khôlle") + `
     <div class="form">
@@ -1297,7 +1352,7 @@ function reglages() {
   return title("Date des écrits") + `<p class="lead">Sert au compte à rebours de l'accueil.</p>
     <input id="concours" type="date" class="search" value="${store.get("concours", "2028-04-12")}">
     ${title("Sauvegarde")}<p class="lead">Ta progression est enregistrée sur ce téléphone. Exporte-la de temps en temps et garde-la dans une note.</p>
-    <p><button class="read-btn" id="export">Exporter</button> <button class="read-btn" id="import">Importer</button></p>`;
+    <p><button class="read-btn" data-import-bilan>Importer un bilan</button> <button class="read-btn" id="export">Exporter</button> <button class="read-btn" id="import">Importer</button></p>`;
 }
 
 function moi() {
@@ -1337,6 +1392,7 @@ function renderTex() {
   katexP = loadScript(K + "katex.min.js").then(() => loadScript(K + "auto-render.min.js")).then(renderTex).catch(() => { katexP = null; });
 }
 const goTo = (tab, sub, x) => {
+  if (tab !== "auj") state.revisionDue = false;
   // anciennes adresses (onglets Réviser et Langues) -> onglet Chapitres
   if (tab === "reviser") { tab = "chap"; sub = ["kholle", "erreurs"].includes(sub) ? sub : ""; if (!sub) x = undefined; }
   if (tab === "langues") { state.chapMat = "langues"; store.set("chapMat", "langues"); if (sub) { state.sub.langues = sub; store.set("subs", state.sub); } if (x) { state.lang = x; store.set("lang", x); } tab = "chap"; sub = ""; x = undefined; }
@@ -1363,6 +1419,23 @@ $("#tabs").onclick = (e) => { const b = e.target.closest("button"); if (b) goTo(
 $("#view").addEventListener("click", (e) => {
   const t = e.target, at = (a) => t.closest(`[${a}]`);
   let el;
+  if (at("data-fin-dues")) { state.revisionDue = false; return goTo("auj"); }
+  if (at("data-fermer-bilan")) { state.messageBilan = ""; return render(); }
+  if (at("data-import-bilan")) {
+    const texte = prompt("Colle le code ou le lien de ton bilan.");
+    if (texte) recevoirBilan(texte);
+    return;
+  }
+  if ((el = at("data-lacune-agenda"))) {
+    const ev = store.get("agenda", []).find(x => x.id === el.dataset.lacuneAgenda);
+    const notion = prompt("Quel point dois-tu revoir ?")?.trim();
+    if (ev && notion) {
+      addErreur({ m:ev.matiere, chap:ev.titre || "", erreur:notion, correction:"Reprends la correction de cette épreuve.",
+        source:ev.type.toLowerCase().includes("kh") ? "kholle" : "ds" });
+      return goTo("auj");
+    }
+    return;
+  }
   if ((el = at("data-dispo"))) {
     state.dispo = Number(el.dataset.dispo);
     keep();
@@ -1370,6 +1443,7 @@ $("#view").addEventListener("click", (e) => {
   }
   if ((el = at("data-now"))) {
     const [tab, sub, x] = el.dataset.now.split(":");
+    if (tab === "dues") { state.revisionDue = true; return goTo("auj"); }
     if (tab === "chap") state.sub.chap = "";
     if (sub === "erreurs") state.errMat = "";
     goTo(tab, sub, x);
@@ -1506,7 +1580,7 @@ $("#view").addEventListener("click", (e) => {
 
   if (t.id === "export") {
     const data = {};
-    for (const k of ["answers", "stats", "history", "read", "leitner", "newDay", "agenda", "actif", "vus", "pieges", "concours", "qcmHist", ...Object.keys(QCMS).map((k) => `qcm:${k}`), "erreurs", "todo", "kholleHist", "relu", "jeuRec", "coursMat", "coursRev", "droitVue", "lang", "colleur", "chapMat"]) data[k] = store.get(k, null);
+    for (const k of ["answers", "stats", "history", "read", "leitner", "srs", "bilans", "newDay", "agenda", "actif", "vus", "pieges", "concours", "qcmHist", ...Object.keys(QCMS).map((k) => `qcm:${k}`), "erreurs", "todo", "kholleHist", "relu", "jeuRec", "coursMat", "coursRev", "droitVue", "lang", "colleur", "chapMat"]) data[k] = store.get(k, null);
     for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith("ect:trous:")) data[k.slice(4)] = store.get(k.slice(4)); }
     const txt = JSON.stringify(data);
     navigator.clipboard?.writeText(txt).then(() => alert("Progression copiée. Colle-la dans une note pour la sauvegarder."), () => prompt("Copie ce texte :", txt));
@@ -1547,6 +1621,11 @@ $("#view").addEventListener("toggle", (e) => {
 }, true);
 
 // ---------- démarrage ----------
+const ancien = store.get("leitner", {});
+store.set("srs", { ...depuisLeitner(ancien), ...store.get("srs", {}) });
+synchroniserProfil(store.get("erreurs", []));
+window.addEventListener("hashchange", lireLienBilan);
+lireLienBilan();
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 loadArchive();
 loadIndicators();

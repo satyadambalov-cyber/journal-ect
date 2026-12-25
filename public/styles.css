@@ -582,3 +582,9 @@ main { padding-inline:var(--gutter); max-width:720px }
 @media (prefers-reduced-motion:reduce) {
   *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important }
 }
+
+/* Bilan et suivi des épreuves */
+.bilan { display:flex; gap:12px; align-items:center; justify-content:space-between; color:var(--muted); font-size:14px; margin:0; padding-block:8px; border-bottom:1px solid var(--line) }
+.ev { flex-wrap:wrap }
+.ev > div { min-width:110px; overflow-wrap:anywhere }
+.ev [data-del] { min-width:44px }

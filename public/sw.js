@@ -1,5 +1,5 @@
 // Service worker : l'app s'ouvre même hors connexion (dernière édition en cache).
-const CACHE = "ect-v38";
+const CACHE = "ect-v39";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "moteur.js", "memoire.js", "data/cartes.json", "core/priorite.js", "core/profil.js", "core/srs.js", "data/fiches.json", "machine.js", "manifest.webmanifest", "icons/icon-180.png", "icons/icon.svg", "piege.html", "piege.js", "data/oral.json", "data/chapitres.json", "data/munitions.json", "vendor/fonts/inter.woff2", "vendor/fonts/caslon-400.woff2", "vendor/fonts/caslon-700.woff2"];
 
 self.addEventListener("install", (e) => {

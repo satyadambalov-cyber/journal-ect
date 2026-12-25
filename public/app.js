@@ -981,9 +981,16 @@ function kholle() {
     ${title("Chapitres", `${dispo} questions`)}
     <div class="chips wrap">${keys.map((k) => `<button class="chip ${sel.includes(k) ? "on" : ""}" data-khc="${k}">${k}</button>`).join("")}</div>
     <div style="margin-top:14px">${dispo ? bigBtn(`Lancer une série de ${Math.min(10, dispo)} questions`, "data-kh-start") : `<p class="lead">Choisis au moins un chapitre.</p>`}</div>
-    ${title("À l'oral")}<div class="chips wrap"><a class="chip" href="piege.html?mode=kholle">🎙️ Colleur ECT : khôlle orale</a><a class="chip" href="https://claude.ai/artifact/2nWdgJTSBwQSmedyk3pmnK" target="_blank" rel="noopener">🤖 Colleur IA (claude.ai)</a><a class="chip" href="piege.html?mode=setup">🪤 Piège à scroll : installer</a></div>
+    ${title("Vraie khôlle")}<p class="lead">Sujet tiré, préparation chronométrée, exposé à la voix, puis un khôlleur qui relance et note sur une grille. Le bouton copie un code : colle-le dans la page pour qu'il teste tes lacunes${khLacunes(m).length ? ` (${khLacunes(m).length} en ce moment)` : ""}.</p>
+    <a class="go" style="text-decoration:none" href="${KHOLLEUR}" target="_blank" rel="noopener" data-kholle-v2="${m}" data-kh-ch="${esc(sel[sel.length - 1] || "")}">Passer une khôlle de ${KH_NOM[m]} <span aria-hidden="true">→</span></a>
+    ${title("À l'oral")}<div class="chips wrap"><a class="chip" href="piege.html?mode=kholle">🎙️ Colleur ECT : khôlle orale</a><a class="chip" href="piege.html?mode=setup">🪤 Piège à scroll : installer</a></div>
     ${(store.get("kholleHist", []) || []).filter((x) => x.m === m).length ? title("Tes séries") + `<table class="hist">${store.get("kholleHist", []).filter((x) => x.m === m).slice(0, 6).map((x) => `<tr><td>${fmtDate(x.d + "T12:00", { day: "numeric", month: "short" })}</td><td>${x.ok}/${x.n}</td></tr>`).join("")}</table>` : ""}`;
 }
+// Khôlleur v2 (artifact claude.ai, abonnement). Un artifact ne reçoit pas les paramètres d'URL :
+// on copie un code KH1 (matière, chapitre, lacunes ouvertes) que la page lit quand on le colle.
+const KHOLLEUR = "https://claude.ai/artifact/VrpBWwgrCnbcDyp56AUMJW";
+function khLacunes(m) { return Object.values(store.get("lacunes", {})).filter((l) => l.m === m && l.etat !== "verifiee").sort((a, b) => b.n - a.n).map((l) => l.notion).slice(0, 5); }
+function codeKholle(m, ch) { return "KH1:" + btoa(unescape(encodeURIComponent(JSON.stringify({ m, ch, lacunes: khLacunes(m) })))); }
 function khStart() {
   const m = KH_NOM[state.khMat] ? state.khMat : prochains(14, (e) => e.type === "kholle").find((e) => e.key)?.key || "eco";
   const sel = state.khCh?.[m] || [];
@@ -1462,6 +1469,7 @@ $("#tabs").onclick = (e) => { const b = e.target.closest("button"); if (b) goTo(
 $("#view").addEventListener("click", (e) => {
   const t = e.target, at = (a) => t.closest(`[${a}]`);
   let el;
+  if ((el = at("data-kholle-v2"))) { navigator.clipboard?.writeText(codeKholle(el.dataset.kholleV2, el.dataset.khCh)).catch(() => {}); return; }
   if (at("data-revoir-dues")) { state.revisionDue = "dues"; return goTo("auj"); }
   if ((el = at("data-carte-erreur"))) {
     const e = store.get("erreurs", []).find(x => x.id === el.dataset.carteErreur);

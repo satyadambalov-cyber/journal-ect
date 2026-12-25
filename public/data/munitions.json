@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24",
+ "maj": "2026-12-25",
  "droit": [
   {
    "ch": "T1 · C1",
@@ -180,6 +180,15 @@
    "d": "2026-12-23",
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Loi titres-restaurant, décembre 2026",
+   "r": "Fin 2026, une loi promulguée pérennise les titres-restaurant en supermarché, dimanches et jours fériés compris : la loi encadre l'activité des entreprises.",
+   "d": "2026-12-24",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html",
    "auto": true
   }
  ],
@@ -368,6 +377,15 @@
    "d": "2026-12-23",
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C3",
+   "k": "Dette française, fin 2026",
+   "r": "60 % de la dette publique française est détenue par des non-résidents : l'épargne étrangère finance l'État (S − I = X − M).",
+   "d": "2026-12-24",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html",
    "auto": true
   }
  ],
@@ -591,6 +609,15 @@
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/23/ouigo-train-classique-l-arme-ultra-low-cost-de-la-sncf-pour-arracher-des-clients-a-la-voiture-et-aux-voyages-en-bus_6824884_3234.html",
    "auto": true
+  },
+  {
+   "ch": "C7",
+   "k": "Renault et Stellantis, électrique",
+   "r": "En retard sur l'électrique, Renault et Stellantis multiplient les partenariats avec Google, Qualcomm ou CATL : croissance conjointe pour combler un manque.",
+   "d": "2026-12-24",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
+   "auto": true
   }
  ],
  "langues": {
@@ -711,6 +738,12 @@
     ],
     "ex": [
      {
+      "r": "In December 2026, Trump agreed not to veto a law imposing export controls on AI chips to China, despite a fragile trade truce.",
+      "d": "2026-12-24",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
+     },
+     {
       "r": "In December 2026, US lawmakers voted with bipartisan support for sweeping controls on AI chip exports to China after the Nvidia scandal.",
       "d": "2026-12-22",
       "src": "Financial Times",
@@ -721,12 +754,6 @@
       "d": "2026-11-20",
       "src": "Financial Times",
       "lien": "https://www.ft.com/content/ae564e09-eb0d-42c6-b61f-50a4e61d0240?syn-25a6b1a6=1"
-     },
-     {
-      "r": "SK Hynix and TSMC get nearly a fifth of their revenue from Nvidia and want to cut that dependence.",
-      "d": "2026-12-06",
-      "src": "Financial Times",
-      "lien": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1"
      }
     ]
    },
@@ -938,6 +965,12 @@
     ],
     "ex": [
      {
+      "r": "En diciembre de 2026, Ottawa aconsejó tener efectivo a mano ante un posible ciberataque contra la banca en línea canadiense.",
+      "d": "2026-12-24",
+      "src": "BBC Mundo",
+      "lien": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss"
+     },
+     {
       "r": "El Santander rebajó su ERE en las filiales tecnológicas a 1.730 empleados, un 25% menos que los 2.308 despidos propuestos inicialmente.",
       "d": "2026-12-21",
       "src": "El País",
@@ -948,12 +981,6 @@
       "d": "2026-11-22",
       "src": "El País",
       "lien": "https://elpais.com/economia/2026-11-22/tenemos-el-mejor-candidato-asi-lanzo-espana-la-carrera-por-la-presidencia-del-bce.html"
-     },
-     {
-      "r": "Revolut, N26 o Monzo, sancionados por fallos en sus sistemas contra el blanqueo.",
-      "d": "2026-11-22",
-      "src": "El País",
-      "lien": "https://elpais.com/economia/2026-11-22/los-fallos-en-los-sistemas-antiblanqueo-ponen-a-revolut-y-otros-neobancos-en-el-punto-de-mira.html"
      }
     ]
    },

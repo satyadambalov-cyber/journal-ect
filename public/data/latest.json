@@ -1,246 +1,246 @@
 {
  "quiz_version": 2,
- "date": "2026-12-24",
- "genere_le": "2026-12-24T04:21:57.767Z",
+ "date": "2026-12-25",
+ "genere_le": "2026-12-25T04:21:56.004Z",
  "modele": "abonnement Claude",
  "notion_du_jour": {
-  "titre": "Non-rétroactivité de la loi (art. 2 C. civ.)",
-  "matiere": "Droit",
-  "definition": "L'article 2 du Code civil pose que « la loi ne dispose que pour l'avenir ; elle n'a point d'effet rétroactif ». Une règle nouvelle s'applique donc aux situations qui naissent après son entrée en vigueur, pas à celles qui sont déjà terminées. C'est une garantie de sécurité juridique : on doit pouvoir connaître la règle au moment où l'on agit. Exception à connaître : en matière pénale, la loi plus douce s'applique immédiatement, même aux faits commis avant (art. 112-1 C. pén., rétroactivité in mitius).",
-  "exemple": "La garantie « émeutes » entre en vigueur le 1er janvier 2027 : en principe, elle jouera pour les dommages survenus à partir de cette date, pas pour des dégâts subis avant."
+  "titre": "La balance des paiements",
+  "matiere": "Économie",
+  "definition": "La balance des paiements est un document statistique qui enregistre toutes les opérations entre les résidents d'un pays et les non-résidents pendant une période donnée (souvent un an). Elle comprend trois comptes : le compte des transactions courantes (biens, services, revenus), le compte de capital et le compte financier (investissements, achats de titres, prêts). Elle est équilibrée par construction : un déficit des transactions courantes est forcément financé par des entrées de capitaux enregistrées au compte financier. C'est le lien concret avec la relation S − I = X − M vue en T1 · C3.",
+  "exemple": "Quand un fonds de pension étranger achète des titres de la dette publique française, l'opération est enregistrée au compte financier de la balance des paiements de la France : c'est l'épargne du reste du monde qui finance l'État français."
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a84",
-    "theme": "Banques et marchés financiers",
-    "titre": "Livret A : les Français retirent plus qu'ils ne déposent",
-    "resume": "En novembre, les Français ont retiré 590 millions d'euros de plus qu'ils n'en ont déposé sur leurs Livrets A. Cette « décollecte nette » touche désormais presque chaque mois ce produit d'épargne réglementée, pourtant le plus populaire. Les épargnants se tournent davantage vers l'assurance-vie, jugée plus rémunératrice.",
-    "contexte": "L'épargne ne disparaît pas forcément : elle change de support. C'est un bel exemple de ménages qui arbitrent entre placements selon leur rendement, donc d'un comportement rationnel et d'un coût d'opportunité.",
+    "id": "a43",
+    "theme": "Finances publiques et rôle de l'État",
+    "titre": "60 % de la dette publique française détenue par des investisseurs étrangers",
+    "resume": "Selon Le Monde, la part de la dette publique française détenue par des « non-résidents » atteint désormais 60 %. Cette part augmente sans interruption depuis cinq ans. Au troisième trimestre, elle a retrouvé son niveau de 2016 et se rapproche de son record de 2010.",
+    "contexte": "Un État qui emprunte doit trouver des épargnants pour acheter ses titres. Si l'épargne nationale ne suffit pas, c'est l'épargne étrangère qui finance le besoin : cela rend l'État plus dépendant de la confiance des marchés internationaux.",
     "notions": [
-     "Épargne",
-     "Rationalité",
-     "Coût d'opportunité",
-     "Opérations financières"
+     "Balance des paiements",
+     "Opérations financières",
+     "S − I = X − M en économie ouverte",
+     "Monnaie : créance et dette"
     ],
-    "copie": "Dans une QRA sur l'épargne, utilise-le pour montrer que les ménages ne choisissent pas seulement combien épargner (Keynes, Friedman, Modigliani) mais aussi où placer leur épargne. Garder son argent sur un Livret A moins rémunérateur a un coût d'opportunité : le rendement perdu ailleurs.",
-    "niveau": 1,
+    "copie": "En QRA sur l'épargne ou l'économie ouverte, utilise ce chiffre pour illustrer S − I = X − M : quand l'épargne nationale ne couvre pas les besoins de financement (dont ceux de l'État), le reste du monde finance la différence. Exemple parfait pour une sous-partie sur les opérations financières entre secteurs institutionnels.",
+    "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html",
-    "date": "2026-12-23T10:23:50.000Z",
-    "titre_original": "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie"
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html",
+    "date": "2026-12-24T15:14:50.000Z",
+    "titre_original": "La dette française désormais détenue à 60 % par des investisseurs étrangers"
    }
   ],
   "droit": [
    {
-    "id": "a64",
+    "id": "a67",
     "theme": "Sources et institutions du droit",
-    "titre": "Garantie « émeutes » : le décret d'application publié, entrée en vigueur au 1er janvier 2027",
-    "resume": "Un nouveau dispositif d'indemnisation des dommages liés aux émeutes, financé par les assureurs, entrera en vigueur le 1er janvier 2027. Son décret d'application, attendu depuis l'adoption du budget 2026 en février, a été publié mercredi au Journal officiel. Il fixe les règles de saisine de la commission qui décidera des indemnisations, financées par une contribution pouvant atteindre 1,5 % des cotisations d'assurances de dommages.",
-    "contexte": "Le cas illustre parfaitement la hiérarchie des normes : une loi pose le principe, puis un règlement (le décret) vient préciser comment l'appliquer. Sans décret, la loi reste souvent inapplicable en pratique, d'où des mois d'attente.",
+    "titre": "Titres-restaurant en supermarché : la loi est promulguée",
+    "resume": "La loi qui rend durable l'utilisation des titres-restaurant dans les supermarchés a été promulguée. Elle prévoit aussi que ces titres pourront être utilisés les dimanches et les jours fériés. La mesure n'est donc plus une dérogation temporaire mais une règle inscrite dans la loi.",
+    "contexte": "C'est un cas concret du parcours d'une loi : vote par le Parlement, éventuel contrôle de constitutionnalité, puis promulgation qui la rend applicable. Ça touche directement les entreprises (employeurs, commerçants, restaurateurs).",
     "notions": [
+     "Loi ou règlement : qui est compétent ? (art. 34 Constitution)",
+     "Contrôle d'une loi avant sa promulgation (art. 61)",
      "Hiérarchie des normes",
-     "Loi / règlement",
-     "Sécurité juridique",
-     "Loi nouvelle (art. 2 C. civ.)"
+     "Sécurité juridique"
     ],
-    "copie": "En veille juridique, c'est un exemple récent de règlement d'application subordonné à la loi, à placer dans une partie sur la hiérarchie des normes (Kelsen). Tu peux aussi l'utiliser sur l'application de la loi dans le temps : le dispositif ne vaut que pour l'avenir, à partir du 1er janvier 2027.",
+    "copie": "En veille juridique, cite-la comme exemple récent de loi qui encadre l'activité économique des entreprises. En cas pratique sur les sources, rappelle qu'une loi n'est applicable qu'après promulgation, et qu'avant celle-ci elle peut être soumise au Conseil constitutionnel (art. 61).",
     "niveau": 1,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
-    "date": "2026-12-23T14:51:27.000Z",
-    "titre_original": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027"
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html",
+    "date": "2026-12-24T10:28:28.000Z",
+    "titre_original": "Titres-restaurant : la loi pérennisant leur utilisation dans les supermarchés promulguée"
    }
   ],
   "mgmt": [
    {
-    "id": "a62",
+    "id": "a55",
     "theme": "Stratégie d'entreprise",
-    "titre": "Ouigo Train classique : l'ultra-low cost de la SNCF",
-    "resume": "Lancée en 2022, neuf ans après les TGV Ouigo, l'offre Ouigo Train classique utilise de vieux trains Corail. Elle permet de vendre des billets entre 10 et 59 euros l'aller simple. L'objectif est d'attirer de nouveaux voyageurs, en les prenant à la voiture et aux voyages en bus.",
-    "contexte": "C'est un cas d'école de stratégie de domination par les coûts (Porter) en version low cost : on réutilise un matériel déjà amorti pour casser les prix. La SNCF vise des clients sensibles au prix, en concurrence avec des substituts (voiture, bus).",
+    "titre": "Voitures électriques : Renault et Stellantis s'allient à Google, Qualcomm et CATL",
+    "resume": "Selon Le Monde, sous le capot des voitures électriques françaises on trouve des logiciels américains et des moteurs et batteries chinois. En retard sur l'électrique, Renault et Stellantis multiplient les partenariats industriels et technologiques avec Google, Qualcomm ou CATL. L'article s'inscrit dans une série sur « la France sous dépendances ».",
+    "contexte": "Plutôt que de tout développer seuls (croissance interne, longue et coûteuse) ou de racheter des entreprises (croissance externe), les constructeurs coopèrent avec des partenaires qui ont déjà les compétences. C'est rapide, mais ça crée une dépendance.",
     "notions": [
-     "Domination par les coûts",
-     "LowCost",
-     "Substituts",
-     "Horloge de Bowman"
+     "Croissance conjointe",
+     "Limites de la croissance conjointe (O. Williamson)",
+     "Combler un manque",
+     "Compétences distinctives (G. Hamel et C. K. Prahalad)"
     ],
-    "copie": "En étude de cas, applique la méthode TAC : Porter définit la domination par les coûts comme le fait d'avoir des coûts plus bas que les concurrents pour pratiquer des prix bas ; ici, la SNCF fait rouler de vieux trains Corail pour vendre des billets dès 10 euros. Tu peux aussi le relier aux 5 forces : la voiture et le bus sont des produits de substitution.",
-    "niveau": 1,
+    "copie": "Méthode TAC sur la croissance conjointe : théorie (coopération entre entreprises qui restent indépendantes), application (Renault et Stellantis + Google, Qualcomm, CATL pour combler un retard de compétences), conclusion (gain de temps mais risque de dépendance et de comportements opportunistes, cf. Williamson).",
+    "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/23/ouigo-train-classique-l-arme-ultra-low-cost-de-la-sncf-pour-arracher-des-clients-a-la-voiture-et-aux-voyages-en-bus_6824884_3234.html",
-    "date": "2026-12-23T15:00:02.000Z",
-    "titre_original": "Ouigo Train classique, l’arme ultra-low cost de la SNCF pour arracher des clients à la voiture et aux voyages en bus"
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
+    "date": "2026-12-24T13:00:26.000Z",
+    "titre_original": "Sous le capot des voitures électriques, des logiciels américains, des moteurs et des batteries chinoises"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
+    "mot": "export controls",
+    "langue": "en",
+    "traduction": "contrôles à l'exportation",
+    "exemple": "Washington is set to impose export controls on AI chips to China."
+   },
+   {
+    "mot": "to veto",
+    "langue": "en",
+    "traduction": "opposer son veto",
+    "exemple": "The president said he would not veto the bill."
+   },
+   {
+    "mot": "bailout",
+    "langue": "en",
+    "traduction": "plan de sauvetage",
+    "exemple": "The global firm approved a bailout of its struggling local business."
+   },
+   {
     "mot": "trade truce",
     "langue": "en",
     "traduction": "trêve commerciale",
-    "exemple": "The US and China agreed to extend their trade truce by six months."
+    "exemple": "The new law could threaten the fragile trade truce."
    },
    {
-    "mot": "bubble",
-    "langue": "en",
-    "traduction": "bulle (spéculative)",
-    "exemple": "Concerns of a bubble are emerging in China's robot industry."
-   },
-   {
-    "mot": "to divest from",
-    "langue": "en",
-    "traduction": "se désengager de, céder ses parts",
-    "exemple": "Investors decided to divest from the crypto firm."
-   },
-   {
-    "mot": "work permit",
-    "langue": "en",
-    "traduction": "permis de travail",
-    "exemple": "Many graduates are waiting for their work permits to be processed."
-   },
-   {
-    "mot": "la tregua comercial",
+    "mot": "el efectivo",
     "langue": "es",
-    "traduction": "la trêve commerciale",
-    "exemple": "Estados Unidos y China acuerdan extender la tregua comercial."
+    "traduction": "l'argent liquide",
+    "exemple": "Ottawa aconsejó a los residentes tener efectivo a mano."
    },
    {
-    "mot": "dispararse",
+    "mot": "la escasez",
     "langue": "es",
-    "traduction": "s'envoler, monter en flèche",
-    "exemple": "La inflación en México se dispara a 4,68 %."
+    "traduction": "la pénurie",
+    "exemple": "Los bancos intentan aliviar la preocupación por la escasez de efectivo."
    },
    {
-    "mot": "el vertido",
+    "mot": "el ciberataque",
     "langue": "es",
-    "traduction": "le déversement (de polluants)",
-    "exemple": "El vertido tóxico ha contaminado el río Mapocho."
+    "traduction": "la cyberattaque",
+    "exemple": "Un ciberataque podría afectar la banca en línea."
    },
    {
-    "mot": "la recesión",
+    "mot": "la vivienda",
     "langue": "es",
-    "traduction": "la récession",
-    "exemple": "El presidente minimiza la recesión que atraviesa el país."
+    "traduction": "le logement",
+    "exemple": "El precio de la vivienda preocupa a los jóvenes."
    }
   ],
   "trous": {
    "en": {
-    "texte": "The United States and China have agreed {1} extend their trade truce by six months. Treasury secretary Scott Bessent said the two nations would move the expiration of the Busan Agreement {2} July. The move comes {3} President Trump considers tighter restrictions on chips, a decision Beijing has {4}. In China, {5}, the government is betting heavily on robots, {6} some fear a bubble.",
+    "texte": "The US president said he {1} not veto the law restricting exports of AI chips to China, {2} it will \"cause lots of problems\". Congress adopted the bill on Monday. The move comes {3} a fragile trade truce between the two countries. Chips are a strategic {4} for both economies, and Beijing may {5} with its own measures. Investors fear that the battle over semiconductors could {6} global supply chains.",
     "blancs": [
      {
       "choix": [
-       "to",
-       "for",
-       "at"
+       "would",
+       "will be",
+       "has"
       ],
       "bonne": 0,
-      "explication": "agree to + verbe : se mettre d'accord pour faire."
+      "explication": "Discours indirect au passé : will devient would."
      },
      {
       "choix": [
-       "at",
-       "to",
-       "on"
+       "despite",
+       "even though",
+       "however"
       ],
       "bonne": 1,
-      "explication": "move something to + date : repousser à."
+      "explication": "Even though + proposition (sujet + verbe) ; despite est suivi d'un nom."
      },
      {
       "choix": [
-       "as",
-       "like",
-       "so"
+       "amid",
+       "among",
+       "between"
       ],
       "bonne": 0,
-      "explication": "as = alors que (simultanéité)."
+      "explication": "Amid = dans un contexte de ; among s'emploie pour des éléments comptables."
      },
      {
       "choix": [
-       "criticise",
-       "criticised",
-       "criticising"
-      ],
-      "bonne": 1,
-      "explication": "Present perfect : has + participe passé."
-     },
-     {
-      "choix": [
-       "however",
-       "therefore",
-       "besides"
+       "asset",
+       "assessment",
+       "assistance"
       ],
       "bonne": 0,
-      "explication": "however marque l'opposition, ici le contraste avec le paragraphe précédent."
+      "explication": "Asset = atout, actif stratégique."
      },
      {
       "choix": [
-       "because",
-       "although",
-       "unless"
+       "retaliate",
+       "retire",
+       "retain"
       ],
-      "bonne": 1,
-      "explication": "although = bien que : concession."
+      "bonne": 0,
+      "explication": "To retaliate = riposter, prendre des mesures de rétorsion."
+     },
+     {
+      "choix": [
+       "disrupt",
+       "destroy itself",
+       "disturbing"
+      ],
+      "bonne": 0,
+      "explication": "Could + base verbale : disrupt = perturber."
      }
     ]
    },
    "es": {
-    "texte": "La inflación en México {1} disparado a 4,68 % {2} el alza de los productos del campo. Es el salto más profundo en una quincena {3} 1988. {4} los precios suben, los hogares pierden poder adquisitivo. Los economistas temen que el banco central {5} subir los tipos, {6} eso podría frenar el crecimiento.",
+    "texte": "Algunos canadienses {1} reportado problemas para retirar efectivo. El Gobierno aconsejó a los residentes que {2} dinero a mano {3} caso de que un ciberataque afectara la banca en línea. Los bancos intentan aliviar la {4}: aseguran que los cajeros funcionan con normalidad. {5} embargo, muchos clientes prefieren guardar billetes en casa {6} las fiestas.",
     "blancs": [
      {
       "choix": [
-       "ha",
-       "se ha",
-       "es"
+       "han",
+       "son",
+       "están"
       ],
-      "bonne": 1,
-      "explication": "Verbe pronominal au passé composé : se ha disparado."
+      "bonne": 0,
+      "explication": "Pretérito perfecto : haber + participe (han reportado)."
      },
      {
       "choix": [
+       "tuvieran",
+       "tienen",
+       "tendrán"
+      ],
+      "bonne": 0,
+      "explication": "Aconsejar que + subjonctif ; verbe principal au passé → subjonctif imparfait."
+     },
+     {
+      "choix": [
+       "en",
        "por",
-       "para",
        "a"
       ],
       "bonne": 0,
-      "explication": "por exprime la cause."
+      "explication": "Locution fixe : en caso de que = au cas où."
      },
      {
       "choix": [
-       "desde",
-       "hace",
-       "de"
+       "preocupación",
+       "ocupación",
+       "preocupado"
       ],
       "bonne": 0,
-      "explication": "desde + date : depuis."
+      "explication": "Il faut un nom : la preocupación = l'inquiétude."
      },
      {
       "choix": [
-       "Cuando",
-       "Cuanto",
-       "Quien"
+       "Sin",
+       "Con",
+       "Por"
       ],
       "bonne": 0,
-      "explication": "Cuando = quand (indicatif pour un fait général)."
+      "explication": "Sin embargo = cependant."
      },
      {
       "choix": [
-       "tiene",
-       "tenga",
-       "tendrá"
-      ],
-      "bonne": 1,
-      "explication": "temer que + subjonctif."
-     },
-     {
-      "choix": [
-       "aunque",
-       "porque",
-       "sin embargo"
+       "durante",
+       "mientras",
+       "desde que"
       ],
       "bonne": 0,
-      "explication": "aunque = même si / bien que."
+      "explication": "Durante + nom ; mientras est suivi d'un verbe."
      }
     ]
    }
@@ -248,235 +248,237 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Choisis la bonne traduction de « actuellement ».",
+    "question": "Faux-ami : « actually » signifie…",
     "choix": [
-     "actually",
-     "currently",
-     "eventually",
-     "lately"
+     "actuellement",
+     "en fait",
+     "activement",
+     "à l'heure actuelle"
     ],
     "bonne": 1,
-    "explication": "actually = en fait (faux-ami). Actuellement = currently."
+    "explication": "Actually = en fait. « Actuellement » se dit currently ou at the moment."
    },
    {
     "langue": "en",
-    "question": "« Inflation has risen ___ two years. » Quelle préposition ?",
+    "question": "Choisis la bonne forme : « Trump ___ the bill if Congress had changed it. »",
     "choix": [
-     "since",
-     "for",
-     "during",
-     "ago"
+     "would have signed",
+     "would sign",
+     "will sign",
+     "signed"
     ],
-    "bonne": 1,
-    "explication": "for + durée, since + point de départ."
+    "bonne": 0,
+    "explication": "Irréel du passé : if + past perfect → would have + participe passé."
    },
    {
     "langue": "en",
-    "question": "Quel est le sens de « to raise » dans « to raise prices » ?",
+    "question": "Choisis la bonne préposition : « China depends ___ foreign chips. »",
     "choix": [
-     "baisser",
-     "augmenter",
-     "maintenir",
-     "fixer"
+     "of",
+     "from",
+     "on",
+     "to"
     ],
-    "bonne": 1,
-    "explication": "to raise (transitif) = augmenter quelque chose ; to rise (intransitif) = augmenter tout seul."
+    "bonne": 2,
+    "explication": "To depend on = dépendre de (jamais depend of)."
    },
    {
     "langue": "es",
-    "question": "Que veut dire « la carpeta » ?",
+    "question": "Faux-ami : « la carpeta » signifie…",
     "choix": [
+     "la carpette",
+     "le dossier / la chemise",
      "le tapis",
-     "le dossier",
-     "la carte",
-     "la caisse"
+     "la carte"
     ],
     "bonne": 1,
-    "explication": "Faux-ami : la carpeta = le dossier ; le tapis = la alfombra."
+    "explication": "La carpeta = la chemise, le dossier. Le tapis se dit la alfombra."
    },
    {
     "langue": "es",
-    "question": "« Es necesario que el Gobierno ___ medidas. »",
+    "question": "Choisis la bonne forme : « Es necesario que los bancos ___ efectivo. »",
     "choix": [
-     "toma",
-     "tome",
-     "tomará",
-     "tomaba"
+     "tienen",
+     "tengan",
+     "tendrán",
+     "tenían"
     ],
     "bonne": 1,
-    "explication": "Es necesario que + subjonctif présent."
+    "explication": "Es necesario que + subjonctif présent : tengan."
    },
    {
     "langue": "es",
-    "question": "Traduction de « il y a trois ans » :",
+    "question": "Ser ou estar : « Los cajeros ___ vacíos esta mañana. »",
     "choix": [
-     "hay tres años",
-     "hace tres años",
-     "desde tres años",
-     "tiene tres años"
+     "son",
+     "están",
+     "estaban siendo",
+     "eran"
     ],
     "bonne": 1,
-    "explication": "hace + durée = il y a (dans le passé)."
+    "explication": "Estar pour un état passager (vacíos ce matin)."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Économie (QRA)",
-  "sujet": "L'épargne des ménages est-elle une vertu pour l'économie ?",
-  "analyse": "L'épargne est la part du revenu disponible qui n'est pas consommée. Être une « vertu », c'est favoriser la croissance (en finançant l'investissement) ; mais épargner, c'est aussi moins consommer, donc moins de débouchés pour les entreprises. Toute la tension est là : l'épargne finance l'avenir mais peut freiner l'activité présente.",
-  "problematique": "Dans quelle mesure l'épargne des ménages soutient-elle ou freine-t-elle l'activité économique ?",
+  "matiere": "Droit (veille juridique)",
+  "sujet": "Veille juridique : la liberté d'entreprendre peut-elle être limitée par le législateur ?",
+  "analyse": "La liberté d'entreprendre est le droit pour toute personne de créer, exercer et organiser librement une activité économique (décret d'Allarde de 1791, valeur constitutionnelle reconnue par le Conseil constitutionnel en 1982). Le législateur, compétent pour les principes fondamentaux des obligations civiles et commerciales (art. 34 de la Constitution), l'encadre pourtant de plus en plus. Tension : une liberté fondamentale contre l'intérêt général (environnement, protection des consommateurs et des salariés).",
+  "problematique": "Dans quelle mesure la loi peut-elle restreindre la liberté d'entreprendre sans la vider de sa substance ?",
   "parties": [
    {
-    "titre": "I. Pour les classiques et néoclassiques, l'épargne est une vertu",
+    "titre": "I. Une liberté fondamentale protégée",
     "sous": [
-     "A. L'épargne finance l'investissement : I = S, l'égalité étant assurée par le taux d'intérêt",
-     "B. Les ménages épargnent pour lisser leur consommation (revenu permanent de Friedman, cycle de vie de Modigliani) : l'épargne est un choix rationnel"
+     "A. Une liberté consacrée au sommet de la hiérarchie des normes (décret d'Allarde, CC 1982)",
+     "B. Une liberté que le juge protège (contrôle de constitutionnalité, QPC)"
     ]
    },
    {
-    "titre": "II. Pour Keynes, l'excès d'épargne peut être un vice",
+    "titre": "II. Une liberté encadrée par l'ordre public",
     "sous": [
-     "A. Loi psychologique fondamentale : quand le revenu augmente, la consommation augmente moins vite, donc l'épargne pèse sur la demande",
-     "B. Moins de demande, c'est moins d'investissement (Keynes : l'investissement dépend des débouchés anticipés) : épargner plus peut réduire l'activité"
+     "A. L'ordre public de direction : la loi oriente l'activité dans l'intérêt général (concurrence, environnement)",
+     "B. L'ordre public de protection : la loi protège la partie faible (salariés, consommateurs)"
     ]
    }
   ],
   "exemples": [
-   "Keynes : loi psychologique fondamentale et épargne comme fuite hors du circuit",
-   "Friedman (revenu permanent) et Modigliani (cycle de vie)",
-   "Actu : décollecte nette du Livret A en novembre (590 millions d'euros), l'épargne se déplace vers l'assurance-vie"
+   "Décret d'Allarde (1791) et Conseil constitutionnel, 16 janvier 1982 : valeur constitutionnelle de la liberté d'entreprendre",
+   "Interdiction progressive des avions les plus bruyants à Paris-Charles-de-Gaulle : partielle à partir de 2030, totale au 1er janvier 2033",
+   "Loi promulguée fin 2026 pérennisant l'utilisation des titres-restaurant en supermarché, dimanches et jours fériés compris"
   ]
  },
  "cas_pratique": {
-  "faits": "Mme Roux, professeure, commande en septembre une cuisine équipée à 4 200 euros auprès de M. Lefort, commerçant en ameublement, lors d'un rendez-vous dans son magasin. Rien n'est signé : ils se serrent la main. En décembre, M. Lefort livre la cuisine, mais Mme Roux affirme n'avoir jamais passé commande et refuse de payer. Pour prouver la vente, M. Lefort ne dispose que du témoignage de son vendeur, présent lors du rendez-vous. Il veut saisir le tribunal.",
-  "question": "M. Lefort peut-il prouver la vente par le témoignage de son vendeur ?",
-  "qualification": "Un commerçant agissant pour son activité et une particulière ont conclu un acte juridique (une vente) d'un montant supérieur à 1 500 euros : c'est un acte mixte. Le commerçant veut prouver contre la non-commerçante, sans écrit, par un témoignage.",
-  "probleme": "Dans un acte mixte, comment le commerçant peut-il prouver, contre le non-commerçant, un acte juridique d'un montant supérieur à 1 500 euros ?",
-  "majeure": "Art. 1353 C. civ. : celui qui réclame l'exécution d'une obligation doit la prouver.\nArt. 1359 C. civ. : un acte juridique portant sur plus de 1 500 € se prouve par écrit.\nArt. L. 110-3 C. com. : contre un commerçant, les actes de commerce se prouvent par tous moyens ; dans un acte mixte, le commerçant doit respecter les règles du droit civil contre le non-commerçant.",
-  "conclusion": "C'est M. Lefort qui réclame le paiement, c'est donc à lui de prouver la vente. La vente porte sur 4 200 euros, plus de 1 500 euros, et Mme Roux n'est pas commerçante : il doit appliquer la règle civile et produire un écrit. Le témoignage de son vendeur ne suffit pas. Sauf autre élément écrit, M. Lefort ne pourra pas prouver la vente. À l'inverse, si Mme Roux voulait prouver contre lui, elle pourrait le faire par tous moyens."
+  "faits": "Mme Durand tient un chalet de vin chaud et de crêpes sur un marché de Noël. Son voisin de stand, M. Petit, qui vend les mêmes produits, publie sur un réseau social une vidéo dans laquelle il affirme, sans aucune preuve, que Mme Durand « réutilise sa pâte de la veille et coupe son vin avec de l'eau ». La vidéo est vue des milliers de fois. Les jours suivants, le chiffre d'affaires de Mme Durand chute de moitié, alors que celui de M. Petit augmente. Mme Durand estime que tout est faux et veut obtenir réparation. M. Petit répond qu'il est libre de s'exprimer et de faire du commerce comme il l'entend.",
+  "question": "Mme Durand peut-elle obtenir réparation de M. Petit ?",
+  "qualification": "Un commerçant diffuse publiquement, sur un réseau social, des propos non prouvés jetant le discrédit sur les produits d'un concurrent direct, qui subit une perte de clientèle.",
+  "probleme": "La diffusion publique, par un commerçant, d'informations discréditant les produits d'un concurrent constitue-t-elle un acte de concurrence déloyale engageant sa responsabilité ?",
+  "majeure": "Décret d'Allarde (1791) : la liberté du commerce et de l'industrie est la règle, mais elle doit s'exercer loyalement.\nArt. 1240 C. civ. : tout fait de l'homme qui cause à autrui un dommage oblige celui par la faute duquel il est arrivé à le réparer.\nDénigrement : jeter publiquement le discrédit sur les produits d'un concurrent est une faute de concurrence déloyale (faute + préjudice + lien de causalité).",
+  "conclusion": "M. Petit est un concurrent direct de Mme Durand. En diffusant publiquement des accusations non prouvées sur la qualité de ses produits, il jette le discrédit sur eux : c'est un dénigrement, donc une faute. Mme Durand subit un préjudice (chiffre d'affaires divisé par deux) directement causé par la vidéo, qui a détourné sa clientèle. La liberté du commerce ne couvre pas la concurrence déloyale. Mme Durand peut donc agir sur le fondement de l'art. 1240 C. civ. pour obtenir des dommages et intérêts et le retrait de la vidéo."
  },
  "maths": [
   {
-   "titre": "Ch5 : options d'une classe, crible et lois de Morgan",
-   "niveau": 1,
-   "enonce": "Une classe compte 40 élèves. 25 suivent l'option A, 18 suivent l'option B et 8 suivent les deux. On note Ω l'ensemble des élèves, A l'ensemble de ceux qui suivent l'option A et B ceux qui suivent l'option B. 1) Traduire avec A et B : « l'élève suit au moins une option », « l'élève ne suit aucune option », « l'élève suit exactement une option ». 2) Calculer le cardinal de chacun de ces ensembles.",
+   "titre": "Ch5 : trois lancers de dé, cardinaux et complémentaire",
+   "niveau": 2,
+   "enonce": "On lance trois fois de suite un dé équilibré à 6 faces et on note le triplet des résultats. Pour i ∈ {1, 2, 3}, on note Sᵢ l'événement « obtenir 6 au i-ème lancer ». 1) Décrire Ω et calculer card(Ω). 2) Écrire avec les Sᵢ les événements A « obtenir au moins un 6 », B « n'obtenir aucun 6 » et C « le premier 6 apparaît au 3e lancer ». 3) Calculer card(B), card(A) et card(C).",
    "etapes": [
-    "1) Au moins une option : A ∪ B. Aucune option : Ā ∩ B̄. Exactement une option : (A ∖ B) ∪ (B ∖ A), c'est-à-dire (A ∩ B̄) ∪ (Ā ∩ B).",
-    "Formule du crible : card(A ∪ B) = card(A) + card(B) − card(A ∩ B). Application : card(A ∪ B) = 25 + 18 − 8 = 35.",
-    "Loi de Morgan : Ā ∩ B̄ = complémentaire de (A ∪ B), donc card(Ā ∩ B̄) = card(Ω) − card(A ∪ B). Application : 40 − 35 = 5.",
-    "Exactement une option = au moins une, privé de « les deux » : card = card(A ∪ B) − card(A ∩ B). Application : 35 − 8 = 27 (vérif : A ∖ B = 25 − 8 = 17 et B ∖ A = 18 − 8 = 10, 17 + 10 = 27)."
+    "1) Propriété : pour un tirage successif avec remise, Ω = E³ et card(Eⁿ) = (card E)ⁿ. Application : E = ⟦1;6⟧, card(E) = 6 − 1 + 1 = 6, donc Ω = ⟦1;6⟧³ et card(Ω) = 6³ = 216.",
+    "2) « Au moins un » = réunion : A = S₁ ∪ S₂ ∪ S₃. « Aucun » = intersection des contraires : B = S̄₁ ∩ S̄₂ ∩ S̄₃. « Premier 6 au 3e lancer » : pas de 6 aux deux premiers puis un 6, donc C = S̄₁ ∩ S̄₂ ∩ S₃.",
+    "3) Propriété : card(A×B×C) = card(A)×card(B)×card(C). Application : B correspond aux triplets de {1,…,5}³, donc card(B) = 5³ = 125.",
+    "Propriété : loi de Morgan, Ā = complémentaire de S₁ ∪ S₂ ∪ S₃ = S̄₁ ∩ S̄₂ ∩ S̄₃ = B, et card(A) = card(Ω) − card(Ā). Application : card(A) = 216 − 125 = 91.",
+    "C correspond à {1,…,5} × {1,…,5} × {6}, donc card(C) = 5 × 5 × 1 = 25."
    ],
-   "resultat": "card(A ∪ B) = 35 ; card(Ā ∩ B̄) = 5 ; exactement une option : 27.",
-   "piege": "Additionner 25 + 18 = 43 sans retirer les 8 élèves comptés deux fois (on dépasse même l'effectif de la classe !). Et ne pas confondre « aucune » (Ā ∩ B̄) avec « pas les deux » (Ā ∪ B̄)."
+   "resultat": "card(Ω) = 216 ; card(B) = 125 ; card(A) = 91 ; card(C) = 25.",
+   "piege": "Calculer card(A) en additionnant 3 × 36 = 108 : on compte plusieurs fois les triplets avec deux ou trois 6. Pour « au moins un », passe par le complémentaire (ou le crible)."
   },
   {
-   "titre": "Ch4 : montrer qu'une suite auxiliaire est géométrique, puis sommer",
-   "niveau": 3,
-   "enonce": "Soit (uₙ) définie par u₀ = 5 et, pour tout n ∈ ℕ, uₙ₊₁ = 3uₙ − 4. On pose vₙ = uₙ − 2. 1) Montrer que (vₙ) est géométrique. 2) En déduire vₙ puis uₙ en fonction de n. 3) Calculer Sₙ = v₀ + v₁ + … + vₙ.",
+   "titre": "Ch4 : récurrence sur la somme des impairs",
+   "niveau": 2,
+   "enonce": "Montrer par récurrence que pour tout entier n ≥ 0 : Σ (k=0 à n) (2k + 1) = (n + 1)². Puis vérifier le résultat avec la formule de la somme des termes d'une suite arithmétique.",
    "etapes": [
-    "1) Pour montrer qu'une suite est géométrique, on exprime vₙ₊₁ en fonction de vₙ et on trouve vₙ₊₁ = q × vₙ avec q constant. Application : vₙ₊₁ = uₙ₊₁ − 2 = 3uₙ − 4 − 2 = 3uₙ − 6 = 3(uₙ − 2) = 3vₙ. Donc (vₙ) est géométrique de raison q = 3.",
-    "Premier terme : v₀ = u₀ − 2 = 5 − 2 = 3.",
-    "2) Terme général d'une suite géométrique : vₙ = v₀ × qⁿ. Application : vₙ = 3 × 3ⁿ = 3ⁿ⁺¹. Comme uₙ = vₙ + 2 : uₙ = 3ⁿ⁺¹ + 2.",
-    "3) Somme géométrique : Σ (k=p à n) vₖ = vₚ × (1 − q^(n−p+1)) / (1 − q). Application avec p = 0, vₚ = 3, q = 3 : Sₙ = 3 × (1 − 3ⁿ⁺¹) / (1 − 3) = 3(3ⁿ⁺¹ − 1)/2.",
-    "Vérification pour n = 0 : S₀ = 3 × (3 − 1)/2 = 3 = v₀. ✓"
+    "Propriété à démontrer : P(n) : « Σ (k=0 à n) (2k+1) = (n+1)² ».",
+    "Initialisation (n = 0) : la somme n'a qu'un terme, 2×0 + 1 = 1, et (0+1)² = 1. Donc P(0) est vraie.",
+    "Hérédité : soit m ≥ 0 tel que P(m) soit vraie, c'est-à-dire Σ (k=0 à m) (2k+1) = (m+1)². On isole le dernier terme : Σ (k=0 à m+1) (2k+1) = Σ (k=0 à m) (2k+1) + (2(m+1) + 1) = (m+1)² + 2m + 3 (hypothèse de récurrence).",
+    "On développe : (m+1)² + 2m + 3 = m² + 2m + 1 + 2m + 3 = m² + 4m + 4 = (m+2)², identité remarquable (a+b)² avec a = m et b = 2. Or (m+2)² = ((m+1)+1)² : c'est exactement P(m+1).",
+    "Conclusion : P(0) est vraie et P est héréditaire, donc P(n) est vraie pour tout n ≥ 0.",
+    "Vérification. Formule : somme arithmétique de Up à Un = (Up + Un) × (n − p + 1)/2. Application : uₖ = 2k+1, p = 0, u₀ = 1, uₙ = 2n+1, d'où (1 + 2n + 1) × (n + 1)/2 = (2n+2)(n+1)/2 = (n+1)²."
    ],
-   "resultat": "(vₙ) géométrique de raison 3, vₙ = 3ⁿ⁺¹, uₙ = 3ⁿ⁺¹ + 2, Sₙ = 3(3ⁿ⁺¹ − 1)/2.",
-   "piege": "Écrire vₙ₊₁ = uₙ₊₁ − 2 puis remplacer uₙ₊₁ par 3uₙ − 4 et s'arrêter à 3uₙ − 6 : il faut factoriser pour faire réapparaître vₙ. Autre piège : le nombre de termes de v₀ à vₙ est n + 1, pas n."
+   "resultat": "Pour tout n ≥ 0, 1 + 3 + 5 + … + (2n+1) = (n+1)².",
+   "piege": "Bloquer sur (m+1)² + 2m + 3 : il faut DÉVELOPPER (m+1)², regrouper en m² + 4m + 4, puis reconnaître (m+2)². Et ne pas oublier que le but est (m+2)², pas (m+1)² + 1."
   }
  ],
  "munitions": [
   {
    "m": "eco",
-   "ch": "T2 · C1",
-   "k": "Livret A, novembre 2026",
-   "r": "En novembre 2026, les Français ont retiré 590 M€ de plus qu'ils n'ont déposé sur le Livret A : l'épargne se déplace vers l'assurance-vie.",
-   "d": "2026-12-23",
+   "ch": "T1 · C3",
+   "k": "Dette française, fin 2026",
+   "r": "60 % de la dette publique française est détenue par des non-résidents : l'épargne étrangère finance l'État (S − I = X − M).",
+   "d": "2026-12-24",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html",
    "auto": true
   },
   {
    "m": "droit",
    "ch": "T1 · C2",
-   "k": "Garantie « émeutes », décret au JO",
-   "r": "Le décret d'application de la garantie « émeutes », publié au JO en décembre 2026, illustre le règlement qui précise une loi (hiérarchie des normes).",
-   "d": "2026-12-23",
+   "k": "Loi titres-restaurant, décembre 2026",
+   "r": "Fin 2026, une loi promulguée pérennise les titres-restaurant en supermarché, dimanches et jours fériés compris : la loi encadre l'activité des entreprises.",
+   "d": "2026-12-24",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html",
    "auto": true
   },
   {
    "m": "mgmt",
-   "ch": "C6",
-   "k": "Ouigo Train classique (SNCF)",
-   "r": "Ouigo Train classique (SNCF, 2022) vend des billets de 10 à 59 € grâce à de vieux trains Corail : domination par les coûts version low cost.",
-   "d": "2026-12-23",
+   "ch": "C7",
+   "k": "Renault et Stellantis, électrique",
+   "r": "En retard sur l'électrique, Renault et Stellantis multiplient les partenariats avec Google, Qualcomm ou CATL : croissance conjointe pour combler un manque.",
+   "d": "2026-12-24",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/23/ouigo-train-classique-l-arme-ultra-low-cost-de-la-sncf-pour-arracher-des-clients-a-la-voiture-et-aux-voyages-en-bus_6824884_3234.html",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
    "auto": true
   }
  ],
  "munitions_langues": [
   {
    "langue": "en",
-   "theme": "Economy & cost of living",
-   "r": "In Tokyo, inflation and growing abstinence among salarymen are forcing many izakaya to close.",
+   "theme": "Tech & AI",
+   "r": "In December 2026, Trump agreed not to veto a law imposing export controls on AI chips to China, despite a fragile trade truce.",
    "d": "2026-12-24",
    "src": "Financial Times",
-   "lien": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1"
+   "lien": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
   },
   {
    "langue": "es",
-   "theme": "Economía y crisis",
-   "r": "La inflación en México se disparó al 4,68 %, el mayor salto quincenal desde 1988, por el alza de los productos del campo.",
-   "d": "2026-12-23",
-   "src": "El País América",
-   "lien": "https://elpais.com/mexico/economia/2026-12-23/la-inflacion-en-mexico-se-dispara-a-468-por-el-alza-de-los-productos-del-campo.html"
+   "theme": "Banca y finanzas",
+   "r": "En diciembre de 2026, Ottawa aconsejó tener efectivo a mano ante un posible ciberataque contra la banca en línea canadiense.",
+   "d": "2026-12-24",
+   "src": "BBC Mundo",
+   "lien": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss"
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "question": "Les Français retirent leur argent du Livret A pour le placer sur l'assurance-vie, jugée plus rémunératrice. Quelle notion explique le mieux ce choix ?",
+   "question": "60 % de la dette publique française est détenue par des non-résidents. Dans quel compte de la balance des paiements enregistre-t-on l'achat de titres de la dette française par un investisseur étranger ?",
    "choix": [
-    "La maladie des coûts de Baumol",
-    "Le coût d'opportunité : rester sur le Livret A fait renoncer à un meilleur rendement",
-    "La loi d'Engel",
-    "La neutralité de la monnaie"
+    "Le compte des transactions courantes",
+    "Le compte financier",
+    "Le compte de capital",
+    "Le compte des revenus secondaires"
    ],
    "bonne": 1,
-   "explication": "Le coût d'opportunité est ce à quoi on renonce en faisant un choix. Laisser son épargne sur un placement moins rémunérateur fait perdre le rendement d'une autre option : des ménages rationnels arbitrent donc vers l'assurance-vie.",
-   "id": "a84",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html"
+   "explication": "L'achat de titres (actions, obligations, titres de dette publique) est une opération financière, enregistrée au compte financier. Elle traduit le financement de l'économie française par l'épargne du reste du monde.",
+   "id": "a43",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html"
   },
   {
    "matiere": "droit",
-   "question": "La garantie « émeutes » a besoin d'un décret d'application pour fonctionner. Où se situe ce décret dans la hiérarchie des normes ?",
+   "question": "La loi sur les titres-restaurant vient d'être promulguée. Avant sa promulgation, quel contrôle pouvait-elle subir ?",
    "choix": [
-    "Au-dessus de la loi",
-    "Au même niveau que la Constitution",
-    "Sous la loi : c'est un règlement qui doit la respecter",
-    "Au niveau des traités internationaux"
+    "Un contrôle de légalité par le Conseil d'État",
+    "Un contrôle de constitutionnalité a priori par le Conseil constitutionnel (art. 61)",
+    "Une QPC (art. 61-1)",
+    "Un contrôle de conventionnalité par la Cour de cassation"
    ],
-   "bonne": 2,
-   "explication": "Selon la hiérarchie des normes (Kelsen), un règlement comme un décret est inférieur à la loi et doit la respecter. Un décret d'application précise les modalités concrètes d'une loi ; s'il était illégal, on pourrait le contester (recours pour excès de pouvoir).",
-   "id": "a64",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html"
+   "bonne": 1,
+   "explication": "L'art. 61 de la Constitution permet de saisir le Conseil constitutionnel avant la promulgation : c'est le contrôle a priori. La QPC (art. 61-1), elle, vise une loi déjà en vigueur, à l'occasion d'un procès.",
+   "id": "a67",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html"
   },
   {
    "matiere": "mgmt",
-   "question": "La SNCF vend des billets Ouigo Train classique dès 10 euros en utilisant de vieux trains Corail. Quelle stratégie générique de Porter reconnaît-on ?",
+   "question": "Renault et Stellantis nouent des partenariats avec Google, Qualcomm et CATL tout en restant indépendants. De quelle modalité de croissance s'agit-il ?",
    "choix": [
-    "La différenciation",
-    "La domination par les coûts",
-    "La diversification conglomérale",
-    "La croissance externe"
+    "Croissance interne",
+    "Croissance externe par absorption",
+    "Croissance conjointe",
+    "Diversification conglomérale"
    ],
-   "bonne": 1,
-   "explication": "La domination par les coûts consiste à obtenir des coûts plus bas que les concurrents pour proposer des prix bas. Réutiliser un matériel ancien réduit les coûts et permet des prix très bas : c'est la version low cost de cette stratégie.",
-   "id": "a62",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/23/ouigo-train-classique-l-arme-ultra-low-cost-de-la-sncf-pour-arracher-des-clients-a-la-voiture-et-aux-voyages-en-bus_6824884_3234.html"
+   "bonne": 2,
+   "explication": "La croissance conjointe repose sur une coopération entre entreprises qui restent juridiquement indépendantes (alliances, partenariats). Elle permet d'accéder vite à des compétences qu'on n'a pas, mais crée une dépendance envers le partenaire.",
+   "id": "a55",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html"
   }
  ]
 }

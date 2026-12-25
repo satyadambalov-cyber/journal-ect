@@ -361,7 +361,8 @@ function maintenant() {
   if (!chapReady()) return loading("Préparation de ta séance…");
   const minutes = state.dispo || 25;
   const chapitres = chapitresMaitrise();
-  const echeances = agenda.map(e => ({ m:e.matiere, date:e.date, type:e.type }));
+  const echeances = [...agenda.map(e => ({ m:e.matiere, date:e.date, type:e.type })),
+    ...prochains(7, e => e.type === "kholle" && e.key).map(e => ({ m:e.key, date:e.date, type:"Khôlle" }))];
   const articles = ACTU.flatMap(k => state.ed?.rubriques?.[k] || []);
   const a = quoiMaintenant({ today: today(), minutes, chapitres, echeances, lacunes, srsDues:cartesDues().length,
     heure: new Date().getHours(), journalLu: !articles.some(x => !state.read[x.lien]) });
@@ -385,16 +386,23 @@ function maintenant() {
     duree = Math.min(minutes, a.minutes);
   } else if (a.type === "srs") cible = "dues";
   else if (a.type === "journal") cible = "actu:jour";
+  else if (a.type === "kholle" || a.type === "epreuve") {
+    titre = a.type === "kholle" ? "Khôlle blanche" : "Épreuve blanche";
+    consigne = a.type === "kholle" ? "Le bouton copie ton code : colle-le dans la page du khôlleur pour qu'il teste tes lacunes." : "Version courte, chrono lancé, copie tapée ou photographiée.";
+    cible = a.type;
+  }
   return `<section class="now" aria-label="Maintenant">
     <div class="now-head"><h2>Maintenant</h2><span>${duree ? duree + " min" : "Libre"}</span></div>
     <div class="dispo" role="group" aria-label="Temps disponible"><span>Temps dispo</span>
-      ${[10,25,45].map(n => `<button data-dispo="${n}" aria-pressed="${minutes === n}">${n} min</button>`).join("")}</div>
+      ${[10,25,45,60].map(n => `<button data-dispo="${n}" aria-pressed="${minutes === n}">${n === 60 ? "1 h" : n + " min"}</button>`).join("")}</div>
     <div aria-live="polite">
       <div class="discipline" style="--c:${COUL_M(a.m)}">${esc(MATS_AG[a.m] || (a.type === "journal" ? "Actualité" : a.type === "srs" ? "Révision" : "Chapitres"))}${a.type === "chapitre" ? " · " + esc(a.ch) : ""}</div>
       <h3>${esc(titre)}</h3>${consigne ? `<p>${esc(consigne)}</p>` : ""}
       <p class="why"><b>Pourquoi ?</b> ${esc(a.pourquoi.replace("dans 0 j", "aujourd’hui").replace("kholle", "khôlle").replace("(ds)", "(DS)"))}</p>
     </div>
-    <button class="go" data-now="${cible}" data-error-id="${esc(lacunes[a.lacune]?.erreurId || "")}" data-oral="${!!c?.oral}">Go <span aria-hidden="true">→</span></button>
+    ${cible === "kholle" ? `<a class="go" style="text-decoration:none" href="${KHOLLEUR}" target="_blank" rel="noopener" data-kholle-v2="${a.m}" data-kh-ch="">Go <span aria-hidden="true">→</span></a>`
+      : cible === "epreuve" ? `<a class="go" style="text-decoration:none" href="${EPREUVE}" target="_blank" rel="noopener">Go <span aria-hidden="true">→</span></a>`
+      : `<button class="go" data-now="${cible}" data-error-id="${esc(lacunes[a.lacune]?.erreurId || "")}" data-oral="${!!c?.oral}">Go <span aria-hidden="true">→</span></button>`}
   </section>`;
 }
 

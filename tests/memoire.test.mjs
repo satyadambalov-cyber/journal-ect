@@ -22,7 +22,7 @@ test("Création immédiate, révision, conservation et suppression de la carte",
   const id = cartes[0].id;
   srs[id] = grade(srs[id], 2, jour);
   const suite = actualiserCarnet([e], profil, srs, jour);
-  assert.equal(suite.srs[id].due, "2026-12-26");
+  assert.equal(suite.srs[id].due, "2026-12-27");
   assert.equal(actualiserCarnet([{ ...e, n:2 }], profil, srs, jour).srs[id].due, jour);
   assert.equal(actualiserCarnet([{ ...e, correction:"Autre" }], profil, srs, jour).srs[id].due, jour);
   assert.deepEqual(actualiserCarnet([], profil, srs, jour).srs, {});

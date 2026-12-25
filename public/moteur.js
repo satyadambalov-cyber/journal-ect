@@ -27,16 +27,17 @@ export function lireBilan(texte) {
       (b.note != null && (!Number.isFinite(b.note) || b.note < 0 || b.note > 20)) ||
       (b.date != null && (typeof b.date !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(b.date))) ||
       b.lacunes.some(x => typeof x?.notion !== "string" || !x.notion.trim() ||
-        (x.detail != null && typeof x.detail !== "string"))) return null;
+        (x.detail != null && typeof x.detail !== "string") || (x.correction != null && typeof x.correction !== "string"))) return null;
   return { v:1, outil:b.outil, m:b.m, ch:(b.ch || "").trim().slice(0,120), date:b.date || "", note:b.note,
-    lacunes:b.lacunes.slice(0,12).map(x => ({ notion:x.notion.trim().slice(0,120), detail:(x.detail || "").trim().slice(0,300) })) };
+    lacunes:b.lacunes.slice(0,12).map(x => ({ notion:x.notion.trim().slice(0,120), detail:(x.detail || "").trim().slice(0,300), ...(x.correction ? { correction:x.correction.trim().slice(0,400) } : {}) })) };
 }
 
 export function integrerBilan(erreurs, bilan, jour, creerId) {
   const liste = erreurs.map(e => ({ ...e }));
   for (const l of Object.values(importerBilan({}, bilan, jour))) {
     const ancien = liste.find(e => e.source === bilan.outil && cleNotion(e.m, e.chap, e.erreur) === l.id);
-    const entree = { m:l.m, chap:l.ch, erreur:l.notion, correction:l.detail || ancien?.correction || "Reprends cette notion dans ton cours.",
+    const entree = { m:l.m, chap:l.ch, erreur:l.notion, correction:l.correction || ancien?.correction || (l.detail ? "Ce qui manquait : " + l.detail : "Reprends cette notion dans ton cours."),
+      pourquoi:l.detail || ancien?.pourquoi || "",
       source:bilan.outil, date:jour, n:(ancien?.n || 0) + l.n, ok:false };
     if (ancien) Object.assign(ancien, entree);
     else liste.unshift({ id:creerId(), ...entree });

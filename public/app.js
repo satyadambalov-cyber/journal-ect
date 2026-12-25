@@ -444,7 +444,8 @@ function articleCard(a, rub) {
       <div class="block"><h4>Dans ta copie</h4><p>${esc(a.copie)}</p></div>
       <div class="src">
         <a href="${esc(a.lien)}" target="_blank" rel="noopener">Lire sur ${esc(a.source)} ↗</a>
-        <button class="read-btn" data-read="${esc(a.lien)}">${isRead ? "✓ Lu" : "Marquer lu"}</button>
+        <span><button class="read-btn" data-garder="${esc(a.lien)}" data-rub="${rub}">${store.get("gardees", {})[a.lien] ? "✓ Gardée" : "Garder"}</button>
+        <button class="read-btn" data-read="${esc(a.lien)}">${isRead ? "✓ Lu" : "Marquer lu"}</button></span>
       </div>
       <div class="trad" style="margin-top:6px">Titre original : « ${esc(a.titre_original)} » — ${fmtHour(a.date)}</div>
     </div>
@@ -1102,17 +1103,47 @@ function chapPage(m, i) {
   </div>`;
 }
 
-function chapRecherche(q) {
-  const out = [], arts = [];
+// Bibliothèque : une seule recherche sur tout ce que l'appli sait (fiches, majeures, munitions, vocabulaire,
+// actus gardées, articles). Chaque résultat est typé et relié à sa matière et à son chapitre.
+const BIB_TYPES = { "": "Tout", auteur: "Auteurs", juris: "Jurisprudences et articles", chiffre: "Chiffres et actus", entreprise: "Entreprises", vocab: "Vocabulaire", gardee: "Actus gardées" };
+const estJuris = (k) => /\b(cass|ce|cedh|cjue|cons\.? ?const|cc|ca|art\.?|article|loi|arr[eê]t)\b/i.test(k);
+function bibIndex() {
+  if (state.bibIdx) return state.bibIdx;
+  const out = [];
   ["eco", "droit", "mgmt", "maths"].forEach((m) => (state.fiches[m]?.chapters || []).forEach((ch, i) => {
-    (ch.maj || []).forEach((g) => g.items.forEach((it) => { if (norm(it.k + " " + it.r).includes(q)) out.push({ m, i, ch, k: it.k, t: it.r }); }));
-    ch.groups.forEach((g) => g.items.forEach((it) => { if (norm([it.k, it.a, it.th, it.t, it.pd, it.f, it.c].join(" ")).includes(q)) out.push({ m, i, ch, k: it.k, a: it.a, t: it.th || it.t || it.pd || it.c, tex: m === "maths" }); }));
+    (ch.maj || []).forEach((g) => g.items.forEach((it) => out.push({ m, i, chk: ch.k, k: it.k, t: it.r, type: estJuris(it.k) ? "juris" : "notion" })));
+    ch.groups.forEach((g) => g.items.forEach((it) => out.push({ m, i, chk: ch.k, k: it.k, a: it.a, t: it.th || it.t || it.pd || it.c, tex: m === "maths",
+      type: it.a ? "auteur" : it.pd ? "cas" : estJuris(it.k + " " + (it.s || "")) ? "juris" : "notion", x: [it.s, it.f].join(" ") })));
   }));
-  ["droit", "eco", "mgmt"].forEach((m) => (state.mun?.[m] || []).forEach((x) => { const i = (state.fiches[m]?.chapters || []).findIndex((c) => c.k === x.ch);
-    if (i >= 0 && norm(x.k + " " + x.r).includes(q)) out.push({ m, i, ch: state.fiches[m].chapters[i], k: "🎯 " + esc(x.k), t: esc(x.r) }); }));
-  if (Array.isArray(state.bank)) state.bank.filter((a) => ACTU.includes(a.rub) && norm([a.titre, a.copie, ...(a.notions || [])].join(" ")).includes(q)).slice(0, 15).forEach((a) => arts.push(a));
-  return title("Notions", `${out.length}`) + (out.slice(0, 40).map((r) => `<a href="#" class="ch-res" data-chopen="${r.m}.${r.i}" style="--c:${chapCouleur(r.m)}"><span class="ch-kick">${CH_MAT[r.m]} · ${r.ch.k}</span><b>${r.k}${r.a ? ` <small>${r.a}</small>` : ""}</b><span class="${r.tex ? "tex" : ""}">${r.t || ""}</span></a>`).join("") || `<p class="lead">Aucune notion.</p>`)
-    + title("Articles", Array.isArray(state.bank) ? `${arts.length}` : "…") + (arts.map(actuMini).join("") || `<p class="lead">${Array.isArray(state.bank) ? "Aucun article." : "Chargement…"}</p>`);
+  ["droit", "eco", "mgmt"].forEach((m) => (state.mun?.[m] || []).forEach((x) => {
+    const i = (state.fiches[m]?.chapters || []).findIndex((c) => c.k === x.ch);
+    out.push({ m, i, chk: x.ch, k: x.k, t: x.r, type: m === "droit" ? "juris" : m === "eco" ? "chiffre" : "entreprise", lien: x.lien });
+  }));
+  ["en", "es"].forEach((lg) => (state.mun?.langues?.[lg] || []).forEach((th) => (th.vocab || []).forEach(([mot, fr]) => out.push({ m: lg, i: -1, chk: th.t, k: mot, t: fr, type: "vocab" }))));
+  out.forEach((r) => { r.n = norm([r.k, r.a, r.t, r.x].join(" ")); r.hk = norm(r.k); });
+  return (state.bibIdx = out);
+}
+function chapRecherche(q) {
+  const ty = state.bibType || "", G = store.get("gardees", {}), arts = [];
+  const gardees = Object.values(G).filter((a) => norm([a.titre, a.copie, ...(a.notions || [])].join(" ")).includes(q)).map((a) => ({ ...a, type: "gardee" }));
+  // Les titres qui contiennent la recherche passent devant.
+  let res = bibIndex().filter((r) => r.n.includes(q) && (!ty || r.type === ty)).sort((x, y) => (y.hk.includes(q) ? 1 : 0) - (x.hk.includes(q) ? 1 : 0));
+  if (Array.isArray(state.bank) && (!ty || ty === "chiffre")) state.bank.filter((a) => ACTU.includes(a.rub) && !G[a.lien] && norm([a.titre, a.copie, ...(a.notions || [])].join(" ")).includes(q)).slice(0, 15).forEach((a) => arts.push(a));
+  const nom = (m) => CH_MAT[m] || { en: "Anglais", es: "Espagnol" }[m];
+  const filtres = `<div class="chips">${Object.entries(BIB_TYPES).map(([k, v]) => `<button class="chip ${k === ty ? "on" : ""}" data-bibtype="${k}">${v}</button>`).join("")}</div>`;
+  const ligne = (r) => r.i >= 0 ? `<a href="#" class="ch-res" data-chopen="${r.m}.${r.i}" style="--c:${chapCouleur(r.m)}"><span class="ch-kick">${nom(r.m)} · ${esc(r.chk)}</span><b>${r.type === "juris" || r.type === "chiffre" || r.type === "entreprise" ? esc(r.k) : r.k}${r.a ? ` <small>${r.a}</small>` : ""}</b><span class="${r.tex ? "tex" : ""}">${r.type === "notion" || r.type === "auteur" || r.type === "cas" ? r.t || "" : esc(r.t)}</span></a>`
+    : `<div class="ch-res" style="--c:var(--monde)"><span class="ch-kick">${nom(r.m)} · ${esc(r.chk)}</span><b>${esc(r.k)}</b><span>${esc(r.t)}</span></div>`;
+  return filtres
+    + ((!ty || ty === "gardee") && gardees.length ? title("Tes actus gardées", `${gardees.length}`) + gardees.map(actuMini).join("") : "")
+    + (ty === "gardee" ? (gardees.length ? "" : `<p class="lead">Aucune actu gardée ne correspond. Garde les meilleures depuis l'onglet Actu.</p>`)
+      : title("Notions", `${res.length}`) + (res.slice(0, 50).map(ligne).join("") || `<p class="lead">Rien ici.</p>`)
+      + ((!ty || ty === "chiffre") ? title("Articles", Array.isArray(state.bank) ? `${arts.length}` : "…") + (arts.map(actuMini).join("") || `<p class="lead">${Array.isArray(state.bank) ? "Aucun article." : "Chargement…"}</p>`) : ""));
+}
+function gardeesPage() {
+  const L = Object.values(store.get("gardees", {})).sort((a, b) => (b.gardee || "").localeCompare(a.gardee || ""));
+  return `<button class="read-btn ch-back" data-chback>‹ Chapitres</button>` + title("Actus gardées", `${L.length}`)
+    + `<p class="lead">Tes meilleures actus, prêtes pour une QRA ou une accroche. Elles remontent aussi dans la recherche.</p>`
+    + (L.map((a) => actuMini(a) + `<div style="text-align:right;margin:-4px 0 10px"><button class="read-btn" data-garder="${esc(a.lien)}">Retirer</button></div>`).join("") || `<p class="lead">Rien pour l'instant : touche « Garder » sur une actu de l'onglet Actu.</p>`);
 }
 
 function chapTheo(m) {
@@ -1133,7 +1164,7 @@ function chapHome() {
   const m = CH_MAT[state.chapMat] ? state.chapMat : "eco", q = norm(state.chapQ || "").trim();
   if (q.length > 1 && !Array.isArray(state.bank)) loadBank();
   const chips = `<div class="chips">${Object.entries(CH_MAT).map(([k, v]) => `<button class="chip ${k === m ? "on" : ""}" style="--c:${chapCouleur(k)}" data-chm="${k}">${v}</button>`).join("")}</div>`;
-  const search = `<input id="chapq" class="search" type="search" placeholder="Chercher partout : Keynes, art. 55, Porter, SMIC…" value="${esc(state.chapQ || "")}">`;
+  const search = `<input id="chapq" class="search" type="search" placeholder="Bibliothèque : Keynes, art. 55, Porter, SMIC, downturn…" value="${esc(state.chapQ || "")}">`;
   if (q.length > 1) return search + chapRecherche(q);
   if (m === "langues") return search + chips + langues();
   const F = state.fiches[m], S = store.get("colleur", {}), E = store.get("erreurs", []).filter((e) => !e.ok).length;
@@ -1149,6 +1180,7 @@ function chapHome() {
     <button class="chip" data-sub="chap:erreurs">📒 Carnet d'erreurs${E ? ` <small>${E}</small>` : ""}</button>
     ${state.mun?.[m]?.length ? `<button class="chip" data-sub="chap:mun">🎯 Munitions <small>${state.mun[m].length}</small></button>` : ""}
     ${m !== "maths" ? `<button class="chip" data-sub="chap:theo">${m === "droit" ? "Toutes les majeures" : "Toutes les théorisations"}</button>` : ""}
+    <button class="chip" data-sub="chap:gardees">Actus gardées · ${Object.keys(store.get("gardees", {})).length}</button>
     <button class="chip" data-goto="actu:exemples">Tous les articles</button></div>`;
 }
 
@@ -1158,6 +1190,7 @@ function chapitres() {
   if (s === "revision") return '<button class="read-btn ch-back" data-chback>‹ Chapitres</button>' + fiches();
   if (s === "kholle" || s === "erreurs") return `<button class="read-btn ch-back" data-chback>‹ Chapitres</button>` + (s === "kholle" ? kholle() : erreurs());
   if (s === "theo") return chapTheo(m);
+  if (s === "gardees") return gardeesPage();
   if (s === "mun" && state.mun?.[m]) return munPage(m);
   if (state.chapOpen) { const [cm, ci] = state.chapOpen.split("."); return chapPage(cm, +ci); }
   return chapHome();
@@ -1629,6 +1662,14 @@ $("#view").addEventListener("click", (e) => {
   }
   if ((el = at("data-retry")) && !el.disabled) { (state.retry ||= {})[el.dataset.retry] = +el.dataset.c; return keep(); }
   if ((el = at("data-btheme"))) { state.bankTheme = el.dataset.btheme; return render(); }
+  if ((el = at("data-bibtype"))) { state.bibType = el.dataset.bibtype; return render(); }
+  if ((el = at("data-garder"))) {
+    const u = el.dataset.garder, G = store.get("gardees", {});
+    if (G[u]) delete G[u];
+    else { const a = ACTU.flatMap((k) => (state.ed?.rubriques?.[k] || []).map((x) => ({ ...x, rub: k }))).concat(Array.isArray(state.bank) ? state.bank : []).find((x) => x.lien === u);
+      if (a) G[u] = { titre: a.titre, source: a.source, date: a.date, lien: a.lien, rub: a.rub || el.dataset.rub, resume: a.resume, copie: a.copie, notions: a.notions, gardee: today() }; }
+    store.set("gardees", G); return render();
+  }
   if ((el = at("data-read"))) { const u = el.dataset.read; state.read[u] = !state.read[u]; store.set("read", state.read); return render(); }
 
   if ((el = at("data-q")) && !el.disabled) {

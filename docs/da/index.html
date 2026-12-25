@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ECT · Deux cahiers</title>
+<link rel="icon" href="../../public/icons/icon.svg">
+<link rel="stylesheet" href="../../public/styles.css">
+<style>
+body { padding:0; display:grid; grid-template-columns:1fr 1fr }
+article { padding:32px 6vw; min-width:0 }
+article + article { border-left:1px solid var(--line); --bg:#f4eee5; --ink:#302323; --accent:#983f31; --accent-soft:#f6ddd1; --muted:#715d55; --line:#d6c6b7; --serif:Georgia,serif; --sans:Arial,sans-serif; --unit:6px; --r:0; --mgmt:#885984; --eco:#42776b; --droit:#986124; --maths:#47608b; background:var(--bg); color:var(--ink); font-family:var(--sans) }
+article + article .now-head h2 { font-style:italic }
+article + article .go { max-width:none }
+article + article .ch-card { padding:12px 0 }
+article + article .discipline:before { border-radius:0; width:20px; height:2px }
+article > h2 { font:700 24px var(--serif); margin:0; border-bottom:1px solid }
+small { color:var(--muted); font-size:13px }
+strong { display:block; font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--accent) }
+@media(prefers-color-scheme:dark){article + article { --bg:#21191b; --ink:#f7ebdc; --accent:#ffab91; --accent-soft:#422822; --muted:#d0bcb2; --line:#49393a; --mgmt:#d8a1cd; --eco:#8dd3b2; --droit:#e7b66c; --maths:#98b5f3 }}
+@media(max-width:850px){body{grid-template-columns:1fr} article{padding:24px 20px} article + article{border:0;border-top:1px solid var(--line)}}
+</style>
+<body>
+<article>
+<strong>01 · Cahier de concours</strong>
+<small>Libre Caslon + Inter · pas de 8 px · vert encre</small>
+<section class="now">
+<div class="now-head"><h2>Maintenant</h2><span>25 min</span></div>
+<div class="dispo"><span>Temps dispo</span><button disabled>10 min</button><button disabled aria-pressed="true">25 min</button><button disabled>45 min</button></div>
+<div class="discipline" style="--c:var(--mgmt)">Management · C1</div>
+<h3>Le cadre stratégique de l’entreprise</h3>
+<p>Réponds aux questions du colleur, puis reprends tes erreurs.</p>
+<p class="why"><b>Pourquoi ?</b> Jamais travaillé dans l’appli, coef 6.7.</p>
+<button disabled class="go">Go <span>→</span></button>
+</section>
+<h2>Chapitres</h2>
+<div class="ch-card" style="--c:var(--mgmt)"><span class="ch-kick">Management</span><b>Le cadre stratégique de l’entreprise</b></div>
+<div class="ch-card" style="--c:var(--eco)"><span class="ch-kick">Économie</span><b>Qu’est-ce que l’économie ?</b></div>
+<div class="ch-card" style="--c:var(--droit)"><span class="ch-kick">Droit</span><b>Qu’est-ce que le droit pour les entreprises ?</b></div>
+<div class="ch-card" style="--c:var(--maths)"><span class="ch-kick">Maths</span><b>Polynômes</b></div>
+</article>
+<article>
+<strong>02 · Revue de prépa</strong>
+<small>Georgia + Arial · pas de 6 px · terre cuite</small>
+<section class="now">
+<div class="now-head"><h2>Maintenant</h2><span>25 min</span></div>
+<div class="dispo"><span>Temps dispo</span><button disabled>10 min</button><button disabled aria-pressed="true">25 min</button><button disabled>45 min</button></div>
+<div class="discipline" style="--c:var(--mgmt)">Management · C1</div>
+<h3>Le cadre stratégique de l’entreprise</h3>
+<p>Réponds aux questions du colleur, puis reprends tes erreurs.</p>
+<p class="why"><b>Pourquoi ?</b> Jamais travaillé dans l’appli, coef 6.7.</p>
+<button disabled class="go">Go <span>→</span></button>
+</section>
+<h2>Chapitres</h2>
+<div class="ch-card" style="--c:var(--mgmt)"><span class="ch-kick">Management</span><b>Le cadre stratégique de l’entreprise</b></div>
+<div class="ch-card" style="--c:var(--eco)"><span class="ch-kick">Économie</span><b>Qu’est-ce que l’économie ?</b></div>
+<div class="ch-card" style="--c:var(--droit)"><span class="ch-kick">Droit</span><b>Qu’est-ce que le droit pour les entreprises ?</b></div>
+<div class="ch-card" style="--c:var(--maths)"><span class="ch-kick">Maths</span><b>Polynômes</b></div>
+</article>
+</body></html>

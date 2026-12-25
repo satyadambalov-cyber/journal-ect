@@ -1,3 +1,4 @@
+import { quoiMaintenant } from "./core/priorite.js";
 // ============ Prépa ECT — application ============
 import { mxInit, mxView, mxClick, mxSubmit, mxAfter, mxJour, mxDraft } from "./machine.js";
 const $ = (s) => document.querySelector(s);
@@ -287,19 +288,65 @@ function seance(iso) {
   return items;
 }
 
+function maintenant() {
+  if (!chapReady()) return loading("Préparation de ta séance…");
+  const minutes = state.dispo || 25, scores = store.get("colleur", {});
+  const chapitres = ["mgmt", "eco", "droit", "maths"].flatMap(m =>
+    (state.fiches[m]?.chapters || []).map((c, i) => {
+      const qs = chapQs(m, c);
+      const maitrise = qs.some(q => scores[q.id]) ? qs.filter(q => scores[q.id] === "ok").length / qs.length : null;
+      return { m, i, ch: c.k, titre: c.title, maitrise, oral: qs.length > 0 };
+    }));
+  const echeances = store.get("agenda", []).map(e => ({ m: e.matiere, date: e.date, type: e.type }));
+  // Projection temporaire du carnet, sans écrire dans le profil du lot 2.
+  const lacunes = store.get("erreurs", []).filter(e => !e.ok).map(e => ({
+    ...e, notion: e.erreur, ch: e.chap, n: e.n || 1, sources: ["carnet"], etat: "detectee"
+  }));
+  const articles = ACTU.flatMap(k => state.ed?.rubriques?.[k] || []);
+  const a = quoiMaintenant({ today: today(), minutes, chapitres, echeances, lacunes,
+    heure: new Date().getHours(), journalLu: !articles.some(x => !state.read[x.lien]) });
+  const c = chapitres.find(x => x.m === a.m && x.ch === a.ch);
+  let titre = a.action, consigne = "", duree = a.minutes, cible = "chap";
+  if (a.type === "chapitre" && c) {
+    titre = c.titre;
+    duree = Math.min(minutes, a.minutes);
+    consigne = c.oral ? (minutes === 10 ? "Réponds à une question du colleur à voix haute." :
+      "Réponds aux questions du colleur, puis reprends tes erreurs.") : "Relis les notions du chapitre.";
+    cible = "chap:page:" + c.m + "." + c.i;
+  } else if (a.type === "fiche") {
+    const erreur = lacunes.find(e => e.id === a.lacune);
+    titre = "Revois ta correction";
+    consigne = erreur.erreur;
+    cible = "chap:erreurs:relecture";
+  } else if (a.type === "journal") cible = "actu:jour";
+  return `<section class="now" aria-label="Maintenant">
+    <div class="now-head"><h2>Maintenant</h2><span>${duree ? duree + " min" : "Libre"}</span></div>
+    <div class="dispo" role="group" aria-label="Temps disponible"><span>Temps dispo</span>
+      ${[10,25,45].map(n => `<button data-dispo="${n}" aria-pressed="${minutes === n}">${n} min</button>`).join("")}</div>
+    <div aria-live="polite">
+      <div class="discipline" style="--c:${COUL_M(a.m)}">${esc(MATS_AG[a.m] || (a.type === "journal" ? "Actualité" : "Chapitres"))}${a.type === "chapitre" ? " · " + esc(a.ch) : ""}</div>
+      <h3>${esc(titre)}</h3>${consigne ? `<p>${esc(consigne)}</p>` : ""}
+      <p class="why"><b>Pourquoi ?</b> ${esc(a.pourquoi.replace("dans 0 j", "aujourd’hui"))}</p>
+    </div>
+    <button class="go" data-now="${cible}" data-error-id="${esc(a.lacune || "")}" data-oral="${!!c?.oral}">Go <span aria-hidden="true">→</span></button>
+  </section>`;
+}
+
+
 function aujourdhui() {
+  const accueil = maintenant();
   const ed = state.ed, n = ed?.notion_du_jour;
   const concours = store.get("concours", "2028-04-12");
-  if (!state.plan) return loading(state.plan === null ? "Planning indisponible (connexion ?)." : "Chargement…");
+  if (!state.plan) return accueil + loading(state.plan === null ? "Planning indisponible (connexion ?)." : "Chargement…");
   const t = today(), wk = state.planWeek || 0, monday = addDays(7 * wk - wdIdx(t), t), jour = state.planDay ?? wdIdx(t), iso = addDays(jour, monday);
   const perso = store.get("agenda", []).filter((e) => e.date >= t).map((e) => ({ ...e, perso: true }));
   const next = [...prochains(14, (e) => e.type === "kholle" || e.we), ...perso].sort((a, b) => a.date.localeCompare(b.date))[0];
   const items = seance(t), done = items.filter((i) => i.ok).length, pct = items.length ? Math.round((100 * done) / items.length) : 0;
   const nextTxt = next ? next.perso ? `${esc(next.type)} ${esc(MAT[next.matiere] || next.matiere || "")} ${esc(next.titre || "")}`
     : next.type === "kholle" ? `Khôlle ${esc(next.m)} · ${esc(next.h)}` : `DS ${esc(next.m)} · ${esc(next.h)}` : "";
-  return `<div class="stats" style="grid-template-columns:repeat(2,1fr)">
+  return accueil + `<div class="stats" style="grid-template-columns:repeat(2,1fr)">
       <div class="stat"><b>${daysUntil(concours)}</b><span>jours avant les écrits</span></div>
-      <div class="stat"><b>${serieJours()}</b><span>jour${serieJours() > 1 ? "s" : ""} d'affilée 🔥</span></div>
+      <div class="stat"><b>${serieJours()}</b><span>jour${serieJours() > 1 ? "s" : ""} d’affilée</span></div>
     </div>
     ${next ? `<a href="#" class="next-ev" data-goto="${next.type === "kholle" && next.key ? `reviser:kholle:${next.key}` : next.perso ? "moi:agenda" : "reviser:erreurs:relecture"}"><b>${nextTxt}</b> <span>${quand(next.date)}</span></a>` : ""}
     ${munDuJour()}
@@ -748,7 +795,7 @@ function cours() {
 
 // ---------- carnet d'erreurs ----------
 const MAT_ERR = { maths: "Maths", droit: "Droit", eco: "Éco", mgmt: "Management", en: "Anglais", es: "Espagnol" };
-const COUL_M = (m) => RUB[m]?.c || (m === "maths" ? "var(--maths)" : "var(--monde)");
+const COUL_M = (m) => RUB[m]?.c || (["maths", "en", "es", "cg"].includes(m) ? "var(--" + m + ")" : "var(--monde)");
 function addErreur(e) {
   const L = store.get("erreurs", []), deja = e.src && L.find((x) => x.src === e.src);
   if (deja) { deja.n = (deja.n || 1) + 1; deja.ok = false; deja.date = today(); }
@@ -984,7 +1031,7 @@ function chapTheo(m) {
 function chapHome() {
   const m = CH_MAT[state.chapMat] ? state.chapMat : "eco", q = norm(state.chapQ || "").trim();
   if (q.length > 1 && !Array.isArray(state.bank)) loadBank();
-  const chips = `<div class="chips">${Object.entries(CH_MAT).map(([k, v]) => `<button class="chip ${k === m ? "on" : ""}" data-chm="${k}">${v}</button>`).join("")}</div>`;
+  const chips = `<div class="chips">${Object.entries(CH_MAT).map(([k, v]) => `<button class="chip ${k === m ? "on" : ""}" style="--c:${chapCouleur(k)}" data-chm="${k}">${v}</button>`).join("")}</div>`;
   const search = `<input id="chapq" class="search" type="search" placeholder="Chercher partout : Keynes, art. 55, Porter, SMIC…" value="${esc(state.chapQ || "")}">`;
   if (q.length > 1) return search + chapRecherche(q);
   if (m === "langues") return search + chips + langues();
@@ -1266,7 +1313,7 @@ function moi() {
 function render() {
   const v = $("#view"), ed = state.ed;
   document.querySelectorAll("#tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === state.tab));
-  if (document.body.dataset.tab !== state.tab) { document.body.dataset.tab = state.tab; v.animate?.([{ opacity: 0, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }], { duration: 220, easing: "ease-out" }); }
+  if (document.body.dataset.tab !== state.tab) { document.body.dataset.tab = state.tab; if (!matchMedia("(prefers-reduced-motion: reduce)").matches) v.animate?.([{ opacity: 0, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }], { duration: 220, easing: "ease-out" }); }
   $("#dateline").textContent = ed ? fmtDate(ed.date + "T12:00", { weekday: "long", day: "numeric", month: "long" }) : "Édition à venir";
   $("#ticker").innerHTML = ed ? [...ACTU.map((k) => `${RUB[k].court} <b>${Math.min(1, (ed.rubriques?.[k] || []).length)}</b>`),
     `Quiz <b>${(ed.quiz || []).length}</b>`, `MàJ <b>${fmtHour(ed.genere_le)}</b>`].map((s) => `<span>${s}</span>`).join("") : "";
@@ -1316,6 +1363,26 @@ $("#tabs").onclick = (e) => { const b = e.target.closest("button"); if (b) goTo(
 $("#view").addEventListener("click", (e) => {
   const t = e.target, at = (a) => t.closest(`[${a}]`);
   let el;
+  if ((el = at("data-dispo"))) {
+    state.dispo = Number(el.dataset.dispo);
+    keep();
+    return $(".dispo [aria-pressed=true]").focus({ preventScroll: true });
+  }
+  if ((el = at("data-now"))) {
+    const [tab, sub, x] = el.dataset.now.split(":");
+    if (tab === "chap") state.sub.chap = "";
+    if (sub === "erreurs") state.errMat = "";
+    goTo(tab, sub, x);
+    if (sub === "erreurs") {
+      const index = store.get("erreurs", []).filter(e => !e.ok).findIndex(e => e.id === el.dataset.errorId);
+      state.relIdx = Math.max(0, index);
+      render();
+    }
+    if (sub === "page") $(el.dataset.oral === "true" ? "#ch-col" : "#ch-not")?.scrollIntoView();
+    return;
+  }
+
+
   if ((el = at("data-tick"))) {
     e.preventDefault(); const all = store.get("todo", {}), d = (all[today()] ||= {}), k = el.dataset.tick;
     d[k] = !d[k]; Object.keys(all).sort().slice(0, -30).forEach((x) => delete all[x]); store.set("todo", all); actif(); return keep();

@@ -13,10 +13,14 @@
 - Corrigé par Claude : 1re révision SRS difficile / bien / facile = 1 / 2 / 4 jours (avant : « Demain » deux fois). Le code bilan accepte `correction` (bonne réponse) en plus de `detail` (ce qui manquait) ; `integrerBilan` met la correction au dos de la carte et le detail dans `pourquoi`.
 - À reprendre au lot 4 : sur la carte de révision, afficher « Ton erreur » (pourquoi) et « À retenir » (correction) séparément.
 
-## À faire pour l'autre agent (Codex)
-Prendre les lots dans l’ordre, une branche et une PR par lot. Détails et critères dans docs/ROADMAP.md.
-4. **Lot 4 — Bibliothèque** (`codex/biblio`) : index unifié + recherche instantanée (voir ROADMAP).
-5. **Lot 5 — Khôlleur v2** (`codex/kholleur`) : suivre **docs/KHOLLE-V2.md** à la lettre (machine à états, prompts tels quels, grilles). Livrer `artifacts/kholleur/src.html` + `scripts/build-kholleur.mjs` → `artifacts/kholleur/index.html`, et dans l'appli un bouton « Khôlle » qui ouvre l'artifact avec `?m=&ch=&lacunes=`. Tests : machine à états avec un faux `claude.use` (JSON simulés), captures iPhone. Claude relit les prompts et publie l'artifact.
+## Fait par Claude le 25/12 (Adam : « fais le reste sans Codex »)
+- Lot 5 khôlleur v2 : `artifacts/kholleur/` + `scripts/build-kholleur.mjs` (relancer à chaque nouveau chapitre puis republier) → https://claude.ai/artifact/VrpBWwgrCnbcDyp56AUMJW. Test : `node tests/ui/kholleur.cjs`. L'appli copie un code `KH1:` (matière, chapitre, lacunes) : un artifact ne reçoit pas les paramètres d'URL.
+- Lot 4 bibliothèque : la recherche de l'onglet Chapitres existait déjà ; ajout du typage (auteurs, jurisprudences, chiffres, entreprises, vocabulaire), du vocabulaire langues, des actus « Garder » (store `gardees`).
+- Lot 6 journal v2 : l'ARTICLE de l'édition porte `auteur`, `accroche`, `vocab` (update.mjs) ; l'appli les affiche si présents (dès la prochaine édition).
+
+## À faire
+- Lot 7 simulateur de concours : attend les annales / anciens DS d'Adam.
+- Carte de révision : afficher « Ton erreur » et « À retenir » séparément.
 
 ## Décisions prises (ne pas rediscuter)
 - On garde la PWA statique (GitHub Pages, sans build). Pas de framework.

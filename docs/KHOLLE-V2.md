@@ -1,5 +1,7 @@
 # Khôlleur v2 — spécification pédagogique (Claude, 25/12/2026)
 
+Implémenté par Claude le 25/12 : `artifacts/kholleur/` → https://claude.ai/artifact/VrpBWwgrCnbcDyp56AUMJW (test : `node tests/ui/kholleur.cjs`).
+
 Remplace le « Colleur IA » (artifact claude.ai 2nWdgJTSBwQSmedyk3pmnK) qui pose des questions de cours une par une.
 Objectif : reproduire une vraie interrogation orale de CPGE ECT, pas un quiz parlé.
 **Les prompts ci-dessous sont la référence : Codex code l'interface et la machine à états, il ne réécrit pas les prompts.**
@@ -23,7 +25,7 @@ Objectif : reproduire une vraie interrogation orale de CPGE ECT, pas un quiz par
 - **Droit** — Support : situation juridique concrète (8–12 lignes, noms, dates, montants) avec une vraie difficulté de qualification, + une question de cours courte liée. Exposé : syllogisme (faits qualifiés → problème de droit → majeure en 2–3 règles courtes avec articles exacts → mineure → conclusion). Le khôlleur attaque : la qualification (« pourquoi commerçant et pas artisan ? »), l'article exact, l'exception, une variante des faits (« et si le contrat avait été oral ? »).
 - **Économie** — Support : intitulé type concours (« L'État doit-il soutenir la demande ? ») ; document chiffré seulement avec des chiffres réels de munitions.json. Exposé : problématique + plan en 2 parties annoncé, mécanismes, auteurs, un exemple chiffré. Attaque : un mécanisme (« déroule la chaîne de causalité »), un auteur contradictoire, un chiffre, un contre-exemple, une actu.
 - **Management** — Support : mini-cas construit uniquement à partir des exemples de munitions.json / fiches (aucun fait inventé sur une vraie entreprise ; sinon entreprise fictive assumée) + une question de gestion. Exposé : diagnostic puis réponse, chaque argument en TAC (théorisation avec auteur → application au cas → conclusion). Attaque : théorisation absente ou fausse, cohérence diagnostic → recommandation, objection stratégique (« et si le concurrent baisse ses prix ? »), limites de l'outil.
-- **Anglais / Espagnol** — Support : un article réel du journal (titre, source, date, résumé), échange entièrement dans la langue. Exposé : résumé (1 min) + problématique + commentaire structuré + ouverture. Attaque : opinion, culture du pays, reformulation d'un mot ou d'une tournure ; relève les fautes sans interrompre.
+- **Anglais / Espagnol** — Support : texte d'entraînement de 130–170 mots rédigé à partir d'une actualité réelle de munitions.json (phrase, source, date), sans fait ajouté, avec lien vers l'article d'origine, échange entièrement dans la langue. Exposé : résumé (1 min) + problématique + commentaire structuré + ouverture. Attaque : opinion, culture du pays, reformulation d'un mot ou d'une tournure ; relève les fautes sans interrompre.
 - **Maths** — Support : exercice du chapitre (style des polys), 2–3 questions progressives. Attaque : la justification (« quelle propriété ? »), une hypothèse oubliée, une question bonus plus dure si ça tient.
 
 ## Comportement adaptatif (cœur du système)
@@ -89,7 +91,7 @@ Au plus 3 progrès et 8 lacunes.
 
 ## Liens avec le reste d'ECT OS
 - `lacunes` du bilan → code bilan → `integrerBilan` (moteur.js) → carnet, carte SRS (dos = `correction`), « Maintenant ».
-- L'appli ouvre le khôlleur avec `?m=droit&ch=T1%20C3&lacunes=<notions séparées par |>` → étape « vérifier qu'il a progressé » du cycle des lacunes.
+- Un artifact ne reçoit ni paramètres d'URL ni hash complexe : le bouton « Passer une khôlle » de l'appli copie un code `KH1:<base64 {m, ch, lacunes}>` et ouvre la page ; l'élève colle le code → sujet ciblé sur ses lacunes (étape « vérifier qu'il a progressé »).
 - Historique local des khôlles (date, matière, note, grille) visible dans l'artifact.
 
 ## À intégrer dès qu'Adam les envoie

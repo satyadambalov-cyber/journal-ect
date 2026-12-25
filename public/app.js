@@ -442,6 +442,9 @@ function articleCard(a, rub) {
       <div class="block"><h4>Pourquoi c'est important</h4><p>${esc(a.contexte)}</p></div>
       <div class="block"><h4>Notions du programme</h4><div class="tags">${(a.notions || []).map((n) => `<span class="tag">${esc(n)}</span>`).join("")}</div></div>
       <div class="block"><h4>Dans ta copie</h4><p>${esc(a.copie)}</p></div>
+      ${a.auteur ? `<div class="block"><h4>Auteur ou règle à mobiliser</h4><p>${esc(a.auteur)}</p></div>` : ""}
+      ${a.accroche ? `<div class="block"><h4>Accroche prête à recopier</h4><p class="quote">${esc(a.accroche)}</p></div>` : ""}
+      ${Array.isArray(a.vocab) && a.vocab.length ? `<div class="block"><h4>Vocabulaire</h4><div class="vocab">${a.vocab.filter((v) => Array.isArray(v) && v[0]).map(([t, d]) => `<div><b>${esc(t)}</b><small>${esc(d || "")}</small></div>`).join("")}</div></div>` : ""}
       <div class="src">
         <a href="${esc(a.lien)}" target="_blank" rel="noopener">Lire sur ${esc(a.source)} ↗</a>
         <span><button class="read-btn" data-garder="${esc(a.lien)}" data-rub="${rub}">${store.get("gardees", {})[a.lien] ? "✓ Gardée" : "Garder"}</button>
@@ -1030,7 +1033,7 @@ function chapArticles(m, ch) {
   return state.bank.filter((a) => a.rub === m && (a.notions || []).some((n) => { const x = norm(n); return K.some((k) => x.includes(k) || (x.length > 4 && k.includes(x))); })).slice(0, 6);
 }
 const actuMini = (a) => `<div class="ch-act"><div class="d">${fmtDate(a.date, { day: "numeric", month: "short" })} · ${esc(a.source)}</div><b>${esc(a.titre)}</b>
-  <p>${esc(a.copie)}</p><a href="${esc(a.lien)}" target="_blank" rel="noopener">Lire l'article ↗</a></div>`;
+  <p>${esc(a.copie)}</p>${a.accroche ? `<p class="quote" style="font-size:15px">${esc(a.accroche)}</p>` : ""}<a href="${esc(a.lien)}" target="_blank" rel="noopener">Lire l'article ↗</a></div>`;
 
 // ---------- munitions : une ligne par jurisprudence, chiffre ou exemple, rattachée à son chapitre ----------
 const chapMun = (m, ch) => (state.mun?.[m] || []).filter((x) => x.ch === ch.k).sort((a, b) => (b.d || "").localeCompare(a.d || ""));
@@ -1667,7 +1670,7 @@ $("#view").addEventListener("click", (e) => {
     const u = el.dataset.garder, G = store.get("gardees", {});
     if (G[u]) delete G[u];
     else { const a = ACTU.flatMap((k) => (state.ed?.rubriques?.[k] || []).map((x) => ({ ...x, rub: k }))).concat(Array.isArray(state.bank) ? state.bank : []).find((x) => x.lien === u);
-      if (a) G[u] = { titre: a.titre, source: a.source, date: a.date, lien: a.lien, rub: a.rub || el.dataset.rub, resume: a.resume, copie: a.copie, notions: a.notions, gardee: today() }; }
+      if (a) G[u] = { titre: a.titre, source: a.source, date: a.date, lien: a.lien, rub: a.rub || el.dataset.rub, resume: a.resume, copie: a.copie, notions: a.notions, auteur: a.auteur, accroche: a.accroche, gardee: today() }; }
     store.set("gardees", G); return render();
   }
   if ((el = at("data-read"))) { const u = el.dataset.read; state.read[u] = !state.read[u]; store.set("read", state.read); return render(); }

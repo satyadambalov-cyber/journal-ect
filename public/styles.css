@@ -588,3 +588,20 @@ main { padding-inline:var(--gutter); max-width:720px }
 .ev { flex-wrap:wrap }
 .ev > div { min-width:110px; overflow-wrap:anywhere }
 .ev [data-del] { min-width:44px }
+
+/* Mémorisation — une seule question, puis la correction et les intervalles. */
+.memo { padding-block:24px; scroll-margin-top:calc(80px + env(safe-area-inset-top)); overflow-wrap:anywhere }
+.memo h3 { font:700 clamp(25px,4vw,36px)/1.25 var(--serif); letter-spacing:-.02em; margin:24px 0 16px; text-wrap:balance }
+.memo .discipline { margin-bottom:5px }
+.memo small, .memo footer, .memo > p { color:var(--muted) }
+.memo > p { margin:20px 0 14px; font-size:15px }
+.memo .go { margin-top:28px; max-width:100% }
+.memo .reponse { border-block:1px solid var(--line); padding-block:18px; margin-top:24px }
+.memo .reponse b { color:var(--accent); font-size:13px }
+.memo .reponse p { margin:8px 0 0; white-space:pre-line; line-height:1.55 }
+.memo footer { font-size:13px; margin-top:20px }
+.notations { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px }
+.notations button { min-height:66px; padding:9px 4px; background:transparent; border:1px solid var(--line); border-radius:var(--r); font-size:15px; font-weight:650 }
+.notations small { display:block; font-size:12px; font-weight:450; margin-top:4px }
+.notations button:is(:hover,:focus-visible) { background:var(--accent-soft); border-color:var(--accent); color:var(--accent) }
+@media (min-width:600px) { .notations { grid-template-columns:repeat(4,minmax(0,1fr)) } }

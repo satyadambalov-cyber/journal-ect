@@ -47,9 +47,19 @@ serveur.listen(0, "127.0.0.1", async () => {
       assert.equal((await lire("erreurs")).length, 1);
       await p.goto(url + "#bilan=invalide");
       await p.getByText(/Code bilan invalide/).waitFor();
+      // Une réponse ratée reste due aujourd’hui, même après rechargement.
+      await p.click(".go");
+      await p.click("[data-flip]");
+      assert.equal(await p.locator("[data-grade]").count(), 4);
+      await p.click('[data-grade="0"]');
+      const identifiant = "erreur:" + (await lire("erreurs"))[0].id;
+      const jour = await p.evaluate(() => new Date().toLocaleDateString("sv-SE"));
+      assert.equal((await lire("srs"))[identifiant].due, jour);
+      await p.reload({ waitUntil:"networkidle" });
       await p.click(".go");
       await p.click("[data-rel-show]");
       await p.click('[data-rel="1"]');
+      assert.equal((await lire("srs"))[identifiant], undefined);
       assert.deepEqual(await lire("lacunes"), {});
       await p.click('#tabs [data-tab="auj"]');
       const id = await p.evaluate(async () => {
@@ -84,6 +94,59 @@ serveur.listen(0, "127.0.0.1", async () => {
       await p.locator('[data-colq][data-v="ko"]').first().click();
       assert.ok(Object.values(await lire("lacunes")).some(l => l.sources.includes("colleur")));
 
+      await p.click("[data-chback]");
+      await p.click('[data-sub="chap:erreurs"]');
+      await p.locator("details:has(#er-err) summary").click();
+      await p.selectOption("#er-m", "droit");
+      await p.fill("#er-chap", bilan.ch);
+      await p.fill("#er-err", bilan.lacunes[0].notion);
+      await p.fill("#er-cor", bilan.lacunes[0].detail);
+      await p.click("#er-save");
+      const auto = "erreur:" + (await lire("erreurs"))[0].id;
+      assert.equal((await lire("srs"))[auto].due, jour);
+      await p.click("[data-revoir-dues]");
+      // Les erreurs du DS et du colleur peuvent précéder la nouvelle carte.
+      for (let i = 0; i < 2 && await p.locator(".memo h3").innerText() !== "Charge de la preuve"; i++) {
+        await p.click("[data-flip]");
+        await p.click('[data-grade="3"]');
+      }
+      assert.equal(await p.locator(".memo h3").innerText(), "Charge de la preuve");
+      await p.click("[data-flip]");
+      await p.evaluate(() => document.fonts.ready);
+      assert.equal(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+      if (process.env.CAPTURES) {
+        await p.waitForTimeout(250);
+        await p.screenshot({ scale:"css", path:path.join(process.env.CAPTURES, "revision-" + (mobile ? "iphone" : "1440") + (sombre ? "-sombre" : "-clair") + ".png") });
+      }
+      await p.click('[data-grade="2"]');
+      const echeance = (await lire("srs"))[auto].due;
+      assert.ok(echeance > jour);
+      await p.reload({ waitUntil:"networkidle" });
+      assert.equal((await lire("srs"))[auto].due, echeance);
+      // Avancer le calendrier local sans modifier les échéances enregistrées.
+      const semaine = await p.evaluate(() => {
+        const d = new Date();
+        d.setDate(d.getDate() + 7);
+        d.setHours(14, 0, 0, 0);
+        return d.getTime();
+      });
+      await p.clock.setFixedTime(new Date(semaine));
+      await p.reload({ waitUntil:"networkidle" });
+      await p.click('#tabs [data-tab="chap"]');
+      if (await p.locator("[data-chback]").count()) await p.click("[data-chback]");
+      await p.click("[data-revoir-dues]");
+      for (let i = 0; i < 5 && (await lire("srs"))[auto]; i++) {
+        await p.click("[data-flip]");
+        await p.click('[data-grade="2"]');
+      }
+      assert.equal((await lire("srs"))[auto], undefined);
+      assert.equal((await lire("erreurs"))[0].ok, true);
+      await p.click('#tabs [data-tab="chap"]');
+      await p.click('[data-sub="chap:revision"]');
+      await p.click('[data-fmat="maths"]');
+      assert.match(await p.locator(".memo .discipline").innerText(), /formule/i);
+      await p.click("[data-flip]");
+      assert.equal(await p.locator(".notations button").count(), 4);
       assert.deepEqual(erreurs, []);
       console.log("OK", p.viewportSize(), sombre ? "sombre" : "clair");
       await p.close();

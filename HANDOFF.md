@@ -1,15 +1,15 @@
 # HANDOFF — Claude ⇄ Codex
 
 ## En cours
-- [codex] Lot 2 sur codex/moteur, depuis main après fusion de la PR #28. Direction 1 validée par Adam.
-- Lien #bilan= ou Moi → Réglages → Importer un bilan. Le carnet centralise les points importés, les erreurs du colleur et les points saisis via « À revoir » sur une épreuve passée. Les notes identifiables par chapitre alimentent la maîtrise. Aucun seuil de note ajouté.
-- Le profil ect:lacunes est reconstruit depuis le carnet à chaque modification. Les entrées maîtrisées quittent les priorités. Les bilans restent dans ect:bilans pour éviter les doublons. Sauvegarde étendue aux bilans et au SRS. Ancien Leitner conservé, priorité aux états SRS existants.
-- Cache v36. Aucun changement de core. Correction UI du colleur pour conserver les questions dépliées à l’arrivée des articles.
-- Vérification avec npm test et node tests/ui/moteur.cjs (Playwright accessible, PW_CHANNEL=msedge pour Edge, CAPTURES=docs/moteur pour les PNG). Safari physique reste à vérifier.
+- [codex] Lot 3 sur codex/srs depuis main, après fusion du lot 2 (PR #29). Cache v37. Aucun changement de core ni des données pédagogiques.
+- « Maintenant » propose les cartes dues et la relecture ciblée. Le carnet et Chapitres → Outils donnent aussi accès aux cartes dues. « Réviser le cours » et le vocabulaire utilisent les quatre notes de core/srs.js et affichent les intervalles prévus.
+- Les sept formats sont déduits de la matière et du libellé des 336 cartes, sauf type explicite. À faire relire par Claude pour les cas ambigus. Les cartes du carnet sont des questions ouvertes tirées de la correction enregistrée, sans génération de contenu.
+- Une carte par lacune ouverte, due dès la saisie ou la rechute. Les étapes sont conservées lors de la synchronisation du carnet et dans la sauvegarde. Révéler la correction prépare la fiche. Le rappel sans aide sert d’exercice autoévalué. Raté relance le cycle, les trois autres notes comptent comme réussite. À partir de J+7 une réussite clôt la lacune et classe les entrées correspondantes comme maîtrisées.
+- Lot 2 conservé : import #bilan= ou Moi → Réglages, agenda, colleur, migration Leitner sans écraser un état SRS existant.
+- Tests : npm test et node tests/ui/moteur.cjs avec Playwright installé (PW_CHANNEL=msedge pour Edge, CAPTURES pour le dossier des PNG). Captures sous docs/srs. Safari physique reste à vérifier.
 
 ## À faire pour l'autre agent (Codex)
 Prendre les lots dans l’ordre, une branche et une PR par lot. Détails et critères dans docs/ROADMAP.md.
-3. **Lot 3 — Mémorisation** (`codex/srs`) : écran de révision sur `core/srs.js` (4 boutons, 7 types de cartes, cartes auto depuis erreurs). Relier le cycle fiche → exercice → vérification au profil, actuellement dérivé du carnet. Les deux boutons de révision existants utilisent déjà grade().
 4. **Lot 4 — Bibliothèque** (`codex/biblio`) : index unifié + recherche instantanée.
 
 ## Décisions prises (ne pas rediscuter)

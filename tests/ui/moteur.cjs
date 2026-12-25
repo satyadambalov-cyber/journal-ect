@@ -80,6 +80,7 @@ serveur.listen(0, "127.0.0.1", async () => {
       await p.reload({ waitUntil:"networkidle" });
       assert.equal((await lire("srs"))[id].reps, 3);
       await p.click('#tabs [data-tab="moi"]');
+      await p.click('[data-sub="moi:agenda"]');
       await p.fill("#ev-date", "2020-04-04");
       await p.click("#ev-add");
       p.once("dialog", d => d.accept("Point du DS"));

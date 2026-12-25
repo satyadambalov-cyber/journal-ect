@@ -11,6 +11,7 @@ export function profilDuCarnet(erreurs, jour) {
     profil = signalerLacune(profil, { m:e.m, ch, notion:e.erreur, detail:e.correction, source }, e.date || jour);
     profil[id].n += Math.max(0, (e.n || 1) - 1);
     profil[id].erreurId = e.id;
+    if (e.pourquoi) profil[id].pourquoi = e.pourquoi;
   }
   return profil;
 }

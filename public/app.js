@@ -1,6 +1,6 @@
 import { actualiserCarnet, cartesDuCarnet, formats, noterLacune, typeCarte } from "./memoire.js";
 import { integrerBilan, lireBilan } from "./moteur.js";
-import { avancerLacune, cleNotion, maitriseChapitre } from "./core/profil.js";
+import { avancerLacune, cleNotion, maitriseChapitre, COEF } from "./core/profil.js";
 import { depuisLeitner, file, grade, maitrise } from "./core/srs.js";
 import { quoiMaintenant } from "./core/priorite.js";
 // ============ Prépa ECT — application ============
@@ -31,7 +31,7 @@ const store = {
 const TABS = ["auj", "chap", "actu", "moi"];
 let state = {
   ed: null, tab: TABS.includes(store.get("tab")) ? store.get("tab") : ["reviser", "langues"].includes(store.get("tab")) ? "chap" : "auj",
-  sub: { actu: "jour", reviser: "kholle", chap: "", langues: "vocab", moi: "agenda", ...store.get("subs", {}) },
+  sub: { actu: "jour", reviser: "kholle", chap: "", langues: "vocab", moi: "tdb", ...store.get("subs", {}) },
   chapMat: store.get("chapMat", "eco"), chapOpen: null,
   answers: store.get("answers", {}),   // { "2026-11-11": { 0: 2, 1: 0 } }
   read: store.get("read", {}),
@@ -334,14 +334,11 @@ function cartesDues() {
 
 
 
-function maintenant() {
-  const lacunes = store.get("lacunes", {});
-  const agenda = store.get("agenda", []), bilans = store.get("bilans", []);
+// Maîtrise de chaque chapitre (moteur core/profil.js) : partagée par « Maintenant » et le tableau de bord.
+function chapitresMaitrise() {
+  const scores = store.get("colleur", {}), lacunes = store.get("lacunes", {}), agenda = store.get("agenda", []), bilans = store.get("bilans", []);
   const srs = store.get("srs", {}), cartes = deckPool("cours", "");
-  if (state.revisionDue) return flashUI(state.revisionDue, '<button class="read-btn" data-fin-dues>‹ Maintenant</button>');
-  if (!chapReady()) return loading("Préparation de ta séance…");
-  const minutes = state.dispo || 25, scores = store.get("colleur", {});
-  const chapitres = ["mgmt", "eco", "droit", "maths"].flatMap(m =>
+  return ["mgmt", "eco", "droit", "maths"].flatMap(m =>
     (state.fiches[m]?.chapters || []).map((c, i) => {
       const qs = chapQs(m, c);
       const correspond = nom => !!nom && [c.k, oralKey(c.k), c.title].some(t => norm(nom) === norm(t) || norm(nom).endsWith(" – " + norm(t)));
@@ -354,6 +351,16 @@ function maintenant() {
       });
       return { m, i, ch: c.k, titre: c.title, maitrise:niveau, oral: qs.length > 0 };
     }));
+}
+
+function maintenant() {
+  const lacunes = store.get("lacunes", {});
+  const agenda = store.get("agenda", []), bilans = store.get("bilans", []);
+  const srs = store.get("srs", {}), cartes = deckPool("cours", "");
+  if (state.revisionDue) return flashUI(state.revisionDue, '<button class="read-btn" data-fin-dues>‹ Maintenant</button>');
+  if (!chapReady()) return loading("Préparation de ta séance…");
+  const minutes = state.dispo || 25;
+  const chapitres = chapitresMaitrise();
   const echeances = agenda.map(e => ({ m:e.matiere, date:e.date, type:e.type }));
   const articles = ACTU.flatMap(k => state.ed?.rubriques?.[k] || []);
   const a = quoiMaintenant({ today: today(), minutes, chapitres, echeances, lacunes, srsDues:cartesDues().length,
@@ -566,7 +573,7 @@ function flashUI(deck, chips) {
     <div class="discipline" style="--c:${COUL_M(c.m)}">${esc(MATS_AG[c.m] || c.m)} · ${type}</div>
     <small>${c.src ? "Carnet d’erreurs · " : ""}${esc(c.ch)}</small>
     <h3>${esc(c.q)}</h3>
-    ${visible ? `<div class="reponse"><b>Réponse</b><p>${esc(c.r)}</p></div>
+    ${visible ? `${c.w ? `<div class="reponse"><b>Ton erreur</b><p>${esc(c.w)}</p></div>` : ""}<div class="reponse"><b>${c.src ? "À retenir" : "Réponse"}</b><p>${esc(c.r)}</p></div>
       <p>Comment as-tu répondu ?</p><div class="notations">${choix}</div>`
     : `<p>${c.src ? "Retrouve la correction sans regarder tes notes." : aide}</p>
       <button class="go" data-flip="${esc(c.id)}">Voir la réponse <span aria-hidden="true">→</span></button>`}
@@ -993,6 +1000,7 @@ function kholle() {
 // Khôlleur v2 (artifact claude.ai, abonnement). Un artifact ne reçoit pas les paramètres d'URL :
 // on copie un code KH1 (matière, chapitre, lacunes ouvertes) que la page lit quand on le colle.
 const KHOLLEUR = "https://claude.ai/artifact/VrpBWwgrCnbcDyp56AUMJW";
+const EPREUVE = "https://claude.ai/artifact/MKMxmSoE72i1vUr9FrWZwc"; // sujets originaux au format des DS, chrono, correction (copie tapée ou photo)
 function khLacunes(m) { return Object.values(store.get("lacunes", {})).filter((l) => l.m === m && l.etat !== "verifiee").sort((a, b) => b.n - a.n).map((l) => l.notion).slice(0, 5); }
 function codeKholle(m, ch) { return "KH1:" + btoa(unescape(encodeURIComponent(JSON.stringify({ m, ch, lacunes: khLacunes(m) })))); }
 function khStart() {
@@ -1183,6 +1191,7 @@ function chapHome() {
     <button class="chip" data-sub="chap:erreurs">📒 Carnet d'erreurs${E ? ` <small>${E}</small>` : ""}</button>
     ${state.mun?.[m]?.length ? `<button class="chip" data-sub="chap:mun">🎯 Munitions <small>${state.mun[m].length}</small></button>` : ""}
     ${m !== "maths" ? `<button class="chip" data-sub="chap:theo">${m === "droit" ? "Toutes les majeures" : "Toutes les théorisations"}</button>` : ""}
+    <a class="chip" href="${EPREUVE}" target="_blank" rel="noopener">Épreuve blanche chronométrée</a>
     <button class="chip" data-sub="chap:gardees">Actus gardées · ${Object.keys(store.get("gardees", {})).length}</button>
     <button class="chip" data-goto="actu:exemples">Tous les articles</button></div>`;
 }
@@ -1435,17 +1444,59 @@ function stats() {
 }
 
 function reglages() {
-  return title("Date des écrits") + `<p class="lead">Sert au compte à rebours de l'accueil.</p>
+  return title("Objectif aux écrits") + `<p class="lead">Moyenne pondérée visée (ESCP : vise 14 et plus).</p>
+    <input id="objectif" type="number" inputmode="decimal" min="8" max="20" step="0.5" class="search" value="${store.get("objectif", 14)}">
+    ${title("Date des écrits")}<p class="lead">Sert au compte à rebours de l'accueil.</p>
     <input id="concours" type="date" class="search" value="${store.get("concours", "2028-04-12")}">
     ${title("Sauvegarde")}<p class="lead">Ta progression est enregistrée sur ce téléphone. Exporte-la de temps en temps et garde-la dans une note.</p>
     <p><button class="read-btn" data-import-bilan>Importer un bilan</button> <button class="read-btn" id="export">Exporter</button> <button class="read-btn" id="import">Importer</button></p>`;
 }
 
+// Tableau de bord : où j'en suis, en une page. Pas de mosaïque : des chiffres, des barres fines, des listes.
+function tableau() {
+  if (!chapReady()) return loading();
+  const agenda = store.get("agenda", []), bilans = store.get("bilans", []), lacunes = Object.values(store.get("lacunes", {}));
+  const objectif = +store.get("objectif", 14), chaps = chapitresMaitrise();
+  const notesDe = (m) => [...agenda.filter((e) => e.matiere === m && Number.isFinite(e.note)).map((e) => e.note), ...bilans.filter((b) => b.m === m && Number.isFinite(b.note)).map((b) => b.note)];
+  const moy = (l) => (l.length ? l.reduce((a, b) => a + b, 0) / l.length : null);
+  const MATS = ["mgmt", "eco", "droit", "maths", "en", "es", "cg"];
+  const lignes = MATS.map((m) => {
+    const notes = notesDe(m), cs = chaps.filter((c) => c.m === m), vus = cs.filter((c) => c.maitrise != null);
+    return { m, moy: moy(notes), n: notes.length, coef: COEF[m], maitrise: vus.length ? moy(vus.map((c) => c.maitrise)) : null, faibles: cs.filter((c) => c.maitrise == null || c.maitrise < 0.5).length, total: cs.length };
+  });
+  const notees = lignes.filter((l) => l.moy != null), poids = notees.reduce((a, l) => a + l.coef, 0);
+  const moyEcoles = poids ? notees.reduce((a, l) => a + l.moy * l.coef, 0) / poids : null;
+  const f = (x) => x == null ? "–" : x.toFixed(1).replace(".", ",");
+  const ech = [...agenda.filter((e) => e.date >= today()).map((e) => ({ date: e.date, t: `${e.type} · ${MATS_AG[e.matiere] || ""}${e.titre ? " · " + e.titre : ""}` })),
+    ...prochains(21, (e) => e.type === "kholle").map((e) => ({ date: e.date, t: `Khôlle · ${e.m}` }))].sort((a, b) => a.date.localeCompare(b.date)).slice(0, 6);
+  const faibles = chaps.filter((c) => c.maitrise == null || c.maitrise < 0.5).sort((a, b) => (COEF[b.m] * (1 - (b.maitrise ?? 0.3))) - (COEF[a.m] * (1 - (a.maitrise ?? 0.3)))).slice(0, 6);
+  const recur = lacunes.filter((l) => l.etat !== "verifiee").sort((a, b) => b.n - a.n).slice(0, 5);
+  const srs = store.get("srs", {}), revues = Object.keys(srs).length, solides = Object.values(srs).filter((x) => x.int >= 21).length;
+  const ETAT = { detectee: "à reprendre", fiche: "fiche créée", exercee: "à vérifier à J+7" };
+  return `<section class="tdb">
+    <div class="tdb-hero"><div><div class="kicker">Moyenne pondérée écoles</div><div class="tdb-big">${f(moyEcoles)}<small>/20</small></div></div>
+      <div class="tdb-obj"><span>Objectif</span><b>${f(objectif)}</b><span>${moyEcoles == null ? "Entre tes notes dans l'agenda" : moyEcoles >= objectif ? "Au-dessus : garde le rythme" : `Il manque ${f(objectif - moyEcoles)} pt`}</span></div></div>
+    <p class="lead">Pondérée par les coefficients moyens des écoles du top 10 ECT (management 6,7 · éco-droit 5,7 · maths 5,6…), sur tes notes de DS, de khôlles et de bilans.</p>
+    ${title("Par matière", "moyenne · maîtrise")}
+    <div class="tdb-rows">${lignes.filter((l) => l.total || l.n).map((l) => `<div class="tdb-row" style="--c:${COUL_M(l.m)}">
+      <div class="tdb-name"><b>${MATS_AG[l.m]}</b><small>coef ${l.m === "eco" || l.m === "droit" ? "5,7 (éco-droit)" : String(l.coef).replace(".", ",")}${l.total ? ` · ${l.total - l.faibles}/${l.total} chapitres solides` : ""}</small></div>
+      <div class="tdb-bar" title="Maîtrise"><i style="width:${Math.round((l.maitrise ?? 0) * 100)}%"></i></div>
+      <div class="tdb-num">${f(l.moy)}<small>${l.maitrise == null ? "maîtrise –" : "maîtrise " + Math.round(l.maitrise * 100) + " %"}</small></div></div>`).join("")}</div>
+    ${title("Prochaines échéances")}${ech.map((e) => `<div class="tdb-li"><span>${esc(e.t)}</span><small>${quand(e.date)}</small></div>`).join("") || `<p class="lead">Rien dans les trois semaines. Ajoute tes DS dans l'agenda.</p>`}
+    ${title("Chapitres à reprendre", "par impact")}${faibles.map((c) => `<a href="#" class="tdb-li" data-goto="chap:page:${c.m}.${c.i}"><span><b style="color:${COUL_M(c.m)}">${MATS_AG[c.m]}</b> ${esc(c.ch)} · ${esc(c.titre)}</span><small>${c.maitrise == null ? "jamais travaillé" : Math.round(c.maitrise * 100) + " %"}</small></a>`).join("") || `<p class="lead">Tous tes chapitres tiennent.</p>`}
+    ${title("Erreurs récurrentes", `${lacunes.filter((l) => l.etat !== "verifiee").length} ouvertes`)}${recur.map((l) => `<div class="tdb-li"><span><b style="color:${COUL_M(l.m)}">${MATS_AG[l.m] || l.m}</b> ${esc(l.notion)}</span><small>${l.n > 1 ? `${l.n} fois · ` : ""}${ETAT[l.etat] || ""}</small></div>`).join("") || `<p class="lead">Aucune lacune ouverte.</p>`}
+    ${title("Travail")}
+    <div class="tdb-stats"><div><b>${serieJours()}</b><span>jours d'affilée</span></div><div><b>${cartesDues().length}</b><span>cartes dues</span></div><div><b>${solides}/${revues}</b><span>cartes solides</span></div><div><b>${bilans.filter((b) => b.outil === "kholle").length}</b><span>khôlles IA</span></div><div><b>${lacunes.filter((l) => l.etat === "verifiee").length}</b><span>lacunes vérifiées</span></div></div>
+    <p class="lead" style="margin-top:14px">Classement : l'appli n'a pas accès à Pronote. Note ton rang dans le titre d'un DS de l'agenda si tu veux le suivre.</p>
+  </section>` + stats();
+}
+
 function moi() {
+  if (!["tdb", "agenda", "reglages"].includes(state.sub.moi)) state.sub.moi = "tdb"; // l'ancien onglet « Statistiques » est dans le tableau de bord
   const s = state.sub.moi;
   if (!Array.isArray(state.cards)) loadCards();
-  return subtabs("moi", { agenda: "Agenda et notes", stats: "Statistiques", reglages: "Réglages" }) +
-    (s === "stats" ? stats() : s === "reglages" ? reglages() : agenda());
+  return subtabs("moi", { tdb: "Tableau de bord", agenda: "Agenda et notes", reglages: "Réglages" }) +
+    (s === "reglages" ? reglages() : s === "agenda" ? agenda() : tableau());
 }
 
 // =====================================================================
@@ -1696,7 +1747,7 @@ $("#view").addEventListener("click", (e) => {
 
   if (t.id === "export") {
     const data = {};
-    for (const k of ["answers", "stats", "history", "read", "leitner", "srs", "lacunes", "bilans", "newDay", "agenda", "actif", "vus", "pieges", "concours", "qcmHist", ...Object.keys(QCMS).map((k) => `qcm:${k}`), "erreurs", "todo", "kholleHist", "relu", "jeuRec", "coursMat", "coursRev", "droitVue", "lang", "colleur", "chapMat"]) data[k] = store.get(k, null);
+    for (const k of ["answers", "stats", "history", "read", "leitner", "srs", "lacunes", "bilans", "newDay", "agenda", "actif", "vus", "pieges", "concours", "objectif", "gardees", "qcmHist", ...Object.keys(QCMS).map((k) => `qcm:${k}`), "erreurs", "todo", "kholleHist", "relu", "jeuRec", "coursMat", "coursRev", "droitVue", "lang", "colleur", "chapMat"]) data[k] = store.get(k, null);
     for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith("ect:trous:")) data[k.slice(4)] = store.get(k.slice(4)); }
     const txt = JSON.stringify(data);
     navigator.clipboard?.writeText(txt).then(() => alert("Progression copiée. Colle-la dans une note pour la sauvegarder."), () => prompt("Copie ce texte :", txt));
@@ -1721,6 +1772,7 @@ $("#view").addEventListener("change", (e) => {
     if (x) { const v = t.value === "" ? undefined : Math.max(0, Math.min(20, +t.value)); if (v === undefined) delete x.note; else x.note = v; store.set("agenda", ev); }
   }
   if (t.id === "concours" && t.value) store.set("concours", t.value);
+  if (t.id === "objectif" && t.value) store.set("objectif", Math.max(8, Math.min(20, +t.value)));
 });
 
 $("#view").addEventListener("input", (e) => {

@@ -29,7 +29,9 @@ for (const lg of ["en", "es"]) art[lg] = (mun.langues?.[lg] || []).flatMap((th) 
   .filter((e) => e.r && e.d && e.src).sort((a, b) => b.d.localeCompare(a.d)).slice(0, 40);
 const data = { maj: new Date().toISOString().slice(0, 10), mats, mun: { droit: mun.droit, eco: mun.eco, mgmt: mun.mgmt }, art };
 
-const src = readFileSync(new URL("../artifacts/kholleur/src.html", import.meta.url), "utf8");
 const json = JSON.stringify(data).replace(/</g, "\\u003c");
-writeFileSync(new URL("../artifacts/kholleur/index.html", import.meta.url), src.replace("/*__DATA__*/null", json));
-console.log("kholleur : " + Math.round(json.length / 1024) + " Ko de cours embarqués");
+for (const nom of ["kholleur", "epreuve"]) { // khôlleur v2 + épreuve blanche : même cours embarqué
+  const src = readFileSync(new URL(`../artifacts/${nom}/src.html`, import.meta.url), "utf8");
+  writeFileSync(new URL(`../artifacts/${nom}/index.html`, import.meta.url), src.replace("/*__DATA__*/null", json));
+}
+console.log("kholleur + epreuve : " + Math.round(json.length / 1024) + " Ko de cours embarqués");

@@ -27,7 +27,7 @@ export const idCarte = l => "erreur:" + l.erreurId;
 
 export function cartesDuCarnet(profil) {
   return Object.values(profil).filter(l => l.etat !== "verifiee").map(l => ({
-    id:idCarte(l), m:l.m, ch:l.ch || "Carnet d’erreurs", q:l.notion, r:l.detail,
+    id:idCarte(l), m:l.m, ch:l.ch || "Carnet d’erreurs", q:l.notion, r:l.detail, ...(l.pourquoi ? { w:l.pourquoi } : {}),
     src:l.id, type:"ouverte"
   }));
 }

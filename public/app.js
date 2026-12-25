@@ -1000,6 +1000,7 @@ function kholle() {
 // Khôlleur v2 (artifact claude.ai, abonnement). Un artifact ne reçoit pas les paramètres d'URL :
 // on copie un code KH1 (matière, chapitre, lacunes ouvertes) que la page lit quand on le colle.
 const KHOLLEUR = "https://claude.ai/artifact/VrpBWwgrCnbcDyp56AUMJW";
+const EPREUVE = "https://claude.ai/artifact/MKMxmSoE72i1vUr9FrWZwc"; // sujets originaux au format des DS, chrono, correction (copie tapée ou photo)
 function khLacunes(m) { return Object.values(store.get("lacunes", {})).filter((l) => l.m === m && l.etat !== "verifiee").sort((a, b) => b.n - a.n).map((l) => l.notion).slice(0, 5); }
 function codeKholle(m, ch) { return "KH1:" + btoa(unescape(encodeURIComponent(JSON.stringify({ m, ch, lacunes: khLacunes(m) })))); }
 function khStart() {
@@ -1190,6 +1191,7 @@ function chapHome() {
     <button class="chip" data-sub="chap:erreurs">📒 Carnet d'erreurs${E ? ` <small>${E}</small>` : ""}</button>
     ${state.mun?.[m]?.length ? `<button class="chip" data-sub="chap:mun">🎯 Munitions <small>${state.mun[m].length}</small></button>` : ""}
     ${m !== "maths" ? `<button class="chip" data-sub="chap:theo">${m === "droit" ? "Toutes les majeures" : "Toutes les théorisations"}</button>` : ""}
+    <a class="chip" href="${EPREUVE}" target="_blank" rel="noopener">Épreuve blanche chronométrée</a>
     <button class="chip" data-sub="chap:gardees">Actus gardées · ${Object.keys(store.get("gardees", {})).length}</button>
     <button class="chip" data-goto="actu:exemples">Tous les articles</button></div>`;
 }

@@ -18,9 +18,11 @@
 - Lot 4 bibliothèque : la recherche de l'onglet Chapitres existait déjà ; ajout du typage (auteurs, jurisprudences, chiffres, entreprises, vocabulaire), du vocabulaire langues, des actus « Garder » (store `gardees`).
 - Lot 6 journal v2 : l'ARTICLE de l'édition porte `auteur`, `accroche`, `vocab` (update.mjs) ; l'appli les affiche si présents (dès la prochaine édition).
 
+- Tableau de bord (Moi → Tableau de bord) : moyenne pondérée écoles vs objectif, matières, échéances, chapitres à reprendre, erreurs récurrentes, travail. `chapitresMaitrise()` partagé avec « Maintenant ».
+- Lot 7 v1 épreuve blanche : `artifacts/epreuve/` → https://claude.ai/artifact/MKMxmSoE72i1vUr9FrWZwc (formats calqués sur le DS1 droit-éco de Mme Bonval et le DS2 de maths ; correction sur copie tapée ou photos, `sample` avec images). Test : `node tests/ui/epreuve.cjs`. `scripts/build-kholleur.mjs` construit les deux pages.
+
 ## À faire
-- Lot 7 simulateur de concours : attend les annales / anciens DS d'Adam.
-- Carte de révision : afficher « Ton erreur » et « À retenir » séparément.
+- Épreuve blanche : intégrer de vraies annales du concours dès qu'Adam les envoie (formats écrits BCE/Ecricome).
 
 ## Décisions prises (ne pas rediscuter)
 - On garde la PWA statique (GitHub Pages, sans build). Pas de framework.

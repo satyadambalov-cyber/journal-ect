@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Épreuve blanche ECT</title>
+<meta name="claude:search" content="Simulateur de devoir surveillé et d'épreuve de concours pour la prépa ECT : droit-économie, mathématiques, étude de cas de management. Génère un sujet original au format des vrais DS, lance un chrono, puis corrige la copie tapée ou photographiée avec une note sur 20, les erreurs de méthode et des exercices ciblés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<style>
+/* Même identité que l'appli ECT OS : « cahier de concours », papier chaud, encre profonde, une couleur d'accent. */
+:root {
+  --bg:#faf7ef; --surface:#fffdf8; --fill:#efece3; --ink:#192829; --muted:#586564; --line:#d7d6ca;
+  --accent:#00665c; --accent-soft:#e1eee8; --good:#27714b; --mid:#9a6512; --bad:#ae372b;
+  --eco:#b47b23; --droit:#7164ad; --mgmt:#b35546; --maths:#3973a8; --en:#567d52; --es:#a3523a;
+  --serif:"Libre Caslon Text", Georgia, serif; --sans:Inter, system-ui, sans-serif; color-scheme:light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) {
+  --bg:#121c20; --surface:#19272b; --fill:#213338; --ink:#f3efe3; --muted:#afbfbe; --line:#34464a;
+  --accent:#83d6be; --accent-soft:#193a35; --good:#76d5a5; --mid:#e8b665; --bad:#ff9386;
+  --eco:#e0b56d; --droit:#b8adf1; --mgmt:#ec9484; --maths:#8dbbeb; --en:#aacd94; --es:#f0a58c; color-scheme:dark;
+} }
+:root[data-theme=dark] {
+  --bg:#121c20; --surface:#19272b; --fill:#213338; --ink:#f3efe3; --muted:#afbfbe; --line:#34464a;
+  --accent:#83d6be; --accent-soft:#193a35; --good:#76d5a5; --mid:#e8b665; --bad:#ff9386;
+  --eco:#e0b56d; --droit:#b8adf1; --mgmt:#ec9484; --maths:#8dbbeb; --en:#aacd94; --es:#f0a58c; color-scheme:dark;}
+
+* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.5 var(--sans); letter-spacing:-.01em; -webkit-font-smoothing:antialiased; font-variant-numeric:tabular-nums; }
+button, textarea { font:inherit; color:inherit; }
+button { cursor:pointer; transition:transform .16s ease, background .16s ease; }
+button:active:not(:disabled) { transform:scale(.97); }
+button:disabled { opacity:.45; cursor:default; }
+:focus-visible { outline:3px solid color-mix(in srgb, var(--accent) 45%, transparent); outline-offset:2px; }
+a { color:var(--accent); }
+.wrap { max-width:640px; margin:0 auto; padding:calc(env(safe-area-inset-top) + 18px) max(18px, env(safe-area-inset-right)) calc(env(safe-area-inset-bottom) + 40px) max(18px, env(safe-area-inset-left)); }
+header { display:flex; justify-content:space-between; align-items:flex-end; gap:12px; border-bottom:1px solid var(--ink); padding-bottom:10px; margin-bottom:18px; }
+h1 { font:700 30px/1.05 var(--serif); letter-spacing:-.03em; margin:0; }
+h1 em { font-style:normal; color:var(--accent); }
+h2 { font:700 23px/1.2 var(--serif); letter-spacing:-.02em; margin:0 0 6px; }
+.kicker { font:600 12px/1.2 var(--sans); text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+.phase { font:600 12px var(--sans); color:var(--muted); text-align:right; }
+.steps { display:flex; gap:4px; margin-top:6px; } .steps i { width:18px; height:3px; border-radius:2px; background:var(--line); } .steps i.on { background:var(--accent); }
+section { animation:in .22s ease both; } @keyframes in { from { opacity:0; transform:translateY(4px); } to { opacity:1; transform:none; } }
+@media (prefers-reduced-motion: reduce) { section { animation:none; } button { transition:none; } }
+.label { font:600 13px var(--sans); color:var(--muted); margin:22px 0 8px; }
+.seg { display:flex; flex-wrap:wrap; gap:8px; }
+.seg button { border:1px solid var(--line); background:transparent; border-radius:10px; padding:9px 13px; font-size:15px; font-weight:500; min-height:44px; }
+.seg button[aria-pressed="true"] { border-color:var(--c, var(--accent)); background:color-mix(in srgb, var(--c, var(--accent)) 12%, transparent); color:var(--ink); }
+.seg button .dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--c); margin-right:7px; vertical-align:1px; }
+.btn { display:flex; justify-content:space-between; align-items:center; width:100%; border:0; border-radius:12px; padding:15px 18px; min-height:52px; font-weight:600; font-size:17px; background:var(--accent); color:var(--bg); margin-top:22px; }
+.btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); justify-content:center; }
+.row { display:flex; gap:10px; } .row > * { flex:1; }
+.lead { color:var(--muted); font-size:15px; margin:4px 0 0; }
+.support { font:400 17px/1.6 var(--serif); white-space:pre-wrap; border-left:3px solid var(--c, var(--accent)); padding:4px 0 4px 14px; margin:16px 0; }
+.consigne { font-weight:600; margin:0 0 4px; }
+.src { font-size:14px; color:var(--muted); }
+.timer { font:700 56px/1 var(--serif); letter-spacing:-.03em; text-align:center; margin:18px 0 4px; }
+.timer.over { color:var(--bad); }
+.hint { text-align:center; color:var(--muted); font-size:14px; }
+textarea { width:100%; min-height:140px; border:1px solid var(--line); border-radius:12px; background:var(--surface); padding:12px 14px; font-size:16px; line-height:1.5; resize:vertical; }
+.answer { display:flex; gap:8px; align-items:flex-end; margin-top:12px; }
+.answer textarea { min-height:90px; }
+.mic { flex:none; width:52px; height:52px; border-radius:50%; border:1px solid var(--line); background:var(--surface); display:grid; place-items:center; }
+.mic svg { width:22px; height:22px; } .mic[aria-pressed="true"] { background:var(--bad); color:#fff; border-color:var(--bad); }
+.log { display:flex; flex-direction:column; gap:14px; margin:14px 0; }
+.msg { line-height:1.5; } .msg b { display:block; font:600 12px var(--sans); text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin-bottom:2px; }
+.msg.col p { margin:0; font:400 18px/1.5 var(--serif); }
+.msg.me p { margin:0; color:var(--muted); font-size:15px; }
+.thinking { color:var(--muted); font-style:italic; }
+.note { font:700 64px/1 var(--serif); letter-spacing:-.04em; } .note small { font:500 18px var(--sans); color:var(--muted); letter-spacing:0; }
+.verdict { font:400 18px/1.5 var(--serif); margin:10px 0 0; }
+table { width:100%; border-collapse:collapse; margin-top:8px; font-size:15px; }
+td { padding:10px 0; border-bottom:1px solid var(--line); vertical-align:top; } td:last-child { text-align:right; white-space:nowrap; padding-left:12px; font-weight:600; }
+td small { display:block; color:var(--muted); font-size:13px; margin-top:2px; }
+ul.clean { list-style:none; padding:0; margin:0; } ul.clean li { padding:10px 0; border-bottom:1px solid var(--line); }
+ul.clean li small { display:block; color:var(--muted); font-size:14px; margin-top:2px; }
+.key { border-left:3px solid var(--accent); padding:4px 0 4px 14px; font:400 17px/1.5 var(--serif); }
+.notice { background:var(--accent-soft); border-radius:12px; padding:12px 14px; font-size:15px; margin-bottom:16px; }
+.hist td:first-child { color:var(--muted); }
+.switch { display:flex; align-items:center; gap:10px; font-size:15px; margin-top:18px; }
+.switch input { width:20px; height:20px; accent-color:var(--accent); }
+</style><style>input[type=file]{font-size:15px;margin:4px 0 8px}.tex .katex{font-size:1.05em}</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><div class="kicker">ECT OS</div><h1>Épreuve <em>blanche</em></h1></div>
+    <div class="phase" id="phase"></div>
+  </header>
+  <div class="notice" id="notice" hidden></div>
+  <main id="app"></main>
+</div>
+<script>
+"use strict";
+{
+const DATA = /*__DATA__*/null;
+const APPLI = "https://satyadambalov-cyber.github.io/journal-ect/";
+// Formats calqués sur les vrais devoirs d'Adam (DS n°1 droit-éco de Mme Bonval, DS n°2 de maths du lycée)
+// et sur l'étude de cas de management du concours. Version courte = même structure, réduite.
+const EPR = {
+  "droit-eco": { n: "Droit-économie", c: "var(--droit)", mats: ["eco", "droit"], h: 180, court: 60,
+    format: `Format exact du DS de droit-économie de l'élève (3 h) : sujet en deux parties.
+ÉCONOMIE (50 % de la note) — « Questions de compréhension et de réflexion » : 4 questions formulées avec un verbe de consigne (Déterminez, Expliquez, Exposez plusieurs arguments, Montrez que…). Ce ne sont pas des QRA : réponse structurée (définitions, argument, explication, exemple), sans plan.
+DROIT (50 % de la note) — « Mise en situation juridique » : un cas pratique de 10 à 15 lignes (personnage, entreprise, région, dates, chiffres), puis 3 questions successives qui enrichissent les faits ; chaque question se traite avec la méthodologie du syllogisme.
+Version courte (1 h) : 2 questions d'économie + le cas pratique avec 1 question.`,
+    bareme: "économie 10 points (2,5 par question ; 1,25 en version courte) ; droit 10 points répartis entre les questions. Syllogisme : qualification, problème de droit, majeure exacte, mineure, conclusion." },
+  maths: { n: "Mathématiques", c: "var(--maths)", mats: ["maths"], h: 240, court: 60,
+    format: `Format du DS de maths du lycée de l'élève (4 h, sur 50 points ramenés sur 20) : partie 1 « Applications directes et méthodes » (2 à 3 exercices courts : calculs à simplifier, égalités à montrer pour tout n, résolution), partie 2 un ou deux problèmes en questions enchaînées où chaque question s'appuie sur la précédente (suites, sommes, récurrence, probabilités, fonctions selon les chapitres). Barème indiqué entre crochets à chaque exercice. Écris les formules en LaTeX entre $…$.
+Version courte (1 h, sur 20) : 1 exercice d'application + 1 problème court enchaîné.`,
+    bareme: "barème entre crochets ; la rédaction compte : phrase d'introduction et de conclusion, propriété nommée, hypothèses vérifiées, résultat encadré." },
+  mgmt: { n: "Management", c: "var(--mgmt)", mats: ["mgmt"], h: 180, court: 60,
+    format: `Étude de cas de management (3 h) : une entreprise FICTIVE présentée en 3 documents courts (présentation et historique, données chiffrées en tableau texte, extrait d'interview ou de presse), puis 5 questions de difficulté croissante (diagnostic externe, diagnostic interne, choix stratégique, modalité de croissance, recommandation argumentée). Chaque réponse attendue en TAC : théorisation avec auteur, application au cas, conclusion. Les chiffres sont fictifs, c'est assumé.
+Version courte (1 h) : 2 documents et 2 questions.`,
+    bareme: "points indiqués par question, total 20 ; une théorisation absente plafonne la question à la moitié des points." },
+};
+const PHASES = ["choix", "sujet", "compo", "correction"];
+const ls = { get(k, d) { try { return JSON.parse(localStorage.getItem("epr:" + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem("epr:" + k, JSON.stringify(v)); } catch {} } };
+const neuf = () => ({ phase: "choix", e: ls.get("e", "droit-eco"), chs: [], court: true, sujet: null, debut: 0, fin: 0, rep: {}, corr: null, busy: false });
+let S = Object.assign(neuf(), ls.get("s", {})); S.busy = false;
+const save = () => ls.set("s", S);
+let photos = []; // Blobs de la copie manuscrite (non sauvegardés)
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const norm = (s) => String(s).toLowerCase().replace(/[·\s]+/g, "");
+const fmt = (ms) => { const s = Math.max(0, Math.round(Math.abs(ms) / 1000)); return `${ms < 0 ? "+" : ""}${Math.floor(s / 3600) ? Math.floor(s / 3600) + ":" : ""}${String(Math.floor(s / 60) % 60).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`; };
+const chapitres = (m) => DATA?.mats?.[m] || [];
+
+let sample = null, images = false;
+const MSG = { absent: "Cette page ne marche que dans claude.ai, connecté à ton compte.", not_granted: "Tu as refusé que la page utilise Claude. Recharge et accepte.", rate_limited: "Trop de demandes. Attends une minute.", usage_limit: "Limite Claude atteinte pour l'instant. Ta copie est sauvegardée : reprends plus tard." };
+function notice(code) { const n = document.getElementById("notice"); n.textContent = code ? (MSG[code] || "Claude n'a pas répondu. Rien n'est perdu : réessaie.") : ""; n.hidden = !code; }
+async function demander(prompt, valide, opts = {}) {
+  if (!sample) { notice("absent"); throw new Error("absent"); }
+  for (let i = 0; i < 2; i++) {
+    try { const r = await sample.json(prompt, { cache: false, modelTier: "complex", ...opts }); if (valide(r)) { notice(null); return r; } }
+    catch (e) { if (e?.code && e.code !== "parse_error") { notice(e.code); throw e; } }
+  }
+  notice("erreur"); throw new Error("invalide");
+}
+
+function extrait() {
+  const E = EPR[S.e];
+  return E.mats.map((m) => {
+    const cs = chapitres(m), sel = cs.filter((c) => S.chs.includes(m + "|" + c.k));
+    return (sel.length ? sel : cs.slice(-3)).map((c) => `[${m} ${c.k} — ${c.t}]\n${c.x}`).join("\n\n");
+  }).join("\n\n");
+}
+function promptSujet() {
+  const E = EPR[S.e];
+  return `Tu es professeur en CPGE ECT 1re année (lycée exigeant, élèves visant emlyon–ESCP). Rédige un sujet ORIGINAL de ${E.n}, version ${S.court ? "courte (1 h)" : "complète"}.
+${E.format}
+Barème : ${E.bareme}
+Cours de l'élève (seule source des notions attendues ; aucun article, arrêt, auteur ou chiffre réel hors de ce cours) :
+${extrait()}
+Exigence : niveau DS/concours, pas exercice scolaire. Chaque question doit obliger à articuler plusieurs notions ; au moins une difficulté réelle (qualification discutable, mécanisme à double effet, question enchaînée qui dépend de la précédente).
+Réponds en JSON : {"titre":"…","duree_min":nombre,"consignes":"consignes générales","parties":[{"titre":"…","texte":"énoncé commun, documents ou cas (peut être vide)","questions":[{"num":"1","enonce":"…","points":nombre}]}],"corrige":[{"num":"1","attendus":["éléments qui rapportent les points"],"pieges":["erreurs fréquentes"]}]}`;
+}
+function promptCorrection() {
+  const E = EPR[S.e], j = S.sujet;
+  const qs = j.parties.flatMap((p) => p.questions.map((q) => `Q${q.num} (${q.points} pts) : ${q.enonce}\nRÉPONSE DE L'ÉLÈVE : ${S.rep[q.num]?.trim() || (photos.length ? "(voir les photos de la copie)" : "(pas de réponse)")}`)).join("\n\n");
+  return `Tu corriges une copie de CPGE ECT 1re année comme un correcteur de concours exigeant mais juste (une copie moyenne tourne autour de 10). ${E.n}.
+Sujet : ${j.titre}. ${j.consignes}
+${j.parties.map((p) => p.titre + (p.texte ? " — " + p.texte : "")).join("\n")}
+Barème : ${E.bareme}
+Corrigé interne : ${JSON.stringify(j.corrige)}
+${photos.length ? "La copie manuscrite est jointe en photos : lis-la attentivement (elle prime sur les champs texte vides).\n" : ""}${qs}
+Note chaque question selon son barème, puis ramène sur 20. Sois précis : cite ce que l'élève a écrit. Distingue les erreurs de méthode (structure, syllogisme, théorisation, rédaction mathématique) des lacunes de connaissances.
+Réponds en JSON : {"note20":nombre (au demi-point),"verdict":"2 phrases franches","questions":[{"num":"1","points":nombre,"sur":nombre,"commentaire":"ce qui va et ne va pas","attendu":"ce qu'il fallait écrire, en bref"}],"methode":["erreurs de méthode, max 4"],"lacunes":[{"m":"${E.mats.join('"|"')}","notion":"…","ch":"chapitre","detail":"ce que l'élève a écrit ou omis","correction":"ce qu'il faut savoir, comme en copie"}],"exos":[{"enonce":"exercice ciblé sur une lacune, niveau DS","objectif":"ce qu'il entraîne"}]}
+Au plus 8 lacunes et 3 exercices.`;
+}
+const okSujet = (r) => r && Array.isArray(r.parties) && r.parties.some((p) => Array.isArray(p.questions) && p.questions.length);
+const okCorr = (r) => r && Number.isFinite(Number(r.note20)) && Array.isArray(r.questions);
+
+async function tirer() { S.busy = true; render(); try { S.sujet = await demander(promptSujet(), okSujet); S.phase = "sujet"; S.rep = {}; S.corr = null; } catch {} S.busy = false; save(); render(); }
+function commencer() { const m = S.court ? EPR[S.e].court : EPR[S.e].h; S.debut = Date.now(); S.fin = S.debut + m * 60000; S.phase = "compo"; save(); render(); }
+async function corriger() {
+  S.busy = true; render();
+  try {
+    const opts = photos.length && images ? { images: photos } : {};
+    const r = await demander(promptCorrection(), okCorr, opts);
+    r.note20 = Math.max(0, Math.min(20, Math.round(Number(r.note20) * 2) / 2));
+    S.corr = r; S.phase = "correction"; S.dureeReelle = Math.round((Date.now() - S.debut) / 60000);
+    const h = ls.get("hist", []); h.unshift({ d: new Date().toISOString().slice(0, 10), e: S.e, note: r.note20, titre: S.sujet.titre, court: S.court }); ls.set("hist", h.slice(0, 60));
+  } catch {}
+  S.busy = false; save(); render();
+}
+function codes() {
+  const E = EPR[S.e], c = S.corr, out = [];
+  for (const m of E.mats) {
+    const L = (c.lacunes || []).filter((l) => l && l.notion && (E.mats.length === 1 || l.m === m));
+    if (!L.length && E.mats.length > 1) continue;
+    const ch = (S.chs.find((x) => x.startsWith(m + "|")) || "").split("|")[1] || "";
+    const b = { v: 1, outil: "copie", m, ch, date: new Date().toISOString().slice(0, 10), note: c.note20,
+      lacunes: L.slice(0, 12).map((l) => ({ notion: String(l.notion).slice(0, 120), detail: String(l.detail || "").slice(0, 300), correction: String(l.correction || "").slice(0, 400) })) };
+    out.push([m, btoa(unescape(encodeURIComponent(JSON.stringify(b))))]);
+  }
+  return out;
+}
+
+// ---------- vues ----------
+const NOM = { eco: "Éco", droit: "Droit", mgmt: "Mgmt", maths: "Maths" };
+function vueChoix() {
+  const E = EPR[S.e], hist = ls.get("hist", []).slice(0, 5);
+  return `<section><h2>Nouvelle épreuve</h2><p class="lead">Un sujet original au format de tes vrais DS, chronométré, puis corrigé et noté. Tu peux composer sur papier et photographier ta copie.</p>
+    <div class="label">Épreuve</div><div class="seg" id="eprs">${Object.entries(EPR).map(([k, x]) => `<button data-e="${k}" style="--c:${x.c}" aria-pressed="${k === S.e}"><span class="dot"></span>${x.n}</button>`).join("")}</div>
+    <div class="label">Chapitres <span style="font-weight:400">(rien = les trois derniers)</span></div>
+    <div class="seg" id="chs">${E.mats.flatMap((m) => chapitres(m).map((c) => `<button data-ch="${m}|${esc(c.k)}" aria-pressed="${S.chs.includes(m + "|" + c.k)}">${E.mats.length > 1 ? NOM[m] + " " : ""}${esc(c.k)}</button>`)).join("")}</div>
+    <div class="label">Durée</div><div class="seg" id="duree"><button data-court="1" aria-pressed="${S.court}">Version courte · ${E.court} min</button><button data-court="0" aria-pressed="${!S.court}">Format complet · ${E.h / 60} h</button></div>
+    <button class="btn" id="tirer" ${S.busy ? "disabled" : ""}><span>${S.busy ? "Rédaction du sujet…" : "Générer le sujet"}</span><span>→</span></button>
+    ${hist.length ? `<div class="label">Dernières épreuves</div><table class="hist">${hist.map((h) => `<tr><td>${esc(h.d.slice(8, 10) + "/" + h.d.slice(5, 7))} · ${esc(EPR[h.e]?.n || "")}</td><td style="text-align:left;font-weight:400">${esc(h.titre)}</td><td>${esc(String(h.note).replace(".", ","))}/20</td></tr>`).join("")}</table>` : ""}</section>`;
+}
+function vueEnonce(avecReponses) {
+  const j = S.sujet, E = EPR[S.e];
+  return `<div class="kicker" style="color:${E.c}">${E.n} · ${S.court ? "version courte" : "format complet"}</div><h2>${esc(j.titre)}</h2>
+    ${j.consignes ? `<p class="lead tex">${esc(j.consignes)}</p>` : ""}
+    ${j.parties.map((p) => `<div class="label" style="color:var(--ink);font-size:15px">${esc(p.titre)}</div>${p.texte ? `<div class="support tex" style="--c:${E.c}">${esc(p.texte)}</div>` : ""}
+      ${p.questions.map((q) => `<p class="tex"><b>Question ${esc(q.num)}</b> <span class="src">[${esc(q.points)} pts]</span><br>${esc(q.enonce)}</p>
+        ${avecReponses ? `<textarea data-q="${esc(q.num)}" placeholder="Ta réponse (ou compose sur papier et ajoute les photos en bas)">${esc(S.rep[q.num] || "")}</textarea>` : ""}`).join("")}`).join("")}`;
+}
+function vueSujet() { return `<section>${vueEnonce(false)}<button class="btn" id="go"><span>Commencer · ${S.court ? EPR[S.e].court + " min" : EPR[S.e].h / 60 + " h"}</span><span>→</span></button><button class="btn ghost" id="autre">Autre sujet</button></section>`; }
+function vueCompo() {
+  const r = S.fin - Date.now();
+  return `<section><div class="timer ${r < 0 ? "over" : ""}" id="chrono">${fmt(r)}</div><p class="hint">${r < 0 ? "Temps écoulé : rends ta copie (ce qui dépasse sera signalé)." : "Conditions réelles : pas de cours, pas de téléphone."}</p>
+    ${vueEnonce(true)}
+    <div class="label">Copie manuscrite</div>
+    ${images ? `<input type="file" id="photos" accept="image/*" multiple><p class="lead">${photos.length ? photos.length + " photo(s) prête(s)." : "Une photo nette par page, dans l'ordre."} Les photos ne sont pas gardées si tu recharges la page.</p>` : `<p class="lead">L'envoi de photos n'est pas disponible ici : tape tes réponses.</p>`}
+    <button class="btn" id="rendre" ${S.busy ? "disabled" : ""}><span>${S.busy ? "Correction en cours…" : "Rendre ma copie"}</span><span>→</span></button></section>`;
+}
+function vueCorr() {
+  const c = S.corr, cls = c.note20 >= 14 ? "good" : c.note20 >= 10 ? "mid" : "bad";
+  return `<section><div class="kicker">${esc(EPR[S.e].n)} · ${esc(S.sujet.titre)}${S.dureeReelle ? ` · ${S.dureeReelle} min` : ""}</div>
+    <div class="note" style="color:var(--${cls})">${String(c.note20).replace(".", ",")}<small>/20</small></div><p class="verdict">${esc(c.verdict)}</p>
+    <div class="label">Question par question</div><table>${c.questions.map((q) => `<tr><td class="tex"><b>Q${esc(q.num)}</b> ${esc(q.commentaire)}<small>Attendu : ${esc(q.attendu)}</small></td><td>${esc(q.points)}/${esc(q.sur)}</td></tr>`).join("")}</table>
+    ${c.methode?.length ? `<div class="label">Erreurs de méthode</div><ul class="clean">${c.methode.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+    ${c.lacunes?.length ? `<div class="label">Lacunes envoyées à ton appli</div><ul class="clean">${c.lacunes.map((l) => `<li>${esc(l.notion)}<small>${esc(l.correction || l.detail)}</small></li>`).join("")}</ul>` : ""}
+    ${c.exos?.length ? `<div class="label">Exercices ciblés</div><ul class="clean">${c.exos.map((x) => `<li class="tex">${esc(x.enonce)}<small>${esc(x.objectif)}</small></li>`).join("")}</ul>` : ""}
+    ${codes().map(([m, code]) => `<a class="btn" style="text-decoration:none" href="${APPLI}#bilan=${encodeURIComponent(code)}" target="_blank" rel="noopener"><span>Envoyer à mon appli${codes().length > 1 ? " · " + NOM[m] : ""}</span><span>→</span></a>`).join("")}
+    <button class="btn ghost" id="encore">Nouvelle épreuve</button></section>`;
+}
+function render() {
+  const i = PHASES.indexOf(S.phase);
+  document.getElementById("phase").innerHTML = `${["Choix", "Sujet", "Composition", "Correction"][i]}<div class="steps">${PHASES.map((_, k) => `<i class="${k <= i ? "on" : ""}"></i>`).join("")}</div>`;
+  document.getElementById("app").innerHTML = { choix: vueChoix, sujet: vueSujet, compo: vueCompo, correction: vueCorr }[S.phase]();
+  if (window.renderMathInElement) renderMathInElement(document.getElementById("app"), { delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }], throwOnError: false });
+  brancher();
+}
+function brancher() {
+  const on = (id, f) => document.getElementById(id)?.addEventListener("click", f);
+  document.getElementById("eprs")?.addEventListener("click", (e) => { const b = e.target.closest("[data-e]"); if (!b) return; S.e = b.dataset.e; S.chs = []; ls.set("e", S.e); save(); render(); });
+  document.getElementById("chs")?.addEventListener("click", (e) => { const b = e.target.closest("[data-ch]"); if (!b) return; const k = b.dataset.ch; S.chs = S.chs.includes(k) ? S.chs.filter((x) => x !== k) : [...S.chs, k]; save(); render(); });
+  document.getElementById("duree")?.addEventListener("click", (e) => { const b = e.target.closest("[data-court]"); if (!b) return; S.court = b.dataset.court === "1"; save(); render(); });
+  on("tirer", tirer); on("go", commencer); on("rendre", corriger);
+  on("autre", () => { S.phase = "choix"; S.sujet = null; save(); render(); });
+  on("encore", () => { const e = S.e, court = S.court; S = neuf(); S.e = e; S.court = court; photos = []; save(); render(); });
+  document.querySelectorAll("textarea[data-q]").forEach((t) => t.addEventListener("input", () => { S.rep[t.dataset.q] = t.value; save(); }));
+  document.getElementById("photos")?.addEventListener("change", (e) => { photos = [...e.target.files].slice(0, 8); render(); });
+}
+setInterval(() => { const c = document.getElementById("chrono"); if (c && S.phase === "compo") { const r = S.fin - Date.now(); c.textContent = fmt(r); c.classList.toggle("over", r < 0); } }, 1000);
+if (!DATA) document.getElementById("app").textContent = "Données absentes : lance node scripts/build-kholleur.mjs.";
+else render();
+(async () => {
+  if (!window.claude?.use) { notice("absent"); return; }
+  sample = await claude.use("sample").catch(() => null);
+  if (!sample) { notice("absent"); return; }
+  try { images = !!(await sample.limits?.())?.images; } catch { images = false; }
+  if (S.phase === "compo") render();
+})();
+}
+</script>
+</body>
+</html>

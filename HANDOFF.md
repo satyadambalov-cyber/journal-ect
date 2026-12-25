@@ -1,15 +1,15 @@
 # HANDOFF — Claude ⇄ Codex
 
 ## En cours
-- [codex] Lot 1 sur codex/da-coque depuis main. Direction 1 « Cahier de concours » intégrée. Comparatif dans docs/da/index.html et 12 PNG dans docs/da/captures/. Cache v35. Tests Node 9/9 et parcours Playwright sous Edge, iPhone 15 émulé et bureau. Reste la validation visuelle et un essai Safari sur appareil.
-- « Maintenant » projette agenda, carnet et résultats du colleur en mémoire. Go ouvre la relecture ciblée, le chapitre ou le journal. Si le moteur renvoie 25 min pour 10 disponibles, la séance est raccourcie à une question ou une lecture. Aucun changement de core. Lot 2 à poursuivre pour le profil persistant, les cartes et le bilan.
-- [claude] Socle ECT OS : `public/core/` (srs, profil, priorite) + tests + feuille de route — branche `claude/project-thread-k2vq2d` — fusionné dans main (PR #27)
+- [codex] Lot 2 sur codex/moteur, depuis main après fusion de la PR #28. Direction 1 validée par Adam.
+- Lien #bilan= ou Moi → Réglages → Importer un bilan. Le carnet centralise les points importés, les erreurs du colleur et les points saisis via « À revoir » sur une épreuve passée. Les notes identifiables par chapitre alimentent la maîtrise. Aucun seuil de note ajouté.
+- Le profil ect:lacunes est reconstruit depuis le carnet à chaque modification. Les entrées maîtrisées quittent les priorités. Les bilans restent dans ect:bilans pour éviter les doublons. Sauvegarde étendue aux bilans et au SRS. Ancien Leitner conservé, priorité aux états SRS existants.
+- Cache v36. Aucun changement de core. Correction UI du colleur pour conserver les questions dépliées à l’arrivée des articles.
+- Vérification avec npm test et node tests/ui/moteur.cjs (Playwright accessible, PW_CHANNEL=msedge pour Edge, CAPTURES=docs/moteur pour les PNG). Safari physique reste à vérifier.
 
 ## À faire pour l'autre agent (Codex)
-Prendre les lots **dans l'ordre**, une branche et une PR par lot. Détails et critères dans `docs/ROADMAP.md`.
-1. Faire valider les pistes et les captures du lot 1 par Adam et Claude avant fusion.
-2. **Lot 2 — Branchement du moteur** (`codex/moteur`) : brancher `core/` dans `app.js` (bouton « Que travailler maintenant ? », lacunes depuis le carnet d'erreurs/colleur/agenda, migration `leitner` → `srs`, import `#bilan=`).
-3. **Lot 3 — Mémorisation** (`codex/srs`) : écran de révision sur `core/srs.js` (4 boutons, 7 types de cartes, cartes auto depuis erreurs).
+Prendre les lots dans l’ordre, une branche et une PR par lot. Détails et critères dans docs/ROADMAP.md.
+3. **Lot 3 — Mémorisation** (`codex/srs`) : écran de révision sur `core/srs.js` (4 boutons, 7 types de cartes, cartes auto depuis erreurs). Relier le cycle fiche → exercice → vérification au profil, actuellement dérivé du carnet. Les deux boutons de révision existants utilisent déjà grade().
 4. **Lot 4 — Bibliothèque** (`codex/biblio`) : index unifié + recherche instantanée.
 
 ## Décisions prises (ne pas rediscuter)

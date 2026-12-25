@@ -605,3 +605,21 @@ main { padding-inline:var(--gutter); max-width:720px }
 .notations small { display:block; font-size:12px; font-weight:450; margin-top:4px }
 .notations button:is(:hover,:focus-visible) { background:var(--accent-soft); border-color:var(--accent); color:var(--accent) }
 @media (min-width:600px) { .notations { grid-template-columns:repeat(4,minmax(0,1fr)) } }
+
+/* ---- Tableau de bord (Moi) ---- */
+.tdb-hero { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; padding: 4px 4px 14px; border-bottom: 1px solid var(--ink); margin-bottom: 12px; }
+.tdb-big { font: 700 56px/1 var(--serif); letter-spacing: -.04em; margin-top: 4px; }
+.tdb-big small, .tdb-num small { font: 500 14px var(--sans); color: var(--muted); letter-spacing: 0; }
+.tdb-obj { display: flex; flex-direction: column; align-items: flex-end; text-align: right; font-size: 13px; color: var(--muted); }
+.tdb-obj b { font: 700 26px/1.1 var(--serif); color: var(--accent); }
+.tdb-rows { display: flex; flex-direction: column; }
+.tdb-row { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 11px 4px; border-bottom: .5px solid var(--line); }
+.tdb-name b { display: block; font-weight: 600; } .tdb-name small { color: var(--muted); font-size: 12px; }
+.tdb-bar { height: 4px; border-radius: 2px; background: var(--fill); overflow: hidden; }
+.tdb-bar i { display: block; height: 100%; background: var(--c); border-radius: 2px; transition: width .4s ease; }
+.tdb-num { text-align: right; font-weight: 600; min-width: 52px; } .tdb-num small { display: block; }
+.tdb-li { display: flex; justify-content: space-between; gap: 12px; padding: 11px 4px; border-bottom: .5px solid var(--line); color: inherit; text-decoration: none; font-size: 15px; }
+.tdb-li small { color: var(--muted); white-space: nowrap; }
+.tdb-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 14px 10px; padding: 4px; }
+.tdb-stats b { display: block; font: 700 24px/1.1 var(--serif); letter-spacing: -.03em; } .tdb-stats span { font-size: 12px; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .tdb-bar i { transition: none; } }

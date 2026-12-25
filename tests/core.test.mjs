@@ -7,8 +7,9 @@ import { quoiMaintenant } from "../public/core/priorite.js";
 const T = "2026-12-25";
 
 test("SRS : raté = revient aujourd'hui, réussites espacent", () => {
-  let s = grade(null, 2, T); assert.equal(s.due, "2026-12-26");
-  s = grade(s, 2, "2026-12-26"); assert.equal(s.int, 4);
+  let s = grade(null, 2, T); assert.equal(s.due, "2026-12-27");
+  assert.equal(grade(null, 1, T).int, 1); assert.equal(grade(null, 3, T).int, 4);
+  s = grade(s, 2, "2026-12-27"); assert.equal(s.int, 4);
   s = grade(s, 0, "2026-12-30"); assert.equal(s.due, "2026-12-30"); assert.equal(s.lapses, 1);
 });
 
@@ -39,10 +40,10 @@ test("Cycle complet d'une lacune, avec rechute", () => {
 });
 
 test("Code bilan : aller-retour et rejet des codes invalides", () => {
-  const b = { v: 1, outil: "kholle", m: "droit", ch: "T1 C3", date: T, note: 11, lacunes: [{ notion: "Charge de la preuve", detail: "art. 1353 oublié" }] };
+  const b = { v: 1, outil: "kholle", m: "droit", ch: "T1 C3", date: T, note: 11, lacunes: [{ notion: "Charge de la preuve", detail: "art. 1353 oublié", correction: "Art. 1353 C. civ. : celui qui réclame l'exécution d'une obligation doit la prouver." }] };
   assert.deepEqual(decoderBilan("#bilan=" + encoderBilan(b)), b);
   assert.equal(decoderBilan("n'importe quoi"), null);
-  assert.equal(Object.keys(importerBilan({}, b, T)).length, 1);
+  const L = importerBilan({}, b, T); assert.equal(Object.keys(L).length, 1); assert.match(Object.values(L)[0].correction, /1353/);
 });
 
 test("Maîtrise : null sans signal, pénalité par lacune", () => {

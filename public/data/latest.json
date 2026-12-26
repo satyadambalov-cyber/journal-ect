@@ -1,246 +1,294 @@
 {
  "quiz_version": 2,
- "date": "2026-12-25",
- "genere_le": "2026-12-25T04:21:56.004Z",
+ "date": "2026-12-26",
+ "genere_le": "2026-12-26T04:22:11.851Z",
  "modele": "abonnement Claude",
  "notion_du_jour": {
-  "titre": "La balance des paiements",
-  "matiere": "Économie",
-  "definition": "La balance des paiements est un document statistique qui enregistre toutes les opérations entre les résidents d'un pays et les non-résidents pendant une période donnée (souvent un an). Elle comprend trois comptes : le compte des transactions courantes (biens, services, revenus), le compte de capital et le compte financier (investissements, achats de titres, prêts). Elle est équilibrée par construction : un déficit des transactions courantes est forcément financé par des entrées de capitaux enregistrées au compte financier. C'est le lien concret avec la relation S − I = X − M vue en T1 · C3.",
-  "exemple": "Quand un fonds de pension étranger achète des titres de la dette publique française, l'opération est enregistrée au compte financier de la balance des paiements de la France : c'est l'épargne du reste du monde qui finance l'État français."
+  "titre": "La croissance conjointe",
+  "matiere": "Management",
+  "definition": "La croissance conjointe consiste pour une entreprise à se développer en s'associant avec une ou plusieurs autres entreprises qui restent juridiquement indépendantes : partenariat, alliance, coentreprise (joint-venture). C'est une voie intermédiaire entre la croissance interne (on développe seul ses propres moyens) et la croissance externe (on rachète une autre entreprise). Elle permet de partager les coûts et les risques et d'accéder vite à des compétences qu'on n'a pas, sans dépenser autant qu'un rachat. Sa limite principale : il faut partager le contrôle et la valeur créée, avec un risque d'opportunisme du partenaire (O. Williamson).",
+  "exemple": "Fin 2026, Amazon s'associe à Instinct, un agent d'intelligence artificielle, pour qu'il recommande des produits Amazon, et discute de rapprochements similaires avec Meta et OpenAI : Amazon accède à une technologie d'IA sans la développer seul ni racheter ces entreprises."
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a43",
-    "theme": "Finances publiques et rôle de l'État",
-    "titre": "60 % de la dette publique française détenue par des investisseurs étrangers",
-    "resume": "Selon Le Monde, la part de la dette publique française détenue par des « non-résidents » atteint désormais 60 %. Cette part augmente sans interruption depuis cinq ans. Au troisième trimestre, elle a retrouvé son niveau de 2016 et se rapproche de son record de 2010.",
-    "contexte": "Un État qui emprunte doit trouver des épargnants pour acheter ses titres. Si l'épargne nationale ne suffit pas, c'est l'épargne étrangère qui finance le besoin : cela rend l'État plus dépendant de la confiance des marchés internationaux.",
+    "id": "a37",
+    "theme": "Croissance et conjoncture",
+    "titre": "Chine : une économie tirée par les exportations qui n'arrive pas à relancer la consommation des ménages",
+    "resume": "Selon Le Monde, l'économie chinoise est dopée par les exportations mais ne parvient pas à stimuler la consommation de ses ménages. Plusieurs facteurs nourrissent l'inquiétude des Chinois : la hausse du chômage des jeunes en ville, une concurrence entre usines qui écrase les marges et les salaires dans les régions industrielles, et un marché immobilier toujours en crise. Inquiets, les ménages consomment peu.",
+    "contexte": "C'est un cas d'école du lien entre épargne, consommation et commerce extérieur : quand les ménages consomment peu, la production doit trouver des débouchés à l'étranger. L'identité S − I = X − M montre qu'un pays qui épargne plus qu'il n'investit dégage forcément un excédent extérieur.",
     "notions": [
-     "Balance des paiements",
-     "Opérations financières",
+     "Épargne",
      "S − I = X − M en économie ouverte",
-     "Monnaie : créance et dette"
+     "Loi psychologique fondamentale",
+     "Revenu permanent"
     ],
-    "copie": "En QRA sur l'épargne ou l'économie ouverte, utilise ce chiffre pour illustrer S − I = X − M : quand l'épargne nationale ne couvre pas les besoins de financement (dont ceux de l'État), le reste du monde finance la différence. Exemple parfait pour une sous-partie sur les opérations financières entre secteurs institutionnels.",
+    "copie": "Dans une QRA sur la consommation et l'épargne (T2 · C1), c'est l'exemple réel qui illustre qu'un revenu incertain pousse à épargner. Dans une QRA sur les relations entre agents (T1 · C3), il sert à illustrer l'équilibre emplois-ressources en économie ouverte : une demande intérieure faible est compensée par les exportations.",
+    "auteur": "M. Friedman (revenu permanent) : les ménages consomment selon le revenu qu'ils anticipent sur la durée ; chômage des jeunes et crise immobilière font baisser ce revenu anticipé, donc la consommation.",
+    "accroche": "En décembre 2026, la Chine reste dopée aux exportations mais ne parvient toujours pas à stimuler la consommation de ses ménages, inquiets face au chômage des jeunes et à la crise immobilière.",
+    "vocab": [
+     [
+      "Revenu permanent",
+      "Revenu moyen qu'un ménage s'attend à toucher sur longue période ; c'est lui qui guide la consommation selon Friedman."
+     ],
+     [
+      "Épargne de précaution",
+      "Part du revenu mise de côté pour faire face à un avenir incertain (chômage, baisse des prix des logements)."
+     ],
+     [
+      "Excédent commercial",
+      "Situation où les exportations (X) dépassent les importations (M)."
+     ]
+    ],
     "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html",
-    "date": "2026-12-24T15:14:50.000Z",
-    "titre_original": "La dette française désormais détenue à 60 % par des investisseurs étrangers"
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
+    "date": "2026-12-25T14:00:06.000Z",
+    "titre_original": "Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages"
    }
   ],
   "droit": [
    {
-    "id": "a67",
-    "theme": "Sources et institutions du droit",
-    "titre": "Titres-restaurant en supermarché : la loi est promulguée",
-    "resume": "La loi qui rend durable l'utilisation des titres-restaurant dans les supermarchés a été promulguée. Elle prévoit aussi que ces titres pourront être utilisés les dimanches et les jours fériés. La mesure n'est donc plus une dérogation temporaire mais une règle inscrite dans la loi.",
-    "contexte": "C'est un cas concret du parcours d'une loi : vote par le Parlement, éventuel contrôle de constitutionnalité, puis promulgation qui la rend applicable. Ça touche directement les entreprises (employeurs, commerçants, restaurateurs).",
+    "id": "a32",
+    "theme": "Concurrence et marchés",
+    "titre": "Rachat de M6 par TF1 : la télévision se transforme et la régulation est mise au défi",
+    "resume": "Début décembre, TF1 a annoncé le rachat de M6. Selon Le Monde, ce projet rappelle à quel point la vidéo à la demande et les réseaux sociaux poussent la télévision linéaire à revoir son modèle. Cette évolution met au défi la régulation du secteur.",
+    "contexte": "Quand deux grands acteurs d'un même marché se rapprochent, la question juridique est celle de la concurrence : le nouvel ensemble risque-t-il de dominer le marché et d'en abuser ? Tout dépend de la manière dont on délimite le marché pertinent : télévision seule, ou télévision + plateformes de vidéo + réseaux sociaux.",
     "notions": [
-     "Loi ou règlement : qui est compétent ? (art. 34 Constitution)",
-     "Contrôle d'une loi avant sa promulgation (art. 61)",
-     "Hiérarchie des normes",
-     "Sécurité juridique"
+     "Marché pertinent",
+     "Abus de position dominante",
+     "Liberté d'entreprendre",
+     "Ordre public de direction"
     ],
-    "copie": "En veille juridique, cite-la comme exemple récent de loi qui encadre l'activité économique des entreprises. En cas pratique sur les sources, rappelle qu'une loi n'est applicable qu'après promulgation, et qu'avant celle-ci elle peut être soumise au Conseil constitutionnel (art. 61).",
-    "niveau": 1,
+    "copie": "En veille juridique sur les libertés économiques (T2 · C1), c'est l'exemple de la tension entre liberté d'entreprendre (une entreprise est libre de racheter un concurrent) et protection de la concurrence. Il sert dans une partie sur les limites de la liberté d'entreprendre posées par l'ordre public de direction.",
+    "auteur": "Art. L. 420-2 C. com. : est interdite l'exploitation abusive d'une position dominante ; le rachat n'est pas fautif en soi, c'est l'abus éventuel de la position acquise qui est sanctionné.",
+    "accroche": "Début décembre 2026, l'annonce du rachat de M6 par TF1 a montré combien la vidéo à la demande et les réseaux sociaux obligent la télévision à se transformer, et la régulation à suivre.",
+    "vocab": [
+     [
+      "Marché pertinent",
+      "Marché sur lequel on mesure la concurrence : l'ensemble des produits que les clients jugent substituables, sur une zone géographique donnée."
+     ],
+     [
+      "Position dominante",
+      "Situation d'une entreprise assez puissante pour agir sans tenir compte de ses concurrents ni de ses clients ; elle n'est pas interdite, seul son abus l'est."
+     ],
+     [
+      "Télévision linéaire",
+      "Télévision regardée en direct selon une grille de programmes, par opposition à la vidéo à la demande."
+     ]
+    ],
+    "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html",
-    "date": "2026-12-24T10:28:28.000Z",
-    "titre_original": "Titres-restaurant : la loi pérennisant leur utilisation dans les supermarchés promulguée"
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
+    "date": "2026-12-25T15:00:00.000Z",
+    "titre_original": "La télévision contrainte de se transformer pour éviter de disparaître"
    }
   ],
   "mgmt": [
    {
-    "id": "a55",
-    "theme": "Stratégie d'entreprise",
-    "titre": "Voitures électriques : Renault et Stellantis s'allient à Google, Qualcomm et CATL",
-    "resume": "Selon Le Monde, sous le capot des voitures électriques françaises on trouve des logiciels américains et des moteurs et batteries chinois. En retard sur l'électrique, Renault et Stellantis multiplient les partenariats industriels et technologiques avec Google, Qualcomm ou CATL. L'article s'inscrit dans une série sur « la France sous dépendances ».",
-    "contexte": "Plutôt que de tout développer seuls (croissance interne, longue et coûteuse) ou de racheter des entreprises (croissance externe), les constructeurs coopèrent avec des partenaires qui ont déjà les compétences. C'est rapide, mais ça crée une dépendance.",
+    "id": "a46",
+    "theme": "Innovation et numérique",
+    "titre": "Amazon ouvre sa plateforme aux assistants d'achat IA, au risque de perdre des revenus publicitaires",
+    "resume": "Selon le Financial Times, Amazon s'associe à l'agent d'intelligence artificielle Instinct pour qu'il recommande des produits Amazon. Le géant du commerce en ligne discute aussi de rapprochements avec Meta et OpenAI. Il accepte ce choix malgré la menace qu'il fait peser sur ses revenus publicitaires.",
+    "contexte": "Les assistants IA pourraient devenir la nouvelle porte d'entrée des achats en ligne : si le client passe par eux, il voit moins les publicités affichées sur Amazon. Amazon préfère donc s'allier à ces acteurs plutôt que de risquer d'être contourné.",
     "notions": [
      "Croissance conjointe",
-     "Limites de la croissance conjointe (O. Williamson)",
-     "Combler un manque",
-     "Compétences distinctives (G. Hamel et C. K. Prahalad)"
+     "Innovation du business model",
+     "Substituts",
+     "Capacités dynamiques"
     ],
-    "copie": "Méthode TAC sur la croissance conjointe : théorie (coopération entre entreprises qui restent indépendantes), application (Renault et Stellantis + Google, Qualcomm, CATL pour combler un retard de compétences), conclusion (gain de temps mais risque de dépendance et de comportements opportunistes, cf. Williamson).",
-    "niveau": 2,
-    "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
-    "date": "2026-12-24T13:00:26.000Z",
-    "titre_original": "Sous le capot des voitures électriques, des logiciels américains, des moteurs et des batteries chinoises"
+    "copie": "Dans une étude de cas, cette actu illustre la croissance conjointe (C7) : un partenariat pour accéder à une compétence (l'IA) sans racheter. Avec la méthode TAC, on peut aussi la relier aux capacités dynamiques (C4) : l'entreprise reconfigure ses ressources face à une menace technologique.",
+    "auteur": "D. Teece (capacités dynamiques) : Amazon détecte une menace (les agents IA), saisit l'opportunité par des partenariats et reconfigure son modèle, quitte à sacrifier une partie de ses revenus publicitaires.",
+    "accroche": "En décembre 2026, Amazon a choisi de s'associer à l'agent d'IA Instinct pour recommander ses produits, malgré la menace pour ses revenus publicitaires.",
+    "vocab": [
+     [
+      "Agent IA",
+      "Programme d'intelligence artificielle qui agit pour l'utilisateur, par exemple en cherchant et recommandant des produits."
+     ],
+     [
+      "Business model",
+      "Manière dont l'entreprise crée de la valeur et gagne de l'argent (ici : commissions sur les ventes et publicité)."
+     ],
+     [
+      "Partenariat",
+      "Accord entre entreprises indépendantes qui coopèrent sur un projet commun."
+     ]
+    ],
+    "niveau": 1,
+    "source": "Financial Times",
+    "lien": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+    "date": "2026-12-25T11:00:08.000Z",
+    "titre_original": "Amazon opens door to AI shopping assistants despite ad revenue threat"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "export controls",
+    "mot": "export-driven",
     "langue": "en",
-    "traduction": "contrôles à l'exportation",
-    "exemple": "Washington is set to impose export controls on AI chips to China."
+    "traduction": "tiré par les exportations",
+    "exemple": "China's export-driven economy struggles to boost household spending."
    },
    {
-    "mot": "to veto",
+    "mot": "boom",
     "langue": "en",
-    "traduction": "opposer son veto",
-    "exemple": "The president said he would not veto the bill."
+    "traduction": "envolée, période d'expansion",
+    "exemple": "South Korean investors bet on an extraordinary stock market boom."
    },
    {
-    "mot": "bailout",
+    "mot": "sell-off",
     "langue": "en",
-    "traduction": "plan de sauvetage",
-    "exemple": "The global firm approved a bailout of its struggling local business."
+    "traduction": "vague de ventes massives (sur un marché)",
+    "exemple": "Gold suffered a savage year-end sell-off."
    },
    {
-    "mot": "trade truce",
+    "mot": "warning",
     "langue": "en",
-    "traduction": "trêve commerciale",
-    "exemple": "The new law could threaten the fragile trade truce."
+    "traduction": "avertissement, mise en garde",
+    "exemple": "The King issued a warning over rapid advances in technology."
    },
    {
-    "mot": "el efectivo",
+    "mot": "la guerra comercial",
     "langue": "es",
-    "traduction": "l'argent liquide",
-    "exemple": "Ottawa aconsejó a los residentes tener efectivo a mano."
+    "traduction": "la guerre commerciale",
+    "exemple": "La ley sobre chips podría provocar una guerra comercial a gran escala."
    },
    {
-    "mot": "la escasez",
+    "mot": "advertir",
     "langue": "es",
-    "traduction": "la pénurie",
-    "exemple": "Los bancos intentan aliviar la preocupación por la escasez de efectivo."
+    "traduction": "avertir, mettre en garde",
+    "exemple": "China advierte de un caos económico mundial."
    },
    {
-    "mot": "el ciberataque",
+    "mot": "la legislación",
     "langue": "es",
-    "traduction": "la cyberattaque",
-    "exemple": "Un ciberataque podría afectar la banca en línea."
+    "traduction": "la législation, la loi",
+    "exemple": "Trump reconoce los riesgos de la legislación estadounidense."
    },
    {
-    "mot": "la vivienda",
+    "mot": "el alcalde",
     "langue": "es",
-    "traduction": "le logement",
-    "exemple": "El precio de la vivienda preocupa a los jóvenes."
+    "traduction": "le maire",
+    "exemple": "El alcalde de Kiev denunció nuevos ataques."
    }
   ],
   "trous": {
    "en": {
-    "texte": "The US president said he {1} not veto the law restricting exports of AI chips to China, {2} it will \"cause lots of problems\". Congress adopted the bill on Monday. The move comes {3} a fragile trade truce between the two countries. Chips are a strategic {4} for both economies, and Beijing may {5} with its own measures. Investors fear that the battle over semiconductors could {6} global supply chains.",
+    "texte": "This year, millions of South Koreans {1} money into the world's hottest stock market. {2} the boom, many small investors felt elation, but others experienced despair {3} prices fell. Experts warn that betting {4} shares is risky: markets can rise fast and {5} even faster. {6}, the Korean boom has become one of the financial stories of 2026.",
     "blancs": [
      {
       "choix": [
-       "would",
-       "will be",
-       "has"
-      ],
-      "bonne": 0,
-      "explication": "Discours indirect au passé : will devient would."
-     },
-     {
-      "choix": [
-       "despite",
-       "even though",
-       "however"
+       "putting",
+       "have put",
+       "are put"
       ],
       "bonne": 1,
-      "explication": "Even though + proposition (sujet + verbe) ; despite est suivi d'un nom."
+      "explication": "Present perfect : action sur une période pas terminée (this year)."
      },
      {
       "choix": [
-       "amid",
-       "among",
-       "between"
+       "During",
+       "While",
+       "Since"
       ],
       "bonne": 0,
-      "explication": "Amid = dans un contexte de ; among s'emploie pour des éléments comptables."
+      "explication": "During + nom ; while est suivi d'une proposition (sujet + verbe)."
      },
      {
       "choix": [
-       "asset",
-       "assessment",
-       "assistance"
+       "what",
+       "which",
+       "when"
       ],
-      "bonne": 0,
-      "explication": "Asset = atout, actif stratégique."
+      "bonne": 2,
+      "explication": "When introduit une proposition de temps : quand les prix ont baissé."
      },
      {
       "choix": [
-       "retaliate",
-       "retire",
-       "retain"
+       "at",
+       "in",
+       "on"
       ],
-      "bonne": 0,
-      "explication": "To retaliate = riposter, prendre des mesures de rétorsion."
+      "bonne": 2,
+      "explication": "On dit to bet on something : parier sur."
      },
      {
       "choix": [
-       "disrupt",
-       "destroy itself",
-       "disturbing"
+       "falling",
+       "fall",
+       "fell"
+      ],
+      "bonne": 1,
+      "explication": "Après can, verbe à la base verbale, comme rise."
+     },
+     {
+      "choix": [
+       "Overall",
+       "Although",
+       "Unless"
       ],
       "bonne": 0,
-      "explication": "Could + base verbale : disrupt = perturber."
+      "explication": "Overall (dans l'ensemble) introduit un bilan ; although et unless relient deux propositions."
      }
     ]
    },
    "es": {
-    "texte": "Algunos canadienses {1} reportado problemas para retirar efectivo. El Gobierno aconsejó a los residentes que {2} dinero a mano {3} caso de que un ciberataque afectara la banca en línea. Los bancos intentan aliviar la {4}: aseguran que los cajeros funcionan con normalidad. {5} embargo, muchos clientes prefieren guardar billetes en casa {6} las fiestas.",
+    "texte": "China {1} de un caos económico mundial por la nueva ley estadounidense sobre chips. El propio Trump ha reconocido que la legislación {2} provocaría una guerra comercial {3} gran escala. {4} el texto limita el acceso de China a la tecnología, Pekín promete una respuesta. Muchos expertos temen que la tensión {5} a las empresas europeas, {6} dependen de estos componentes.",
     "blancs": [
      {
       "choix": [
-       "han",
-       "son",
-       "están"
+       "advierte",
+       "avisa a",
+       "advierta"
       ],
       "bonne": 0,
-      "explication": "Pretérito perfecto : haber + participe (han reportado)."
+      "explication": "Advertir de algo = mettre en garde contre ; indicatif car c'est un fait."
      },
      {
       "choix": [
-       "tuvieran",
-       "tienen",
-       "tendrán"
+       "probable",
+       "probabilidad",
+       "probablemente"
       ],
-      "bonne": 0,
-      "explication": "Aconsejar que + subjonctif ; verbe principal au passé → subjonctif imparfait."
+      "bonne": 2,
+      "explication": "Il faut un adverbe pour modifier le verbe provocaría."
      },
      {
       "choix": [
-       "en",
-       "por",
-       "a"
+       "de",
+       "a",
+       "en"
       ],
-      "bonne": 0,
-      "explication": "Locution fixe : en caso de que = au cas où."
+      "bonne": 1,
+      "explication": "Expression figée : a gran escala (à grande échelle)."
      },
      {
       "choix": [
-       "preocupación",
-       "ocupación",
-       "preocupado"
+       "Aunque",
+       "Para",
+       "Como"
       ],
-      "bonne": 0,
-      "explication": "Il faut un nom : la preocupación = l'inquiétude."
+      "bonne": 2,
+      "explication": "Como en début de phrase = comme, étant donné que (cause)."
      },
      {
       "choix": [
-       "Sin",
-       "Con",
-       "Por"
+       "afecte",
+       "afecta",
+       "afectará"
       ],
       "bonne": 0,
-      "explication": "Sin embargo = cependant."
+      "explication": "Temer que + subjonctif : la crainte appelle le subjonctif."
      },
      {
       "choix": [
-       "durante",
-       "mientras",
-       "desde que"
+       "cuyo",
+       "que",
+       "quien"
       ],
-      "bonne": 0,
-      "explication": "Durante + nom ; mientras est suivi d'un verbe."
+      "bonne": 1,
+      "explication": "Que est le relatif sujet pour des choses ou des groupes (las empresas)."
      }
     ]
    }
@@ -248,174 +296,173 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Faux-ami : « actually » signifie…",
+    "question": "Faux-ami : « The company is facing a deception from investors » veut-on dire « déception » ? Quel mot anglais faut-il pour « déception » ?",
     "choix": [
-     "actuellement",
-     "en fait",
-     "activement",
-     "à l'heure actuelle"
+     "deceit",
+     "disappointment",
+     "deception",
+     "delusion"
     ],
     "bonne": 1,
-    "explication": "Actually = en fait. « Actuellement » se dit currently ou at the moment."
+    "explication": "Déception = disappointment. Deception signifie tromperie."
    },
    {
     "langue": "en",
-    "question": "Choisis la bonne forme : « Trump ___ the bill if Congress had changed it. »",
+    "question": "Choisir la bonne forme : « Gold prices ___ sharply since November. »",
     "choix": [
-     "would have signed",
-     "would sign",
-     "will sign",
-     "signed"
+     "fell",
+     "are falling",
+     "fall",
+     "have fallen"
     ],
-    "bonne": 0,
-    "explication": "Irréel du passé : if + past perfect → would have + participe passé."
+    "bonne": 3,
+    "explication": "Since + point de départ impose le present perfect : have fallen."
    },
    {
     "langue": "en",
-    "question": "Choisis la bonne préposition : « China depends ___ foreign chips. »",
+    "question": "Comment traduire « investir dans l'IA » ?",
     "choix": [
-     "of",
-     "from",
-     "on",
-     "to"
+     "to invest into the AI",
+     "to invest at AI",
+     "to invest in AI",
+     "to invest on AI"
     ],
     "bonne": 2,
-    "explication": "To depend on = dépendre de (jamais depend of)."
+    "explication": "La préposition est in : invest in something, sans article devant AI pris en général."
    },
    {
     "langue": "es",
-    "question": "Faux-ami : « la carpeta » signifie…",
+    "question": "Faux-ami : « la compañía está embarazada » signifie :",
     "choix": [
-     "la carpette",
-     "le dossier / la chemise",
-     "le tapis",
-     "la carte"
+     "L'entreprise est endettée",
+     "L'entreprise est en difficulté",
+     "La phrase n'a pas de sens : embarazada veut dire enceinte",
+     "L'entreprise est embarrassée"
     ],
-    "bonne": 1,
-    "explication": "La carpeta = la chemise, le dossier. Le tapis se dit la alfombra."
+    "bonne": 2,
+    "explication": "Embarazada = enceinte. Embarrassé se dit avergonzado ou incómodo."
    },
    {
     "langue": "es",
-    "question": "Choisis la bonne forme : « Es necesario que los bancos ___ efectivo. »",
+    "question": "Choisir la bonne forme : « Es posible que China ___ medidas contra Estados Unidos. »",
     "choix": [
-     "tienen",
-     "tengan",
-     "tendrán",
-     "tenían"
+     "tome",
+     "toma",
+     "tomará",
+     "tomaba"
     ],
-    "bonne": 1,
-    "explication": "Es necesario que + subjonctif présent : tengan."
+    "bonne": 0,
+    "explication": "Es posible que + subjonctif présent : tome."
    },
    {
     "langue": "es",
-    "question": "Ser ou estar : « Los cajeros ___ vacíos esta mañana. »",
+    "question": "Comment dire « depuis deux ans » dans « la crise dure depuis deux ans » ?",
     "choix": [
-     "son",
-     "están",
-     "estaban siendo",
-     "eran"
+     "desde dos años",
+     "hace dos años que dura desde",
+     "por dos años desde",
+     "desde hace dos años"
     ],
-    "bonne": 1,
-    "explication": "Estar pour un état passager (vacíos ce matin)."
+    "bonne": 3,
+    "explication": "Durée qui continue : desde hace + durée (ou hace dos años que)."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Droit (veille juridique)",
-  "sujet": "Veille juridique : la liberté d'entreprendre peut-elle être limitée par le législateur ?",
-  "analyse": "La liberté d'entreprendre est le droit pour toute personne de créer, exercer et organiser librement une activité économique (décret d'Allarde de 1791, valeur constitutionnelle reconnue par le Conseil constitutionnel en 1982). Le législateur, compétent pour les principes fondamentaux des obligations civiles et commerciales (art. 34 de la Constitution), l'encadre pourtant de plus en plus. Tension : une liberté fondamentale contre l'intérêt général (environnement, protection des consommateurs et des salariés).",
-  "problematique": "Dans quelle mesure la loi peut-elle restreindre la liberté d'entreprendre sans la vider de sa substance ?",
+  "matiere": "Économie (QRA)",
+  "sujet": "Pourquoi un pays dont les ménages épargnent beaucoup dégage-t-il un excédent extérieur ?",
+  "analyse": "L'épargne (S) est la part du revenu disponible non consommée ; l'excédent extérieur signifie que les exportations (X) dépassent les importations (M). La tension : une épargne élevée semble une vertu, mais elle prive la production intérieure de débouchés, qui doivent alors être trouvés à l'étranger.",
+  "problematique": "Comment l'équilibre emplois-ressources relie-t-il le comportement d'épargne des ménages au solde des échanges extérieurs ?",
   "parties": [
    {
-    "titre": "I. Une liberté fondamentale protégée",
+    "titre": "I. Des ménages qui épargnent beaucoup consomment peu",
     "sous": [
-     "A. Une liberté consacrée au sommet de la hiérarchie des normes (décret d'Allarde, CC 1982)",
-     "B. Une liberté que le juge protège (contrôle de constitutionnalité, QPC)"
+     "A. La consommation dépend du revenu, mais aussi de la confiance dans l'avenir (Keynes, loi psychologique fondamentale ; Friedman, revenu permanent)",
+     "B. Un avenir incertain (chômage, crise immobilière) gonfle l'épargne de précaution : exemple de la Chine en 2026"
     ]
    },
    {
-    "titre": "II. Une liberté encadrée par l'ordre public",
+    "titre": "II. L'épargne non investie se retrouve dans l'excédent extérieur",
     "sous": [
-     "A. L'ordre public de direction : la loi oriente l'activité dans l'intérêt général (concurrence, environnement)",
-     "B. L'ordre public de protection : la loi protège la partie faible (salariés, consommateurs)"
+     "A. L'équilibre emplois-ressources en économie ouverte : S − I = X − M",
+     "B. Quand l'épargne dépasse l'investissement, la production non consommée sur place est exportée : la Chine, économie dopée aux exportations"
     ]
    }
   ],
   "exemples": [
-   "Décret d'Allarde (1791) et Conseil constitutionnel, 16 janvier 1982 : valeur constitutionnelle de la liberté d'entreprendre",
-   "Interdiction progressive des avions les plus bruyants à Paris-Charles-de-Gaulle : partielle à partir de 2030, totale au 1er janvier 2033",
-   "Loi promulguée fin 2026 pérennisant l'utilisation des titres-restaurant en supermarché, dimanches et jours fériés compris"
+   "J. M. Keynes : loi psychologique fondamentale, la consommation augmente moins vite que le revenu",
+   "M. Friedman : revenu permanent, les ménages consomment selon le revenu anticipé",
+   "Identité S − I = X − M (équilibre emplois-ressources en économie ouverte)"
   ]
  },
  "cas_pratique": {
-  "faits": "Mme Durand tient un chalet de vin chaud et de crêpes sur un marché de Noël. Son voisin de stand, M. Petit, qui vend les mêmes produits, publie sur un réseau social une vidéo dans laquelle il affirme, sans aucune preuve, que Mme Durand « réutilise sa pâte de la veille et coupe son vin avec de l'eau ». La vidéo est vue des milliers de fois. Les jours suivants, le chiffre d'affaires de Mme Durand chute de moitié, alors que celui de M. Petit augmente. Mme Durand estime que tout est faux et veut obtenir réparation. M. Petit répond qu'il est libre de s'exprimer et de faire du commerce comme il l'entend.",
-  "question": "Mme Durand peut-elle obtenir réparation de M. Petit ?",
-  "qualification": "Un commerçant diffuse publiquement, sur un réseau social, des propos non prouvés jetant le discrédit sur les produits d'un concurrent direct, qui subit une perte de clientèle.",
-  "probleme": "La diffusion publique, par un commerçant, d'informations discréditant les produits d'un concurrent constitue-t-elle un acte de concurrence déloyale engageant sa responsabilité ?",
-  "majeure": "Décret d'Allarde (1791) : la liberté du commerce et de l'industrie est la règle, mais elle doit s'exercer loyalement.\nArt. 1240 C. civ. : tout fait de l'homme qui cause à autrui un dommage oblige celui par la faute duquel il est arrivé à le réparer.\nDénigrement : jeter publiquement le discrédit sur les produits d'un concurrent est une faute de concurrence déloyale (faute + préjudice + lien de causalité).",
-  "conclusion": "M. Petit est un concurrent direct de Mme Durand. En diffusant publiquement des accusations non prouvées sur la qualité de ses produits, il jette le discrédit sur eux : c'est un dénigrement, donc une faute. Mme Durand subit un préjudice (chiffre d'affaires divisé par deux) directement causé par la vidéo, qui a détourné sa clientèle. La liberté du commerce ne couvre pas la concurrence déloyale. Mme Durand peut donc agir sur le fondement de l'art. 1240 C. civ. pour obtenir des dommages et intérêts et le retrait de la vidéo."
+  "faits": "Lucas, 19 ans, étudiant, achète le 2 décembre un scooter d'occasion à 2 400 € au garage de M. Ferrand, commerçant. Il paie par virement mais aucun contrat écrit n'est signé. Le jour prévu pour la livraison, M. Ferrand prétend que la vente n'a jamais été conclue et que le virement correspondait à « une avance pour une réparation ». Lucas dispose seulement de SMS dans lesquels M. Ferrand écrit : « OK pour le scooter à 2 400 €, tu le récupères samedi ». M. Ferrand soutient que, sans écrit, Lucas ne peut rien prouver.",
+  "question": "Lucas peut-il prouver la vente grâce à ses SMS ?",
+  "qualification": "Un particulier a conclu avec un commerçant, pour les besoins de son commerce, un contrat de vente d'un montant supérieur à 1 500 € sans écrit. Il s'agit d'un acte mixte : civil pour l'acheteur, commercial pour le vendeur. Le particulier veut prouver l'existence de l'acte contre le commerçant par des SMS.",
+  "probleme": "Quel mode de preuve un non-commerçant doit-il respecter pour prouver contre un commerçant un acte juridique d'une valeur supérieure à 1 500 € ?",
+  "majeure": "Art. 1353 C. civ. : celui qui réclame l'exécution d'une obligation doit la prouver.\nArt. 1359 C. civ. : un acte juridique de plus de 1 500 € se prouve par écrit.\nArt. L. 110-3 C. com. : à l'égard des commerçants, les actes de commerce se prouvent par tous moyens. Acte mixte : le non-commerçant peut prouver par tous moyens contre le commerçant.",
+  "conclusion": "Lucas réclame la livraison du scooter, c'est donc à lui de prouver la vente. Le contrat dépasse 1 500 €, mais il s'agit d'un acte mixte et Lucas agit contre le commerçant : il peut prouver par tous moyens. Ses SMS, où M. Ferrand confirme la vente et le prix, sont recevables et seront appréciés par le juge. L'argument de M. Ferrand (« sans écrit, pas de preuve ») ne tient pas : Lucas peut obtenir la livraison du scooter ou le remboursement."
  },
  "maths": [
   {
-   "titre": "Ch5 : trois lancers de dé, cardinaux et complémentaire",
-   "niveau": 2,
-   "enonce": "On lance trois fois de suite un dé équilibré à 6 faces et on note le triplet des résultats. Pour i ∈ {1, 2, 3}, on note Sᵢ l'événement « obtenir 6 au i-ème lancer ». 1) Décrire Ω et calculer card(Ω). 2) Écrire avec les Sᵢ les événements A « obtenir au moins un 6 », B « n'obtenir aucun 6 » et C « le premier 6 apparaît au 3e lancer ». 3) Calculer card(B), card(A) et card(C).",
+   "titre": "Ch5 : multiples de 2 ou de 3, formule du crible",
+   "niveau": 1,
+   "enonce": "On choisit un entier dans E = ⟦1;30⟧. On note A l'événement « l'entier est pair » et B « l'entier est un multiple de 3 ». 1) Calculer card(E), card(A), card(B) et card(A ∩ B). 2) Calculer le nombre d'entiers pairs ou multiples de 3. 3) En déduire le nombre d'entiers qui ne sont ni pairs ni multiples de 3, en écrivant cet événement à l'aide de A et B.",
    "etapes": [
-    "1) Propriété : pour un tirage successif avec remise, Ω = E³ et card(Eⁿ) = (card E)ⁿ. Application : E = ⟦1;6⟧, card(E) = 6 − 1 + 1 = 6, donc Ω = ⟦1;6⟧³ et card(Ω) = 6³ = 216.",
-    "2) « Au moins un » = réunion : A = S₁ ∪ S₂ ∪ S₃. « Aucun » = intersection des contraires : B = S̄₁ ∩ S̄₂ ∩ S̄₃. « Premier 6 au 3e lancer » : pas de 6 aux deux premiers puis un 6, donc C = S̄₁ ∩ S̄₂ ∩ S₃.",
-    "3) Propriété : card(A×B×C) = card(A)×card(B)×card(C). Application : B correspond aux triplets de {1,…,5}³, donc card(B) = 5³ = 125.",
-    "Propriété : loi de Morgan, Ā = complémentaire de S₁ ∪ S₂ ∪ S₃ = S̄₁ ∩ S̄₂ ∩ S̄₃ = B, et card(A) = card(Ω) − card(Ā). Application : card(A) = 216 − 125 = 91.",
-    "C correspond à {1,…,5} × {1,…,5} × {6}, donc card(C) = 5 × 5 × 1 = 25."
+    "1) Formule : card ⟦p;q⟧ = q − p + 1. Application : card(E) = 30 − 1 + 1 = 30. Les pairs sont 2×1, …, 2×15 donc card(A) = 15 ; les multiples de 3 sont 3×1, …, 3×10 donc card(B) = 10.",
+    "A ∩ B = « pair ET multiple de 3 » = multiples de 6 : 6×1, …, 6×5, donc card(A ∩ B) = 5.",
+    "2) Formule du crible : card(A ∪ B) = card(A) + card(B) − card(A ∩ B). Application : card(A ∪ B) = 15 + 10 − 5 = 20.",
+    "3) « Ni pair ni multiple de 3 » = Ā ∩ B̄. Loi de Morgan : Ā ∩ B̄ = complémentaire de (A ∪ B).",
+    "Formule : card(complémentaire de F) = card(E) − card(F). Application : card(Ā ∩ B̄) = 30 − 20 = 10."
    ],
-   "resultat": "card(Ω) = 216 ; card(B) = 125 ; card(A) = 91 ; card(C) = 25.",
-   "piege": "Calculer card(A) en additionnant 3 × 36 = 108 : on compte plusieurs fois les triplets avec deux ou trois 6. Pour « au moins un », passe par le complémentaire (ou le crible)."
+   "resultat": "card(A ∪ B) = 20 ; il y a 10 entiers ni pairs ni multiples de 3.",
+   "piege": "Additionner card(A) + card(B) = 25 sans retirer card(A ∩ B) : les multiples de 6 seraient comptés deux fois."
   },
   {
-   "titre": "Ch4 : récurrence sur la somme des impairs",
-   "niveau": 2,
-   "enonce": "Montrer par récurrence que pour tout entier n ≥ 0 : Σ (k=0 à n) (2k + 1) = (n + 1)². Puis vérifier le résultat avec la formule de la somme des termes d'une suite arithmétique.",
+   "titre": "Ch4 : suite arithmético-géométrique et somme",
+   "niveau": 3,
+   "enonce": "Soit (uₙ) définie par u₀ = 5 et, pour tout n ∈ ℕ, uₙ₊₁ = 3uₙ − 4. On pose vₙ = uₙ − 2. 1) Montrer que (vₙ) est géométrique et préciser sa raison et son premier terme. 2) En déduire vₙ puis uₙ en fonction de n. 3) Calculer Sₙ = u₀ + u₁ + … + uₙ = ∑ (k=0 à n) uₖ.",
    "etapes": [
-    "Propriété à démontrer : P(n) : « Σ (k=0 à n) (2k+1) = (n+1)² ».",
-    "Initialisation (n = 0) : la somme n'a qu'un terme, 2×0 + 1 = 1, et (0+1)² = 1. Donc P(0) est vraie.",
-    "Hérédité : soit m ≥ 0 tel que P(m) soit vraie, c'est-à-dire Σ (k=0 à m) (2k+1) = (m+1)². On isole le dernier terme : Σ (k=0 à m+1) (2k+1) = Σ (k=0 à m) (2k+1) + (2(m+1) + 1) = (m+1)² + 2m + 3 (hypothèse de récurrence).",
-    "On développe : (m+1)² + 2m + 3 = m² + 2m + 1 + 2m + 3 = m² + 4m + 4 = (m+2)², identité remarquable (a+b)² avec a = m et b = 2. Or (m+2)² = ((m+1)+1)² : c'est exactement P(m+1).",
-    "Conclusion : P(0) est vraie et P est héréditaire, donc P(n) est vraie pour tout n ≥ 0.",
-    "Vérification. Formule : somme arithmétique de Up à Un = (Up + Un) × (n − p + 1)/2. Application : uₖ = 2k+1, p = 0, u₀ = 1, uₙ = 2n+1, d'où (1 + 2n + 1) × (n + 1)/2 = (2n+2)(n+1)/2 = (n+1)²."
+    "1) Propriété : (vₙ) est géométrique si vₙ₊₁ = q × vₙ pour tout n. Application : vₙ₊₁ = uₙ₊₁ − 2 = 3uₙ − 4 − 2 = 3uₙ − 6 = 3(uₙ − 2) = 3vₙ. Donc (vₙ) est géométrique de raison q = 3 et de premier terme v₀ = u₀ − 2 = 5 − 2 = 3.",
+    "2) Formule : vₙ = v₀ × qⁿ. Application : vₙ = 3 × 3ⁿ = 3ⁿ⁺¹. Comme uₙ = vₙ + 2, on obtient uₙ = 3ⁿ⁺¹ + 2.",
+    "3) Linéarité : ∑ (uₖ) = ∑ (vₖ) + ∑ 2. Somme de constante : ∑ (k=p à n) a = (n − p + 1) × a. Application : ∑ (k=0 à n) 2 = (n + 1) × 2 = 2n + 2.",
+    "Somme géométrique : ∑ (k=p à n) vₖ = vₚ × (1 − q^(n−p+1)) / (1 − q). Application avec p = 0 : ∑ vₖ = 3 × (1 − 3ⁿ⁺¹) / (1 − 3) = (3/2)(3ⁿ⁺¹ − 1).",
+    "Donc Sₙ = (3/2)(3ⁿ⁺¹ − 1) + 2n + 2. Vérification : n = 0 donne (3/2)×2 + 2 = 5 = u₀ ; n = 1 donne (3/2)×8 + 4 = 16 = 5 + 11."
    ],
-   "resultat": "Pour tout n ≥ 0, 1 + 3 + 5 + … + (2n+1) = (n+1)².",
-   "piege": "Bloquer sur (m+1)² + 2m + 3 : il faut DÉVELOPPER (m+1)², regrouper en m² + 4m + 4, puis reconnaître (m+2)². Et ne pas oublier que le but est (m+2)², pas (m+1)² + 1."
+   "resultat": "vₙ = 3ⁿ⁺¹, uₙ = 3ⁿ⁺¹ + 2 et Sₙ = (3/2)(3ⁿ⁺¹ − 1) + 2n + 2.",
+   "piege": "Oublier que la somme de k = 0 à n contient n + 1 termes : ∑ 2 vaut 2(n + 1), pas 2n."
   }
  ],
  "munitions": [
   {
    "m": "eco",
-   "ch": "T1 · C3",
-   "k": "Dette française, fin 2026",
-   "r": "60 % de la dette publique française est détenue par des non-résidents : l'épargne étrangère finance l'État (S − I = X − M).",
-   "d": "2026-12-24",
+   "ch": "T2 · C1",
+   "k": "Chine, consommation en panne (2026)",
+   "r": "Fin 2026, la Chine dopée aux exportations ne relance pas la consommation : chômage des jeunes et crise immobilière gonflent l'épargne (revenu permanent).",
+   "d": "2026-12-25",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
    "auto": true
   },
   {
    "m": "droit",
-   "ch": "T1 · C2",
-   "k": "Loi titres-restaurant, décembre 2026",
-   "r": "Fin 2026, une loi promulguée pérennise les titres-restaurant en supermarché, dimanches et jours fériés compris : la loi encadre l'activité des entreprises.",
-   "d": "2026-12-24",
+   "ch": "T2 · C1",
+   "k": "Rachat de M6 par TF1",
+   "r": "Début décembre 2026, TF1 annonce le rachat de M6 : liberté d'entreprendre, mais contrôle du marché pertinent face au risque d'abus de position dominante.",
+   "d": "2026-12-25",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
    "auto": true
   },
   {
    "m": "mgmt",
    "ch": "C7",
-   "k": "Renault et Stellantis, électrique",
-   "r": "En retard sur l'électrique, Renault et Stellantis multiplient les partenariats avec Google, Qualcomm ou CATL : croissance conjointe pour combler un manque.",
-   "d": "2026-12-24",
-   "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
+   "k": "Amazon et l'agent IA Instinct",
+   "r": "Fin 2026, Amazon s'associe à l'agent IA Instinct et discute avec Meta et OpenAI : croissance conjointe pour accéder à l'IA malgré le risque publicitaire.",
+   "d": "2026-12-25",
+   "src": "Financial Times",
+   "lien": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
    "auto": true
   }
  ],
@@ -423,62 +470,62 @@
   {
    "langue": "en",
    "theme": "Tech & AI",
-   "r": "In December 2026, Trump agreed not to veto a law imposing export controls on AI chips to China, despite a fragile trade truce.",
-   "d": "2026-12-24",
-   "src": "Financial Times",
-   "lien": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
+   "r": "In his 2026 Christmas message, the King warned about the rapid advancements in technology, making AI a front-page issue.",
+   "d": "2026-12-25",
+   "src": "BBC",
+   "lien": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o?at_medium=RSS&at_campaign=rss"
   },
   {
    "langue": "es",
-   "theme": "Banca y finanzas",
-   "r": "En diciembre de 2026, Ottawa aconsejó tener efectivo a mano ante un posible ciberataque contra la banca en línea canadiense.",
-   "d": "2026-12-24",
+   "theme": "Tecnología e IA",
+   "r": "En diciembre de 2026, China advirtió de un caos económico mundial por la ley estadounidense que restringe el acceso a los chips.",
+   "d": "2026-12-26",
    "src": "BBC Mundo",
-   "lien": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss"
+   "lien": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "question": "60 % de la dette publique française est détenue par des non-résidents. Dans quel compte de la balance des paiements enregistre-t-on l'achat de titres de la dette française par un investisseur étranger ?",
+   "question": "La Chine, dopée aux exportations, n'arrive pas à relancer la consommation de ses ménages. Quelle relation explique qu'une épargne supérieure à l'investissement aille de pair avec un excédent extérieur ?",
    "choix": [
-    "Le compte des transactions courantes",
-    "Le compte financier",
-    "Le compte de capital",
-    "Le compte des revenus secondaires"
+    "La loi de l'offre et de la demande",
+    "La neutralité de la monnaie",
+    "S − I = X − M",
+    "I = S en économie fermée"
    ],
-   "bonne": 1,
-   "explication": "L'achat de titres (actions, obligations, titres de dette publique) est une opération financière, enregistrée au compte financier. Elle traduit le financement de l'économie française par l'épargne du reste du monde.",
-   "id": "a43",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html"
+   "bonne": 2,
+   "explication": "En économie ouverte, l'équilibre emplois-ressources donne S − I = X − M : si l'épargne dépasse l'investissement, les exportations dépassent les importations. I = S ne vaut qu'en économie fermée.",
+   "id": "a37",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html"
   },
   {
    "matiere": "droit",
-   "question": "La loi sur les titres-restaurant vient d'être promulguée. Avant sa promulgation, quel contrôle pouvait-elle subir ?",
+   "question": "TF1 annonce le rachat de M6. Pour savoir si le nouvel ensemble serait en position dominante, quelle notion faut-il d'abord définir ?",
    "choix": [
-    "Un contrôle de légalité par le Conseil d'État",
-    "Un contrôle de constitutionnalité a priori par le Conseil constitutionnel (art. 61)",
-    "Une QPC (art. 61-1)",
-    "Un contrôle de conventionnalité par la Cour de cassation"
+    "La concurrence déloyale",
+    "Le marché pertinent",
+    "Le parasitisme",
+    "L'affectio societatis"
    ],
    "bonne": 1,
-   "explication": "L'art. 61 de la Constitution permet de saisir le Conseil constitutionnel avant la promulgation : c'est le contrôle a priori. La QPC (art. 61-1), elle, vise une loi déjà en vigueur, à l'occasion d'un procès.",
-   "id": "a67",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html"
+   "explication": "La position dominante s'apprécie sur un marché pertinent, c'est-à-dire l'ensemble des produits jugés substituables par les clients. Selon qu'on y inclut ou non la vidéo à la demande et les réseaux sociaux, le poids de TF1-M6 change.",
+   "id": "a32",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html"
   },
   {
    "matiere": "mgmt",
-   "question": "Renault et Stellantis nouent des partenariats avec Google, Qualcomm et CATL tout en restant indépendants. De quelle modalité de croissance s'agit-il ?",
+   "question": "Amazon s'associe à l'agent IA Instinct (et discute avec Meta et OpenAI) sans racheter ces entreprises. De quelle modalité de croissance s'agit-il ?",
    "choix": [
-    "Croissance interne",
-    "Croissance externe par absorption",
-    "Croissance conjointe",
-    "Diversification conglomérale"
+    "La croissance interne",
+    "La croissance externe",
+    "Le recentrage",
+    "La croissance conjointe"
    ],
-   "bonne": 2,
-   "explication": "La croissance conjointe repose sur une coopération entre entreprises qui restent juridiquement indépendantes (alliances, partenariats). Elle permet d'accéder vite à des compétences qu'on n'a pas, mais crée une dépendance envers le partenaire.",
-   "id": "a55",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html"
+   "bonne": 3,
+   "explication": "Les partenaires restent indépendants et coopèrent : c'est la croissance conjointe. La croissance externe supposerait un rachat, la croissance interne un développement seul.",
+   "id": "a46",
+   "lien": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1"
   }
  ]
 }

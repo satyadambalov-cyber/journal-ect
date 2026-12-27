@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26",
+ "maj": "2026-12-27",
  "droit": [
   {
    "ch": "T1 · C1",
@@ -198,6 +198,15 @@
    "d": "2026-12-25",
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C1",
+   "k": "Groupes WhatsApp au travail, déc. 2026",
+   "r": "Fin 2026, les groupes WhatsApp se généralisent au travail mais ont des limites : le salarié garde droit au respect de sa vie privée (art. 9 C. civ.).",
+   "d": "2026-12-26",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/groupe-whatsapp-en-entreprise-une-utilisation-a-double-tranchant_8314299.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
   }
  ],
@@ -404,6 +413,15 @@
    "d": "2026-12-25",
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Prix à la pompe et emploi, déc. 2026",
+   "r": "Fin 2026, l'envolée des prix à la pompe rogne la paie des salariés qui vont travailler en voiture : effet revenu, pouvoir d'achat en baisse, frein à l'emploi.",
+   "d": "2026-12-26",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
    "auto": true
   }
  ],
@@ -645,6 +663,15 @@
    "src": "Financial Times",
    "lien": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
    "auto": true
+  },
+  {
+   "ch": "C6",
+   "k": "Google face à ChatGPT, déc. 2026",
+   "r": "Fin 2026, Google, bousculé par ChatGPT, mise sur l'IA en s'appuyant sur sa présence sur toute la chaîne de valeur, des puces aux assistants IA.",
+   "d": "2026-12-26",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
+   "auto": true
   }
  ],
  "langues": {
@@ -675,6 +702,12 @@
     ],
     "ex": [
      {
+      "r": "Global real house prices suffered their longest losing streak since 2008, as higher interest rates strained household budgets.",
+      "d": "2026-12-26",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1"
+     },
+     {
       "r": "In Tokyo, inflation and growing abstinence among salarymen are forcing many izakaya to close.",
       "d": "2026-12-24",
       "src": "Financial Times",
@@ -685,12 +718,6 @@
       "d": "2026-12-23",
       "src": "BBC",
       "lien": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "r": "Australia faces a grim 2027: inflation, rising interest rates, plunging house prices and low productivity.",
-      "d": "2026-12-21",
-      "src": "Financial Times",
-      "lien": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1"
      }
     ]
    },
@@ -902,6 +929,12 @@
     ],
     "ex": [
      {
+      "r": "Para 2027 la inflación se modera, pero la vivienda seguirá encareciéndose, mientras suben las pensiones y el salario mínimo.",
+      "d": "2026-12-26",
+      "src": "El País",
+      "lien": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html"
+     },
+     {
       "r": "La crisis de la vivienda amenaza el dinamismo económico de España, según la Comisión Europea.",
       "d": "2026-11-19",
       "src": "El País",
@@ -912,12 +945,6 @@
       "d": "2026-11-13",
       "src": "El País",
       "lien": "https://elpais.com/economia/vivienda/2026-11-13/construir-o-regular-mas-el-debate-de-la-vivienda-entra-en-la-urna-del-29-n.html"
-     },
-     {
-      "r": "Cientos de miles de personas se manifestaron por la vivienda y el poder adquisitivo.",
-      "d": "2026-11-11",
-      "src": "franceinfo",
-      "lien": "https://www.franceinfo.fr/monde/espagne/en-espagne-une-greve-generale-pour-defendre-l-acces-au-logement-et-le-pouvoir-d-achat_8277731.html#xtor=RSS-3-%5Beconomie%5D"
      }
     ]
    },

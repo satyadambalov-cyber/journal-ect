@@ -1,294 +1,294 @@
 {
  "quiz_version": 2,
- "date": "2026-12-26",
- "genere_le": "2026-12-26T04:22:11.851Z",
+ "date": "2026-12-27",
+ "genere_le": "2026-12-27T04:22:25.598Z",
  "modele": "abonnement Claude",
  "notion_du_jour": {
-  "titre": "La croissance conjointe",
-  "matiere": "Management",
-  "definition": "La croissance conjointe consiste pour une entreprise à se développer en s'associant avec une ou plusieurs autres entreprises qui restent juridiquement indépendantes : partenariat, alliance, coentreprise (joint-venture). C'est une voie intermédiaire entre la croissance interne (on développe seul ses propres moyens) et la croissance externe (on rachète une autre entreprise). Elle permet de partager les coûts et les risques et d'accéder vite à des compétences qu'on n'a pas, sans dépenser autant qu'un rachat. Sa limite principale : il faut partager le contrôle et la valeur créée, avec un risque d'opportunisme du partenaire (O. Williamson).",
-  "exemple": "Fin 2026, Amazon s'associe à Instinct, un agent d'intelligence artificielle, pour qu'il recommande des produits Amazon, et discute de rapprochements similaires avec Meta et OpenAI : Amazon accède à une technologie d'IA sans la développer seul ni racheter ces entreprises."
+  "titre": "Effet revenu et effet de substitution",
+  "matiere": "Économie",
+  "definition": "Quand le prix d'un bien augmente, la demande du consommateur change pour deux raisons. L'effet revenu : à revenu inchangé, le consommateur est plus pauvre en termes réels (son pouvoir d'achat baisse), donc il réduit sa consommation. L'effet de substitution : le bien devenu relativement plus cher est remplacé, quand c'est possible, par un bien devenu relativement moins cher. Plus le bien est indispensable et sans substitut, plus la demande est inélastique au prix et plus l'effet revenu pèse lourd sur le budget.",
+  "exemple": "Fin 2026, la hausse des prix à la pompe rogne le budget des salariés qui vont travailler en voiture (effet revenu) ; ceux qui le peuvent changent de mode de transport ou d'emploi plus proche (effet de substitution), mais beaucoup n'ont pas d'alternative."
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a37",
-    "theme": "Croissance et conjoncture",
-    "titre": "Chine : une économie tirée par les exportations qui n'arrive pas à relancer la consommation des ménages",
-    "resume": "Selon Le Monde, l'économie chinoise est dopée par les exportations mais ne parvient pas à stimuler la consommation de ses ménages. Plusieurs facteurs nourrissent l'inquiétude des Chinois : la hausse du chômage des jeunes en ville, une concurrence entre usines qui écrase les marges et les salaires dans les régions industrielles, et un marché immobilier toujours en crise. Inquiets, les ménages consomment peu.",
-    "contexte": "C'est un cas d'école du lien entre épargne, consommation et commerce extérieur : quand les ménages consomment peu, la production doit trouver des débouchés à l'étranger. L'identité S − I = X − M montre qu'un pays qui épargne plus qu'il n'investit dégage forcément un excédent extérieur.",
+    "id": "a63",
+    "theme": "Emploi et chômage",
+    "titre": "Le prix de l'essence pousse des salariés à changer de travail ou à refuser un emploi",
+    "resume": "Depuis la guerre en Iran, les prix à la pompe se sont envolés en France. Pour les salariés qui vont travailler en voiture, la distance domicile-travail grignote une partie de la paie. Certains changent d'emploi pour se rapprocher, d'autres refusent des offres trop éloignées. La hausse du carburant freine ainsi l'accès à l'emploi.",
+    "contexte": "Le carburant est un bien dont la demande est peu élastique à court terme : on ne peut pas renoncer du jour au lendemain à sa voiture pour aller travailler. Une hausse de son prix réduit donc directement le pouvoir d'achat et peut bloquer le fonctionnement du marché du travail.",
     "notions": [
-     "Épargne",
-     "S − I = X − M en économie ouverte",
-     "Loi psychologique fondamentale",
-     "Revenu permanent"
+     "Niveau de vie, pouvoir d'achat",
+     "Effet revenu / effet de substitution",
+     "Élasticités",
+     "Coût d'opportunité"
     ],
-    "copie": "Dans une QRA sur la consommation et l'épargne (T2 · C1), c'est l'exemple réel qui illustre qu'un revenu incertain pousse à épargner. Dans une QRA sur les relations entre agents (T1 · C3), il sert à illustrer l'équilibre emplois-ressources en économie ouverte : une demande intérieure faible est compensée par les exportations.",
-    "auteur": "M. Friedman (revenu permanent) : les ménages consomment selon le revenu qu'ils anticipent sur la durée ; chômage des jeunes et crise immobilière font baisser ce revenu anticipé, donc la consommation.",
-    "accroche": "En décembre 2026, la Chine reste dopée aux exportations mais ne parvient toujours pas à stimuler la consommation de ses ménages, inquiets face au chômage des jeunes et à la crise immobilière.",
+    "copie": "En QRA sur le pouvoir d'achat ou sur les déterminants de la demande, c'est un exemple concret d'effet revenu et de demande inélastique au prix. On peut aussi l'utiliser pour montrer qu'un choix rationnel (accepter ou refuser un emploi) dépend du coût d'opportunité et du raisonnement à la marge.",
+    "auteur": "Raisonnement à la marge (néoclassiques) : le salarié compare le gain d'un emploi au coût supplémentaire du trajet ; si le coût marginal dépasse le gain, refuser l'offre est rationnel.",
+    "accroche": "Fin décembre 2026, Le Monde raconte des salariés contraints de changer de travail ou de refuser une offre, l'envolée des prix à la pompe rognant leur fiche de paie.",
     "vocab": [
      [
-      "Revenu permanent",
-      "Revenu moyen qu'un ménage s'attend à toucher sur longue période ; c'est lui qui guide la consommation selon Friedman."
+      "Pouvoir d'achat",
+      "Quantité de biens et services qu'un revenu permet d'acheter ; il baisse quand les prix montent plus vite que les revenus."
      ],
      [
-      "Épargne de précaution",
-      "Part du revenu mise de côté pour faire face à un avenir incertain (chômage, baisse des prix des logements)."
+      "Élasticité-prix de la demande",
+      "Variation en % de la quantité demandée quand le prix varie de 1 % ; faible pour un bien sans substitut."
      ],
      [
-      "Excédent commercial",
-      "Situation où les exportations (X) dépassent les importations (M)."
+      "Coût d'opportunité",
+      "Ce à quoi on renonce en faisant un choix plutôt qu'un autre."
      ]
     ],
-    "niveau": 2,
+    "niveau": 1,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
-    "date": "2026-12-25T14:00:06.000Z",
-    "titre_original": "Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages"
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
+    "date": "2026-12-26T05:00:22.000Z",
+    "titre_original": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »"
    }
   ],
   "droit": [
    {
-    "id": "a32",
-    "theme": "Concurrence et marchés",
-    "titre": "Rachat de M6 par TF1 : la télévision se transforme et la régulation est mise au défi",
-    "resume": "Début décembre, TF1 a annoncé le rachat de M6. Selon Le Monde, ce projet rappelle à quel point la vidéo à la demande et les réseaux sociaux poussent la télévision linéaire à revoir son modèle. Cette évolution met au défi la régulation du secteur.",
-    "contexte": "Quand deux grands acteurs d'un même marché se rapprochent, la question juridique est celle de la concurrence : le nouvel ensemble risque-t-il de dominer le marché et d'en abuser ? Tout dépend de la manière dont on délimite le marché pertinent : télévision seule, ou télévision + plateformes de vidéo + réseaux sociaux.",
+    "id": "a59",
+    "theme": "Droit du travail",
+    "titre": "Groupes WhatsApp en entreprise : pratiques, mais avec des limites",
+    "resume": "WhatsApp est la messagerie la plus utilisée en France et son usage s'est répandu dans les équipes de travail. C'est simple, rapide et efficace pour échanger au sein d'un service. Mais il existe des limites à ne pas dépasser. L'outil brouille la frontière entre vie professionnelle et vie personnelle.",
+    "contexte": "Un groupe WhatsApp mélange souvent un numéro personnel, des échanges privés et des consignes de travail. Cela pose la question du respect de la vie privée du salarié face au pouvoir de direction et de contrôle de l'employeur, et de la valeur des messages comme preuve en cas de litige.",
     "notions": [
-     "Marché pertinent",
-     "Abus de position dominante",
-     "Liberté d'entreprendre",
-     "Ordre public de direction"
+     "Vie privée (contenu)",
+     "Droits extrapatrimoniaux",
+     "Surveillance d'un salarié (caméra, GPS, mails)",
+     "Valeur d'un SMS, d'un courriel"
     ],
-    "copie": "En veille juridique sur les libertés économiques (T2 · C1), c'est l'exemple de la tension entre liberté d'entreprendre (une entreprise est libre de racheter un concurrent) et protection de la concurrence. Il sert dans une partie sur les limites de la liberté d'entreprendre posées par l'ordre public de direction.",
-    "auteur": "Art. L. 420-2 C. com. : est interdite l'exploitation abusive d'une position dominante ; le rachat n'est pas fautif en soi, c'est l'abus éventuel de la position acquise qui est sanctionné.",
-    "accroche": "Début décembre 2026, l'annonce du rachat de M6 par TF1 a montré combien la vidéo à la demande et les réseaux sociaux obligent la télévision à se transformer, et la régulation à suivre.",
+    "copie": "En veille juridique sur les libertés individuelles face à l'activité de l'entreprise, c'est une illustration actuelle du conflit entre vie privée du salarié et intérêts de l'employeur. En cas pratique, il sert de support pour une majeure sur l'article 9 du Code civil ou sur la preuve par messages électroniques.",
+    "auteur": "Art. 9 C. civ. : chacun a droit au respect de sa vie privée ; le salarié le garde au travail, l'employeur ne peut y porter atteinte que de façon justifiée et proportionnée.",
+    "accroche": "En décembre 2026, franceinfo rappelle que les groupes WhatsApp, devenus banals au travail, ont des limites : la vie privée du salarié ne s'arrête pas à la porte de l'entreprise.",
     "vocab": [
      [
-      "Marché pertinent",
-      "Marché sur lequel on mesure la concurrence : l'ensemble des produits que les clients jugent substituables, sur une zone géographique donnée."
+      "Droit extrapatrimonial",
+      "Droit attaché à la personne, sans valeur pécuniaire, incessible (ex. droit à la vie privée)."
      ],
      [
-      "Position dominante",
-      "Situation d'une entreprise assez puissante pour agir sans tenir compte de ses concurrents ni de ses clients ; elle n'est pas interdite, seul son abus l'est."
+      "Pouvoir de direction",
+      "Pouvoir de l'employeur de donner des ordres, de contrôler et d'organiser le travail du salarié."
      ],
      [
-      "Télévision linéaire",
-      "Télévision regardée en direct selon une grille de programmes, par opposition à la vidéo à la demande."
+      "Écrit électronique",
+      "Écrit sur support numérique (courriel, SMS) qui peut servir de preuve s'il permet d'identifier son auteur."
      ]
     ],
     "niveau": 2,
-    "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
-    "date": "2026-12-25T15:00:00.000Z",
-    "titre_original": "La télévision contrainte de se transformer pour éviter de disparaître"
+    "source": "franceinfo",
+    "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/groupe-whatsapp-en-entreprise-une-utilisation-a-double-tranchant_8314299.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-26T07:41:54.000Z",
+    "titre_original": "Groupe WhatsApp en entreprise&#xA0;: une utilisation &#xE0; double tranchant"
    }
   ],
   "mgmt": [
    {
-    "id": "a46",
+    "id": "a57",
     "theme": "Innovation et numérique",
-    "titre": "Amazon ouvre sa plateforme aux assistants d'achat IA, au risque de perdre des revenus publicitaires",
-    "resume": "Selon le Financial Times, Amazon s'associe à l'agent d'intelligence artificielle Instinct pour qu'il recommande des produits Amazon. Le géant du commerce en ligne discute aussi de rapprochements avec Meta et OpenAI. Il accepte ce choix malgré la menace qu'il fait peser sur ses revenus publicitaires.",
-    "contexte": "Les assistants IA pourraient devenir la nouvelle porte d'entrée des achats en ligne : si le client passe par eux, il voit moins les publicités affichées sur Amazon. Amazon préfère donc s'allier à ces acteurs plutôt que de risquer d'être contourné.",
+    "titre": "Bousculé par ChatGPT, Google investit massivement dans l'IA au risque de fragiliser la publicité",
+    "resume": "L'essor de l'intelligence artificielle secoue le cœur de métier de Google : la publicité liée à la recherche en ligne. Le groupe investit massivement dans l'IA, quitte à fragiliser ce modèle. Son atout : il est présent sur toute la chaîne de valeur, des puces électroniques aux assistants IA en passant par les centres de données.",
+    "contexte": "C'est un cas d'école d'entreprise leader menacée par une innovation de rupture venue d'un nouvel entrant. La question stratégique est de savoir si ses ressources et compétences lui permettent de se réinventer avant de perdre son avantage concurrentiel.",
     "notions": [
-     "Croissance conjointe",
-     "Innovation du business model",
-     "Substituts",
-     "Capacités dynamiques"
+     "Chaîne de valeur",
+     "Capacités dynamiques",
+     "Innovation ≠ invention",
+     "Nouveaux entrants"
     ],
-    "copie": "Dans une étude de cas, cette actu illustre la croissance conjointe (C7) : un partenariat pour accéder à une compétence (l'IA) sans racheter. Avec la méthode TAC, on peut aussi la relier aux capacités dynamiques (C4) : l'entreprise reconfigure ses ressources face à une menace technologique.",
-    "auteur": "D. Teece (capacités dynamiques) : Amazon détecte une menace (les agents IA), saisit l'opportunité par des partenariats et reconfigure son modèle, quitte à sacrifier une partie de ses revenus publicitaires.",
-    "accroche": "En décembre 2026, Amazon a choisi de s'associer à l'agent d'IA Instinct pour recommander ses produits, malgré la menace pour ses revenus publicitaires.",
+    "copie": "En étude de cas, à utiliser dans le diagnostic externe (menace d'un nouvel entrant et d'un substitut à la recherche classique) puis dans le diagnostic interne : la maîtrise de toute la chaîne de valeur est une force. Méthode TAC : théorie (capacités dynamiques), application à Google, conclusion sur la capacité à conserver l'avantage concurrentiel.",
+    "auteur": "D. Teece et G. Pisano (1997), capacités dynamiques : Google tente de reconfigurer ses ressources (puces, data centers) pour s'adapter à un environnement bouleversé par l'IA.",
+    "accroche": "En décembre 2026, Google, bousculé par ChatGPT, investit massivement dans l'IA quitte à fragiliser son modèle fondé sur la publicité.",
     "vocab": [
      [
-      "Agent IA",
-      "Programme d'intelligence artificielle qui agit pour l'utilisateur, par exemple en cherchant et recommandant des produits."
+      "Chaîne de valeur",
+      "Découpage de l'entreprise en activités qui créent chacune de la valeur (M. Porter)."
      ],
      [
-      "Business model",
-      "Manière dont l'entreprise crée de la valeur et gagne de l'argent (ici : commissions sur les ventes et publicité)."
+      "Capacités dynamiques",
+      "Aptitude d'une entreprise à reconfigurer ses ressources et compétences face aux changements de l'environnement (Teece)."
      ],
      [
-      "Partenariat",
-      "Accord entre entreprises indépendantes qui coopèrent sur un projet commun."
+      "Cœur de métier",
+      "Activité principale sur laquelle l'entreprise construit son avantage concurrentiel."
      ]
     ],
-    "niveau": 1,
-    "source": "Financial Times",
-    "lien": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-    "date": "2026-12-25T11:00:08.000Z",
-    "titre_original": "Amazon opens door to AI shopping assistants despite ad revenue threat"
+    "niveau": 2,
+    "source": "Le Monde",
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
+    "date": "2026-12-26T09:00:10.000Z",
+    "titre_original": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "export-driven",
+    "mot": "losing streak",
     "langue": "en",
-    "traduction": "tiré par les exportations",
-    "exemple": "China's export-driven economy struggles to boost household spending."
+    "traduction": "série de baisses / de défaites",
+    "exemple": "Global real house prices suffer their longest losing streak since 2008."
    },
    {
-    "mot": "boom",
+    "mot": "household budget",
     "langue": "en",
-    "traduction": "envolée, période d'expansion",
-    "exemple": "South Korean investors bet on an extraordinary stock market boom."
+    "traduction": "budget des ménages",
+    "exemple": "Higher interest rates have put strains on household budgets."
    },
    {
-    "mot": "sell-off",
+    "mot": "labour shortage",
     "langue": "en",
-    "traduction": "vague de ventes massives (sur un marché)",
-    "exemple": "Gold suffered a savage year-end sell-off."
+    "traduction": "pénurie de main-d'œuvre",
+    "exemple": "Labour shortages make it harder for Japan to maintain ageing infrastructure."
    },
    {
-    "mot": "warning",
+    "mot": "spending squeeze",
     "langue": "en",
-    "traduction": "avertissement, mise en garde",
-    "exemple": "The King issued a warning over rapid advances in technology."
+    "traduction": "compression des dépenses",
+    "exemple": "A spending squeeze is weighing on public investment."
    },
    {
-    "mot": "la guerra comercial",
+    "mot": "encarecerse",
     "langue": "es",
-    "traduction": "la guerre commerciale",
-    "exemple": "La ley sobre chips podría provocar una guerra comercial a gran escala."
+    "traduction": "devenir plus cher, renchérir",
+    "exemple": "La vivienda seguirá encareciéndose en 2027."
    },
    {
-    "mot": "advertir",
+    "mot": "el salario mínimo",
     "langue": "es",
-    "traduction": "avertir, mettre en garde",
-    "exemple": "China advierte de un caos económico mundial."
+    "traduction": "le salaire minimum",
+    "exemple": "El nuevo año traerá una subida del salario mínimo."
    },
    {
-    "mot": "la legislación",
+    "mot": "el empleo formal",
     "langue": "es",
-    "traduction": "la législation, la loi",
-    "exemple": "Trump reconoce los riesgos de la legislación estadounidense."
+    "traduction": "l'emploi déclaré",
+    "exemple": "La reforma tributaria encarece el empleo formal en Colombia."
    },
    {
-    "mot": "el alcalde",
+    "mot": "las cuotas sociales",
     "langue": "es",
-    "traduction": "le maire",
-    "exemple": "El alcalde de Kiev denunció nuevos ataques."
+    "traduction": "les cotisations sociales",
+    "exemple": "En 2027 subirán también las cuotas sociales."
    }
   ],
   "trous": {
    "en": {
-    "texte": "This year, millions of South Koreans {1} money into the world's hottest stock market. {2} the boom, many small investors felt elation, but others experienced despair {3} prices fell. Experts warn that betting {4} shares is risky: markets can rise fast and {5} even faster. {6}, the Korean boom has become one of the financial stories of 2026.",
+    "texte": "Global real house prices have suffered their longest losing streak {1} 2008. Rises in interest rates have put pressure {2} property markets, and many households {3} struggling to pay their bills. {4} some buyers are waiting for cheaper loans, sellers have had to cut prices. Economists say the market {5} recover until borrowing costs fall. {6}, the slowdown is far from over.",
     "blancs": [
      {
       "choix": [
-       "putting",
-       "have put",
-       "are put"
-      ],
-      "bonne": 1,
-      "explication": "Present perfect : action sur une période pas terminée (this year)."
-     },
-     {
-      "choix": [
-       "During",
-       "While",
-       "Since"
+       "since",
+       "for",
+       "from"
       ],
       "bonne": 0,
-      "explication": "During + nom ; while est suivi d'une proposition (sujet + verbe)."
-     },
-     {
-      "choix": [
-       "what",
-       "which",
-       "when"
-      ],
-      "bonne": 2,
-      "explication": "When introduit une proposition de temps : quand les prix ont baissé."
+      "explication": "« since » + point de départ dans le temps (2008), avec le present perfect."
      },
      {
       "choix": [
        "at",
-       "in",
-       "on"
-      ],
-      "bonne": 2,
-      "explication": "On dit to bet on something : parier sur."
-     },
-     {
-      "choix": [
-       "falling",
-       "fall",
-       "fell"
+       "on",
+       "in"
       ],
       "bonne": 1,
-      "explication": "Après can, verbe à la base verbale, comme rise."
+      "explication": "On dit « to put pressure on something »."
      },
      {
       "choix": [
-       "Overall",
-       "Although",
+       "is",
+       "are",
+       "has"
+      ],
+      "bonne": 1,
+      "explication": "« households » est pluriel : « are struggling »."
+     },
+     {
+      "choix": [
+       "While",
+       "Despite",
        "Unless"
       ],
       "bonne": 0,
-      "explication": "Overall (dans l'ensemble) introduit un bilan ; although et unless relient deux propositions."
+      "explication": "« While » oppose deux propositions conjuguées ; « despite » est suivi d'un nom."
+     },
+     {
+      "choix": [
+       "won't",
+       "doesn't",
+       "hasn't"
+      ],
+      "bonne": 0,
+      "explication": "Prédiction sur l'avenir : futur « will not / won't »."
+     },
+     {
+      "choix": [
+       "However",
+       "In short",
+       "Moreover"
+      ],
+      "bonne": 1,
+      "explication": "« In short » résume l'idée ; « however » marquerait une opposition qui n'existe pas ici."
      }
     ]
    },
    "es": {
-    "texte": "China {1} de un caos económico mundial por la nueva ley estadounidense sobre chips. El propio Trump ha reconocido que la legislación {2} provocaría una guerra comercial {3} gran escala. {4} el texto limita el acceso de China a la tecnología, Pekín promete una respuesta. Muchos expertos temen que la tensión {5} a las empresas europeas, {6} dependen de estos componentes.",
+    "texte": "El nuevo año {1} subidas en las pensiones y en el salario mínimo. {2} embargo, también subirán los peajes, la energía y las tarifas de telefonía. La inflación se modera, {3} la vivienda seguirá encareciéndose. Muchos jóvenes no {4} pagar un alquiler. Es necesario que el Gobierno {5} medidas para que los precios {6} más accesibles.",
     "blancs": [
      {
       "choix": [
-       "advierte",
-       "avisa a",
-       "advierta"
+       "traerá",
+       "trae",
+       "traía"
       ],
       "bonne": 0,
-      "explication": "Advertir de algo = mettre en garde contre ; indicatif car c'est un fait."
+      "explication": "Il s'agit de l'année à venir : futur « traerá »."
      },
      {
       "choix": [
-       "probable",
-       "probabilidad",
-       "probablemente"
-      ],
-      "bonne": 2,
-      "explication": "Il faut un adverbe pour modifier le verbe provocaría."
-     },
-     {
-      "choix": [
-       "de",
-       "a",
-       "en"
-      ],
-      "bonne": 1,
-      "explication": "Expression figée : a gran escala (à grande échelle)."
-     },
-     {
-      "choix": [
-       "Aunque",
-       "Para",
-       "Como"
-      ],
-      "bonne": 2,
-      "explication": "Como en début de phrase = comme, étant donné que (cause)."
-     },
-     {
-      "choix": [
-       "afecte",
-       "afecta",
-       "afectará"
+       "Sin",
+       "Con",
+       "Por"
       ],
       "bonne": 0,
-      "explication": "Temer que + subjonctif : la crainte appelle le subjonctif."
+      "explication": "Connecteur figé « sin embargo » = cependant."
      },
      {
       "choix": [
-       "cuyo",
-       "que",
-       "quien"
+       "sino",
+       "pero",
+       "porque"
       ],
       "bonne": 1,
-      "explication": "Que est le relatif sujet pour des choses ou des groupes (las empresas)."
+      "explication": "« pero » = mais (opposition simple) ; « sino » ne s'emploie qu'après une négation."
+     },
+     {
+      "choix": [
+       "pueden",
+       "saben",
+       "deben"
+      ],
+      "bonne": 0,
+      "explication": "« poder » = avoir la capacité matérielle de payer."
+     },
+     {
+      "choix": [
+       "toma",
+       "tome",
+       "tomará"
+      ],
+      "bonne": 1,
+      "explication": "« Es necesario que » + subjonctif présent : « tome »."
+     },
+     {
+      "choix": [
+       "son",
+       "sean",
+       "serán"
+      ],
+      "bonne": 1,
+      "explication": "« para que » + subjonctif : « sean »."
      }
     ]
    }
@@ -296,236 +296,237 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Faux-ami : « The company is facing a deception from investors » veut-on dire « déception » ? Quel mot anglais faut-il pour « déception » ?",
+    "question": "Choisis la bonne forme : « House prices ___ since 2008. »",
     "choix": [
-     "deceit",
-     "disappointment",
-     "deception",
-     "delusion"
+     "haven't fallen so long",
+     "fell so long",
+     "have been falling for so long",
+     "are falling since"
+    ],
+    "bonne": 2,
+    "explication": "Action commencée dans le passé et toujours en cours : present perfect (continu) ; jamais de présent simple ou continu avec « since »."
+   },
+   {
+    "langue": "en",
+    "question": "Faux-ami : « actually » signifie…",
+    "choix": [
+     "actuellement",
+     "en fait",
+     "activement",
+     "désormais"
     ],
     "bonne": 1,
-    "explication": "Déception = disappointment. Deception signifie tromperie."
+    "explication": "« actually » = en fait. « Actuellement » se dit « currently » ou « at present »."
    },
    {
     "langue": "en",
-    "question": "Choisir la bonne forme : « Gold prices ___ sharply since November. »",
+    "question": "Choisis la bonne préposition : « The company depends ___ advertising. »",
     "choix": [
-     "fell",
-     "are falling",
-     "fall",
-     "have fallen"
-    ],
-    "bonne": 3,
-    "explication": "Since + point de départ impose le present perfect : have fallen."
-   },
-   {
-    "langue": "en",
-    "question": "Comment traduire « investir dans l'IA » ?",
-    "choix": [
-     "to invest into the AI",
-     "to invest at AI",
-     "to invest in AI",
-     "to invest on AI"
+     "of",
+     "from",
+     "on",
+     "to"
     ],
     "bonne": 2,
-    "explication": "La préposition est in : invest in something, sans article devant AI pris en général."
+    "explication": "On dit « to depend on », jamais « depend of » (calque du français)."
    },
    {
     "langue": "es",
-    "question": "Faux-ami : « la compañía está embarazada » signifie :",
+    "question": "Choisis la bonne forme : « Espero que la inflación ___ en 2027. »",
     "choix": [
-     "L'entreprise est endettée",
-     "L'entreprise est en difficulté",
-     "La phrase n'a pas de sens : embarazada veut dire enceinte",
-     "L'entreprise est embarrassée"
+     "baja",
+     "baje",
+     "bajará",
+     "bajaba"
+    ],
+    "bonne": 1,
+    "explication": "Après un verbe de souhait (esperar que), on met le subjonctif présent : « baje »."
+   },
+   {
+    "langue": "es",
+    "question": "Faux-ami : « la carpeta » signifie…",
+    "choix": [
+     "la carpette",
+     "le tapis",
+     "la chemise (dossier)",
+     "la carte"
     ],
     "bonne": 2,
-    "explication": "Embarazada = enceinte. Embarrassé se dit avergonzado ou incómodo."
+    "explication": "« la carpeta » = la chemise, le dossier. Le tapis se dit « la alfombra »."
    },
    {
     "langue": "es",
-    "question": "Choisir la bonne forme : « Es posible que China ___ medidas contra Estados Unidos. »",
+    "question": "Ser ou estar : « El mercado inmobiliario ___ en crisis. »",
     "choix": [
-     "tome",
-     "toma",
-     "tomará",
-     "tomaba"
+     "es",
+     "está",
+     "ha",
+     "hay"
     ],
-    "bonne": 0,
-    "explication": "Es posible que + subjonctif présent : tome."
-   },
-   {
-    "langue": "es",
-    "question": "Comment dire « depuis deux ans » dans « la crise dure depuis deux ans » ?",
-    "choix": [
-     "desde dos años",
-     "hace dos años que dura desde",
-     "por dos años desde",
-     "desde hace dos años"
-    ],
-    "bonne": 3,
-    "explication": "Durée qui continue : desde hace + durée (ou hace dos años que)."
+    "bonne": 1,
+    "explication": "« estar en crisis » : état passager, on emploie « estar »."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Économie (QRA)",
-  "sujet": "Pourquoi un pays dont les ménages épargnent beaucoup dégage-t-il un excédent extérieur ?",
-  "analyse": "L'épargne (S) est la part du revenu disponible non consommée ; l'excédent extérieur signifie que les exportations (X) dépassent les importations (M). La tension : une épargne élevée semble une vertu, mais elle prive la production intérieure de débouchés, qui doivent alors être trouvés à l'étranger.",
-  "problematique": "Comment l'équilibre emplois-ressources relie-t-il le comportement d'épargne des ménages au solde des échanges extérieurs ?",
+  "matiere": "Droit (veille juridique)",
+  "sujet": "Vie privée du salarié et outils numériques : jusqu'où l'employeur peut-il aller ?",
+  "analyse": "La vie privée est un droit extrapatrimonial protégé par l'article 9 du Code civil et l'article 8 de la CESDH ; elle couvre aussi la vie personnelle du salarié au travail (correspondances, numéro personnel, temps de repos). L'employeur dispose d'un pouvoir de direction et de contrôle et peut avoir besoin de preuves. La tension oppose la liberté individuelle du salarié à l'intérêt légitime de l'entreprise, à l'heure où des outils comme WhatsApp mélangent sphère privée et professionnelle.",
+  "problematique": "Dans quelle mesure l'employeur peut-il contrôler et utiliser les échanges numériques de ses salariés sans porter une atteinte injustifiée à leur vie privée ?",
   "parties": [
    {
-    "titre": "I. Des ménages qui épargnent beaucoup consomment peu",
+    "titre": "I. Une vie privée du salarié protégée jusque dans l'entreprise",
     "sous": [
-     "A. La consommation dépend du revenu, mais aussi de la confiance dans l'avenir (Keynes, loi psychologique fondamentale ; Friedman, revenu permanent)",
-     "B. Un avenir incertain (chômage, crise immobilière) gonfle l'épargne de précaution : exemple de la Chine en 2026"
+     "A. Le droit au respect de la vie privée, droit extrapatrimonial du salarié (art. 9 C. civ., art. 8 CESDH)",
+     "B. L'interdiction de sanctionner le salarié pour un fait tiré de sa vie privée"
     ]
    },
    {
-    "titre": "II. L'épargne non investie se retrouve dans l'excédent extérieur",
+    "titre": "II. Une protection qui cède devant l'intérêt légitime de l'entreprise",
     "sous": [
-     "A. L'équilibre emplois-ressources en économie ouverte : S − I = X − M",
-     "B. Quand l'épargne dépasse l'investissement, la production non consommée sur place est exportée : la Chine, économie dopée aux exportations"
+     "A. Un contrôle possible s'il est justifié et proportionné (caméra, GPS, messagerie professionnelle)",
+     "B. La preuve issue des échanges numériques : loyauté (art. 9 CPC, Cass. soc. 1991) et assouplissement (Ass. plén. 2023)"
     ]
    }
   ],
   "exemples": [
-   "J. M. Keynes : loi psychologique fondamentale, la consommation augmente moins vite que le revenu",
-   "M. Friedman : revenu permanent, les ménages consomment selon le revenu anticipé",
-   "Identité S − I = X − M (équilibre emplois-ressources en économie ouverte)"
+   "Art. 9 C. civ. et art. 8 CESDH : droit au respect de la vie privée, y compris au travail.",
+   "Art. 9 CPC, Cass. soc. 1991 puis Ass. plén. 2023 : la preuve obtenue de façon déloyale n'est plus automatiquement écartée, le juge met en balance droit à la preuve et vie privée.",
+   "Décembre 2026 : franceinfo souligne la généralisation des groupes WhatsApp au travail et leurs limites."
   ]
  },
  "cas_pratique": {
-  "faits": "Lucas, 19 ans, étudiant, achète le 2 décembre un scooter d'occasion à 2 400 € au garage de M. Ferrand, commerçant. Il paie par virement mais aucun contrat écrit n'est signé. Le jour prévu pour la livraison, M. Ferrand prétend que la vente n'a jamais été conclue et que le virement correspondait à « une avance pour une réparation ». Lucas dispose seulement de SMS dans lesquels M. Ferrand écrit : « OK pour le scooter à 2 400 €, tu le récupères samedi ». M. Ferrand soutient que, sans écrit, Lucas ne peut rien prouver.",
-  "question": "Lucas peut-il prouver la vente grâce à ses SMS ?",
-  "qualification": "Un particulier a conclu avec un commerçant, pour les besoins de son commerce, un contrat de vente d'un montant supérieur à 1 500 € sans écrit. Il s'agit d'un acte mixte : civil pour l'acheteur, commercial pour le vendeur. Le particulier veut prouver l'existence de l'acte contre le commerçant par des SMS.",
-  "probleme": "Quel mode de preuve un non-commerçant doit-il respecter pour prouver contre un commerçant un acte juridique d'une valeur supérieure à 1 500 € ?",
-  "majeure": "Art. 1353 C. civ. : celui qui réclame l'exécution d'une obligation doit la prouver.\nArt. 1359 C. civ. : un acte juridique de plus de 1 500 € se prouve par écrit.\nArt. L. 110-3 C. com. : à l'égard des commerçants, les actes de commerce se prouvent par tous moyens. Acte mixte : le non-commerçant peut prouver par tous moyens contre le commerçant.",
-  "conclusion": "Lucas réclame la livraison du scooter, c'est donc à lui de prouver la vente. Le contrat dépasse 1 500 €, mais il s'agit d'un acte mixte et Lucas agit contre le commerçant : il peut prouver par tous moyens. Ses SMS, où M. Ferrand confirme la vente et le prix, sont recevables et seront appréciés par le juge. L'argument de M. Ferrand (« sans écrit, pas de preuve ») ne tient pas : Lucas peut obtenir la livraison du scooter ou le remboursement."
+  "faits": "Mme Roux, enseignante, s'est rendue dans le magasin de la SAS Cuisines Lumen, société dont l'activité est la vente de cuisines équipées. Elle y a commandé oralement une cuisine pour 6 000 €, sans signer de bon de commande. Le lendemain, le vendeur lui a envoyé un SMS depuis le téléphone du magasin : « Votre cuisine à 6 000 € sera livrée et posée avant le 15 décembre. » Le 20 décembre, rien n'est livré. La société conteste avoir pris un engagement de date et affirme que, sans écrit signé, Mme Roux ne peut rien prouver. Mme Roux n'a que ce SMS et le témoignage de sa sœur qui l'accompagnait.",
+  "question": "Mme Roux peut-elle prouver l'engagement de livraison avant le 15 décembre ?",
+  "qualification": "Mme Roux est une non-commerçante qui a conclu un contrat de vente, acte juridique d'un montant de 6 000 €, avec une société commerciale pour laquelle cette vente est un acte de commerce : il s'agit d'un acte mixte. C'est Mme Roux, non-commerçante, qui veut prouver contre le commerçant, à l'aide d'un SMS et d'un témoignage.",
+  "probleme": "Comment un non-commerçant peut-il prouver un acte juridique supérieur à 1 500 € conclu avec un commerçant ?",
+  "majeure": "Art. 1353 C. civ. : celui qui réclame l'exécution d'une obligation doit la prouver.\nArt. 1359 C. civ. : un acte juridique de plus de 1 500 € se prouve par écrit.\nArt. L. 110-3 C. com. : à l'égard des commerçants, la preuve est libre ; dans un acte mixte, le non-commerçant peut prouver par tous moyens contre le commerçant.",
+  "conclusion": "Mme Roux réclame l'exécution d'une obligation : la charge de la preuve pèse sur elle. Le contrat dépasse 1 500 €, mais elle agit contre un commerçant dans un acte mixte : l'exigence d'un écrit de l'article 1359 ne s'applique pas contre la société, la preuve est libre. Le SMS et le témoignage de sa sœur sont donc recevables ; le juge en appréciera librement la force probante. Mme Roux peut prouver l'engagement de livraison."
  },
  "maths": [
   {
-   "titre": "Ch5 : multiples de 2 ou de 3, formule du crible",
+   "titre": "Ch5 : trois lancers de dé, traduire en événements et dénombrer",
    "niveau": 1,
-   "enonce": "On choisit un entier dans E = ⟦1;30⟧. On note A l'événement « l'entier est pair » et B « l'entier est un multiple de 3 ». 1) Calculer card(E), card(A), card(B) et card(A ∩ B). 2) Calculer le nombre d'entiers pairs ou multiples de 3. 3) En déduire le nombre d'entiers qui ne sont ni pairs ni multiples de 3, en écrivant cet événement à l'aide de A et B.",
+   "enonce": "On lance trois fois un dé à 6 faces et on note la suite des résultats. Pour i ∈ {1, 2, 3}, on note Bi l'événement « on obtient 6 au i-ème lancer ». 1) Décrire Ω et calculer card(Ω). 2) Écrire à l'aide des Bi l'événement A « on n'obtient aucun 6 » et calculer card(A). 3) Écrire l'événement C « on obtient au moins un 6 » à l'aide des Bi de deux façons, puis calculer card(C). 4) Écrire l'événement D « le premier 6 apparaît au 3e lancer » et calculer card(D).",
    "etapes": [
-    "1) Formule : card ⟦p;q⟧ = q − p + 1. Application : card(E) = 30 − 1 + 1 = 30. Les pairs sont 2×1, …, 2×15 donc card(A) = 15 ; les multiples de 3 sont 3×1, …, 3×10 donc card(B) = 10.",
-    "A ∩ B = « pair ET multiple de 3 » = multiples de 6 : 6×1, …, 6×5, donc card(A ∩ B) = 5.",
-    "2) Formule du crible : card(A ∪ B) = card(A) + card(B) − card(A ∩ B). Application : card(A ∪ B) = 15 + 10 − 5 = 20.",
-    "3) « Ni pair ni multiple de 3 » = Ā ∩ B̄. Loi de Morgan : Ā ∩ B̄ = complémentaire de (A ∪ B).",
-    "Formule : card(complémentaire de F) = card(E) − card(F). Application : card(Ā ∩ B̄) = 30 − 20 = 10."
+    "1) Propriété : un résultat est un triplet ordonné (tirage successif avec remise), donc Ω = E³ avec E = ⟦1;6⟧, et card(Eⁿ) = (card E)ⁿ. Application : card(E) = 6 − 1 + 1 = 6, donc card(Ω) = 6³ = 216.",
+    "2) « Aucun 6 » = pas de 6 au 1er ET pas au 2e ET pas au 3e : A = B̄1 ∩ B̄2 ∩ B̄3. Formule : card(F×G×H) = card(F)×card(G)×card(H). Application : à chaque lancer il reste 5 valeurs possibles, donc card(A) = 5×5×5 = 125.",
+    "3) « Au moins un 6 » = 6 au 1er OU au 2e OU au 3e : C = B1 ∪ B2 ∪ B3. C'est aussi le contraire de A : C = Ā, et par la loi de Morgan Ā = complémentaire de (B̄1 ∩ B̄2 ∩ B̄3) = B1 ∪ B2 ∪ B3 : les deux écritures concordent.",
+    "Formule : card(Ā) = card(Ω) − card(A). Application : card(C) = 216 − 125 = 91.",
+    "4) « Premier 6 au 3e lancer » = pas de 6 au 1er, pas de 6 au 2e, 6 au 3e : D = B̄1 ∩ B̄2 ∩ B3. Application du produit : card(D) = 5 × 5 × 1 = 25."
    ],
-   "resultat": "card(A ∪ B) = 20 ; il y a 10 entiers ni pairs ni multiples de 3.",
-   "piege": "Additionner card(A) + card(B) = 25 sans retirer card(A ∩ B) : les multiples de 6 seraient comptés deux fois."
+   "resultat": "card(Ω) = 216 ; A = B̄1∩B̄2∩B̄3, card(A) = 125 ; C = B1∪B2∪B3 = Ā, card(C) = 91 ; D = B̄1∩B̄2∩B3, card(D) = 25.",
+   "piege": "Écrire « au moins un 6 » avec des ∩ ou compter 6+6+6 = 18 cas : « au moins un » se traduit par une réunion, et on passe presque toujours par le contraire (aucun) pour compter."
   },
   {
-   "titre": "Ch4 : suite arithmético-géométrique et somme",
-   "niveau": 3,
-   "enonce": "Soit (uₙ) définie par u₀ = 5 et, pour tout n ∈ ℕ, uₙ₊₁ = 3uₙ − 4. On pose vₙ = uₙ − 2. 1) Montrer que (vₙ) est géométrique et préciser sa raison et son premier terme. 2) En déduire vₙ puis uₙ en fonction de n. 3) Calculer Sₙ = u₀ + u₁ + … + uₙ = ∑ (k=0 à n) uₖ.",
+   "titre": "Ch4 : récurrence sur une somme géométrique",
+   "niveau": 2,
+   "enonce": "Montrer par récurrence que pour tout entier naturel n : 1 + 3 + 3² + … + 3ⁿ = (3^(n+1) − 1)/2, c'est-à-dire Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2. Vérifier ensuite le résultat avec la formule de la somme des termes d'une suite géométrique.",
    "etapes": [
-    "1) Propriété : (vₙ) est géométrique si vₙ₊₁ = q × vₙ pour tout n. Application : vₙ₊₁ = uₙ₊₁ − 2 = 3uₙ − 4 − 2 = 3uₙ − 6 = 3(uₙ − 2) = 3vₙ. Donc (vₙ) est géométrique de raison q = 3 et de premier terme v₀ = u₀ − 2 = 5 − 2 = 3.",
-    "2) Formule : vₙ = v₀ × qⁿ. Application : vₙ = 3 × 3ⁿ = 3ⁿ⁺¹. Comme uₙ = vₙ + 2, on obtient uₙ = 3ⁿ⁺¹ + 2.",
-    "3) Linéarité : ∑ (uₖ) = ∑ (vₖ) + ∑ 2. Somme de constante : ∑ (k=p à n) a = (n − p + 1) × a. Application : ∑ (k=0 à n) 2 = (n + 1) × 2 = 2n + 2.",
-    "Somme géométrique : ∑ (k=p à n) vₖ = vₚ × (1 − q^(n−p+1)) / (1 − q). Application avec p = 0 : ∑ vₖ = 3 × (1 − 3ⁿ⁺¹) / (1 − 3) = (3/2)(3ⁿ⁺¹ − 1).",
-    "Donc Sₙ = (3/2)(3ⁿ⁺¹ − 1) + 2n + 2. Vérification : n = 0 donne (3/2)×2 + 2 = 5 = u₀ ; n = 1 donne (3/2)×8 + 4 = 16 = 5 + 11."
+    "On pose, pour n ∈ ℕ, P(n) : « Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2 ».",
+    "Initialisation (n = 0) : à gauche, Σ (k=0 à 0) 3^k = 3⁰ = 1. À droite, (3¹ − 1)/2 = 2/2 = 1. Les deux membres sont égaux, P(0) est vraie.",
+    "Hérédité : on suppose P(n) vraie pour un n fixé. Propriété clé : la somme jusqu'à n+1 = la somme jusqu'à n + le dernier terme. Application : Σ (k=0 à n+1) 3^k = Σ (k=0 à n) 3^k + 3^(n+1) = (3^(n+1) − 1)/2 + 3^(n+1), en utilisant P(n).",
+    "On met au même dénominateur : (3^(n+1) − 1 + 2×3^(n+1))/2 = (3×3^(n+1) − 1)/2 = (3^(n+2) − 1)/2. C'est exactement l'expression de P(n+1) (on remplace n par n+1 dans (3^(n+1) − 1)/2). Donc P(n+1) est vraie.",
+    "Conclusion : P(0) est vraie et P(n) ⇒ P(n+1) pour tout n, donc par récurrence P(n) est vraie pour tout n ∈ ℕ.",
+    "Vérification. Formule : Σ (k=p à n) u_k = u_p × (1 − q^(n−p+1))/(1 − q). Application : p = 0, u₀ = 1, q = 3 : 1 × (1 − 3^(n+1))/(1 − 3) = (1 − 3^(n+1))/(−2) = (3^(n+1) − 1)/2. Même résultat."
    ],
-   "resultat": "vₙ = 3ⁿ⁺¹, uₙ = 3ⁿ⁺¹ + 2 et Sₙ = (3/2)(3ⁿ⁺¹ − 1) + 2n + 2.",
-   "piege": "Oublier que la somme de k = 0 à n contient n + 1 termes : ∑ 2 vaut 2(n + 1), pas 2n."
+   "resultat": "Pour tout n ∈ ℕ, Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2.",
+   "piege": "Dans l'hérédité, ne pas recommencer le calcul de zéro : il faut isoler le dernier terme 3^(n+1) pour faire apparaître la somme jusqu'à n et utiliser P(n). Écrire aussi le but P(n+1) avant de calculer pour savoir où aller."
   }
  ],
  "munitions": [
   {
    "m": "eco",
-   "ch": "T2 · C1",
-   "k": "Chine, consommation en panne (2026)",
-   "r": "Fin 2026, la Chine dopée aux exportations ne relance pas la consommation : chômage des jeunes et crise immobilière gonflent l'épargne (revenu permanent).",
-   "d": "2026-12-25",
+   "ch": "T1 · C2",
+   "k": "Prix à la pompe et emploi, déc. 2026",
+   "r": "Fin 2026, l'envolée des prix à la pompe rogne la paie des salariés qui vont travailler en voiture : effet revenu, pouvoir d'achat en baisse, frein à l'emploi.",
+   "d": "2026-12-26",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
    "auto": true
   },
   {
    "m": "droit",
-   "ch": "T2 · C1",
-   "k": "Rachat de M6 par TF1",
-   "r": "Début décembre 2026, TF1 annonce le rachat de M6 : liberté d'entreprendre, mais contrôle du marché pertinent face au risque d'abus de position dominante.",
-   "d": "2026-12-25",
-   "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
+   "ch": "T1 · C1",
+   "k": "Groupes WhatsApp au travail, déc. 2026",
+   "r": "Fin 2026, les groupes WhatsApp se généralisent au travail mais ont des limites : le salarié garde droit au respect de sa vie privée (art. 9 C. civ.).",
+   "d": "2026-12-26",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/groupe-whatsapp-en-entreprise-une-utilisation-a-double-tranchant_8314299.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
   },
   {
    "m": "mgmt",
-   "ch": "C7",
-   "k": "Amazon et l'agent IA Instinct",
-   "r": "Fin 2026, Amazon s'associe à l'agent IA Instinct et discute avec Meta et OpenAI : croissance conjointe pour accéder à l'IA malgré le risque publicitaire.",
-   "d": "2026-12-25",
-   "src": "Financial Times",
-   "lien": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+   "ch": "C6",
+   "k": "Google face à ChatGPT, déc. 2026",
+   "r": "Fin 2026, Google, bousculé par ChatGPT, mise sur l'IA en s'appuyant sur sa présence sur toute la chaîne de valeur, des puces aux assistants IA.",
+   "d": "2026-12-26",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
    "auto": true
   }
  ],
  "munitions_langues": [
   {
    "langue": "en",
-   "theme": "Tech & AI",
-   "r": "In his 2026 Christmas message, the King warned about the rapid advancements in technology, making AI a front-page issue.",
-   "d": "2026-12-25",
-   "src": "BBC",
-   "lien": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o?at_medium=RSS&at_campaign=rss"
+   "theme": "Economy & cost of living",
+   "r": "Global real house prices suffered their longest losing streak since 2008, as higher interest rates strained household budgets.",
+   "d": "2026-12-26",
+   "src": "Financial Times",
+   "lien": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1"
   },
   {
    "langue": "es",
-   "theme": "Tecnología e IA",
-   "r": "En diciembre de 2026, China advirtió de un caos económico mundial por la ley estadounidense que restringe el acceso a los chips.",
+   "theme": "Vivienda",
+   "r": "Para 2027 la inflación se modera, pero la vivienda seguirá encareciéndose, mientras suben las pensiones y el salario mínimo.",
    "d": "2026-12-26",
-   "src": "BBC Mundo",
-   "lien": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss"
+   "src": "El País",
+   "lien": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html"
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "question": "La Chine, dopée aux exportations, n'arrive pas à relancer la consommation de ses ménages. Quelle relation explique qu'une épargne supérieure à l'investissement aille de pair avec un excédent extérieur ?",
+   "id": "a63",
+   "question": "Des salariés réduisent leurs autres dépenses parce que le plein d'essence leur coûte plus cher pour aller travailler. Quel mécanisme du cours cela illustre-t-il ?",
    "choix": [
-    "La loi de l'offre et de la demande",
-    "La neutralité de la monnaie",
-    "S − I = X − M",
-    "I = S en économie fermée"
+    "Un effet de substitution",
+    "Un effet revenu",
+    "La loi d'Engel",
+    "La maladie des coûts de Baumol"
    ],
-   "bonne": 2,
-   "explication": "En économie ouverte, l'équilibre emplois-ressources donne S − I = X − M : si l'épargne dépasse l'investissement, les exportations dépassent les importations. I = S ne vaut qu'en économie fermée.",
-   "id": "a37",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html"
+   "bonne": 1,
+   "explication": "La hausse du prix d'un bien indispensable réduit le pouvoir d'achat du revenu : c'est l'effet revenu. L'effet de substitution serait de remplacer la voiture par un autre moyen de transport, ce que beaucoup ne peuvent pas faire.",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html"
   },
   {
    "matiere": "droit",
-   "question": "TF1 annonce le rachat de M6. Pour savoir si le nouvel ensemble serait en position dominante, quelle notion faut-il d'abord définir ?",
+   "id": "a59",
+   "question": "Un employeur veut lire les messages qu'un salarié échange sur un groupe WhatsApp personnel avec des amis. Quel fondement protège le salarié ?",
    "choix": [
-    "La concurrence déloyale",
-    "Le marché pertinent",
-    "Le parasitisme",
-    "L'affectio societatis"
+    "L'article 1240 du Code civil",
+    "L'article L. 110-3 du Code de commerce",
+    "L'article 9 du Code civil",
+    "L'article 34 de la Constitution"
    ],
-   "bonne": 1,
-   "explication": "La position dominante s'apprécie sur un marché pertinent, c'est-à-dire l'ensemble des produits jugés substituables par les clients. Selon qu'on y inclut ou non la vidéo à la demande et les réseaux sociaux, le poids de TF1-M6 change.",
-   "id": "a32",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html"
+   "bonne": 2,
+   "explication": "L'article 9 du Code civil garantit à chacun le droit au respect de sa vie privée, y compris au salarié dans le cadre de son travail. Une atteinte n'est admise que si elle est justifiée et proportionnée au but recherché.",
+   "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/groupe-whatsapp-en-entreprise-une-utilisation-a-double-tranchant_8314299.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "mgmt",
-   "question": "Amazon s'associe à l'agent IA Instinct (et discute avec Meta et OpenAI) sans racheter ces entreprises. De quelle modalité de croissance s'agit-il ?",
+   "id": "a57",
+   "question": "Google investit massivement dans l'IA pour reconfigurer ses ressources face à l'arrivée de ChatGPT. Quel concept décrit le mieux cette aptitude ?",
    "choix": [
-    "La croissance interne",
-    "La croissance externe",
-    "Le recentrage",
-    "La croissance conjointe"
+    "Les capacités dynamiques (Teece et Pisano)",
+    "La pyramide de Carroll",
+    "La théorie de l'agence (Jensen et Meckling)",
+    "La vache à lait de la matrice BCG"
    ],
-   "bonne": 3,
-   "explication": "Les partenaires restent indépendants et coopèrent : c'est la croissance conjointe. La croissance externe supposerait un rachat, la croissance interne un développement seul.",
-   "id": "a46",
-   "lien": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1"
+   "bonne": 0,
+   "explication": "Les capacités dynamiques désignent l'aptitude à reconfigurer ses ressources et compétences quand l'environnement change. Google, attaqué sur son cœur de métier, s'appuie sur sa présence sur toute la chaîne de valeur pour s'adapter.",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html"
   }
  ]
 }

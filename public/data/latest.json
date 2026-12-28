@@ -1,294 +1,293 @@
 {
  "quiz_version": 2,
- "date": "2026-12-27",
- "genere_le": "2026-12-27T04:22:25.598Z",
+ "date": "2026-12-28",
+ "genere_le": "2026-12-28T04:21:36.010Z",
  "modele": "abonnement Claude",
  "notion_du_jour": {
-  "titre": "Effet revenu et effet de substitution",
-  "matiere": "Économie",
-  "definition": "Quand le prix d'un bien augmente, la demande du consommateur change pour deux raisons. L'effet revenu : à revenu inchangé, le consommateur est plus pauvre en termes réels (son pouvoir d'achat baisse), donc il réduit sa consommation. L'effet de substitution : le bien devenu relativement plus cher est remplacé, quand c'est possible, par un bien devenu relativement moins cher. Plus le bien est indispensable et sans substitut, plus la demande est inélastique au prix et plus l'effet revenu pèse lourd sur le budget.",
-  "exemple": "Fin 2026, la hausse des prix à la pompe rogne le budget des salariés qui vont travailler en voiture (effet revenu) ; ceux qui le peuvent changent de mode de transport ou d'emploi plus proche (effet de substitution), mais beaucoup n'ont pas d'alternative."
+  "titre": "Croissance externe",
+  "matiere": "Management",
+  "definition": "La croissance externe, c'est grandir en achetant ce qui existe déjà : l'entreprise rachète une autre entreprise, fusionne avec elle ou l'absorbe, au lieu de créer elle-même de nouvelles capacités (croissance interne, E. Penrose). Son gros avantage est la rapidité : on récupère d'un coup des clients, des ressources et des compétences. Ses limites : c'est cher, et l'intégration de deux organisations et de deux cultures peut rater. Dans une absorption, la société absorbée disparaît et son patrimoine passe à la société absorbante.",
+  "exemple": "Depuis le 17 décembre 2026, Korean Air a absorbé sa compatriote Asiana : en une opération, elle est entrée dans le top 20 mondial des compagnies (hors low cost) en nombre de sièges, ce qu'une croissance interne aurait mis des années à faire."
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a63",
-    "theme": "Emploi et chômage",
-    "titre": "Le prix de l'essence pousse des salariés à changer de travail ou à refuser un emploi",
-    "resume": "Depuis la guerre en Iran, les prix à la pompe se sont envolés en France. Pour les salariés qui vont travailler en voiture, la distance domicile-travail grignote une partie de la paie. Certains changent d'emploi pour se rapprocher, d'autres refusent des offres trop éloignées. La hausse du carburant freine ainsi l'accès à l'emploi.",
-    "contexte": "Le carburant est un bien dont la demande est peu élastique à court terme : on ne peut pas renoncer du jour au lendemain à sa voiture pour aller travailler. Une hausse de son prix réduit donc directement le pouvoir d'achat et peut bloquer le fonctionnement du marché du travail.",
+    "id": "a59",
+    "theme": "Mondialisation et commerce international",
+    "titre": "Équipements de ski : la Chine devient une puissance exportatrice qui inquiète l'Europe",
+    "resume": "Canons à neige, télésièges, skis : en dix ans, la Chine a bâti une industrie exportatrice d'équipements de sports d'hiver. Elle propose des prix qui défient toute concurrence. Les fabricants européens du secteur s'en inquiètent.",
+    "contexte": "C'est un cas concret d'ouverture des échanges : un nouveau producteur à bas prix arrive sur un marché tenu jusque-là par des industriels européens. Ce type de concurrence est une des causes avancées de la désindustrialisation des vieux pays industriels.",
     "notions": [
-     "Niveau de vie, pouvoir d'achat",
-     "Effet revenu / effet de substitution",
-     "Élasticités",
-     "Coût d'opportunité"
+     "Ouverture",
+     "Désindustrialisation",
+     "Économies d'échelle",
+     "Productivité"
     ],
-    "copie": "En QRA sur le pouvoir d'achat ou sur les déterminants de la demande, c'est un exemple concret d'effet revenu et de demande inélastique au prix. On peut aussi l'utiliser pour montrer qu'un choix rationnel (accepter ou refuser un emploi) dépend du coût d'opportunité et du raisonnement à la marge.",
-    "auteur": "Raisonnement à la marge (néoclassiques) : le salarié compare le gain d'un emploi au coût supplémentaire du trajet ; si le coût marginal dépasse le gain, refuser l'offre est rationnel.",
-    "accroche": "Fin décembre 2026, Le Monde raconte des salariés contraints de changer de travail ou de refuser une offre, l'envolée des prix à la pompe rognant leur fiche de paie.",
+    "copie": "En QRA sur les transformations du système productif (T1 C2), dans la partie sur les causes de la désindustrialisation : la concurrence de pays à bas coûts fait reculer certaines industries européennes. À nuancer ensuite avec les gains de productivité et le glissement de la demande vers les services.",
+    "auteur": "D. Ricardo (classique) : l'ouverture pousse chaque pays à se spécialiser là où il est le plus efficace, ici la Chine sur des équipements produits en masse à bas prix.",
+    "accroche": "Fin décembre 2026, Le Monde relève qu'en dix ans la Chine est devenue exportatrice de canons à neige, télésièges et skis à des prix défiant toute concurrence.",
     "vocab": [
      [
-      "Pouvoir d'achat",
-      "Quantité de biens et services qu'un revenu permet d'acheter ; il baisse quand les prix montent plus vite que les revenus."
+      "Ouverture",
+      "part des échanges avec l'étranger (exportations, importations) dans l'économie d'un pays"
      ],
      [
-      "Élasticité-prix de la demande",
-      "Variation en % de la quantité demandée quand le prix varie de 1 % ; faible pour un bien sans substitut."
+      "Désindustrialisation",
+      "recul de la part de l'industrie dans l'emploi et dans la valeur ajoutée"
      ],
      [
-      "Coût d'opportunité",
-      "Ce à quoi on renonce en faisant un choix plutôt qu'un autre."
+      "Économies d'échelle",
+      "baisse du coût unitaire quand on produit en plus grande quantité"
      ]
     ],
     "niveau": 1,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
-    "date": "2026-12-26T05:00:22.000Z",
-    "titre_original": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »"
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
+    "date": "2026-12-27T05:27:48.000Z",
+    "titre_original": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur"
    }
   ],
   "droit": [
    {
-    "id": "a59",
-    "theme": "Droit du travail",
-    "titre": "Groupes WhatsApp en entreprise : pratiques, mais avec des limites",
-    "resume": "WhatsApp est la messagerie la plus utilisée en France et son usage s'est répandu dans les équipes de travail. C'est simple, rapide et efficace pour échanger au sein d'un service. Mais il existe des limites à ne pas dépasser. L'outil brouille la frontière entre vie professionnelle et vie personnelle.",
-    "contexte": "Un groupe WhatsApp mélange souvent un numéro personnel, des échanges privés et des consignes de travail. Cela pose la question du respect de la vie privée du salarié face au pouvoir de direction et de contrôle de l'employeur, et de la valeur des messages comme preuve en cas de litige.",
+    "id": "a49",
+    "theme": "Sources et institutions du droit",
+    "titre": "Épargne retraite : les parents d'un enfant handicapé pourront débloquer leur PER",
+    "resume": "Le plan d'épargne retraite (PER) est en principe bloqué jusqu'à la retraite, avec quelques cas de déblocage anticipé. Une loi votée en juin ajoute un nouveau motif : avoir un enfant handicapé. Ce nouveau cas entre en vigueur fin décembre, plusieurs mois après le vote.",
+    "contexte": "L'actu montre qu'une loi ne s'applique pas forcément le jour de son vote : il faut une date d'entrée en vigueur. Elle illustre aussi le principe de l'article 2 du Code civil : la loi nouvelle dispose pour l'avenir, elle n'est pas rétroactive.",
     "notions": [
-     "Vie privée (contenu)",
-     "Droits extrapatrimoniaux",
-     "Surveillance d'un salarié (caméra, GPS, mails)",
-     "Valeur d'un SMS, d'un courriel"
+     "Loi nouvelle et contrat en cours",
+     "Règle de droit",
+     "Sécurité juridique"
     ],
-    "copie": "En veille juridique sur les libertés individuelles face à l'activité de l'entreprise, c'est une illustration actuelle du conflit entre vie privée du salarié et intérêts de l'employeur. En cas pratique, il sert de support pour une majeure sur l'article 9 du Code civil ou sur la preuve par messages électroniques.",
-    "auteur": "Art. 9 C. civ. : chacun a droit au respect de sa vie privée ; le salarié le garde au travail, l'employeur ne peut y porter atteinte que de façon justifiée et proportionnée.",
-    "accroche": "En décembre 2026, franceinfo rappelle que les groupes WhatsApp, devenus banals au travail, ont des limites : la vie privée du salarié ne s'arrête pas à la porte de l'entreprise.",
+    "copie": "En veille juridique sur les sources du droit et la sécurité juridique, ou en cas pratique sur l'application de la loi dans le temps (T1 C3) : exemple récent d'une loi votée puis entrée en vigueur à une date fixée, qui ne vaut que pour l'avenir.",
+    "auteur": "Art. 2 C. civ. : la loi ne dispose que pour l'avenir, elle n'a point d'effet rétroactif ; le nouveau motif de déblocage ne joue qu'à partir de son entrée en vigueur.",
+    "accroche": "Fin décembre 2026 entre en vigueur un nouveau motif de déblocage anticipé du plan d'épargne retraite, introduit par une loi votée en juin, pour les parents d'un enfant handicapé.",
     "vocab": [
      [
-      "Droit extrapatrimonial",
-      "Droit attaché à la personne, sans valeur pécuniaire, incessible (ex. droit à la vie privée)."
+      "Entrée en vigueur",
+      "date à partir de laquelle une règle s'applique"
      ],
      [
-      "Pouvoir de direction",
-      "Pouvoir de l'employeur de donner des ordres, de contrôler et d'organiser le travail du salarié."
+      "Non-rétroactivité",
+      "une loi nouvelle ne revient pas sur les situations passées (art. 2 C. civ.)"
      ],
      [
-      "Écrit électronique",
-      "Écrit sur support numérique (courriel, SMS) qui peut servir de preuve s'il permet d'identifier son auteur."
-     ]
-    ],
-    "niveau": 2,
-    "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/groupe-whatsapp-en-entreprise-une-utilisation-a-double-tranchant_8314299.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-12-26T07:41:54.000Z",
-    "titre_original": "Groupe WhatsApp en entreprise&#xA0;: une utilisation &#xE0; double tranchant"
-   }
-  ],
-  "mgmt": [
-   {
-    "id": "a57",
-    "theme": "Innovation et numérique",
-    "titre": "Bousculé par ChatGPT, Google investit massivement dans l'IA au risque de fragiliser la publicité",
-    "resume": "L'essor de l'intelligence artificielle secoue le cœur de métier de Google : la publicité liée à la recherche en ligne. Le groupe investit massivement dans l'IA, quitte à fragiliser ce modèle. Son atout : il est présent sur toute la chaîne de valeur, des puces électroniques aux assistants IA en passant par les centres de données.",
-    "contexte": "C'est un cas d'école d'entreprise leader menacée par une innovation de rupture venue d'un nouvel entrant. La question stratégique est de savoir si ses ressources et compétences lui permettent de se réinventer avant de perdre son avantage concurrentiel.",
-    "notions": [
-     "Chaîne de valeur",
-     "Capacités dynamiques",
-     "Innovation ≠ invention",
-     "Nouveaux entrants"
-    ],
-    "copie": "En étude de cas, à utiliser dans le diagnostic externe (menace d'un nouvel entrant et d'un substitut à la recherche classique) puis dans le diagnostic interne : la maîtrise de toute la chaîne de valeur est une force. Méthode TAC : théorie (capacités dynamiques), application à Google, conclusion sur la capacité à conserver l'avantage concurrentiel.",
-    "auteur": "D. Teece et G. Pisano (1997), capacités dynamiques : Google tente de reconfigurer ses ressources (puces, data centers) pour s'adapter à un environnement bouleversé par l'IA.",
-    "accroche": "En décembre 2026, Google, bousculé par ChatGPT, investit massivement dans l'IA quitte à fragiliser son modèle fondé sur la publicité.",
-    "vocab": [
-     [
-      "Chaîne de valeur",
-      "Découpage de l'entreprise en activités qui créent chacune de la valeur (M. Porter)."
-     ],
-     [
-      "Capacités dynamiques",
-      "Aptitude d'une entreprise à reconfigurer ses ressources et compétences face aux changements de l'environnement (Teece)."
-     ],
-     [
-      "Cœur de métier",
-      "Activité principale sur laquelle l'entreprise construit son avantage concurrentiel."
+      "Sécurité juridique",
+      "principe selon lequel chacun doit pouvoir connaître et prévoir les règles qui s'appliquent"
      ]
     ],
     "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
-    "date": "2026-12-26T09:00:10.000Z",
-    "titre_original": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité"
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
+    "date": "2026-12-27T10:42:57.000Z",
+    "titre_original": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne"
+   }
+  ],
+  "mgmt": [
+   {
+    "id": "a44",
+    "theme": "Stratégie d'entreprise",
+    "titre": "Korean Air absorbe Asiana et entre dans le top 20 mondial",
+    "resume": "Depuis le 17 décembre, Korean Air, compagnie nationale sud-coréenne, a absorbé sa compatriote Asiana. Elle entre ainsi dans le top 20 des compagnies aériennes hors low cost en nombre de sièges. Elle s'appuie sur son hub de Séoul-Incheon, l'un des plus fréquentés au monde.",
+    "contexte": "C'est un exemple pur de croissance externe par absorption : en une opération, l'entreprise change de taille. Le hub de Séoul-Incheon est une ressource tangible difficile à copier, qui renforce son avantage concurrentiel.",
+    "notions": [
+     "Croissance externe",
+     "Fusion / absorption",
+     "Ressources tangibles",
+     "Avantage concurrentiel"
+    ],
+    "copie": "En étude de cas, sur une question de modalités de croissance (C7) : constater l'absorption d'Asiana (T), la théoriser avec la croissance externe et ses avantages (A), conclure qu'elle permet un changement de taille rapide (C). Le hub peut servir sur le diagnostic interne (C4).",
+    "auteur": "O. Williamson : la croissance externe permet d'acquérir rapidement des ressources déjà constituées, plutôt que de les développer en interne.",
+    "accroche": "Depuis le 17 décembre 2026, Korean Air a absorbé sa compatriote Asiana et est entrée dans le top 20 des compagnies aériennes hors low cost en nombre de sièges.",
+    "vocab": [
+     [
+      "Absorption",
+      "opération où une société en intègre une autre, qui disparaît en lui transmettant son patrimoine"
+     ],
+     [
+      "Hub",
+      "aéroport-pivot où une compagnie concentre ses correspondances"
+     ],
+     [
+      "Croissance externe",
+      "croissance par rachat, fusion ou absorption d'autres entreprises"
+     ]
+    ],
+    "niveau": 1,
+    "source": "Le Monde",
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
+    "date": "2026-12-27T13:00:08.000Z",
+    "titre_original": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "losing streak",
+    "mot": "to veto",
     "langue": "en",
-    "traduction": "série de baisses / de défaites",
-    "exemple": "Global real house prices suffer their longest losing streak since 2008."
+    "traduction": "opposer son veto",
+    "exemple": "Trump chose not to veto the export controls bill."
    },
    {
-    "mot": "household budget",
+    "mot": "export controls",
     "langue": "en",
-    "traduction": "budget des ménages",
-    "exemple": "Higher interest rates have put strains on household budgets."
+    "traduction": "contrôles à l'exportation",
+    "exemple": "Export controls limit the sale of AI chips abroad."
    },
    {
-    "mot": "labour shortage",
+    "mot": "bonus",
     "langue": "en",
-    "traduction": "pénurie de main-d'œuvre",
-    "exemple": "Labour shortages make it harder for Japan to maintain ageing infrastructure."
+    "traduction": "prime",
+    "exemple": "Top law firms handed their lawyers record bonuses."
    },
    {
-    "mot": "spending squeeze",
+    "mot": "downturn",
     "langue": "en",
-    "traduction": "compression des dépenses",
-    "exemple": "A spending squeeze is weighing on public investment."
+    "traduction": "ralentissement, récession",
+    "exemple": "Value stocks are seen as protection against a downturn."
    },
    {
-    "mot": "encarecerse",
+    "mot": "el préstamo",
     "langue": "es",
-    "traduction": "devenir plus cher, renchérir",
-    "exemple": "La vivienda seguirá encareciéndose en 2027."
+    "traduction": "le prêt",
+    "exemple": "Colombia tiene que negociar un préstamo con el FMI."
    },
    {
-    "mot": "el salario mínimo",
+    "mot": "las medidas fiscales",
     "langue": "es",
-    "traduction": "le salaire minimum",
-    "exemple": "El nuevo año traerá una subida del salario mínimo."
+    "traduction": "les mesures budgétaires",
+    "exemple": "La mejora económica depende de las medidas fiscales."
    },
    {
-    "mot": "el empleo formal",
+    "mot": "entrar en vigor",
     "langue": "es",
-    "traduction": "l'emploi déclaré",
-    "exemple": "La reforma tributaria encarece el empleo formal en Colombia."
+    "traduction": "entrer en vigueur",
+    "exemple": "La ley sobre chips entrará en vigor sin la firma de Trump."
    },
    {
-    "mot": "las cuotas sociales",
+    "mot": "las remesas",
     "langue": "es",
-    "traduction": "les cotisations sociales",
-    "exemple": "En 2027 subirán también las cuotas sociales."
+    "traduction": "les envois de fonds des émigrés",
+    "exemple": "Somalia recibe remesas de su diáspora."
    }
   ],
   "trous": {
    "en": {
-    "texte": "Global real house prices have suffered their longest losing streak {1} 2008. Rises in interest rates have put pressure {2} property markets, and many households {3} struggling to pay their bills. {4} some buyers are waiting for cheaper loans, sellers have had to cut prices. Economists say the market {5} recover until borrowing costs fall. {6}, the slowdown is far from over.",
+    "texte": "Donald Trump said he would not sign the bill that puts tight limits {1} AI chip exports. He {2} called the text 'bad and dangerous' for relations with China. {3}, he will not use his veto, so the bill will become law {4} his signature. Chipmakers fear the new rules {5} hurt their sales. The debate {6} for months in Congress.",
     "blancs": [
-     {
-      "choix": [
-       "since",
-       "for",
-       "from"
-      ],
-      "bonne": 0,
-      "explication": "« since » + point de départ dans le temps (2008), avec le present perfect."
-     },
      {
       "choix": [
        "at",
        "on",
-       "in"
+       "of"
       ],
       "bonne": 1,
-      "explication": "On dit « to put pressure on something »."
+      "explication": "On dit « limits on something » : des limites sur quelque chose."
      },
      {
       "choix": [
-       "is",
-       "are",
-       "has"
-      ],
-      "bonne": 1,
-      "explication": "« households » est pluriel : « are struggling »."
-     },
-     {
-      "choix": [
-       "While",
-       "Despite",
-       "Unless"
+       "has",
+       "have",
+       "is"
       ],
       "bonne": 0,
-      "explication": "« While » oppose deux propositions conjuguées ; « despite » est suivi d'un nom."
+      "explication": "Present perfect au singulier : he has called."
      },
      {
       "choix": [
-       "won't",
-       "doesn't",
-       "hasn't"
+       "Because",
+       "So that",
+       "However"
       ],
-      "bonne": 0,
-      "explication": "Prédiction sur l'avenir : futur « will not / won't »."
+      "bonne": 2,
+      "explication": "Connecteur d'opposition : il critique le texte, pourtant il ne bloque pas."
      },
      {
       "choix": [
-       "However",
-       "In short",
-       "Moreover"
+       "unless",
+       "without",
+       "despite of"
       ],
       "bonne": 1,
-      "explication": "« In short » résume l'idée ; « however » marquerait une opposition qui n'existe pas ici."
+      "explication": "« without his signature » = sans sa signature ; « despite of » n'existe pas."
+     },
+     {
+      "choix": [
+       "would to",
+       "will",
+       "shall to"
+      ],
+      "bonne": 1,
+      "explication": "Futur simple : will + base verbale, sans « to »."
+     },
+     {
+      "choix": [
+       "lasts",
+       "is lasting since",
+       "has lasted"
+      ],
+      "bonne": 2,
+      "explication": "Action commencée dans le passé et qui dure : present perfect avec « for months »."
      }
     ]
    },
    "es": {
-    "texte": "El nuevo año {1} subidas en las pensiones y en el salario mínimo. {2} embargo, también subirán los peajes, la energía y las tarifas de telefonía. La inflación se modera, {3} la vivienda seguirá encareciéndose. Muchos jóvenes no {4} pagar un alquiler. Es necesario que el Gobierno {5} medidas para que los precios {6} más accesibles.",
+    "texte": "El exministro de Hacienda Mauricio Cárdenas advierte que 2027 {1} un año duro para Colombia, 'como atravesar el desierto'. {2} él, el país tiene que negociar un préstamo {3} el FMI. La mejora económica de los años siguientes depende {4} la claridad de las medidas fiscales. {5} el Gobierno no actúa pronto, la deuda {6} seguir creciendo.",
     "blancs": [
      {
       "choix": [
-       "traerá",
-       "trae",
-       "traía"
+       "fue",
+       "sea",
+       "será"
       ],
-      "bonne": 0,
-      "explication": "Il s'agit de l'année à venir : futur « traerá »."
+      "bonne": 2,
+      "explication": "Après « advertir que » affirmatif, indicatif ; ici futur : será."
      },
      {
       "choix": [
-       "Sin",
-       "Con",
-       "Por"
+       "Hacia",
+       "Sobre",
+       "Según"
       ],
-      "bonne": 0,
-      "explication": "Connecteur figé « sin embargo » = cependant."
+      "bonne": 2,
+      "explication": "« Según él » = selon lui."
      },
      {
       "choix": [
-       "sino",
-       "pero",
-       "porque"
+       "a",
+       "en",
+       "con"
+      ],
+      "bonne": 2,
+      "explication": "On négocie « con » quelqu'un."
+     },
+     {
+      "choix": [
+       "en",
+       "de",
+       "por"
       ],
       "bonne": 1,
-      "explication": "« pero » = mais (opposition simple) ; « sino » ne s'emploie qu'après une négation."
+      "explication": "« depender de » : dépendre de."
      },
      {
       "choix": [
-       "pueden",
-       "saben",
-       "deben"
+       "Si",
+       "Aunque",
+       "Cuando"
       ],
       "bonne": 0,
-      "explication": "« poder » = avoir la capacité matérielle de payer."
+      "explication": "Condition : si + présent de l'indicatif."
      },
      {
       "choix": [
-       "toma",
-       "tome",
-       "tomará"
+       "pudiera",
+       "podría",
+       "pueda"
       ],
       "bonne": 1,
-      "explication": "« Es necesario que » + subjonctif présent : « tome »."
-     },
-     {
-      "choix": [
-       "son",
-       "sean",
-       "serán"
-      ],
-      "bonne": 1,
-      "explication": "« para que » + subjonctif : « sean »."
+      "explication": "Conditionnel pour une conséquence possible : podría seguir creciendo."
      }
     ]
    }
@@ -296,237 +295,237 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Choisis la bonne forme : « House prices ___ since 2008. »",
+    "question": "Faux-ami : comment traduire « une prime » versée à un salarié ?",
     "choix": [
-     "haven't fallen so long",
-     "fell so long",
-     "have been falling for so long",
-     "are falling since"
+     "a premium of work",
+     "a reward tax",
+     "a prime",
+     "a bonus"
     ],
-    "bonne": 2,
-    "explication": "Action commencée dans le passé et toujours en cours : present perfect (continu) ; jamais de présent simple ou continu avec « since »."
+    "bonne": 3,
+    "explication": "Une prime de salaire = a bonus. « Prime » en anglais veut dire principal ou de premier choix (prime minister)."
    },
    {
     "langue": "en",
-    "question": "Faux-ami : « actually » signifie…",
+    "question": "Choisis la bonne forme : « The bill will become law ___ his signature. »",
     "choix": [
-     "actuellement",
-     "en fait",
-     "activement",
-     "désormais"
+     "unless",
+     "except of",
+     "despite of",
+     "without"
     ],
-    "bonne": 1,
-    "explication": "« actually » = en fait. « Actuellement » se dit « currently » ou « at present »."
+    "bonne": 3,
+    "explication": "« Without » + nom : sans. « Despite of » et « except of » n'existent pas, « unless » introduit une proposition."
    },
    {
     "langue": "en",
-    "question": "Choisis la bonne préposition : « The company depends ___ advertising. »",
+    "question": "Temps : « Value stocks ___ growth stocks by the widest margin in decades this year. »",
     "choix": [
-     "of",
-     "from",
-     "on",
-     "to"
+     "are beating since",
+     "had beat",
+     "have beaten",
+     "beat since"
     ],
     "bonne": 2,
-    "explication": "On dit « to depend on », jamais « depend of » (calque du français)."
+    "explication": "Période pas terminée (this year) : present perfect, have beaten."
    },
    {
     "langue": "es",
-    "question": "Choisis la bonne forme : « Espero que la inflación ___ en 2027. »",
+    "question": "Faux-ami : que veut dire « el préstamo » ?",
     "choix": [
-     "baja",
-     "baje",
-     "bajará",
-     "bajaba"
-    ],
-    "bonne": 1,
-    "explication": "Après un verbe de souhait (esperar que), on met le subjonctif présent : « baje »."
-   },
-   {
-    "langue": "es",
-    "question": "Faux-ami : « la carpeta » signifie…",
-    "choix": [
-     "la carpette",
-     "le tapis",
-     "la chemise (dossier)",
-     "la carte"
+     "le presto",
+     "le prestige",
+     "le prêt",
+     "la prestation"
     ],
     "bonne": 2,
-    "explication": "« la carpeta » = la chemise, le dossier. Le tapis se dit « la alfombra »."
+    "explication": "Préstamo = prêt (prestar = prêter). Rien à voir avec prestige."
    },
    {
     "langue": "es",
-    "question": "Ser ou estar : « El mercado inmobiliario ___ en crisis. »",
+    "question": "Choisis la bonne forme : « Es importante que el Gobierno ___ medidas claras. »",
     "choix": [
-     "es",
-     "está",
-     "ha",
-     "hay"
+     "tomar",
+     "tome",
+     "tomará",
+     "toma"
     ],
     "bonne": 1,
-    "explication": "« estar en crisis » : état passager, on emploie « estar »."
+    "explication": "Après « es importante que », subjonctif présent : tome."
+   },
+   {
+    "langue": "es",
+    "question": "Préposition : « La mejora depende ___ las medidas fiscales. »",
+    "choix": [
+     "a",
+     "por",
+     "de",
+     "en"
+    ],
+    "bonne": 2,
+    "explication": "Depender de, comme en français « dépendre de »."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Droit (veille juridique)",
-  "sujet": "Vie privée du salarié et outils numériques : jusqu'où l'employeur peut-il aller ?",
-  "analyse": "La vie privée est un droit extrapatrimonial protégé par l'article 9 du Code civil et l'article 8 de la CESDH ; elle couvre aussi la vie personnelle du salarié au travail (correspondances, numéro personnel, temps de repos). L'employeur dispose d'un pouvoir de direction et de contrôle et peut avoir besoin de preuves. La tension oppose la liberté individuelle du salarié à l'intérêt légitime de l'entreprise, à l'heure où des outils comme WhatsApp mélangent sphère privée et professionnelle.",
-  "problematique": "Dans quelle mesure l'employeur peut-il contrôler et utiliser les échanges numériques de ses salariés sans porter une atteinte injustifiée à leur vie privée ?",
+  "matiere": "Économie (QRA)",
+  "sujet": "En quoi l'ouverture aux échanges transforme-t-elle le système productif français ?",
+  "analyse": "L'ouverture désigne la part des échanges avec le reste du monde dans l'économie ; le système productif est l'ensemble des entreprises et des secteurs qui produisent les biens et services du pays. La tension : l'ouverture met des industries françaises en concurrence avec des pays à bas coûts, mais ce n'est pas le seul moteur de la transformation du système productif.",
+  "problematique": "L'ouverture est-elle la cause principale de la désindustrialisation et de la tertiarisation du système productif français, ou un facteur parmi d'autres ?",
   "parties": [
    {
-    "titre": "I. Une vie privée du salarié protégée jusque dans l'entreprise",
+    "titre": "I. L'ouverture met l'industrie française sous pression",
     "sous": [
-     "A. Le droit au respect de la vie privée, droit extrapatrimonial du salarié (art. 9 C. civ., art. 8 CESDH)",
-     "B. L'interdiction de sanctionner le salarié pour un fait tiré de sa vie privée"
+     "A. La concurrence de producteurs à bas coûts qui profitent d'économies d'échelle (ex. l'industrie du ski chinoise)",
+     "B. Une désindustrialisation en partie liée à cette concurrence : recul de l'emploi et de la valeur ajoutée industriels"
     ]
    },
    {
-    "titre": "II. Une protection qui cède devant l'intérêt légitime de l'entreprise",
+    "titre": "II. Mais la transformation vient aussi de facteurs internes",
     "sous": [
-     "A. Un contrôle possible s'il est justifié et proportionné (caméra, GPS, messagerie professionnelle)",
-     "B. La preuve issue des échanges numériques : loyauté (art. 9 CPC, Cass. soc. 1991) et assouplissement (Ass. plén. 2023)"
+     "A. Les gains de productivité dans l'industrie libèrent des emplois qui se déversent vers les services (C. Clark, J. Fourastié)",
+     "B. La demande se déplace vers les services quand le niveau de vie monte (lois d'Engel), alors que ces services gagnent peu en productivité (W. Baumol)"
     ]
    }
   ],
   "exemples": [
-   "Art. 9 C. civ. et art. 8 CESDH : droit au respect de la vie privée, y compris au travail.",
-   "Art. 9 CPC, Cass. soc. 1991 puis Ass. plén. 2023 : la preuve obtenue de façon déloyale n'est plus automatiquement écartée, le juge met en balance droit à la preuve et vie privée.",
-   "Décembre 2026 : franceinfo souligne la généralisation des groupes WhatsApp au travail et leurs limites."
+   "C. Clark (1940) et J. Fourastié : classement en trois secteurs et déversement de l'emploi vers le tertiaire",
+   "Lois d'Engel (1857) : quand le revenu augmente, la part des dépenses alimentaires baisse et celle des services monte",
+   "W. Baumol : maladie des coûts, les services à faible gain de productivité pèsent de plus en plus lourd"
   ]
  },
  "cas_pratique": {
-  "faits": "Mme Roux, enseignante, s'est rendue dans le magasin de la SAS Cuisines Lumen, société dont l'activité est la vente de cuisines équipées. Elle y a commandé oralement une cuisine pour 6 000 €, sans signer de bon de commande. Le lendemain, le vendeur lui a envoyé un SMS depuis le téléphone du magasin : « Votre cuisine à 6 000 € sera livrée et posée avant le 15 décembre. » Le 20 décembre, rien n'est livré. La société conteste avoir pris un engagement de date et affirme que, sans écrit signé, Mme Roux ne peut rien prouver. Mme Roux n'a que ce SMS et le témoignage de sa sœur qui l'accompagnait.",
-  "question": "Mme Roux peut-elle prouver l'engagement de livraison avant le 15 décembre ?",
-  "qualification": "Mme Roux est une non-commerçante qui a conclu un contrat de vente, acte juridique d'un montant de 6 000 €, avec une société commerciale pour laquelle cette vente est un acte de commerce : il s'agit d'un acte mixte. C'est Mme Roux, non-commerçante, qui veut prouver contre le commerçant, à l'aide d'un SMS et d'un témoignage.",
-  "probleme": "Comment un non-commerçant peut-il prouver un acte juridique supérieur à 1 500 € conclu avec un commerçant ?",
-  "majeure": "Art. 1353 C. civ. : celui qui réclame l'exécution d'une obligation doit la prouver.\nArt. 1359 C. civ. : un acte juridique de plus de 1 500 € se prouve par écrit.\nArt. L. 110-3 C. com. : à l'égard des commerçants, la preuve est libre ; dans un acte mixte, le non-commerçant peut prouver par tous moyens contre le commerçant.",
-  "conclusion": "Mme Roux réclame l'exécution d'une obligation : la charge de la preuve pèse sur elle. Le contrat dépasse 1 500 €, mais elle agit contre un commerçant dans un acte mixte : l'exigence d'un écrit de l'article 1359 ne s'applique pas contre la société, la preuve est libre. Le SMS et le témoignage de sa sœur sont donc recevables ; le juge en appréciera librement la force probante. Mme Roux peut prouver l'engagement de livraison."
+  "faits": "Karim est vélociste à Lyon. En septembre, il a vendu à Léa, une étudiante, un vélo électrique à 2 400 €. D'après lui, ils se sont mis d'accord oralement : Léa a payé 600 € comptant et devait verser le reste en trois fois. Elle n'a jamais rien versé d'autre et soutient aujourd'hui que le prix convenu n'était que de 600 €, car le vélo était un modèle d'exposition. Karim n'a fait signer aucun document. Il dispose seulement d'un SMS de Léa : « Ok pour le vélo, je te fais le reste en trois fois. » Il veut l'assigner en paiement.",
+  "question": "Karim peut-il prouver que Léa lui doit encore 1 800 € ?",
+  "qualification": "Karim est commerçant, Léa est une particulière : la vente est un acte mixte. Le vendeur commerçant veut prouver contre la non-commerçante l'existence d'un acte juridique (une vente) d'un montant supérieur à 1 500 €, sans écrit signé, avec un SMS émanant de l'acheteuse.",
+  "probleme": "Comment un commerçant peut-il prouver contre un non-commerçant un acte juridique d'un montant supérieur à 1 500 € dont il n'a pas d'écrit signé ?",
+  "majeure": "Art. 1359 C. civ. : l'acte juridique portant sur plus de 1 500 € se prouve par écrit (acte sous signature privée ou authentique).\nArt. L. 110-3 C. com. : entre commerçants la preuve est libre ; dans un acte mixte, contre le non-commerçant, ce sont les règles civiles qui s'appliquent.\nArt. 1362 C. civ. : le commencement de preuve par écrit, écrit qui émane de celui qui conteste et rend vraisemblable ce qui est allégué, peut être complété par un autre moyen de preuve (témoignage, présomption).",
+  "conclusion": "Karim agit contre une non-commerçante : il doit respecter l'article 1359 et apporter un écrit pour une vente de 2 400 €. Il n'a pas d'écrit signé. Le SMS de Léa émane de celle qui conteste et rend vraisemblable un paiement en plusieurs fois : c'est un commencement de preuve par écrit. Karim devra le compléter par un autre élément (un témoin de la vente, le prix affiché du vélo, ses registres) pour prouver la créance de 1 800 €. Si Léa voulait prouver contre Karim, elle pourrait le faire par tout moyen."
  },
  "maths": [
   {
-   "titre": "Ch5 : trois lancers de dé, traduire en événements et dénombrer",
+   "titre": "Ch5 : formule du crible et lois de Morgan sur ⟦1;60⟧",
    "niveau": 1,
-   "enonce": "On lance trois fois un dé à 6 faces et on note la suite des résultats. Pour i ∈ {1, 2, 3}, on note Bi l'événement « on obtient 6 au i-ème lancer ». 1) Décrire Ω et calculer card(Ω). 2) Écrire à l'aide des Bi l'événement A « on n'obtient aucun 6 » et calculer card(A). 3) Écrire l'événement C « on obtient au moins un 6 » à l'aide des Bi de deux façons, puis calculer card(C). 4) Écrire l'événement D « le premier 6 apparaît au 3e lancer » et calculer card(D).",
+   "enonce": "On choisit un entier au hasard dans Ω = ⟦1;60⟧. On note A l'événement « l'entier est pair » et B l'événement « l'entier est multiple de 3 ». 1) Calculer card(Ω). 2) Calculer card(A), card(B) et card(A∩B). 3) Écrire avec A et B l'événement C « l'entier est pair ou multiple de 3 », puis calculer card(C). 4) Écrire de deux façons l'événement D « l'entier n'est ni pair ni multiple de 3 », puis calculer card(D).",
    "etapes": [
-    "1) Propriété : un résultat est un triplet ordonné (tirage successif avec remise), donc Ω = E³ avec E = ⟦1;6⟧, et card(Eⁿ) = (card E)ⁿ. Application : card(E) = 6 − 1 + 1 = 6, donc card(Ω) = 6³ = 216.",
-    "2) « Aucun 6 » = pas de 6 au 1er ET pas au 2e ET pas au 3e : A = B̄1 ∩ B̄2 ∩ B̄3. Formule : card(F×G×H) = card(F)×card(G)×card(H). Application : à chaque lancer il reste 5 valeurs possibles, donc card(A) = 5×5×5 = 125.",
-    "3) « Au moins un 6 » = 6 au 1er OU au 2e OU au 3e : C = B1 ∪ B2 ∪ B3. C'est aussi le contraire de A : C = Ā, et par la loi de Morgan Ā = complémentaire de (B̄1 ∩ B̄2 ∩ B̄3) = B1 ∪ B2 ∪ B3 : les deux écritures concordent.",
-    "Formule : card(Ā) = card(Ω) − card(A). Application : card(C) = 216 − 125 = 91.",
-    "4) « Premier 6 au 3e lancer » = pas de 6 au 1er, pas de 6 au 2e, 6 au 3e : D = B̄1 ∩ B̄2 ∩ B3. Application du produit : card(D) = 5 × 5 × 1 = 25."
+    "1) Formule : card ⟦p;q⟧ = q − p + 1. Application : card(Ω) = 60 − 1 + 1 = 60.",
+    "2) Les pairs de ⟦1;60⟧ sont 2×1, …, 2×30 donc card(A) = 30. Les multiples de 3 sont 3×1, …, 3×20 donc card(B) = 20. A∩B = « pair et multiple de 3 » = multiples de 6 : 6×1, …, 6×10, donc card(A∩B) = 10.",
+    "3) « ou » se traduit par la réunion : C = A∪B. Formule du crible : card(A∪B) = card(A) + card(B) − card(A∩B). Application : card(C) = 30 + 20 − 10 = 40.",
+    "4) « ni A ni B » = « non A et non B » : D = Ā∩B̄. Loi de Morgan : Ā∩B̄ = complémentaire de (A∪B). Donc D = complémentaire de C.",
+    "Propriété du complémentaire : card(complémentaire de C) = card(Ω) − card(C). Application : card(D) = 60 − 40 = 20."
    ],
-   "resultat": "card(Ω) = 216 ; A = B̄1∩B̄2∩B̄3, card(A) = 125 ; C = B1∪B2∪B3 = Ā, card(C) = 91 ; D = B̄1∩B̄2∩B3, card(D) = 25.",
-   "piege": "Écrire « au moins un 6 » avec des ∩ ou compter 6+6+6 = 18 cas : « au moins un » se traduit par une réunion, et on passe presque toujours par le contraire (aucun) pour compter."
+   "resultat": "card(Ω) = 60 ; card(A) = 30, card(B) = 20, card(A∩B) = 10 ; card(C) = 40 ; card(D) = 20.",
+   "piege": "Faire card(A∪B) = 30 + 20 = 50 : on compte deux fois les multiples de 6. Le crible enlève card(A∩B)."
   },
   {
-   "titre": "Ch4 : récurrence sur une somme géométrique",
+   "titre": "Ch4 : suite arithmético-géométrique, suite auxiliaire et somme",
    "niveau": 2,
-   "enonce": "Montrer par récurrence que pour tout entier naturel n : 1 + 3 + 3² + … + 3ⁿ = (3^(n+1) − 1)/2, c'est-à-dire Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2. Vérifier ensuite le résultat avec la formule de la somme des termes d'une suite géométrique.",
+   "enonce": "Soit (u_n) définie par u_0 = 5 et, pour tout n ∈ ℕ, u_(n+1) = 3u_n − 4. On pose v_n = u_n − 2. 1) Montrer que (v_n) est géométrique et préciser sa raison et son premier terme. 2) En déduire v_n puis u_n en fonction de n. 3) Calculer S_n = u_0 + u_1 + … + u_n en fonction de n.",
    "etapes": [
-    "On pose, pour n ∈ ℕ, P(n) : « Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2 ».",
-    "Initialisation (n = 0) : à gauche, Σ (k=0 à 0) 3^k = 3⁰ = 1. À droite, (3¹ − 1)/2 = 2/2 = 1. Les deux membres sont égaux, P(0) est vraie.",
-    "Hérédité : on suppose P(n) vraie pour un n fixé. Propriété clé : la somme jusqu'à n+1 = la somme jusqu'à n + le dernier terme. Application : Σ (k=0 à n+1) 3^k = Σ (k=0 à n) 3^k + 3^(n+1) = (3^(n+1) − 1)/2 + 3^(n+1), en utilisant P(n).",
-    "On met au même dénominateur : (3^(n+1) − 1 + 2×3^(n+1))/2 = (3×3^(n+1) − 1)/2 = (3^(n+2) − 1)/2. C'est exactement l'expression de P(n+1) (on remplace n par n+1 dans (3^(n+1) − 1)/2). Donc P(n+1) est vraie.",
-    "Conclusion : P(0) est vraie et P(n) ⇒ P(n+1) pour tout n, donc par récurrence P(n) est vraie pour tout n ∈ ℕ.",
-    "Vérification. Formule : Σ (k=p à n) u_k = u_p × (1 − q^(n−p+1))/(1 − q). Application : p = 0, u₀ = 1, q = 3 : 1 × (1 − 3^(n+1))/(1 − 3) = (1 − 3^(n+1))/(−2) = (3^(n+1) − 1)/2. Même résultat."
+    "1) Propriété : (v_n) est géométrique s'il existe q tel que v_(n+1) = q × v_n pour tout n. Application : v_(n+1) = u_(n+1) − 2 = 3u_n − 4 − 2 = 3u_n − 6 = 3(u_n − 2) = 3v_n. Donc (v_n) est géométrique de raison q = 3, de premier terme v_0 = u_0 − 2 = 5 − 2 = 3.",
+    "2) Formule : v_n = v_0 × q^n. Application : v_n = 3 × 3^n = 3^(n+1). Comme u_n = v_n + 2 : u_n = 3^(n+1) + 2.",
+    "3) Linéarité : S_n = Σ (k=0 à n) u_k = Σ (k=0 à n) v_k + Σ (k=0 à n) 2.",
+    "Somme géométrique : Σ (k=p à n) v_k = v_p × (1 − q^(n−p+1)) / (1 − q). Application avec p = 0, v_0 = 3, q = 3 : Σ v_k = 3 × (1 − 3^(n+1)) / (1 − 3) = 3(3^(n+1) − 1)/2 = (3^(n+2) − 3)/2.",
+    "Somme constante : Σ (k=p à n) a = (n − p + 1) × a. Application avec p = 0, a = 2 : Σ 2 = 2(n + 1).",
+    "Vérification pour n = 0 : S_0 = (9 − 3)/2 + 2 = 5 = u_0. Correct."
    ],
-   "resultat": "Pour tout n ∈ ℕ, Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2.",
-   "piege": "Dans l'hérédité, ne pas recommencer le calcul de zéro : il faut isoler le dernier terme 3^(n+1) pour faire apparaître la somme jusqu'à n et utiliser P(n). Écrire aussi le but P(n+1) avant de calculer pour savoir où aller."
+   "resultat": "v_n = 3^(n+1), u_n = 3^(n+1) + 2 et S_n = (3^(n+2) − 3)/2 + 2(n + 1).",
+   "piege": "Oublier qu'il y a n + 1 termes de k = 0 à n : écrire 2n au lieu de 2(n + 1), ou mettre q^n au lieu de q^(n+1) dans la somme géométrique."
   }
  ],
  "munitions": [
   {
    "m": "eco",
    "ch": "T1 · C2",
-   "k": "Prix à la pompe et emploi, déc. 2026",
-   "r": "Fin 2026, l'envolée des prix à la pompe rogne la paie des salariés qui vont travailler en voiture : effet revenu, pouvoir d'achat en baisse, frein à l'emploi.",
-   "d": "2026-12-26",
+   "k": "Industrie du ski chinoise, déc. 2026",
+   "r": "En dix ans, la Chine est devenue exportatrice de canons à neige, télésièges et skis à prix cassés : l'ouverture met l'industrie européenne sous pression.",
+   "d": "2026-12-27",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
    "auto": true
   },
   {
    "m": "droit",
-   "ch": "T1 · C1",
-   "k": "Groupes WhatsApp au travail, déc. 2026",
-   "r": "Fin 2026, les groupes WhatsApp se généralisent au travail mais ont des limites : le salarié garde droit au respect de sa vie privée (art. 9 C. civ.).",
-   "d": "2026-12-26",
-   "src": "franceinfo",
-   "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/groupe-whatsapp-en-entreprise-une-utilisation-a-double-tranchant_8314299.html#xtor=RSS-3-%5Beconomie%5D",
+   "ch": "T1 · C3",
+   "k": "Déblocage du PER, fin 2026",
+   "r": "Un nouveau cas de déblocage du PER, voté en juin, n'entre en vigueur que fin décembre 2026 : la loi ne dispose que pour l'avenir (art. 2 C. civ.).",
+   "d": "2026-12-27",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
    "auto": true
   },
   {
    "m": "mgmt",
-   "ch": "C6",
-   "k": "Google face à ChatGPT, déc. 2026",
-   "r": "Fin 2026, Google, bousculé par ChatGPT, mise sur l'IA en s'appuyant sur sa présence sur toute la chaîne de valeur, des puces aux assistants IA.",
-   "d": "2026-12-26",
+   "ch": "C7",
+   "k": "Korean Air absorbe Asiana",
+   "r": "Depuis le 17 décembre 2026, Korean Air a absorbé Asiana et entre dans le top 20 mondial hors low cost : croissance externe par absorption.",
+   "d": "2026-12-27",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
    "auto": true
   }
  ],
  "munitions_langues": [
   {
    "langue": "en",
-   "theme": "Economy & cost of living",
-   "r": "Global real house prices suffered their longest losing streak since 2008, as higher interest rates strained household budgets.",
-   "d": "2026-12-26",
+   "theme": "Work & jobs",
+   "r": "Top US litigation boutiques pay associates $320,000 bonuses, with senior salaries rising up to $455,000 in 2027.",
+   "d": "2026-12-27",
    "src": "Financial Times",
-   "lien": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1"
+   "lien": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1"
   },
   {
    "langue": "es",
-   "theme": "Vivienda",
-   "r": "Para 2027 la inflación se modera, pero la vivienda seguirá encareciéndose, mientras suben las pensiones y el salario mínimo.",
-   "d": "2026-12-26",
-   "src": "El País",
-   "lien": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html"
+   "theme": "Economía y crisis",
+   "r": "Según el exministro Mauricio Cárdenas, Colombia tendrá que negociar un préstamo con el FMI en 2027.",
+   "d": "2026-12-27",
+   "src": "El País América",
+   "lien": "https://elpais.com/america-colombia/2026-12-27/mauricio-cardenas-colombia-tiene-que-negociar-un-prestamo-con-el-fmi.html"
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "id": "a63",
-   "question": "Des salariés réduisent leurs autres dépenses parce que le plein d'essence leur coûte plus cher pour aller travailler. Quel mécanisme du cours cela illustre-t-il ?",
+   "id": "a59",
+   "question": "Les fabricants chinois d'équipements de ski produisent en très grandes quantités et vendent à des prix qui défient toute concurrence. Quelle notion du cours explique qu'un gros volume de production permette de baisser les prix ?",
    "choix": [
-    "Un effet de substitution",
-    "Un effet revenu",
-    "La loi d'Engel",
-    "La maladie des coûts de Baumol"
+    "Les lois d'Engel",
+    "Le coût d'opportunité",
+    "La maladie des coûts",
+    "Les économies d'échelle"
    ],
-   "bonne": 1,
-   "explication": "La hausse du prix d'un bien indispensable réduit le pouvoir d'achat du revenu : c'est l'effet revenu. L'effet de substitution serait de remplacer la voiture par un autre moyen de transport, ce que beaucoup ne peuvent pas faire.",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html"
+   "bonne": 3,
+   "explication": "Quand on produit plus, les coûts fixes sont répartis sur plus d'unités et le coût unitaire baisse : ce sont les économies d'échelle. La maladie des coûts (Baumol) concerne les services à faibles gains de productivité.",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html"
   },
   {
    "matiere": "droit",
-   "id": "a59",
-   "question": "Un employeur veut lire les messages qu'un salarié échange sur un groupe WhatsApp personnel avec des amis. Quel fondement protège le salarié ?",
+   "id": "a49",
+   "question": "Un nouveau motif de déblocage du PER, voté en juin, n'entre en vigueur que fin décembre. Quel principe de l'article 2 du Code civil s'applique à cette loi nouvelle ?",
    "choix": [
-    "L'article 1240 du Code civil",
-    "L'article L. 110-3 du Code de commerce",
-    "L'article 9 du Code civil",
-    "L'article 34 de la Constitution"
+    "La loi ne dispose que pour l'avenir, elle n'a point d'effet rétroactif",
+    "Les traités ont une autorité supérieure à celle des lois",
+    "Les lois spéciales dérogent aux lois générales",
+    "La loi pénale plus douce s'applique immédiatement"
    ],
-   "bonne": 2,
-   "explication": "L'article 9 du Code civil garantit à chacun le droit au respect de sa vie privée, y compris au salarié dans le cadre de son travail. Une atteinte n'est admise que si elle est justifiée et proportionnée au but recherché.",
-   "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/groupe-whatsapp-en-entreprise-une-utilisation-a-double-tranchant_8314299.html#xtor=RSS-3-%5Beconomie%5D"
+   "bonne": 0,
+   "explication": "L'article 2 du Code civil pose la non-rétroactivité : la loi nouvelle vaut pour l'avenir, à partir de son entrée en vigueur. Les autres choix sont d'autres règles (specialia generalibus, art. 112-1 C. pén., art. 55 Constitution).",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html"
   },
   {
    "matiere": "mgmt",
-   "id": "a57",
-   "question": "Google investit massivement dans l'IA pour reconfigurer ses ressources face à l'arrivée de ChatGPT. Quel concept décrit le mieux cette aptitude ?",
+   "id": "a44",
+   "question": "Korean Air a absorbé sa compatriote Asiana. De quelle modalité de croissance s'agit-il ?",
    "choix": [
-    "Les capacités dynamiques (Teece et Pisano)",
-    "La pyramide de Carroll",
-    "La théorie de l'agence (Jensen et Meckling)",
-    "La vache à lait de la matrice BCG"
+    "Une croissance interne",
+    "Une croissance conjointe",
+    "Une croissance externe",
+    "Un recentrage"
    ],
-   "bonne": 0,
-   "explication": "Les capacités dynamiques désignent l'aptitude à reconfigurer ses ressources et compétences quand l'environnement change. Google, attaqué sur son cœur de métier, s'appuie sur sa présence sur toute la chaîne de valeur pour s'adapter.",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html"
+   "bonne": 2,
+   "explication": "Absorber une entreprise existante, c'est grandir par croissance externe. La croissance interne consiste à développer ses propres capacités, la croissance conjointe à s'allier sans fusionner.",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html"
   }
  ]
 }

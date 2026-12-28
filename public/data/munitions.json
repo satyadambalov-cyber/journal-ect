@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27",
+ "maj": "2026-12-28",
  "droit": [
   {
    "ch": "T1 · C1",
@@ -207,6 +207,15 @@
    "d": "2026-12-26",
    "src": "franceinfo",
    "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/groupe-whatsapp-en-entreprise-une-utilisation-a-double-tranchant_8314299.html#xtor=RSS-3-%5Beconomie%5D",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C3",
+   "k": "Déblocage du PER, fin 2026",
+   "r": "Un nouveau cas de déblocage du PER, voté en juin, n'entre en vigueur que fin décembre 2026 : la loi ne dispose que pour l'avenir (art. 2 C. civ.).",
+   "d": "2026-12-27",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
    "auto": true
   }
  ],
@@ -422,6 +431,15 @@
    "d": "2026-12-26",
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Industrie du ski chinoise, déc. 2026",
+   "r": "En dix ans, la Chine est devenue exportatrice de canons à neige, télésièges et skis à prix cassés : l'ouverture met l'industrie européenne sous pression.",
+   "d": "2026-12-27",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
    "auto": true
   }
  ],
@@ -672,6 +690,15 @@
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
    "auto": true
+  },
+  {
+   "ch": "C7",
+   "k": "Korean Air absorbe Asiana",
+   "r": "Depuis le 17 décembre 2026, Korean Air a absorbé Asiana et entre dans le top 20 mondial hors low cost : croissance externe par absorption.",
+   "d": "2026-12-27",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
+   "auto": true
   }
  ],
  "langues": {
@@ -882,6 +909,12 @@
     ],
     "ex": [
      {
+      "r": "Top US litigation boutiques pay associates $320,000 bonuses, with senior salaries rising up to $455,000 in 2027.",
+      "d": "2026-12-27",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1"
+     },
+     {
       "r": "A « low fire, low hire » labour market is holding back productivity.",
       "d": "2026-11-15",
       "src": "Financial Times",
@@ -892,12 +925,6 @@
       "d": "2026-11-17",
       "src": "franceinfo",
       "lien": "https://www.franceinfo.fr/monde/royaume-uni/les-entreprises-doivent-accorder-la-priorite-aux-jeunes-le-royaume-uni-veut-remettre-au-travail-un-million-de-jeunes-sans-emploi_8286671.html#xtor=RSS-3-%5Beconomie%5D"
-     },
-     {
-      "r": "Nearly 4 in 10 French employers already use or test AI.",
-      "d": "2026-11-17",
-      "src": "franceinfo",
-      "lien": "https://www.franceinfo.fr/economie/emploi/selon-france-travail-pres-de-4-employeurs-sur-10-utilisent-ou-testent-l-ia-70-d-entre-eux-attendent-que-leurs-salaries-fassent-de-meme_8285537.html#xtor=RSS-3-%5Beconomie%5D"
      }
     ]
    }
@@ -974,6 +1001,12 @@
     ],
     "ex": [
      {
+      "r": "Según el exministro Mauricio Cárdenas, Colombia tendrá que negociar un préstamo con el FMI en 2027.",
+      "d": "2026-12-27",
+      "src": "El País América",
+      "lien": "https://elpais.com/america-colombia/2026-12-27/mauricio-cardenas-colombia-tiene-que-negociar-un-prestamo-con-el-fmi.html"
+     },
+     {
       "r": "La inflación en México se disparó al 4,68 %, el mayor salto quincenal desde 1988, por el alza de los productos del campo.",
       "d": "2026-12-23",
       "src": "El País América",
@@ -984,12 +1017,6 @@
       "d": "2026-12-20",
       "src": "El País América",
       "lien": "https://elpais.com/america-colombia/2026-12-20/una-navidad-aguada-por-shein-y-temu-las-ventas-se-desploman-en-el-corazon-comercial-de-bogota.html"
-     },
-     {
-      "r": "Chile: el paro llegó al 9,6 % pese a la austeridad del Gobierno de Kast.",
-      "d": "2026-11-19",
-      "src": "BBC Mundo",
-      "lien": "https://www.bbc.com/mundo/watch/cm5y192jyee5o?at_medium=RSS&at_campaign=rss"
      }
     ]
    },

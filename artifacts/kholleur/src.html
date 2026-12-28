@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Khôlleur ECT</title>
+<meta name="claude:search" content="Simulateur de khôlle orale de classe préparatoire ECT. On tire un sujet (cas de droit, sujet d'économie, mini-cas de management, article en anglais ou en espagnol, exercice de maths), on prépare avec un chrono, on fait son exposé à la voix, puis un khôlleur relance et objecte avant de noter sur une grille. Page sobre façon cahier, claire ou sombre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Même identité que l'appli ECT OS : « cahier de concours », papier chaud, encre profonde, une couleur d'accent. */
+:root {
+  --bg:#faf7ef; --surface:#fffdf8; --fill:#efece3; --ink:#192829; --muted:#586564; --line:#d7d6ca;
+  --accent:#00665c; --accent-soft:#e1eee8; --good:#27714b; --mid:#9a6512; --bad:#ae372b;
+  --eco:#b47b23; --droit:#7164ad; --mgmt:#b35546; --maths:#3973a8; --en:#567d52; --es:#a3523a;
+  --serif:"Libre Caslon Text", Georgia, serif; --sans:Inter, system-ui, sans-serif; color-scheme:light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) {
+  --bg:#121c20; --surface:#19272b; --fill:#213338; --ink:#f3efe3; --muted:#afbfbe; --line:#34464a;
+  --accent:#83d6be; --accent-soft:#193a35; --good:#76d5a5; --mid:#e8b665; --bad:#ff9386;
+  --eco:#e0b56d; --droit:#b8adf1; --mgmt:#ec9484; --maths:#8dbbeb; --en:#aacd94; --es:#f0a58c; color-scheme:dark;
+} }
+:root[data-theme=dark] {
+  --bg:#121c20; --surface:#19272b; --fill:#213338; --ink:#f3efe3; --muted:#afbfbe; --line:#34464a;
+  --accent:#83d6be; --accent-soft:#193a35; --good:#76d5a5; --mid:#e8b665; --bad:#ff9386;
+  --eco:#e0b56d; --droit:#b8adf1; --mgmt:#ec9484; --maths:#8dbbeb; --en:#aacd94; --es:#f0a58c; color-scheme:dark;}
+
+* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.5 var(--sans); letter-spacing:-.01em; -webkit-font-smoothing:antialiased; font-variant-numeric:tabular-nums; }
+button, textarea { font:inherit; color:inherit; }
+button { cursor:pointer; transition:transform .16s ease, background .16s ease; }
+button:active:not(:disabled) { transform:scale(.97); }
+button:disabled { opacity:.45; cursor:default; }
+:focus-visible { outline:3px solid color-mix(in srgb, var(--accent) 45%, transparent); outline-offset:2px; }
+a { color:var(--accent); }
+.wrap { max-width:640px; margin:0 auto; padding:calc(env(safe-area-inset-top) + 18px) max(18px, env(safe-area-inset-right)) calc(env(safe-area-inset-bottom) + 40px) max(18px, env(safe-area-inset-left)); }
+header { display:flex; justify-content:space-between; align-items:flex-end; gap:12px; border-bottom:1px solid var(--ink); padding-bottom:10px; margin-bottom:18px; }
+h1 { font:700 30px/1.05 var(--serif); letter-spacing:-.03em; margin:0; }
+h1 em { font-style:normal; color:var(--accent); }
+h2 { font:700 23px/1.2 var(--serif); letter-spacing:-.02em; margin:0 0 6px; }
+.kicker { font:600 12px/1.2 var(--sans); text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+.phase { font:600 12px var(--sans); color:var(--muted); text-align:right; }
+.steps { display:flex; gap:4px; margin-top:6px; } .steps i { width:18px; height:3px; border-radius:2px; background:var(--line); } .steps i.on { background:var(--accent); }
+section { animation:in .22s ease both; } @keyframes in { from { opacity:0; transform:translateY(4px); } to { opacity:1; transform:none; } }
+@media (prefers-reduced-motion: reduce) { section { animation:none; } button { transition:none; } }
+.label { font:600 13px var(--sans); color:var(--muted); margin:22px 0 8px; }
+.seg { display:flex; flex-wrap:wrap; gap:8px; }
+.seg button { border:1px solid var(--line); background:transparent; border-radius:10px; padding:9px 13px; font-size:15px; font-weight:500; min-height:44px; }
+.seg button[aria-pressed="true"] { border-color:var(--c, var(--accent)); background:color-mix(in srgb, var(--c, var(--accent)) 12%, transparent); color:var(--ink); }
+.seg button .dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--c); margin-right:7px; vertical-align:1px; }
+.btn { display:flex; justify-content:space-between; align-items:center; width:100%; border:0; border-radius:12px; padding:15px 18px; min-height:52px; font-weight:600; font-size:17px; background:var(--accent); color:var(--bg); margin-top:22px; }
+.btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); justify-content:center; }
+.row { display:flex; gap:10px; } .row > * { flex:1; }
+.lead { color:var(--muted); font-size:15px; margin:4px 0 0; }
+.support { font:400 17px/1.6 var(--serif); white-space:pre-wrap; border-left:3px solid var(--c, var(--accent)); padding:4px 0 4px 14px; margin:16px 0; }
+.consigne { font-weight:600; margin:0 0 4px; }
+.src { font-size:14px; color:var(--muted); }
+.timer { font:700 56px/1 var(--serif); letter-spacing:-.03em; text-align:center; margin:18px 0 4px; }
+.timer.over { color:var(--bad); }
+.hint { text-align:center; color:var(--muted); font-size:14px; }
+textarea { width:100%; min-height:140px; border:1px solid var(--line); border-radius:12px; background:var(--surface); padding:12px 14px; font-size:16px; line-height:1.5; resize:vertical; }
+.answer { display:flex; gap:8px; align-items:flex-end; margin-top:12px; }
+.answer textarea { min-height:90px; }
+.mic { flex:none; width:52px; height:52px; border-radius:50%; border:1px solid var(--line); background:var(--surface); display:grid; place-items:center; }
+.mic svg { width:22px; height:22px; } .mic[aria-pressed="true"] { background:var(--bad); color:#fff; border-color:var(--bad); }
+.log { display:flex; flex-direction:column; gap:14px; margin:14px 0; }
+.msg { line-height:1.5; } .msg b { display:block; font:600 12px var(--sans); text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin-bottom:2px; }
+.msg.col p { margin:0; font:400 18px/1.5 var(--serif); }
+.msg.me p { margin:0; color:var(--muted); font-size:15px; }
+.thinking { color:var(--muted); font-style:italic; }
+.note { font:700 64px/1 var(--serif); letter-spacing:-.04em; } .note small { font:500 18px var(--sans); color:var(--muted); letter-spacing:0; }
+.verdict { font:400 18px/1.5 var(--serif); margin:10px 0 0; }
+table { width:100%; border-collapse:collapse; margin-top:8px; font-size:15px; }
+td { padding:10px 0; border-bottom:1px solid var(--line); vertical-align:top; } td:last-child { text-align:right; white-space:nowrap; padding-left:12px; font-weight:600; }
+td small { display:block; color:var(--muted); font-size:13px; margin-top:2px; }
+ul.clean { list-style:none; padding:0; margin:0; } ul.clean li { padding:10px 0; border-bottom:1px solid var(--line); }
+ul.clean li small { display:block; color:var(--muted); font-size:14px; margin-top:2px; }
+.key { border-left:3px solid var(--accent); padding:4px 0 4px 14px; font:400 17px/1.5 var(--serif); }
+.notice { background:var(--accent-soft); border-radius:12px; padding:12px 14px; font-size:15px; margin-bottom:16px; }
+.hist td:first-child { color:var(--muted); }
+.switch { display:flex; align-items:center; gap:10px; font-size:15px; margin-top:18px; }
+.switch input { width:20px; height:20px; accent-color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><div class="kicker">ECT OS</div><h1>Khôlle <em>orale</em></h1></div>
+    <div class="phase" id="phase"></div>
+  </header>
+  <div class="notice" id="notice" hidden></div>
+  <main id="app"></main>
+</div>
+<script>
+"use strict";
+const DATA = /*__DATA__*/null;
+const APPLI = "https://satyadambalov-cyber.github.io/journal-ect/";
+const MAT = {
+  droit: { n: "Droit", c: "var(--droit)", lg: "fr", prep: 20, cible: 6,
+    grille: "qualification 5 · règles exactes (articles) 5 · application et raisonnement 6 · réactivité 4",
+    attendu: "Syllogisme : faits qualifiés juridiquement → problème de droit → majeure (2-3 règles courtes, articles exacts) → mineure → conclusion. Puis la question de cours.",
+    spe: "Situation de 8 à 12 lignes, personnages nommés, dates et montants, avec une vraie difficulté de qualification ; ajoute une question de cours courte liée." },
+  eco: { n: "Économie", c: "var(--eco)", lg: "fr", prep: 20, cible: 8,
+    grille: "problématique et plan 4 · mécanismes 5 · auteurs et théories 4 · exemples et chiffres 4 · réactivité 3",
+    attendu: "Problématique, plan en 2 parties annoncé, mécanismes déroulés, auteurs, un exemple chiffré.",
+    spe: "Intitulé de sujet type concours. Si tu ajoutes un document chiffré, utilise uniquement ces chiffres réels : " },
+  mgmt: { n: "Management", c: "var(--mgmt)", lg: "fr", prep: 20, cible: 8,
+    grille: "analyse du cas 5 · théorisations (TAC) 6 · recommandation cohérente 4 · réactivité et objections 5",
+    attendu: "Diagnostic du cas puis réponse argumentée ; chaque argument en TAC : théorisation avec auteur, application au cas, conclusion.",
+    spe: "Mini-cas suivi d'une question de gestion. Utilise uniquement ces exemples d'entreprises (sans rien inventer sur une entreprise réelle), sinon une entreprise fictive assumée : " },
+  en: { n: "Anglais", c: "var(--en)", lg: "en", prep: 20, cible: 8, langue: "anglais",
+    grille: "compréhension et restitution 4 · commentaire et analyse 6 · qualité de la langue 6 · interaction 4",
+    attendu: "Summary (1 min), issue / problématique, structured commentary, opening. Tout en anglais." },
+  es: { n: "Espagnol", c: "var(--es)", lg: "es", prep: 20, cible: 8, langue: "espagnol",
+    grille: "compréhension et restitution 4 · commentaire et analyse 6 · qualité de la langue 6 · interaction 4",
+    attendu: "Resumen (1 min), problemática, comentario estructurado, apertura. Todo en español." },
+  maths: { n: "Maths", c: "var(--maths)", lg: "fr", prep: 15, cible: 0,
+    grille: "résultats 6 · rigueur et justifications 8 · réactivité 6",
+    attendu: "Démarche et rédaction à l'oral : propriétés nommées, hypothèses vérifiées.",
+    spe: "Un exercice dans le style des polys de l'élève, 2 à 3 questions progressives." },
+};
+const PHASES = ["choix", "sujet", "preparation", "expose", "entretien", "bilan"];
+const MAX_TOURS = 10;
+
+// ---------- stockage ----------
+const ls = { get(k, d) { try { return JSON.parse(localStorage.getItem("khv2:" + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem("khv2:" + k, JSON.stringify(v)); } catch {} } };
+const neuf = () => ({ phase: "choix", m: ls.get("m", "droit"), chs: [], prep: null, severe: ls.get("severe", false), lacunes: [],
+  sujet: null, brouillon: "", fin: 0, debutExpose: 0, expose: "", tours: [], etat: null, obs: [], finEntretien: false, bilan: null, busy: false, err: null });
+let S = Object.assign(neuf(), ls.get("s", {}));
+S.busy = false;
+const save = () => ls.set("s", S);
+
+// Code de l'appli (copié par le bouton « Khôlle » d'ECT OS) : KH1:<base64 {m, ch, lacunes}>. Un artifact ne reçoit pas les paramètres d'URL.
+function lireCodeAppli(txt) {
+  try {
+    const o = JSON.parse(decodeURIComponent(escape(atob(String(txt).trim().replace(/^KH1:/, "")))));
+    if (!MAT[o.m]) return false;
+    S.m = o.m; S.prep = null;
+    const chap = chapitres(S.m).find((c) => norm(c.k) === norm(o.ch || ""));
+    S.chs = chap ? [chap.k] : [];
+    S.lacunes = (Array.isArray(o.lacunes) ? o.lacunes : []).map((x) => String(x).trim().slice(0, 120)).filter(Boolean).slice(0, 5);
+    save(); return true;
+  } catch { return false; }
+}
+
+function norm(s) { return String(s).toLowerCase().replace(/[·\s]+/g, ""); }
+function chapitres(m) { return DATA?.mats?.[m] || []; }
+function esc(s) { return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+const fmt = (ms) => { const s = Math.max(0, Math.round(Math.abs(ms) / 1000)); return `${ms < 0 ? "+" : ""}${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+
+// ---------- runtime claude.ai ----------
+let sample = null, dict = null, tts = null;
+const MSG = {
+  absent: "Le khôlleur ne marche que dans claude.ai, connecté à ton compte. Ouvre cette page depuis claude.ai.",
+  not_granted: "Tu as refusé que la page utilise Claude. Recharge la page et accepte.",
+  rate_limited: "Trop de demandes d'un coup. Attends une minute puis réessaie.",
+  codeapp: "Ce code ne vient pas de ton appli. Recopie-le en entier (il commence par KH1:).",
+  usage_limit: "Ta limite d'utilisation Claude est atteinte pour l'instant. Ta khôlle est sauvegardée : reprends plus tard.",
+};
+function notice(code) { const n = document.getElementById("notice"); n.textContent = code ? (MSG[code] || "Le khôlleur n'a pas répondu. Rien n'est perdu : réessaie.") : ""; n.hidden = !code; }
+async function demander(prompt, valide) {
+  if (!sample) { notice("absent"); throw new Error("absent"); }
+  for (let essai = 0; essai < 2; essai++) {
+    try {
+      const r = await sample.json(prompt, { cache: false, modelTier: "default" });
+      if (valide(r)) { notice(null); return r; }
+    } catch (e) { if (e?.code && e.code !== "parse_error") { notice(e.code); throw e; } }
+  }
+  notice("erreur"); throw new Error("reponse invalide");
+}
+function parler(txt) {
+  const lg = MAT[S.m].lg;
+  if (tts) { tts.speak(txt, { language: lg }).catch(() => {}); return; }
+  try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(txt); u.lang = { fr: "fr-FR", en: "en-GB", es: "es-ES" }[lg]; speechSynthesis.speak(u); } catch {}
+}
+
+// ---------- prompts (référence : docs/KHOLLE-V2.md) ----------
+function contexteSujet() {
+  const m = S.m, M = MAT[m];
+  if (m === "en" || m === "es") {
+    const vus = ls.get("articles", []), pool = (DATA?.art?.[m] || []).filter((a) => !vus.includes(a.r));
+    const a = (pool.length ? pool : DATA?.art?.[m] || [])[Math.floor(Math.random() * (pool.length || DATA?.art?.[m]?.length || 1))];
+    if (a) ls.set("articles", [...vus, a.r].slice(-30));
+    S.article = a || null;
+    return { chapitres: "l'actualité du monde " + (m === "en" ? "anglophone" : "hispanophone"), extrait: "",
+      spe: a ? `Voici une actualité réelle : « ${a.r} » (${a.src}, ${a.d}, thème : ${a.th}). Rédige en ${M.langue} un texte support de 130 à 170 mots, style presse, qui développe UNIQUEMENT ce fait et son contexte général bien établi, sans inventer de chiffre, de citation ni de nom. Le titre commence par le thème. La consigne : résumer, dégager une problématique, commenter.` : `Choisis un grand enjeu d'actualité du monde ${m === "en" ? "anglophone" : "hispanophone"} et rédige un texte support de 130 à 170 mots, sans chiffre ni citation inventés.` };
+  }
+  const chs = S.chs.length ? chapitres(m).filter((c) => S.chs.includes(c.k)) : chapitres(m).slice(-2);
+  let spe = M.spe;
+  if (m === "eco" || m === "mgmt") {
+    const keys = chs.map((c) => norm(c.k)), mun = (DATA?.mun?.[m] || []).filter((x) => keys.includes(norm(x.ch)));
+    spe += (mun.length ? mun : (DATA?.mun?.[m] || []).slice(-8)).map((x) => `${x.k} : ${x.r}`).join(" | ");
+  }
+  return { chapitres: chs.map((c) => `${c.k} ${c.t}`).join(" ; "), extrait: chs.map((c) => `[${c.k} — ${c.t}]\n${c.x}`).join("\n\n"), spe };
+}
+function promptSujet() {
+  const M = MAT[S.m], c = contexteSujet();
+  return `Tu es khôlleur en CPGE ECT (1re année, lycée exigeant, élève visant emlyon–ESCP). Tu prépares le sujet d'une khôlle de ${M.n} sur : ${c.chapitres}.
+${c.extrait ? "Contenu du cours de l'élève (seule source autorisée pour les notions attendues) :\n" + c.extrait + "\n" : ""}${c.spe}
+${S.lacunes.length ? "Teste en priorité ces points déjà ratés par l'élève : " + S.lacunes.join(" ; ") + "\n" : ""}Règles :
+- Niveau concours, pas exercice scolaire : le sujet oblige à mobiliser et articuler plusieurs notions, avec au moins une vraie difficulté (qualification ambiguë, mécanisme à double effet, arbitrage stratégique…).
+- N'invente aucun chiffre, aucun fait sur une entreprise réelle, aucun arrêt ni article absent du cours ou des données fournies.
+- Écris en ${M.langue || "français"}.
+Réponds en JSON : {"titre":"…","support":"texte du sujet / de la situation / du document","consigne":"ce que l'élève doit faire","attendus":["5 à 8 éléments d'une très bonne prestation, formulés comme en copie"],"pieges":["2 à 4 erreurs typiques à tester"],"axes":["3 à 5 axes que l'entretien doit tester"]}`;
+}
+const echange = () => S.tours.map((t) => (t.r === "me" ? "ÉLÈVE : " : "KHÔLLEUR : ") + t.t).join("\n") || "(pas encore commencé : pose ta première question en partant des faiblesses de l'exposé)";
+function promptTour() {
+  const M = MAT[S.m], j = S.sujet, n = S.tours.filter((t) => t.r === "col").length + 1;
+  return `Tu es le khôlleur. Matière : ${M.n}. Mode : ${S.severe ? "sévère" : "normal"} (sévère = exigeant comme un jury ESCP, mais juste).
+Sujet : ${j.support} — Consigne : ${j.consigne}
+Attendus : ${j.attendus.join(" ; ")} — Pièges à tester : ${(j.pieges || []).join(" ; ")} — Axes : ${(j.axes || []).join(" ; ")}
+Grille : ${M.grille}
+Exposé de l'élève (transcription vocale : ignore les fautes de dictée, juge le fond ; une notion énoncée à l'envers est fausse) :
+${S.expose || "(l'élève n'a rien présenté)"}
+Échange jusqu'ici :
+${echange()}
+Ton état précédent : ${JSON.stringify(S.etat || { niveau: 1, axes_testes: [], solides: [], fragiles: [] })}
+Tour ${n} sur ${MAX_TOURS} maximum.
+Comportement : solide → monte d'un niveau (objection, cas limite, lien avec un autre chapitre) ; partiel → creuse le même point plus précisément sans donner la réponse ; faux → conteste une fois, puis note la lacune et change d'axe ; « je sèche » ou deux échecs → un indice puis change d'axe. Une seule question par message, phrases courtes, tutoiement, en ${M.langue || "français"}. Pas de compliment creux, pas de cours.
+Réponds en JSON : {"message":"ta prochaine intervention","type":"relance|objection|approfondissement|contestation|indice|changement_axe|fin","etat":{"niveau":1,"axes_testes":[],"solides":[],"fragiles":[]},"observations":[{"nature":"lacune|erreur_methode|erreur_langue|bon_point","notion":"…","detail":"ce que l'élève a dit ou omis","correction":"la bonne réponse, telle qu'à écrire en copie"}]}
+Mets "type":"fin" quand les axes principaux sont testés ou au tour ${MAX_TOURS}.`;
+}
+function promptBilan() {
+  const M = MAT[S.m];
+  return `Tu es le khôlleur, la khôlle de ${M.n} est finie. Sujet : ${S.sujet.titre} — ${S.sujet.support} — Consigne : ${S.sujet.consigne}. Grille : ${M.grille}.
+Exposé : ${S.expose || "(rien)"} — Entretien :
+${echange()}
+Observations cumulées : ${JSON.stringify(S.obs)}
+Évalue honnêtement, comme un vrai khôlleur de prépa : la moyenne en khôlle ECT tourne autour de 10–12 ; 16+ = excellent. Écris le bilan en français.
+Réponds en JSON : {"note":nombre (demi-points),"grille":[{"critere":"…","points":0,"sur":0,"justification":"une phrase"}],"verdict":"2 phrases franches","forts":["max 3"],"progres":[{"quoi":"…","comment":"action précise faisable cette semaine"}],"lacunes":[{"notion":"…","ch":"chapitre","detail":"…","correction":"…"}],"phrase_cle":"la phrase qu'il fallait dire et que l'élève n'a pas dite"}
+Au plus 3 progrès et 8 lacunes.`;
+}
+const okSujet = (r) => r && typeof r.support === "string" && r.support.length > 40 && typeof r.consigne === "string" && Array.isArray(r.attendus);
+const okTour = (r) => r && typeof r.message === "string" && r.message.trim();
+const okBilan = (r) => r && Number.isFinite(Number(r.note)) && Array.isArray(r.grille);
+
+// ---------- actions ----------
+async function tirer() {
+  S.busy = true; S.err = null; render();
+  try { S.sujet = await demander(promptSujet(), okSujet); S.phase = "sujet"; }
+  catch { /* la notice explique */ }
+  S.busy = false; save(); render();
+}
+function lancerPrep() { S.phase = "preparation"; S.fin = Date.now() + (S.prep || MAT[S.m].prep) * 60000; save(); render(); }
+function lancerExpose() { S.phase = "expose"; S.debutExpose = Date.now(); save(); render(); parler(S.m === "en" ? "Go ahead, I'm listening." : S.m === "es" ? "Adelante, te escucho." : "Je t'écoute."); }
+async function finExpose() {
+  const ta = document.getElementById("rep"); S.expose = (ta?.value || S.expose).trim();
+  stopDictee(); S.phase = "entretien"; save(); await tour();
+}
+async function repondre(seche) {
+  const ta = document.getElementById("rep"), txt = (ta?.value || "").trim();
+  if (!seche && !txt) { ta?.focus(); return; }
+  stopDictee();
+  S.tours.push({ r: "me", t: seche ? (txt ? txt + " … (je sèche)" : "Je sèche.") : txt }); S.brouillonRep = ""; save();
+  await tour();
+}
+async function tour() {
+  S.busy = true; render();
+  try {
+    const r = await demander(promptTour(), okTour);
+    S.tours.push({ r: "col", t: String(r.message).trim(), type: r.type });
+    if (r.etat && typeof r.etat === "object") S.etat = r.etat;
+    if (Array.isArray(r.observations)) S.obs.push(...r.observations.filter((o) => o && o.notion).slice(0, 4));
+    if (r.type === "fin" || S.tours.filter((t) => t.r === "col").length >= MAX_TOURS) S.finEntretien = true;
+    parler(String(r.message));
+  } catch { if (S.tours.length && S.tours[S.tours.length - 1].r === "me") S.brouillonRep = S.tours.pop().t.replace(/ … \(je sèche\)$/, ""); }
+  S.busy = false; save(); render();
+}
+async function bilan() {
+  stopDictee(); S.busy = true; render();
+  try {
+    const r = await demander(promptBilan(), okBilan);
+    r.note = Math.max(0, Math.min(20, Math.round(Number(r.note) * 2) / 2));
+    S.bilan = r; S.phase = "bilan";
+    const h = ls.get("hist", []); h.unshift({ d: new Date().toISOString().slice(0, 10), m: S.m, ch: S.chs.join(", "), note: r.note, titre: S.sujet.titre }); ls.set("hist", h.slice(0, 60));
+  } catch {}
+  S.busy = false; save(); render();
+}
+function codeBilan() {
+  const b = S.bilan, ch = S.chs[0] || "";
+  const obj = { v: 1, outil: "kholle", m: S.m, ch, date: new Date().toISOString().slice(0, 10), note: b.note,
+    lacunes: (b.lacunes || []).filter((l) => l && l.notion).slice(0, 12).map((l) => ({ notion: String(l.notion).slice(0, 120), detail: String(l.detail || "").slice(0, 300), correction: String(l.correction || "").slice(0, 400) })) };
+  return btoa(unescape(encodeURIComponent(JSON.stringify(obj))));
+}
+
+// ---------- dictée ----------
+let ecoute = false;
+function stopDictee() { if (dict && ecoute) dict.stop().catch(() => {}); }
+function micBtn() { return dict ? `<button class="mic" id="mic" aria-pressed="${ecoute}" aria-label="Dicter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>` : ""; }
+
+// ---------- vues ----------
+function vueChoix() {
+  const M = MAT[S.m], chs = chapitres(S.m), hist = ls.get("hist", []).slice(0, 5);
+  return `<section>
+    <h2>Nouvelle khôlle</h2><p class="lead">Sujet tiré, préparation chronométrée, exposé, puis le khôlleur t'attaque là où ça casse.</p>
+    ${S.lacunes.length ? `<div class="notice" style="margin-top:14px">Khôlle ciblée par ton appli : ${esc(S.lacunes.join(", "))}.</div>` : ""}
+    <div class="label">Matière</div>
+    <div class="seg" id="mats">${Object.entries(MAT).map(([k, x]) => `<button data-m="${k}" style="--c:${x.c}" aria-pressed="${k === S.m}"><span class="dot"></span>${x.n}</button>`).join("")}</div>
+    ${chs.length ? `<div class="label">Chapitres <span style="font-weight:400">(rien = les deux derniers)</span></div>
+    <div class="seg" id="chs">${chs.map((c) => `<button data-ch="${esc(c.k)}" style="--c:${M.c}" aria-pressed="${S.chs.includes(c.k)}">${esc(c.k)}</button>`).join("")}</div>` : ""}
+    <div class="label">Préparation</div>
+    <div class="seg" id="preps">${[10, 15, 20, 30].map((p) => `<button data-p="${p}" aria-pressed="${(S.prep || M.prep) === p}">${p} min</button>`).join("")}</div>
+    <div class="label">Code copié depuis ton appli <span style="font-weight:400">(facultatif : khôlle ciblée sur tes lacunes)</span></div>
+    <div class="row"><textarea id="codeapp" style="min-height:48px" placeholder="Colle ici le code KH1:…"></textarea></div>
+    <label class="switch"><input type="checkbox" id="severe" ${S.severe ? "checked" : ""}> Khôlleur sévère (niveau jury ESCP)</label>
+    <button class="btn" id="tirer" ${S.busy ? "disabled" : ""}><span>${S.busy ? "Le khôlleur prépare ton sujet…" : "Tirer le sujet"}</span><span>→</span></button>
+    ${hist.length ? `<div class="label">Dernières khôlles</div><table class="hist">${hist.map((h) => `<tr><td>${esc(h.d.slice(8, 10) + "/" + h.d.slice(5, 7))} · ${esc(MAT[h.m]?.n || h.m)}</td><td style="text-align:left;font-weight:400">${esc(h.titre || "")}</td><td>${esc(String(h.note).replace(".", ","))}/20</td></tr>`).join("")}</table>` : ""}
+  </section>`;
+}
+function vueSupport(court) {
+  const j = S.sujet, M = MAT[S.m];
+  return `<div class="kicker" style="color:${M.c}">${M.n}${S.chs.length ? " · " + esc(S.chs.join(", ")) : ""}</div>
+    <h2>${esc(j.titre)}</h2>
+    <div class="support" style="--c:${M.c}">${esc(j.support)}</div>
+    <p class="consigne">${esc(j.consigne)}</p>
+    ${S.article ? `<p class="src">Texte d'entraînement d'après ${esc(S.article.src)}, ${esc(S.article.d)}${S.article.lien ? ` · <a href="${esc(S.article.lien)}" target="_blank" rel="noopener">article d'origine</a>` : ""}</p>` : ""}
+    ${court ? "" : `<p class="lead"><b>Le khôlleur attend :</b> ${esc(M.attendu)}</p>`}`;
+}
+function vueSujet() {
+  return `<section>${vueSupport()}
+    <button class="btn" id="prep"><span>Lancer ${S.prep || MAT[S.m].prep} min de préparation</span><span>→</span></button>
+    <button class="btn ghost" id="abandon">Changer de sujet</button></section>`;
+}
+function vuePrep() {
+  const reste = S.fin - Date.now();
+  return `<section><div class="timer ${reste < 0 ? "over" : ""}" id="chrono">${fmt(reste)}</div><p class="hint">${reste < 0 ? "Temps écoulé : passe à l'exposé." : "Préparation : plan et idées clés au brouillon, pas de phrases entières."}</p>
+    ${vueSupport()}
+    <div class="label">Brouillon</div><textarea id="brouillon" placeholder="Ton plan, tes mots-clés, tes articles…">${esc(S.brouillon)}</textarea>
+    <button class="btn" id="expo"><span>Je passe à l'exposé</span><span>→</span></button></section>`;
+}
+function vueExpose() {
+  const M = MAT[S.m], dt = Date.now() - S.debutExpose;
+  return `<section><div class="timer" id="chrono">${fmt(-dt).replace("+", "")}</div><p class="hint">${M.cible ? `Cible : ${M.cible} min. ` : ""}Présente d'un bloc, comme devant le khôlleur.</p>
+    ${vueSupport(true)}
+    ${S.brouillon ? `<details><summary class="label" style="cursor:pointer">Ton brouillon</summary><p class="lead" style="white-space:pre-wrap">${esc(S.brouillon)}</p></details>` : ""}
+    <div class="answer"><textarea id="rep" placeholder="${dict ? "Touche le micro et parle, ou écris." : "Écris ton exposé."}">${esc(S.expose)}</textarea>${micBtn()}</div>
+    <button class="btn" id="finexpo" ${S.busy ? "disabled" : ""}><span>${S.busy ? "Le khôlleur réfléchit…" : "J'ai fini mon exposé"}</span><span>→</span></button></section>`;
+}
+function vueEntretien() {
+  const n = S.tours.filter((t) => t.r === "col").length;
+  return `<section>
+    <details><summary class="label" style="cursor:pointer">Le sujet</summary>${vueSupport(true)}</details>
+    <div class="kicker">Entretien · question ${Math.max(1, n)}/${MAX_TOURS}</div>
+    <div class="log">${S.tours.map((t) => `<div class="msg ${t.r}"><b>${t.r === "col" ? "Khôlleur" : "Toi"}</b><p>${esc(t.t)}</p></div>`).join("")}
+      ${S.busy ? `<div class="msg col"><b>Khôlleur</b><p class="thinking">…</p></div>` : ""}</div>
+    ${S.finEntretien ? `<button class="btn" id="bilan" ${S.busy ? "disabled" : ""}><span>${S.busy ? "Le khôlleur rédige ton bilan…" : "Voir mon bilan"}</span><span>→</span></button>`
+      : `<div class="answer"><textarea id="rep" placeholder="Ta réponse…" ${S.busy ? "disabled" : ""}>${esc(S.brouillonRep || "")}</textarea>${micBtn()}</div>
+        <div class="row"><button class="btn ghost" id="seche" ${S.busy ? "disabled" : ""}>Je sèche</button><button class="btn" id="envoyer" ${S.busy ? "disabled" : ""}><span>Répondre</span><span>→</span></button></div>
+        ${n >= 4 ? `<button class="btn ghost" id="stop" ${S.busy ? "disabled" : ""}>Arrêter là et voir le bilan</button>` : ""}`}
+  </section>`;
+}
+function vueBilan() {
+  const b = S.bilan, cls = b.note >= 14 ? "good" : b.note >= 10 ? "mid" : "bad", code = codeBilan();
+  return `<section>
+    <div class="kicker">${MAT[S.m].n} · ${esc(S.sujet.titre)}</div>
+    <div class="note" style="color:var(--${cls})">${String(b.note).replace(".", ",")}<small>/20</small></div>
+    <p class="verdict">${esc(b.verdict)}</p>
+    <div class="label">Grille</div><table>${b.grille.map((g) => `<tr><td>${esc(g.critere)}<small>${esc(g.justification)}</small></td><td>${esc(g.points)}/${esc(g.sur)}</td></tr>`).join("")}</table>
+    ${b.phrase_cle ? `<div class="label">La phrase qu'il fallait dire</div><div class="key">${esc(b.phrase_cle)}</div>` : ""}
+    ${b.progres?.length ? `<div class="label">Pour progresser cette semaine</div><ul class="clean">${b.progres.map((p) => `<li>${esc(p.quoi)}<small>${esc(p.comment)}</small></li>`).join("")}</ul>` : ""}
+    ${b.forts?.length ? `<div class="label">Ce qui tient</div><ul class="clean">${b.forts.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}
+    ${b.lacunes?.length ? `<div class="label">Lacunes envoyées à ton appli</div><ul class="clean">${b.lacunes.map((l) => `<li>${esc(l.notion)}<small>${esc(l.correction || l.detail)}</small></li>`).join("")}</ul>` : ""}
+    <a class="btn" style="text-decoration:none" href="${APPLI}#bilan=${encodeURIComponent(code)}" target="_blank" rel="noopener"><span>Envoyer à mon appli</span><span>→</span></a>
+    <div class="row"><button class="btn ghost" id="copier">Copier le code</button><button class="btn ghost" id="encore">Nouvelle khôlle</button></div>
+  </section>`;
+}
+
+function render() {
+  const i = PHASES.indexOf(S.phase);
+  document.getElementById("phase").innerHTML = `${["Choix", "Sujet", "Préparation", "Exposé", "Entretien", "Bilan"][i]}<div class="steps">${PHASES.map((_, k) => `<i class="${k <= i ? "on" : ""}"></i>`).join("")}</div>`;
+  const app = document.getElementById("app"), focus = document.activeElement?.id;
+  app.innerHTML = { choix: vueChoix, sujet: vueSujet, preparation: vuePrep, expose: vueExpose, entretien: vueEntretien, bilan: vueBilan }[S.phase]();
+  if (focus && document.getElementById(focus) && focus !== "rep") document.getElementById(focus).focus();
+  brancher();
+}
+function brancher() {
+  const on = (id, f) => document.getElementById(id)?.addEventListener("click", f);
+  document.getElementById("mats")?.addEventListener("click", (e) => { const b = e.target.closest("[data-m]"); if (!b) return; S.m = b.dataset.m; S.chs = []; S.prep = null; S.lacunes = []; ls.set("m", S.m); save(); render(); });
+  document.getElementById("chs")?.addEventListener("click", (e) => { const b = e.target.closest("[data-ch]"); if (!b) return; const k = b.dataset.ch; S.chs = S.chs.includes(k) ? S.chs.filter((x) => x !== k) : [...S.chs, k]; save(); render(); });
+  document.getElementById("preps")?.addEventListener("click", (e) => { const b = e.target.closest("[data-p]"); if (!b) return; S.prep = +b.dataset.p; save(); render(); });
+  document.getElementById("severe")?.addEventListener("change", (e) => { S.severe = e.target.checked; ls.set("severe", S.severe); save(); });
+  on("tirer", tirer); on("prep", lancerPrep); on("expo", lancerExpose); on("finexpo", finExpose);
+  on("abandon", () => { S.sujet = null; S.phase = "choix"; save(); render(); });
+  on("envoyer", () => repondre(false)); on("seche", () => repondre(true));
+  on("stop", () => { S.finEntretien = true; save(); bilan(); }); on("bilan", bilan);
+  on("encore", () => { const m = S.m, sev = S.severe; S = neuf(); S.m = m; S.severe = sev; save(); render(); });
+  on("copier", () => { navigator.clipboard?.writeText(codeBilan()).then(() => { document.getElementById("copier").textContent = "Code copié"; }).catch(() => { document.getElementById("copier").textContent = "Copie refusée : utilise « Envoyer à mon appli »"; }); });
+  document.getElementById("codeapp")?.addEventListener("input", (e) => { if (lireCodeAppli(e.target.value)) render(); else if (e.target.value.trim()) notice("codeapp"); });
+  const br = document.getElementById("brouillon"); br?.addEventListener("input", () => { S.brouillon = br.value; save(); });
+  const rep = document.getElementById("rep");
+  rep?.addEventListener("input", () => { if (S.phase === "expose") S.expose = rep.value; else S.brouillonRep = rep.value; save(); });
+  document.getElementById("mic")?.addEventListener("click", () => {
+    if (ecoute) { dict.stop().catch(() => {}); return; }
+    dict.start({ language: MAT[S.m].lg }).catch((e) => { if (e?.code === "not_granted") { dict = null; render(); } });
+  });
+}
+setInterval(() => {
+  const c = document.getElementById("chrono"); if (!c) return;
+  if (S.phase === "preparation") { const r = S.fin - Date.now(); c.textContent = fmt(r); c.classList.toggle("over", r < 0); }
+  if (S.phase === "expose") c.textContent = fmt(-(Date.now() - S.debutExpose)).replace("+", "");
+}, 500);
+
+if (!DATA) document.getElementById("app").innerHTML = "<p>Données absentes : lance node scripts/build-kholleur.mjs.</p>";
+else render();
+
+(async () => {
+  if (!window.claude?.use) { notice("absent"); return; }
+  const [s, d, t] = await Promise.all([claude.use("sample"), claude.use("dictation"), claude.use("tts")].map((p) => p.catch(() => null)));
+  sample = s; tts = t; if (!sample) notice("absent");
+  if (d) {
+    dict = d;
+    d.onFinal(({ text }) => { const ta = document.getElementById("rep"); if (!ta) return; ta.value = (ta.value ? ta.value + " " : "") + text.trim(); ta.dispatchEvent(new Event("input")); });
+    d.onState(({ state }) => { ecoute = state === "listening" || state === "starting"; document.getElementById("mic")?.setAttribute("aria-pressed", String(ecoute)); });
+    render();
+  }
+})();
+</script>
+</body>
+</html>

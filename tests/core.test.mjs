@@ -7,8 +7,9 @@ import { quoiMaintenant } from "../public/core/priorite.js";
 const T = "2026-12-25";
 
 test("SRS : raté = revient aujourd'hui, réussites espacent", () => {
-  let s = grade(null, 2, T); assert.equal(s.due, "2026-12-26");
-  s = grade(s, 2, "2026-12-26"); assert.equal(s.int, 4);
+  let s = grade(null, 2, T); assert.equal(s.due, "2026-12-27");
+  assert.equal(grade(null, 1, T).int, 1); assert.equal(grade(null, 3, T).int, 4);
+  s = grade(s, 2, "2026-12-27"); assert.equal(s.int, 4);
   s = grade(s, 0, "2026-12-30"); assert.equal(s.due, "2026-12-30"); assert.equal(s.lapses, 1);
 });
 
@@ -39,10 +40,10 @@ test("Cycle complet d'une lacune, avec rechute", () => {
 });
 
 test("Code bilan : aller-retour et rejet des codes invalides", () => {
-  const b = { v: 1, outil: "kholle", m: "droit", ch: "T1 C3", date: T, note: 11, lacunes: [{ notion: "Charge de la preuve", detail: "art. 1353 oublié" }] };
+  const b = { v: 1, outil: "kholle", m: "droit", ch: "T1 C3", date: T, note: 11, lacunes: [{ notion: "Charge de la preuve", detail: "art. 1353 oublié", correction: "Art. 1353 C. civ. : celui qui réclame l'exécution d'une obligation doit la prouver." }] };
   assert.deepEqual(decoderBilan("#bilan=" + encoderBilan(b)), b);
   assert.equal(decoderBilan("n'importe quoi"), null);
-  assert.equal(Object.keys(importerBilan({}, b, T)).length, 1);
+  const L = importerBilan({}, b, T); assert.equal(Object.keys(L).length, 1); assert.match(Object.values(L)[0].correction, /1353/);
 });
 
 test("Maîtrise : null sans signal, pénalité par lacune", () => {
@@ -60,4 +61,15 @@ test("Maintenant : une lacune avec khôlle demain passe devant un chapitre faibl
 test("Maintenant : respecte le temps disponible", () => {
   const r = quoiMaintenant({ today: T, minutes: 10, lacunes: {}, srsDues: 12, journalLu: true, echeances: [], chapitres: [{ m: "mgmt", ch: "C6", maitrise: null }] });
   assert.ok(r.minutes <= 10);
+});
+
+test("Maintenant : khôlle demain + 45 min → khôlle blanche ; 25 min → autre chose de plus court", () => {
+  const ctx = { today: T, lacunes: {}, srsDues: 0, journalLu: true, chapitres: [{ m: "mgmt", ch: "C6", maitrise: 0.4 }], echeances: [{ date: "2026-12-26", m: "droit", type: "Khôlle" }] };
+  const r = quoiMaintenant({ ...ctx, minutes: 45 }); assert.equal(r.type, "kholle"); assert.match(r.pourquoi, /demain/);
+  assert.notEqual(quoiMaintenant({ ...ctx, minutes: 25 }).type, "kholle");
+});
+
+test("Maintenant : DS dans 3 jours + 1 h → épreuve blanche", () => {
+  const r = quoiMaintenant({ today: T, minutes: 60, lacunes: {}, srsDues: 0, journalLu: true, chapitres: [], echeances: [{ date: "2026-12-28", m: "maths", type: "DS" }] });
+  assert.equal(r.type, "epreuve");
 });

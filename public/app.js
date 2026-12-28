@@ -1,5 +1,6 @@
-import { profilDuCarnet, integrerBilan, lireBilan } from "./moteur.js";
-import { maitriseChapitre } from "./core/profil.js";
+import { actualiserCarnet, cartesDuCarnet, formats, noterLacune, typeCarte } from "./memoire.js";
+import { integrerBilan, lireBilan } from "./moteur.js";
+import { avancerLacune, cleNotion, maitriseChapitre, COEF } from "./core/profil.js";
 import { depuisLeitner, file, grade, maitrise } from "./core/srs.js";
 import { quoiMaintenant } from "./core/priorite.js";
 // ============ Prépa ECT — application ============
@@ -30,7 +31,7 @@ const store = {
 const TABS = ["auj", "chap", "actu", "moi"];
 let state = {
   ed: null, tab: TABS.includes(store.get("tab")) ? store.get("tab") : ["reviser", "langues"].includes(store.get("tab")) ? "chap" : "auj",
-  sub: { actu: "jour", reviser: "kholle", chap: "", langues: "vocab", moi: "agenda", ...store.get("subs", {}) },
+  sub: { actu: "jour", reviser: "kholle", chap: "", langues: "vocab", moi: "tdb", ...store.get("subs", {}) },
   chapMat: store.get("chapMat", "eco"), chapOpen: null,
   answers: store.get("answers", {}),   // { "2026-11-11": { 0: 2, 1: 0 } }
   read: store.get("read", {}),
@@ -297,7 +298,8 @@ function seance(iso) {
 }
 
 function synchroniserProfil(erreurs) {
-  const profil = profilDuCarnet(erreurs, today());
+  const { profil, srs } = actualiserCarnet(erreurs, store.get("lacunes", {}), store.get("srs", {}), today());
+  store.set("srs", srs);
   store.set("lacunes", profil);
   return profil;
 }
@@ -326,20 +328,17 @@ function lireLienBilan() {
 }
 
 function cartesDues() {
-  const pool = [...deckPool("cours", ""), ...deckPool("vocab", "")];
+  const pool = [...cartesDuCarnet(store.get("lacunes", {})), ...deckPool("cours", ""), ...deckPool("vocab", "")];
   return file([...new Map(pool.map(c => [c.id, c])).values()], store.get("srs", {}), today(), { nouvelles:0 });
 }
 
 
 
-function maintenant() {
-  const lacunes = store.get("lacunes", {});
-  const agenda = store.get("agenda", []), bilans = store.get("bilans", []);
+// Maîtrise de chaque chapitre (moteur core/profil.js) : partagée par « Maintenant » et le tableau de bord.
+function chapitresMaitrise() {
+  const scores = store.get("colleur", {}), lacunes = store.get("lacunes", {}), agenda = store.get("agenda", []), bilans = store.get("bilans", []);
   const srs = store.get("srs", {}), cartes = deckPool("cours", "");
-  if (state.revisionDue) return flashUI("dues", '<button class="read-btn" data-fin-dues>‹ Maintenant</button>');
-  if (!chapReady()) return loading("Préparation de ta séance…");
-  const minutes = state.dispo || 25, scores = store.get("colleur", {});
-  const chapitres = ["mgmt", "eco", "droit", "maths"].flatMap(m =>
+  return ["mgmt", "eco", "droit", "maths"].flatMap(m =>
     (state.fiches[m]?.chapters || []).map((c, i) => {
       const qs = chapQs(m, c);
       const correspond = nom => !!nom && [c.k, oralKey(c.k), c.title].some(t => norm(nom) === norm(t) || norm(nom).endsWith(" – " + norm(t)));
@@ -352,7 +351,18 @@ function maintenant() {
       });
       return { m, i, ch: c.k, titre: c.title, maitrise:niveau, oral: qs.length > 0 };
     }));
-  const echeances = agenda.map(e => ({ m:e.matiere, date:e.date, type:e.type }));
+}
+
+function maintenant() {
+  const lacunes = store.get("lacunes", {});
+  const agenda = store.get("agenda", []), bilans = store.get("bilans", []);
+  const srs = store.get("srs", {}), cartes = deckPool("cours", "");
+  if (state.revisionDue) return flashUI(state.revisionDue, '<button class="read-btn" data-fin-dues>‹ Maintenant</button>');
+  if (!chapReady()) return loading("Préparation de ta séance…");
+  const minutes = state.dispo || 25;
+  const chapitres = chapitresMaitrise();
+  const echeances = [...agenda.map(e => ({ m:e.matiere, date:e.date, type:e.type })),
+    ...prochains(7, e => e.type === "kholle" && e.key).map(e => ({ m:e.key, date:e.date, type:"Khôlle" }))];
   const articles = ACTU.flatMap(k => state.ed?.rubriques?.[k] || []);
   const a = quoiMaintenant({ today: today(), minutes, chapitres, echeances, lacunes, srsDues:cartesDues().length,
     heure: new Date().getHours(), journalLu: !articles.some(x => !state.read[x.lien]) });
@@ -369,18 +379,30 @@ function maintenant() {
     titre = "Revois ta correction";
     consigne = erreur.notion;
     cible = "chap:erreurs:relecture";
+  } else if (a.type === "exo" || a.type === "verif") {
+    titre = a.type === "verif" ? "Vérifie tes acquis" : "Retrouve la correction";
+    consigne = lacunes[a.lacune].notion;
+    cible = "cible";
+    duree = Math.min(minutes, a.minutes);
   } else if (a.type === "srs") cible = "dues";
   else if (a.type === "journal") cible = "actu:jour";
+  else if (a.type === "kholle" || a.type === "epreuve") {
+    titre = a.type === "kholle" ? "Khôlle blanche" : "Épreuve blanche";
+    consigne = a.type === "kholle" ? "Le bouton copie ton code : colle-le dans la page du khôlleur pour qu'il teste tes lacunes." : "Version courte, chrono lancé, copie tapée ou photographiée.";
+    cible = a.type;
+  }
   return `<section class="now" aria-label="Maintenant">
     <div class="now-head"><h2>Maintenant</h2><span>${duree ? duree + " min" : "Libre"}</span></div>
     <div class="dispo" role="group" aria-label="Temps disponible"><span>Temps dispo</span>
-      ${[10,25,45].map(n => `<button data-dispo="${n}" aria-pressed="${minutes === n}">${n} min</button>`).join("")}</div>
+      ${[10,25,45,60].map(n => `<button data-dispo="${n}" aria-pressed="${minutes === n}">${n === 60 ? "1 h" : n + " min"}</button>`).join("")}</div>
     <div aria-live="polite">
       <div class="discipline" style="--c:${COUL_M(a.m)}">${esc(MATS_AG[a.m] || (a.type === "journal" ? "Actualité" : a.type === "srs" ? "Révision" : "Chapitres"))}${a.type === "chapitre" ? " · " + esc(a.ch) : ""}</div>
       <h3>${esc(titre)}</h3>${consigne ? `<p>${esc(consigne)}</p>` : ""}
       <p class="why"><b>Pourquoi ?</b> ${esc(a.pourquoi.replace("dans 0 j", "aujourd’hui").replace("kholle", "khôlle").replace("(ds)", "(DS)"))}</p>
     </div>
-    <button class="go" data-now="${cible}" data-error-id="${esc(lacunes[a.lacune]?.erreurId || "")}" data-oral="${!!c?.oral}">Go <span aria-hidden="true">→</span></button>
+    ${cible === "kholle" ? `<a class="go" style="text-decoration:none" href="${KHOLLEUR}" target="_blank" rel="noopener" data-kholle-v2="${a.m}" data-kh-ch="">Go <span aria-hidden="true">→</span></a>`
+      : cible === "epreuve" ? `<a class="go" style="text-decoration:none" href="${EPREUVE}" target="_blank" rel="noopener">Go <span aria-hidden="true">→</span></a>`
+      : `<button class="go" data-now="${cible}" data-error-id="${esc(lacunes[a.lacune]?.erreurId || "")}" data-oral="${!!c?.oral}">Go <span aria-hidden="true">→</span></button>`}
   </section>`;
 }
 
@@ -435,9 +457,13 @@ function articleCard(a, rub) {
       <div class="block"><h4>Pourquoi c'est important</h4><p>${esc(a.contexte)}</p></div>
       <div class="block"><h4>Notions du programme</h4><div class="tags">${(a.notions || []).map((n) => `<span class="tag">${esc(n)}</span>`).join("")}</div></div>
       <div class="block"><h4>Dans ta copie</h4><p>${esc(a.copie)}</p></div>
+      ${a.auteur ? `<div class="block"><h4>Auteur ou règle à mobiliser</h4><p>${esc(a.auteur)}</p></div>` : ""}
+      ${a.accroche ? `<div class="block"><h4>Accroche prête à recopier</h4><p class="quote">${esc(a.accroche)}</p></div>` : ""}
+      ${Array.isArray(a.vocab) && a.vocab.length ? `<div class="block"><h4>Vocabulaire</h4><div class="vocab">${a.vocab.filter((v) => Array.isArray(v) && v[0]).map(([t, d]) => `<div><b>${esc(t)}</b><small>${esc(d || "")}</small></div>`).join("")}</div></div>` : ""}
       <div class="src">
         <a href="${esc(a.lien)}" target="_blank" rel="noopener">Lire sur ${esc(a.source)} ↗</a>
-        <button class="read-btn" data-read="${esc(a.lien)}">${isRead ? "✓ Lu" : "Marquer lu"}</button>
+        <span><button class="read-btn" data-garder="${esc(a.lien)}" data-rub="${rub}">${store.get("gardees", {})[a.lien] ? "✓ Gardée" : "Garder"}</button>
+        <button class="read-btn" data-read="${esc(a.lien)}">${isRead ? "✓ Lu" : "Marquer lu"}</button></span>
       </div>
       <div class="trad" style="margin-top:6px">Titre original : « ${esc(a.titre_original)} » — ${fmtHour(a.date)}</div>
     </div>
@@ -509,6 +535,7 @@ function vocabEditions() {
 
 function deckPool(deck, filtre) {
   if (deck === "dues") return cartesDues();
+  if (deck === "cible") return cartesDuCarnet(store.get("lacunes", {})).filter(c => c.id === state.cible);
   if (!Array.isArray(state.cards)) return [];
   if (deck === "vocab") {
     const l = filtre ?? state.lang ?? "";
@@ -520,44 +547,74 @@ function deckPool(deck, filtre) {
 
 function fichesQueue(deck, filtre) {
   const prog = store.get("srs", {}), t = today(), pool = deckPool(deck, filtre);
-  if (deck === "dues") return pool;
+  if (deck === "dues" || deck === "cible") return decalerRatee(pool);
   const due = file(pool, prog, t, { nouvelles:0 });
   const nd = store.get("newDay", {}), left = Math.max(0, NEW_PER_DAY[deck] - (nd.d === t ? nd[deck] || 0 : 0));
   const groups = {}; pool.filter((c) => !prog[c.id]).forEach((c) => (groups[c.m] ||= []).push(c));
   const mixed = []; for (let i = 0; mixed.length < left && Object.values(groups).some((g) => g[i]); i++) Object.values(groups).forEach((g) => g[i] && mixed.push(g[i]));
-  return [...due, ...mixed.slice(0, left)];
+  return decalerRatee([...due, ...mixed.slice(0, left)]);
+}
+
+function decalerRatee(cartes) {
+  const i = cartes.findIndex(c => c.id === state.derniereRatee);
+  if (i >= 0) cartes.push(...cartes.splice(i, 1));
+  return cartes;
 }
 
 function flashUI(deck, chips) {
   if (!Array.isArray(state.cards)) { loadCards(); return loading("Chargement des fiches…"); }
-  const prog = store.get("srs", {}), pool = deckPool(deck), queue = fichesQueue(deck), c = queue[0];
-  const known = pool.filter((x) => prog[x.id]?.reps >= 3).length;
-  const col = { en: "var(--monde)", es: "var(--eco)", maths: "var(--accent)" };
-  return `${chips}
-    <div class="stats" style="grid-template-columns:repeat(3,1fr)">
-      <div class="stat"><b>${queue.length}</b><span>à réviser</span></div>
-      <div class="stat"><b>${known}</b><span>bien sues</span></div>
-      <div class="stat"><b>${pool.length}</b><span>fiches</span></div>
-    </div>
-    ${c ? `<div class="q flash" style="--c:${RUB[c.m]?.c || col[c.m]}">
-        <div class="meta"><span class="pill">${c.m === "en" ? "🇬🇧 " : c.m === "es" ? "🇪🇸 " : ""}${esc(c.ch)}</span><span class="lvl">${prog[c.id] ? "Intervalle · " + prog[c.id].int + " j" : "nouvelle"}</span></div>
-        <p class="qt">${esc(c.q)}</p>
-        ${state.showBack ? `<div class="expl">${esc(c.r)}</div>
-          <div class="flash-btns"><button class="choice ko" data-grade="0" data-deck="${deck}">✗ À revoir</button><button class="choice ok" data-grade="1" data-deck="${deck}">✓ Je savais</button></div>`
-        : bigBtn("Voir la réponse", "data-flip")}
-      </div>`
-    : `<div class="final"><div class="kicker">Bravo</div><b>✓</b><div class="trad">Plus rien à réviser aujourd'hui ici. Reviens demain.</div></div>`}`;
+  const prog = store.get("srs", {}), queue = fichesQueue(deck), c = queue[0];
+  if (deck === "vocab" || deck === "cours") {
+    const pool = deckPool(deck), connues = pool.filter(x => prog[x.id]?.reps >= 3).length;
+    chips += `<p class="lead">${connues} bien sues sur ${pool.length} fiches</p>`;
+  }
+  const retour = '<button class="read-btn" data-fin-dues>Retour à Maintenant</button>';
+  if (!c) return chips + `<section class="memo"><h2>Séance terminée</h2><p>Tu as revu toutes les cartes prévues ici.</p>${retour}</section>`;
+  const [type, aide] = formats[typeCarte(c)];
+  const visible = state.showBack && state.carteVisible === c.id;
+  const choix = ["Raté", "Difficile", "Bien", "Facile"].map((nom, note) => {
+    const jours = grade(prog[c.id], note, today()).int;
+    return `<button data-grade="${note}" data-deck="${deck}">${nom}<small>${jours ? jours === 1 ? "Demain" : "Dans " + jours + " j" : "À refaire"}</small></button>`;
+  }).join("");
+  return chips + `<section class="memo" aria-label="Révision">
+    <div class="now-head"><h2>Révision</h2><span>${queue.length} à revoir</span></div>
+    <div class="discipline" style="--c:${COUL_M(c.m)}">${esc(MATS_AG[c.m] || c.m)} · ${type}</div>
+    <small>${c.src ? "Carnet d’erreurs · " : ""}${esc(c.ch)}</small>
+    <h3>${esc(c.q)}</h3>
+    ${visible ? `${c.w ? `<div class="reponse"><b>Ton erreur</b><p>${esc(c.w)}</p></div>` : ""}<div class="reponse"><b>${c.src ? "À retenir" : "Réponse"}</b><p>${esc(c.r)}</p></div>
+      <p>Comment as-tu répondu ?</p><div class="notations">${choix}</div>`
+    : `<p>${c.src ? "Retrouve la correction sans regarder tes notes." : aide}</p>
+      <button class="go" data-flip="${esc(c.id)}">Voir la réponse <span aria-hidden="true">→</span></button>`}
+    <footer>${prog[c.id]?.reps ? "Intervalle actuel · " + prog[c.id].int + " j" : c.src ? "Créée depuis le carnet" : "Nouvelle carte"}</footer>
+  </section>`;
 }
 
-function gradeCard(deck, ok) {
-  const c = fichesQueue(deck)[0]; if (!c) return;
+function gradeCard(deck, note) {
+  const c = fichesQueue(deck)[0];
+  if (!c || !state.showBack || state.carteVisible !== c.id) return;
   const prog = store.get("srs", {}), t = today();
-  if (!prog[c.id]) { const nd = store.get("newDay", {}); const n = nd.d === t ? nd : { d: t }; n[deck] = (n[deck] || 0) + 1; store.set("newDay", n); }
-  prog[c.id] = grade(prog[c.id], ok ? 2 : 0, t);
-  if (!ok) { const i = state.cards.indexOf(c); if (i >= 0) state.cards.push(state.cards.splice(i, 1)[0]); }
-  store.set("srs", prog); actif();
+  if (!prog[c.id]) {
+    const nd = store.get("newDay", {}), n = nd.d === t ? nd : { d:t };
+    n[deck] = (n[deck] || 0) + 1;
+    store.set("newDay", n);
+  }
+  prog[c.id] = grade(prog[c.id], note, t);
+  if (c.src) {
+    const profil = noterLacune(store.get("lacunes", {}), c.src, note, t);
+    if (profil[c.src]?.etat === "verifiee") {
+      delete prog[c.id];
+      const liste = store.get("erreurs", []);
+      for (const e of liste) if (cleNotion(e.m, (e.chap || "").split(" · ")[0], e.erreur) === c.src) e.ok = true;
+      store.set("erreurs", liste);
+    } else store.set("lacunes", profil);
+  }
+  state.derniereRatee = note === 0 ? c.id : null;
+  if (note && deck === "cible") state.cible = null;
+  store.set("srs", prog);
+  actif();
   state.showBack = false;
 }
+
 
 function fiches() {
   const m = state.ficheMat || "";
@@ -864,6 +921,7 @@ function relecture(L) {
   return head + `<div class="q" style="--c:${COUL_M(e.m)}"><div class="meta"><span class="pill">${esc(MAT_ERR[e.m] || e.m)}${e.chap ? " · " + esc(e.chap) : ""}</span>${e.n > 1 ? `<span>raté ${e.n} fois</span>` : ""}</div>
     <p class="qt">✗ ${esc(e.erreur)}</p>
     ${state.relShow ? `<div class="expl"><b>Correction :</b> ${esc(e.correction)}${e.pourquoi ? `<br><b>Pourquoi je me suis trompé :</b> ${esc(e.pourquoi)}` : ""}</div>
+      <button class="read-btn" data-carte-erreur="${esc(e.id)}">Réviser cette carte</button>
       <div class="flash-btns"><button class="choice ko" data-rel="0">À revoir encore</button><button class="choice ok" data-rel="1">✓ Je maîtrise</button></div>`
     : bigBtn("Voir la correction", "data-rel-show")}</div>`;
 }
@@ -881,6 +939,7 @@ function erreurs() {
       <p class="trad">Pourquoi : ${e.pourquoi ? esc(e.pourquoi) : `<i>à compléter (touche Modifier)</i>`}</p>
       <div class="src"><button class="read-btn" data-er-edit="${e.id}">Modifier</button><button class="read-btn" data-er-ok="${e.id}">${e.ok ? "↺ À revoir" : "✓ Maîtrisée"}</button><button class="read-btn" data-er-del="${e.id}">✕</button></div></div>`;
   return `<p class="lead">Une ligne par erreur : l'erreur, la correction, et surtout <b>pourquoi</b> tu t'es trompé. Les erreurs des QCM, du quiz et du mode khôlle arrivent ici toutes seules. Relis-le la veille de chaque DS.</p>
+    <button class="read-btn" data-revoir-dues>Cartes dues · ${cartesDues().length}</button>
     ${bigBtn(`📖 Relecture avant DS · ${aRevoir} erreur${aRevoir > 1 ? "s" : ""}`, 'data-er-mode="relecture"')}
     <details class="card" ${ed || !L.length ? "open" : ""} style="margin-top:12px"><summary><h3>${ed ? "Modifier l'erreur" : "＋ Ajouter une erreur"}</h3></summary><div class="body">
       <div class="form">
@@ -941,9 +1000,17 @@ function kholle() {
     ${title("Chapitres", `${dispo} questions`)}
     <div class="chips wrap">${keys.map((k) => `<button class="chip ${sel.includes(k) ? "on" : ""}" data-khc="${k}">${k}</button>`).join("")}</div>
     <div style="margin-top:14px">${dispo ? bigBtn(`Lancer une série de ${Math.min(10, dispo)} questions`, "data-kh-start") : `<p class="lead">Choisis au moins un chapitre.</p>`}</div>
-    ${title("À l'oral")}<div class="chips wrap"><a class="chip" href="piege.html?mode=kholle">🎙️ Colleur ECT : khôlle orale</a><a class="chip" href="https://claude.ai/artifact/2nWdgJTSBwQSmedyk3pmnK" target="_blank" rel="noopener">🤖 Colleur IA (claude.ai)</a><a class="chip" href="piege.html?mode=setup">🪤 Piège à scroll : installer</a></div>
+    ${title("Vraie khôlle")}<p class="lead">Sujet tiré, préparation chronométrée, exposé à la voix, puis un khôlleur qui relance et note sur une grille. Le bouton copie un code : colle-le dans la page pour qu'il teste tes lacunes${khLacunes(m).length ? ` (${khLacunes(m).length} en ce moment)` : ""}.</p>
+    <a class="go" style="text-decoration:none" href="${KHOLLEUR}" target="_blank" rel="noopener" data-kholle-v2="${m}" data-kh-ch="${esc(sel[sel.length - 1] || "")}">Passer une khôlle de ${KH_NOM[m]} <span aria-hidden="true">→</span></a>
+    ${title("À l'oral")}<div class="chips wrap"><a class="chip" href="piege.html?mode=kholle">🎙️ Colleur ECT : khôlle orale</a><a class="chip" href="piege.html?mode=setup">🪤 Piège à scroll : installer</a></div>
     ${(store.get("kholleHist", []) || []).filter((x) => x.m === m).length ? title("Tes séries") + `<table class="hist">${store.get("kholleHist", []).filter((x) => x.m === m).slice(0, 6).map((x) => `<tr><td>${fmtDate(x.d + "T12:00", { day: "numeric", month: "short" })}</td><td>${x.ok}/${x.n}</td></tr>`).join("")}</table>` : ""}`;
 }
+// Khôlleur v2 (artifact claude.ai, abonnement). Un artifact ne reçoit pas les paramètres d'URL :
+// on copie un code KH1 (matière, chapitre, lacunes ouvertes) que la page lit quand on le colle.
+const KHOLLEUR = "https://claude.ai/artifact/VrpBWwgrCnbcDyp56AUMJW";
+const EPREUVE = "https://claude.ai/artifact/MKMxmSoE72i1vUr9FrWZwc"; // sujets originaux au format des DS, chrono, correction (copie tapée ou photo)
+function khLacunes(m) { return Object.values(store.get("lacunes", {})).filter((l) => l.m === m && l.etat !== "verifiee").sort((a, b) => b.n - a.n).map((l) => l.notion).slice(0, 5); }
+function codeKholle(m, ch) { return "KH1:" + btoa(unescape(encodeURIComponent(JSON.stringify({ m, ch, lacunes: khLacunes(m) })))); }
 function khStart() {
   const m = KH_NOM[state.khMat] ? state.khMat : prochains(14, (e) => e.type === "kholle").find((e) => e.key)?.key || "eco";
   const sel = state.khCh?.[m] || [];
@@ -982,7 +1049,7 @@ function chapArticles(m, ch) {
   return state.bank.filter((a) => a.rub === m && (a.notions || []).some((n) => { const x = norm(n); return K.some((k) => x.includes(k) || (x.length > 4 && k.includes(x))); })).slice(0, 6);
 }
 const actuMini = (a) => `<div class="ch-act"><div class="d">${fmtDate(a.date, { day: "numeric", month: "short" })} · ${esc(a.source)}</div><b>${esc(a.titre)}</b>
-  <p>${esc(a.copie)}</p><a href="${esc(a.lien)}" target="_blank" rel="noopener">Lire l'article ↗</a></div>`;
+  <p>${esc(a.copie)}</p>${a.accroche ? `<p class="quote" style="font-size:15px">${esc(a.accroche)}</p>` : ""}<a href="${esc(a.lien)}" target="_blank" rel="noopener">Lire l'article ↗</a></div>`;
 
 // ---------- munitions : une ligne par jurisprudence, chiffre ou exemple, rattachée à son chapitre ----------
 const chapMun = (m, ch) => (state.mun?.[m] || []).filter((x) => x.ch === ch.k).sort((a, b) => (b.d || "").localeCompare(a.d || ""));
@@ -1055,17 +1122,47 @@ function chapPage(m, i) {
   </div>`;
 }
 
-function chapRecherche(q) {
-  const out = [], arts = [];
+// Bibliothèque : une seule recherche sur tout ce que l'appli sait (fiches, majeures, munitions, vocabulaire,
+// actus gardées, articles). Chaque résultat est typé et relié à sa matière et à son chapitre.
+const BIB_TYPES = { "": "Tout", auteur: "Auteurs", juris: "Jurisprudences et articles", chiffre: "Chiffres et actus", entreprise: "Entreprises", vocab: "Vocabulaire", gardee: "Actus gardées" };
+const estJuris = (k) => /\b(cass|ce|cedh|cjue|cons\.? ?const|cc|ca|art\.?|article|loi|arr[eê]t)\b/i.test(k);
+function bibIndex() {
+  if (state.bibIdx) return state.bibIdx;
+  const out = [];
   ["eco", "droit", "mgmt", "maths"].forEach((m) => (state.fiches[m]?.chapters || []).forEach((ch, i) => {
-    (ch.maj || []).forEach((g) => g.items.forEach((it) => { if (norm(it.k + " " + it.r).includes(q)) out.push({ m, i, ch, k: it.k, t: it.r }); }));
-    ch.groups.forEach((g) => g.items.forEach((it) => { if (norm([it.k, it.a, it.th, it.t, it.pd, it.f, it.c].join(" ")).includes(q)) out.push({ m, i, ch, k: it.k, a: it.a, t: it.th || it.t || it.pd || it.c, tex: m === "maths" }); }));
+    (ch.maj || []).forEach((g) => g.items.forEach((it) => out.push({ m, i, chk: ch.k, k: it.k, t: it.r, type: estJuris(it.k) ? "juris" : "notion" })));
+    ch.groups.forEach((g) => g.items.forEach((it) => out.push({ m, i, chk: ch.k, k: it.k, a: it.a, t: it.th || it.t || it.pd || it.c, tex: m === "maths",
+      type: it.a ? "auteur" : it.pd ? "cas" : estJuris(it.k + " " + (it.s || "")) ? "juris" : "notion", x: [it.s, it.f].join(" ") })));
   }));
-  ["droit", "eco", "mgmt"].forEach((m) => (state.mun?.[m] || []).forEach((x) => { const i = (state.fiches[m]?.chapters || []).findIndex((c) => c.k === x.ch);
-    if (i >= 0 && norm(x.k + " " + x.r).includes(q)) out.push({ m, i, ch: state.fiches[m].chapters[i], k: "🎯 " + esc(x.k), t: esc(x.r) }); }));
-  if (Array.isArray(state.bank)) state.bank.filter((a) => ACTU.includes(a.rub) && norm([a.titre, a.copie, ...(a.notions || [])].join(" ")).includes(q)).slice(0, 15).forEach((a) => arts.push(a));
-  return title("Notions", `${out.length}`) + (out.slice(0, 40).map((r) => `<a href="#" class="ch-res" data-chopen="${r.m}.${r.i}" style="--c:${chapCouleur(r.m)}"><span class="ch-kick">${CH_MAT[r.m]} · ${r.ch.k}</span><b>${r.k}${r.a ? ` <small>${r.a}</small>` : ""}</b><span class="${r.tex ? "tex" : ""}">${r.t || ""}</span></a>`).join("") || `<p class="lead">Aucune notion.</p>`)
-    + title("Articles", Array.isArray(state.bank) ? `${arts.length}` : "…") + (arts.map(actuMini).join("") || `<p class="lead">${Array.isArray(state.bank) ? "Aucun article." : "Chargement…"}</p>`);
+  ["droit", "eco", "mgmt"].forEach((m) => (state.mun?.[m] || []).forEach((x) => {
+    const i = (state.fiches[m]?.chapters || []).findIndex((c) => c.k === x.ch);
+    out.push({ m, i, chk: x.ch, k: x.k, t: x.r, type: m === "droit" ? "juris" : m === "eco" ? "chiffre" : "entreprise", lien: x.lien });
+  }));
+  ["en", "es"].forEach((lg) => (state.mun?.langues?.[lg] || []).forEach((th) => (th.vocab || []).forEach(([mot, fr]) => out.push({ m: lg, i: -1, chk: th.t, k: mot, t: fr, type: "vocab" }))));
+  out.forEach((r) => { r.n = norm([r.k, r.a, r.t, r.x].join(" ")); r.hk = norm(r.k); });
+  return (state.bibIdx = out);
+}
+function chapRecherche(q) {
+  const ty = state.bibType || "", G = store.get("gardees", {}), arts = [];
+  const gardees = Object.values(G).filter((a) => norm([a.titre, a.copie, ...(a.notions || [])].join(" ")).includes(q)).map((a) => ({ ...a, type: "gardee" }));
+  // Les titres qui contiennent la recherche passent devant.
+  let res = bibIndex().filter((r) => r.n.includes(q) && (!ty || r.type === ty)).sort((x, y) => (y.hk.includes(q) ? 1 : 0) - (x.hk.includes(q) ? 1 : 0));
+  if (Array.isArray(state.bank) && (!ty || ty === "chiffre")) state.bank.filter((a) => ACTU.includes(a.rub) && !G[a.lien] && norm([a.titre, a.copie, ...(a.notions || [])].join(" ")).includes(q)).slice(0, 15).forEach((a) => arts.push(a));
+  const nom = (m) => CH_MAT[m] || { en: "Anglais", es: "Espagnol" }[m];
+  const filtres = `<div class="chips">${Object.entries(BIB_TYPES).map(([k, v]) => `<button class="chip ${k === ty ? "on" : ""}" data-bibtype="${k}">${v}</button>`).join("")}</div>`;
+  const ligne = (r) => r.i >= 0 ? `<a href="#" class="ch-res" data-chopen="${r.m}.${r.i}" style="--c:${chapCouleur(r.m)}"><span class="ch-kick">${nom(r.m)} · ${esc(r.chk)}</span><b>${r.type === "juris" || r.type === "chiffre" || r.type === "entreprise" ? esc(r.k) : r.k}${r.a ? ` <small>${r.a}</small>` : ""}</b><span class="${r.tex ? "tex" : ""}">${r.type === "notion" || r.type === "auteur" || r.type === "cas" ? r.t || "" : esc(r.t)}</span></a>`
+    : `<div class="ch-res" style="--c:var(--monde)"><span class="ch-kick">${nom(r.m)} · ${esc(r.chk)}</span><b>${esc(r.k)}</b><span>${esc(r.t)}</span></div>`;
+  return filtres
+    + ((!ty || ty === "gardee") && gardees.length ? title("Tes actus gardées", `${gardees.length}`) + gardees.map(actuMini).join("") : "")
+    + (ty === "gardee" ? (gardees.length ? "" : `<p class="lead">Aucune actu gardée ne correspond. Garde les meilleures depuis l'onglet Actu.</p>`)
+      : title("Notions", `${res.length}`) + (res.slice(0, 50).map(ligne).join("") || `<p class="lead">Rien ici.</p>`)
+      + ((!ty || ty === "chiffre") ? title("Articles", Array.isArray(state.bank) ? `${arts.length}` : "…") + (arts.map(actuMini).join("") || `<p class="lead">${Array.isArray(state.bank) ? "Aucun article." : "Chargement…"}</p>`) : ""));
+}
+function gardeesPage() {
+  const L = Object.values(store.get("gardees", {})).sort((a, b) => (b.gardee || "").localeCompare(a.gardee || ""));
+  return `<button class="read-btn ch-back" data-chback>‹ Chapitres</button>` + title("Actus gardées", `${L.length}`)
+    + `<p class="lead">Tes meilleures actus, prêtes pour une QRA ou une accroche. Elles remontent aussi dans la recherche.</p>`
+    + (L.map((a) => actuMini(a) + `<div style="text-align:right;margin:-4px 0 10px"><button class="read-btn" data-garder="${esc(a.lien)}">Retirer</button></div>`).join("") || `<p class="lead">Rien pour l'instant : touche « Garder » sur une actu de l'onglet Actu.</p>`);
 }
 
 function chapTheo(m) {
@@ -1086,7 +1183,7 @@ function chapHome() {
   const m = CH_MAT[state.chapMat] ? state.chapMat : "eco", q = norm(state.chapQ || "").trim();
   if (q.length > 1 && !Array.isArray(state.bank)) loadBank();
   const chips = `<div class="chips">${Object.entries(CH_MAT).map(([k, v]) => `<button class="chip ${k === m ? "on" : ""}" style="--c:${chapCouleur(k)}" data-chm="${k}">${v}</button>`).join("")}</div>`;
-  const search = `<input id="chapq" class="search" type="search" placeholder="Chercher partout : Keynes, art. 55, Porter, SMIC…" value="${esc(state.chapQ || "")}">`;
+  const search = `<input id="chapq" class="search" type="search" placeholder="Bibliothèque : Keynes, art. 55, Porter, SMIC, downturn…" value="${esc(state.chapQ || "")}">`;
   if (q.length > 1) return search + chapRecherche(q);
   if (m === "langues") return search + chips + langues();
   const F = state.fiches[m], S = store.get("colleur", {}), E = store.get("erreurs", []).filter((e) => !e.ok).length;
@@ -1096,18 +1193,24 @@ function chapHome() {
       <b>${ch.title}</b><span class="ch-sub">${ch.sub}</span>${qs.length ? `<span class="ch-bar"><i style="width:${p}%"></i></span><small>${su}/${qs.length} questions du colleur sues</small>` : ""}</a>`;
   }).join("");
   return search + chips + cards + title("Outils") + `<div class="chips wrap">
+    <button class="chip" data-sub="chap:revision">Réviser le cours</button>
+    <button class="chip" data-revoir-dues>Cartes dues · ${cartesDues().length}</button>
     <button class="chip" data-sub="chap:kholle">🎤 Mode khôlle</button>
     <button class="chip" data-sub="chap:erreurs">📒 Carnet d'erreurs${E ? ` <small>${E}</small>` : ""}</button>
     ${state.mun?.[m]?.length ? `<button class="chip" data-sub="chap:mun">🎯 Munitions <small>${state.mun[m].length}</small></button>` : ""}
     ${m !== "maths" ? `<button class="chip" data-sub="chap:theo">${m === "droit" ? "Toutes les majeures" : "Toutes les théorisations"}</button>` : ""}
+    <a class="chip" href="${EPREUVE}" target="_blank" rel="noopener">Épreuve blanche chronométrée</a>
+    <button class="chip" data-sub="chap:gardees">Actus gardées · ${Object.keys(store.get("gardees", {})).length}</button>
     <button class="chip" data-goto="actu:exemples">Tous les articles</button></div>`;
 }
 
 function chapitres() {
   if (!chapReady()) return loading("Chargement des chapitres…");
   const s = state.sub.chap, m = CH_MAT[state.chapMat] && state.chapMat !== "langues" ? state.chapMat : "eco";
+  if (s === "revision") return '<button class="read-btn ch-back" data-chback>‹ Chapitres</button>' + fiches();
   if (s === "kholle" || s === "erreurs") return `<button class="read-btn ch-back" data-chback>‹ Chapitres</button>` + (s === "kholle" ? kholle() : erreurs());
   if (s === "theo") return chapTheo(m);
+  if (s === "gardees") return gardeesPage();
   if (s === "mun" && state.mun?.[m]) return munPage(m);
   if (state.chapOpen) { const [cm, ci] = state.chapOpen.split("."); return chapPage(cm, +ci); }
   return chapHome();
@@ -1349,17 +1452,59 @@ function stats() {
 }
 
 function reglages() {
-  return title("Date des écrits") + `<p class="lead">Sert au compte à rebours de l'accueil.</p>
+  return title("Objectif aux écrits") + `<p class="lead">Moyenne pondérée visée (ESCP : vise 14 et plus).</p>
+    <input id="objectif" type="number" inputmode="decimal" min="8" max="20" step="0.5" class="search" value="${store.get("objectif", 14)}">
+    ${title("Date des écrits")}<p class="lead">Sert au compte à rebours de l'accueil.</p>
     <input id="concours" type="date" class="search" value="${store.get("concours", "2028-04-12")}">
     ${title("Sauvegarde")}<p class="lead">Ta progression est enregistrée sur ce téléphone. Exporte-la de temps en temps et garde-la dans une note.</p>
     <p><button class="read-btn" data-import-bilan>Importer un bilan</button> <button class="read-btn" id="export">Exporter</button> <button class="read-btn" id="import">Importer</button></p>`;
 }
 
+// Tableau de bord : où j'en suis, en une page. Pas de mosaïque : des chiffres, des barres fines, des listes.
+function tableau() {
+  if (!chapReady()) return loading();
+  const agenda = store.get("agenda", []), bilans = store.get("bilans", []), lacunes = Object.values(store.get("lacunes", {}));
+  const objectif = +store.get("objectif", 14), chaps = chapitresMaitrise();
+  const notesDe = (m) => [...agenda.filter((e) => e.matiere === m && Number.isFinite(e.note)).map((e) => e.note), ...bilans.filter((b) => b.m === m && Number.isFinite(b.note)).map((b) => b.note)];
+  const moy = (l) => (l.length ? l.reduce((a, b) => a + b, 0) / l.length : null);
+  const MATS = ["mgmt", "eco", "droit", "maths", "en", "es", "cg"];
+  const lignes = MATS.map((m) => {
+    const notes = notesDe(m), cs = chaps.filter((c) => c.m === m), vus = cs.filter((c) => c.maitrise != null);
+    return { m, moy: moy(notes), n: notes.length, coef: COEF[m], maitrise: vus.length ? moy(vus.map((c) => c.maitrise)) : null, faibles: cs.filter((c) => c.maitrise == null || c.maitrise < 0.5).length, total: cs.length };
+  });
+  const notees = lignes.filter((l) => l.moy != null), poids = notees.reduce((a, l) => a + l.coef, 0);
+  const moyEcoles = poids ? notees.reduce((a, l) => a + l.moy * l.coef, 0) / poids : null;
+  const f = (x) => x == null ? "–" : x.toFixed(1).replace(".", ",");
+  const ech = [...agenda.filter((e) => e.date >= today()).map((e) => ({ date: e.date, t: `${e.type} · ${MATS_AG[e.matiere] || ""}${e.titre ? " · " + e.titre : ""}` })),
+    ...prochains(21, (e) => e.type === "kholle").map((e) => ({ date: e.date, t: `Khôlle · ${e.m}` }))].sort((a, b) => a.date.localeCompare(b.date)).slice(0, 6);
+  const faibles = chaps.filter((c) => c.maitrise == null || c.maitrise < 0.5).sort((a, b) => (COEF[b.m] * (1 - (b.maitrise ?? 0.3))) - (COEF[a.m] * (1 - (a.maitrise ?? 0.3)))).slice(0, 6);
+  const recur = lacunes.filter((l) => l.etat !== "verifiee").sort((a, b) => b.n - a.n).slice(0, 5);
+  const srs = store.get("srs", {}), revues = Object.keys(srs).length, solides = Object.values(srs).filter((x) => x.int >= 21).length;
+  const ETAT = { detectee: "à reprendre", fiche: "fiche créée", exercee: "à vérifier à J+7" };
+  return `<section class="tdb">
+    <div class="tdb-hero"><div><div class="kicker">Moyenne pondérée écoles</div><div class="tdb-big">${f(moyEcoles)}<small>/20</small></div></div>
+      <div class="tdb-obj"><span>Objectif</span><b>${f(objectif)}</b><span>${moyEcoles == null ? "Entre tes notes dans l'agenda" : moyEcoles >= objectif ? "Au-dessus : garde le rythme" : `Il manque ${f(objectif - moyEcoles)} pt`}</span></div></div>
+    <p class="lead">Pondérée par les coefficients moyens des écoles du top 10 ECT (management 6,7 · éco-droit 5,7 · maths 5,6…), sur tes notes de DS, de khôlles et de bilans.</p>
+    ${title("Par matière", "moyenne · maîtrise")}
+    <div class="tdb-rows">${lignes.filter((l) => l.total || l.n).map((l) => `<div class="tdb-row" style="--c:${COUL_M(l.m)}">
+      <div class="tdb-name"><b>${MATS_AG[l.m]}</b><small>coef ${l.m === "eco" || l.m === "droit" ? "5,7 (éco-droit)" : String(l.coef).replace(".", ",")}${l.total ? ` · ${l.total - l.faibles}/${l.total} chapitres solides` : ""}</small></div>
+      <div class="tdb-bar" title="Maîtrise"><i style="width:${Math.round((l.maitrise ?? 0) * 100)}%"></i></div>
+      <div class="tdb-num">${f(l.moy)}<small>${l.maitrise == null ? "maîtrise –" : "maîtrise " + Math.round(l.maitrise * 100) + " %"}</small></div></div>`).join("")}</div>
+    ${title("Prochaines échéances")}${ech.map((e) => `<div class="tdb-li"><span>${esc(e.t)}</span><small>${quand(e.date)}</small></div>`).join("") || `<p class="lead">Rien dans les trois semaines. Ajoute tes DS dans l'agenda.</p>`}
+    ${title("Chapitres à reprendre", "par impact")}${faibles.map((c) => `<a href="#" class="tdb-li" data-goto="chap:page:${c.m}.${c.i}"><span><b style="color:${COUL_M(c.m)}">${MATS_AG[c.m]}</b> ${esc(c.ch)} · ${esc(c.titre)}</span><small>${c.maitrise == null ? "jamais travaillé" : Math.round(c.maitrise * 100) + " %"}</small></a>`).join("") || `<p class="lead">Tous tes chapitres tiennent.</p>`}
+    ${title("Erreurs récurrentes", `${lacunes.filter((l) => l.etat !== "verifiee").length} ouvertes`)}${recur.map((l) => `<div class="tdb-li"><span><b style="color:${COUL_M(l.m)}">${MATS_AG[l.m] || l.m}</b> ${esc(l.notion)}</span><small>${l.n > 1 ? `${l.n} fois · ` : ""}${ETAT[l.etat] || ""}</small></div>`).join("") || `<p class="lead">Aucune lacune ouverte.</p>`}
+    ${title("Travail")}
+    <div class="tdb-stats"><div><b>${serieJours()}</b><span>jours d'affilée</span></div><div><b>${cartesDues().length}</b><span>cartes dues</span></div><div><b>${solides}/${revues}</b><span>cartes solides</span></div><div><b>${bilans.filter((b) => b.outil === "kholle").length}</b><span>khôlles IA</span></div><div><b>${lacunes.filter((l) => l.etat === "verifiee").length}</b><span>lacunes vérifiées</span></div></div>
+    <p class="lead" style="margin-top:14px">Classement : l'appli n'a pas accès à Pronote. Note ton rang dans le titre d'un DS de l'agenda si tu veux le suivre.</p>
+  </section>` + stats();
+}
+
 function moi() {
+  if (!["tdb", "agenda", "reglages"].includes(state.sub.moi)) state.sub.moi = "tdb"; // l'ancien onglet « Statistiques » est dans le tableau de bord
   const s = state.sub.moi;
   if (!Array.isArray(state.cards)) loadCards();
-  return subtabs("moi", { agenda: "Agenda et notes", stats: "Statistiques", reglages: "Réglages" }) +
-    (s === "stats" ? stats() : s === "reglages" ? reglages() : agenda());
+  return subtabs("moi", { tdb: "Tableau de bord", agenda: "Agenda et notes", reglages: "Réglages" }) +
+    (s === "reglages" ? reglages() : s === "agenda" ? agenda() : tableau());
 }
 
 // =====================================================================
@@ -1419,6 +1564,16 @@ $("#tabs").onclick = (e) => { const b = e.target.closest("button"); if (b) goTo(
 $("#view").addEventListener("click", (e) => {
   const t = e.target, at = (a) => t.closest(`[${a}]`);
   let el;
+  if ((el = at("data-kholle-v2"))) { navigator.clipboard?.writeText(codeKholle(el.dataset.kholleV2, el.dataset.khCh)).catch(() => {}); return; }
+  if (at("data-revoir-dues")) { state.revisionDue = "dues"; return goTo("auj"); }
+  if ((el = at("data-carte-erreur"))) {
+    const e = store.get("erreurs", []).find(x => x.id === el.dataset.carteErreur);
+    if (!e) return;
+    const id = cleNotion(e.m, (e.chap || "").split(" · ")[0], e.erreur);
+    state.cible = "erreur:" + store.get("lacunes", {})[id]?.erreurId;
+    state.revisionDue = "cible";
+    return goTo("auj");
+  }
   if (at("data-fin-dues")) { state.revisionDue = false; return goTo("auj"); }
   if (at("data-fermer-bilan")) { state.messageBilan = ""; return render(); }
   if (at("data-import-bilan")) {
@@ -1443,7 +1598,11 @@ $("#view").addEventListener("click", (e) => {
   }
   if ((el = at("data-now"))) {
     const [tab, sub, x] = el.dataset.now.split(":");
-    if (tab === "dues") { state.revisionDue = true; return goTo("auj"); }
+    if (tab === "dues" || tab === "cible") {
+      state.cible = "erreur:" + el.dataset.errorId;
+      state.revisionDue = tab;
+      return goTo("auj");
+    }
     if (tab === "chap") state.sub.chap = "";
     if (sub === "erreurs") state.errMat = "";
     goTo(tab, sub, x);
@@ -1482,7 +1641,7 @@ $("#view").addEventListener("click", (e) => {
     const list = melange(khPool(cm).filter((x) => String(x.chNom || "").startsWith(ch.k))).slice(0, 10);
     state.khMat = cm; state.kh = { m: cm, list, i: 0, ok: 0, rates: [], show: false }; state.sub.chap = "kholle"; render(); return scrollTo(0, 0);
   }
-  if ((el = at("data-sub"))) { const [tab, sub] = el.dataset.sub.split(":"); state.sub[tab] = sub; store.set("subs", state.sub); if (sub === "erreurs") state.errMode = ""; state.showBack = false; return render(); }
+  if ((el = at("data-sub"))) { const [tab, sub] = el.dataset.sub.split(":"); state.sub[tab] = sub; store.set("subs", state.sub); if (sub === "erreurs") state.errMode = ""; state.showBack = false; render(); if (sub === "revision") scrollTo(0, 0); return; }
   if ((el = at("data-pday"))) { state.planDay = +el.dataset.pday; return keep(); }
   if ((el = at("data-pweek"))) { // le dimanche, « › » ouvre directement le lundi suivant
     const wk = (state.planWeek || 0) + +el.dataset.pweek; state.planWeek = wk;
@@ -1497,7 +1656,15 @@ $("#view").addEventListener("click", (e) => {
   // carnet d'erreurs
   if ((el = at("data-er-mode"))) { state.errMode = el.dataset.erMode; state.relIdx = 0; state.relShow = false; scrollTo(0, 0); return render(); }
   if (at("data-er-restart")) { state.relIdx = 0; state.relShow = false; return render(); }
-  if (at("data-rel-show")) { state.relShow = true; return keep(); }
+  if (at("data-rel-show")) {
+    const e = store.get("erreurs", []).filter(x => !x.ok && (!state.errMat || x.m === state.errMat))[state.relIdx || 0];
+    if (e) {
+      const id = cleNotion(e.m, (e.chap || "").split(" · ")[0], e.erreur);
+      store.set("lacunes", avancerLacune(store.get("lacunes", {}), id, "fiche", today()));
+    }
+    state.relShow = true;
+    return keep();
+  }
   if ((el = at("data-rel"))) {
     if (el.dataset.rel === "1") { const L = store.get("erreurs", []), f = state.errMat || "", e2 = L.filter((x) => !x.ok && (!f || x.m === f))[state.relIdx || 0]; if (e2) { e2.ok = true; store.set("erreurs", L); } }
     else state.relIdx = (state.relIdx || 0) + 1;
@@ -1526,8 +1693,8 @@ $("#view").addEventListener("click", (e) => {
   if ((el = at("data-fmat"))) { state.ficheMat = el.dataset.fmat; state.showBack = false; return render(); }
   if ((el = at("data-vlang"))) { state.vocabLang = el.dataset.vlang; state.showBack = false; return render(); }
   if ((el = at("data-lang"))) { state.lang = el.dataset.lang; store.set("lang", state.lang); return render(); }
-  if (at("data-flip")) { state.showBack = true; return render(); }
-  if ((el = at("data-grade"))) { gradeCard(el.dataset.deck, el.dataset.grade === "1"); return render(); }
+  if ((el = at("data-flip"))) { state.carteVisible = el.dataset.flip; state.showBack = true; return render(); }
+  if ((el = at("data-grade"))) { gradeCard(el.dataset.deck, Number(el.dataset.grade)); render(); $(".memo")?.scrollIntoView({ block:"start" }); return; }
   if ((el = at("data-show"))) { state.shown[el.dataset.show] = true; actif(); return keep(); }
   if ((el = at("data-vu"))) { const v = store.get("vus", {}); v[el.dataset.vu] = true; store.set("vus", v); actif(); return keep(); }
   if ((el = t.closest("[data-jeu-go],[data-jeu-quit],[data-jeu-c],[data-jeu-f],[data-jeu-next],[data-jeu-pl],[data-jeu-pr]")) && !el.disabled) return jeuClick(el);
@@ -1557,6 +1724,14 @@ $("#view").addEventListener("click", (e) => {
   }
   if ((el = at("data-retry")) && !el.disabled) { (state.retry ||= {})[el.dataset.retry] = +el.dataset.c; return keep(); }
   if ((el = at("data-btheme"))) { state.bankTheme = el.dataset.btheme; return render(); }
+  if ((el = at("data-bibtype"))) { state.bibType = el.dataset.bibtype; return render(); }
+  if ((el = at("data-garder"))) {
+    const u = el.dataset.garder, G = store.get("gardees", {});
+    if (G[u]) delete G[u];
+    else { const a = ACTU.flatMap((k) => (state.ed?.rubriques?.[k] || []).map((x) => ({ ...x, rub: k }))).concat(Array.isArray(state.bank) ? state.bank : []).find((x) => x.lien === u);
+      if (a) G[u] = { titre: a.titre, source: a.source, date: a.date, lien: a.lien, rub: a.rub || el.dataset.rub, resume: a.resume, copie: a.copie, notions: a.notions, auteur: a.auteur, accroche: a.accroche, gardee: today() }; }
+    store.set("gardees", G); return render();
+  }
   if ((el = at("data-read"))) { const u = el.dataset.read; state.read[u] = !state.read[u]; store.set("read", state.read); return render(); }
 
   if ((el = at("data-q")) && !el.disabled) {
@@ -1580,14 +1755,14 @@ $("#view").addEventListener("click", (e) => {
 
   if (t.id === "export") {
     const data = {};
-    for (const k of ["answers", "stats", "history", "read", "leitner", "srs", "bilans", "newDay", "agenda", "actif", "vus", "pieges", "concours", "qcmHist", ...Object.keys(QCMS).map((k) => `qcm:${k}`), "erreurs", "todo", "kholleHist", "relu", "jeuRec", "coursMat", "coursRev", "droitVue", "lang", "colleur", "chapMat"]) data[k] = store.get(k, null);
+    for (const k of ["answers", "stats", "history", "read", "leitner", "srs", "lacunes", "bilans", "newDay", "agenda", "actif", "vus", "pieges", "concours", "objectif", "gardees", "qcmHist", ...Object.keys(QCMS).map((k) => `qcm:${k}`), "erreurs", "todo", "kholleHist", "relu", "jeuRec", "coursMat", "coursRev", "droitVue", "lang", "colleur", "chapMat"]) data[k] = store.get(k, null);
     for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith("ect:trous:")) data[k.slice(4)] = store.get(k.slice(4)); }
     const txt = JSON.stringify(data);
     navigator.clipboard?.writeText(txt).then(() => alert("Progression copiée. Colle-la dans une note pour la sauvegarder."), () => prompt("Copie ce texte :", txt));
   }
   if (t.id === "import") {
     const txt = prompt("Colle ici ta sauvegarde :"); if (!txt) return;
-    try { const d = JSON.parse(txt); for (const k in d) if (d[k] != null) store.set(k, d[k]); location.reload(); }
+    try { const d = JSON.parse(txt); for (const k in d) if (d[k] != null && k !== "erreurs") store.set(k, d[k]); if (d.erreurs) store.set("erreurs", d.erreurs); location.reload(); }
     catch { alert("Sauvegarde invalide."); }
   }
 });
@@ -1605,6 +1780,7 @@ $("#view").addEventListener("change", (e) => {
     if (x) { const v = t.value === "" ? undefined : Math.max(0, Math.min(20, +t.value)); if (v === undefined) delete x.note; else x.note = v; store.set("agenda", ev); }
   }
   if (t.id === "concours" && t.value) store.set("concours", t.value);
+  if (t.id === "objectif" && t.value) store.set("objectif", Math.max(8, Math.min(20, +t.value)));
 });
 
 $("#view").addEventListener("input", (e) => {

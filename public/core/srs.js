@@ -18,7 +18,7 @@ export function grade(state, note, today) {
   }
   s.ease = Math.min(2.8, Math.max(1.3, s.ease + [0, -0.15, 0, 0.15][note]));
   s.reps += 1;
-  if (s.reps === 1) s.int = note === 3 ? 3 : 1;
+  if (s.reps === 1) s.int = [0, 1, 2, 4][note]; // difficile / bien / facile ne doivent pas tomber le même jour
   else if (s.reps === 2) s.int = note === 1 ? 2 : note === 3 ? 7 : 4;
   else s.int = Math.round(s.int * (note === 1 ? 1.2 : note === 3 ? s.ease * 1.3 : s.ease));
   // Une carte souvent ratée (lacune avérée) ne s'éloigne jamais de plus de 10 jours.

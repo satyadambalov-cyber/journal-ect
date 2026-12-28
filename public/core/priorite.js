@@ -47,7 +47,18 @@ export function candidats(ctx) {
     });
   }
 
-  // 4) Journal du matin s'il n'est pas lu (avant midi seulement).
+  // 4) Mise en condition : une khôlle dans 2 jours ou un DS dans 4 jours, et assez de temps → simulateur.
+  //    Rien ne prépare mieux à une épreuve que l'épreuve elle-même (effet test).
+  const ORAL = ["droit", "eco", "mgmt", "en", "es", "maths"];
+  for (const e of ctx.echeances.filter((x) => x.date >= today)) {
+    const j = jours(today, e.date), kh = /kh/i.test(e.type || ""), ds = /ds|concours|devoir/i.test(e.type || "");
+    if (kh && j <= 2 && ORAL.includes(e.m)) out.push({ score: 75 * (j <= 1 ? 1.15 : 1), type: "kholle", m: e.m, minutes: 45,
+      action: `Passe une khôlle blanche de ${MATIERES[e.m]} avec le khôlleur`, pourquoi: `Khôlle de ${MATIERES[e.m]} ${j === 0 ? "aujourd'hui" : j === 1 ? "demain" : "dans 2 j"} : entraîne-toi dans les vraies conditions, sujet, exposé et relances.` });
+    if (ds && j >= 1 && j <= 4 && ["droit", "eco", "mgmt", "maths"].includes(e.m)) out.push({ score: 62 * (j <= 2 ? 1.2 : 1), type: "epreuve", m: e.m, minutes: 60,
+      action: `Fais une épreuve blanche courte de ${MATIERES[e.m]} (1 h, chrono)`, pourquoi: `${e.type} de ${MATIERES[e.m]} dans ${j} j : compose en temps limité puis fais-toi corriger.` });
+  }
+
+  // 5) Journal du matin s'il n'est pas lu (avant midi seulement).
   if (ctx.journalLu === false && (ctx.heure ?? 8) < 12) out.push({ score: 30, type: "journal", minutes: 8, action: "Lis le journal du matin et garde une actu pour ta copie", pourquoi: "Les QCM d'actu de droit-éco t'ont coûté des points (4/10 et 6/10)." });
 
   return out.sort((a, b) => b.score - a.score);

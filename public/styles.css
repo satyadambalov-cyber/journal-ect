@@ -588,3 +588,39 @@ main { padding-inline:var(--gutter); max-width:720px }
 .ev { flex-wrap:wrap }
 .ev > div { min-width:110px; overflow-wrap:anywhere }
 .ev [data-del] { min-width:44px }
+
+/* Mémorisation — une seule question, puis la correction et les intervalles. */
+.memo { padding-block:24px; scroll-margin-top:calc(80px + env(safe-area-inset-top)); overflow-wrap:anywhere }
+.memo h3 { font:700 clamp(25px,4vw,36px)/1.25 var(--serif); letter-spacing:-.02em; margin:24px 0 16px; text-wrap:balance }
+.memo .discipline { margin-bottom:5px }
+.memo small, .memo footer, .memo > p { color:var(--muted) }
+.memo > p { margin:20px 0 14px; font-size:15px }
+.memo .go { margin-top:28px; max-width:100% }
+.memo .reponse { border-block:1px solid var(--line); padding-block:18px; margin-top:24px }
+.memo .reponse b { color:var(--accent); font-size:13px }
+.memo .reponse p { margin:8px 0 0; white-space:pre-line; line-height:1.55 }
+.memo footer { font-size:13px; margin-top:20px }
+.notations { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px }
+.notations button { min-height:66px; padding:9px 4px; background:transparent; border:1px solid var(--line); border-radius:var(--r); font-size:15px; font-weight:650 }
+.notations small { display:block; font-size:12px; font-weight:450; margin-top:4px }
+.notations button:is(:hover,:focus-visible) { background:var(--accent-soft); border-color:var(--accent); color:var(--accent) }
+@media (min-width:600px) { .notations { grid-template-columns:repeat(4,minmax(0,1fr)) } }
+
+/* ---- Tableau de bord (Moi) ---- */
+.tdb-hero { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; padding: 4px 4px 14px; border-bottom: 1px solid var(--ink); margin-bottom: 12px; }
+.tdb-big { font: 700 56px/1 var(--serif); letter-spacing: -.04em; margin-top: 4px; }
+.tdb-big small, .tdb-num small { font: 500 14px var(--sans); color: var(--muted); letter-spacing: 0; }
+.tdb-obj { display: flex; flex-direction: column; align-items: flex-end; text-align: right; font-size: 13px; color: var(--muted); }
+.tdb-obj b { font: 700 26px/1.1 var(--serif); color: var(--accent); }
+.tdb-rows { display: flex; flex-direction: column; }
+.tdb-row { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 11px 4px; border-bottom: .5px solid var(--line); }
+.tdb-name b { display: block; font-weight: 600; } .tdb-name small { color: var(--muted); font-size: 12px; }
+.tdb-bar { height: 4px; border-radius: 2px; background: var(--fill); overflow: hidden; }
+.tdb-bar i { display: block; height: 100%; background: var(--c); border-radius: 2px; transition: width .4s ease; }
+.tdb-num { text-align: right; font-weight: 600; min-width: 52px; } .tdb-num small { display: block; }
+.tdb-li { display: flex; justify-content: space-between; gap: 12px; padding: 11px 4px; border-bottom: .5px solid var(--line); color: inherit; text-decoration: none; font-size: 15px; }
+.tdb-li small { color: var(--muted); white-space: nowrap; }
+.tdb-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 14px 10px; padding: 4px; }
+.tdb-stats b { display: block; font: 700 24px/1.1 var(--serif); letter-spacing: -.03em; } .tdb-stats span { font-size: 12px; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .tdb-bar i { transition: none; } }
+.dispo button { white-space: nowrap; }

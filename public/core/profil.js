@@ -16,11 +16,11 @@ export const COEF = { mgmt: 6.7, eco: 2.85, droit: 2.85, maths: 5.6, cg: 4.1, en
 export const cleNotion = (m, ch, notion) => [m, ch || "", (notion || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim()].join("|");
 
 // source : "kholle" | "ds" | "srs" | "colleur" | "exo" | "journal"
-export function signalerLacune(lacunes, { m, ch, notion, source, detail = "" }, today) {
+export function signalerLacune(lacunes, { m, ch, notion, source, detail = "", correction = "" }, today) {
   const id = cleNotion(m, ch, notion), L = { ...lacunes }, old = L[id];
   L[id] = old
-    ? { ...old, etat: "detectee", n: old.n + 1, vu: today, detail: detail || old.detail, sources: [...new Set([...old.sources, source])] }
-    : { id, m, ch, notion, etat: "detectee", n: 1, depuis: today, vu: today, detail, sources: [source] };
+    ? { ...old, etat: "detectee", n: old.n + 1, vu: today, detail: detail || old.detail, correction: correction || old.correction || "", sources: [...new Set([...old.sources, source])] }
+    : { id, m, ch, notion, etat: "detectee", n: 1, depuis: today, vu: today, detail, correction, sources: [source] };
   return L;
 }
 
@@ -58,7 +58,8 @@ export function maitriseChapitre(sig) {
 // Code d'échange avec les outils IA hébergés sur claude.ai (khôlle, correction de copie).
 // Ils tournent sur l'abonnement mais ne partagent pas le stockage de l'appli : ils rendent un
 // « code bilan » que l'appli importe (lien #bilan=... ou copier-coller).
-// Format v1 : { v:1, outil:"kholle"|"copie", m, ch, date, note?, lacunes:[{notion, detail}] }
+// Format v1 : { v:1, outil:"kholle"|"copie", m, ch, date, note?, lacunes:[{notion, detail, correction?}] }
+//   detail = ce que l'élève a dit ou oublié ; correction = la bonne réponse à retenir (dos de la carte SRS).
 export const encoderBilan = (b) => btoa(unescape(encodeURIComponent(JSON.stringify(b))));
 export function decoderBilan(code) {
   try {
@@ -69,6 +70,6 @@ export function decoderBilan(code) {
 }
 export function importerBilan(lacunes, b, today) {
   let L = lacunes;
-  for (const x of b.lacunes.slice(0, 12)) if (x && x.notion) L = signalerLacune(L, { m: b.m, ch: b.ch, notion: String(x.notion).slice(0, 120), source: b.outil, detail: String(x.detail || "").slice(0, 300) }, today);
+  for (const x of b.lacunes.slice(0, 12)) if (x && x.notion) L = signalerLacune(L, { m: b.m, ch: b.ch, notion: String(x.notion).slice(0, 120), source: b.outil, detail: String(x.detail || "").slice(0, 300), correction: String(x.correction || "").slice(0, 400) }, today);
   return L;
 }

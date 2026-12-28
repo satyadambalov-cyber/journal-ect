@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25",
+ "maj": "2026-12-28",
  "droit": [
   {
    "ch": "T1 · C1",
@@ -189,6 +189,33 @@
    "d": "2026-12-24",
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html",
+   "auto": true
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "Rachat de M6 par TF1",
+   "r": "Début décembre 2026, TF1 annonce le rachat de M6 : liberté d'entreprendre, mais contrôle du marché pertinent face au risque d'abus de position dominante.",
+   "d": "2026-12-25",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C1",
+   "k": "Groupes WhatsApp au travail, déc. 2026",
+   "r": "Fin 2026, les groupes WhatsApp se généralisent au travail mais ont des limites : le salarié garde droit au respect de sa vie privée (art. 9 C. civ.).",
+   "d": "2026-12-26",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/groupe-whatsapp-en-entreprise-une-utilisation-a-double-tranchant_8314299.html#xtor=RSS-3-%5Beconomie%5D",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C3",
+   "k": "Déblocage du PER, fin 2026",
+   "r": "Un nouveau cas de déblocage du PER, voté en juin, n'entre en vigueur que fin décembre 2026 : la loi ne dispose que pour l'avenir (art. 2 C. civ.).",
+   "d": "2026-12-27",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
    "auto": true
   }
  ],
@@ -386,6 +413,33 @@
    "d": "2026-12-24",
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html",
+   "auto": true
+  },
+  {
+   "ch": "T2 · C1",
+   "k": "Chine, consommation en panne (2026)",
+   "r": "Fin 2026, la Chine dopée aux exportations ne relance pas la consommation : chômage des jeunes et crise immobilière gonflent l'épargne (revenu permanent).",
+   "d": "2026-12-25",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Prix à la pompe et emploi, déc. 2026",
+   "r": "Fin 2026, l'envolée des prix à la pompe rogne la paie des salariés qui vont travailler en voiture : effet revenu, pouvoir d'achat en baisse, frein à l'emploi.",
+   "d": "2026-12-26",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Industrie du ski chinoise, déc. 2026",
+   "r": "En dix ans, la Chine est devenue exportatrice de canons à neige, télésièges et skis à prix cassés : l'ouverture met l'industrie européenne sous pression.",
+   "d": "2026-12-27",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
    "auto": true
   }
  ],
@@ -618,6 +672,33 @@
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
    "auto": true
+  },
+  {
+   "ch": "C7",
+   "k": "Amazon et l'agent IA Instinct",
+   "r": "Fin 2026, Amazon s'associe à l'agent IA Instinct et discute avec Meta et OpenAI : croissance conjointe pour accéder à l'IA malgré le risque publicitaire.",
+   "d": "2026-12-25",
+   "src": "Financial Times",
+   "lien": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+   "auto": true
+  },
+  {
+   "ch": "C6",
+   "k": "Google face à ChatGPT, déc. 2026",
+   "r": "Fin 2026, Google, bousculé par ChatGPT, mise sur l'IA en s'appuyant sur sa présence sur toute la chaîne de valeur, des puces aux assistants IA.",
+   "d": "2026-12-26",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
+   "auto": true
+  },
+  {
+   "ch": "C7",
+   "k": "Korean Air absorbe Asiana",
+   "r": "Depuis le 17 décembre 2026, Korean Air a absorbé Asiana et entre dans le top 20 mondial hors low cost : croissance externe par absorption.",
+   "d": "2026-12-27",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
+   "auto": true
   }
  ],
  "langues": {
@@ -648,6 +729,12 @@
     ],
     "ex": [
      {
+      "r": "Global real house prices suffered their longest losing streak since 2008, as higher interest rates strained household budgets.",
+      "d": "2026-12-26",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1"
+     },
+     {
       "r": "In Tokyo, inflation and growing abstinence among salarymen are forcing many izakaya to close.",
       "d": "2026-12-24",
       "src": "Financial Times",
@@ -658,12 +745,6 @@
       "d": "2026-12-23",
       "src": "BBC",
       "lien": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "r": "Australia faces a grim 2027: inflation, rising interest rates, plunging house prices and low productivity.",
-      "d": "2026-12-21",
-      "src": "Financial Times",
-      "lien": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1"
      }
     ]
    },
@@ -738,6 +819,12 @@
     ],
     "ex": [
      {
+      "r": "In his 2026 Christmas message, the King warned about the rapid advancements in technology, making AI a front-page issue.",
+      "d": "2026-12-25",
+      "src": "BBC",
+      "lien": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o?at_medium=RSS&at_campaign=rss"
+     },
+     {
       "r": "In December 2026, Trump agreed not to veto a law imposing export controls on AI chips to China, despite a fragile trade truce.",
       "d": "2026-12-24",
       "src": "Financial Times",
@@ -748,12 +835,6 @@
       "d": "2026-12-22",
       "src": "Financial Times",
       "lien": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1"
-     },
-     {
-      "r": "Trump threatened a « huge » tax on US firms building data centres abroad.",
-      "d": "2026-11-20",
-      "src": "Financial Times",
-      "lien": "https://www.ft.com/content/ae564e09-eb0d-42c6-b61f-50a4e61d0240?syn-25a6b1a6=1"
      }
     ]
    },
@@ -828,6 +909,12 @@
     ],
     "ex": [
      {
+      "r": "Top US litigation boutiques pay associates $320,000 bonuses, with senior salaries rising up to $455,000 in 2027.",
+      "d": "2026-12-27",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1"
+     },
+     {
       "r": "A « low fire, low hire » labour market is holding back productivity.",
       "d": "2026-11-15",
       "src": "Financial Times",
@@ -838,12 +925,6 @@
       "d": "2026-11-17",
       "src": "franceinfo",
       "lien": "https://www.franceinfo.fr/monde/royaume-uni/les-entreprises-doivent-accorder-la-priorite-aux-jeunes-le-royaume-uni-veut-remettre-au-travail-un-million-de-jeunes-sans-emploi_8286671.html#xtor=RSS-3-%5Beconomie%5D"
-     },
-     {
-      "r": "Nearly 4 in 10 French employers already use or test AI.",
-      "d": "2026-11-17",
-      "src": "franceinfo",
-      "lien": "https://www.franceinfo.fr/economie/emploi/selon-france-travail-pres-de-4-employeurs-sur-10-utilisent-ou-testent-l-ia-70-d-entre-eux-attendent-que-leurs-salaries-fassent-de-meme_8285537.html#xtor=RSS-3-%5Beconomie%5D"
      }
     ]
    }
@@ -875,6 +956,12 @@
     ],
     "ex": [
      {
+      "r": "Para 2027 la inflación se modera, pero la vivienda seguirá encareciéndose, mientras suben las pensiones y el salario mínimo.",
+      "d": "2026-12-26",
+      "src": "El País",
+      "lien": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html"
+     },
+     {
       "r": "La crisis de la vivienda amenaza el dinamismo económico de España, según la Comisión Europea.",
       "d": "2026-11-19",
       "src": "El País",
@@ -885,12 +972,6 @@
       "d": "2026-11-13",
       "src": "El País",
       "lien": "https://elpais.com/economia/vivienda/2026-11-13/construir-o-regular-mas-el-debate-de-la-vivienda-entra-en-la-urna-del-29-n.html"
-     },
-     {
-      "r": "Cientos de miles de personas se manifestaron por la vivienda y el poder adquisitivo.",
-      "d": "2026-11-11",
-      "src": "franceinfo",
-      "lien": "https://www.franceinfo.fr/monde/espagne/en-espagne-une-greve-generale-pour-defendre-l-acces-au-logement-et-le-pouvoir-d-achat_8277731.html#xtor=RSS-3-%5Beconomie%5D"
      }
     ]
    },
@@ -920,6 +1001,12 @@
     ],
     "ex": [
      {
+      "r": "Según el exministro Mauricio Cárdenas, Colombia tendrá que negociar un préstamo con el FMI en 2027.",
+      "d": "2026-12-27",
+      "src": "El País América",
+      "lien": "https://elpais.com/america-colombia/2026-12-27/mauricio-cardenas-colombia-tiene-que-negociar-un-prestamo-con-el-fmi.html"
+     },
+     {
       "r": "La inflación en México se disparó al 4,68 %, el mayor salto quincenal desde 1988, por el alza de los productos del campo.",
       "d": "2026-12-23",
       "src": "El País América",
@@ -930,12 +1017,6 @@
       "d": "2026-12-20",
       "src": "El País América",
       "lien": "https://elpais.com/america-colombia/2026-12-20/una-navidad-aguada-por-shein-y-temu-las-ventas-se-desploman-en-el-corazon-comercial-de-bogota.html"
-     },
-     {
-      "r": "Chile: el paro llegó al 9,6 % pese a la austeridad del Gobierno de Kast.",
-      "d": "2026-11-19",
-      "src": "BBC Mundo",
-      "lien": "https://www.bbc.com/mundo/watch/cm5y192jyee5o?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
@@ -1055,6 +1136,12 @@
     ],
     "ex": [
      {
+      "r": "En diciembre de 2026, China advirtió de un caos económico mundial por la ley estadounidense que restringe el acceso a los chips.",
+      "d": "2026-12-26",
+      "src": "BBC Mundo",
+      "lien": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss"
+     },
+     {
       "r": "Según el BID, la IA podría sumar un 5,1 % de crecimiento a América Latina en una década.",
       "d": "2026-11-16",
       "src": "El País América",
@@ -1065,12 +1152,6 @@
       "d": "2026-11-13",
       "src": "El País América",
       "lien": "https://elpais.com/opinion/2026-11-13/demasiado-vulnerables.html"
-     },
-     {
-      "r": "El lado oscuro del liderazgo de Jensen Huang en Nvidia.",
-      "d": "2026-11-20",
-      "src": "El País América",
-      "lien": "https://elpais.com/us/2026-11-20/amenazas-de-muerte-insultos-y-humillaciones-el-lado-oscuro-del-liderazgo-de-jensen-huang-en-nvidia.html"
      }
     ]
    }

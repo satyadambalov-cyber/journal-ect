@@ -41,7 +41,7 @@ let state = {
 };
 // anciennes rubriques retirées -> on retombe sur une rubrique existante
 if (!["jour", "exemples"].includes(state.sub.actu)) state.sub.actu = "jour";
-if (!["", "kholle", "erreurs", "theo"].includes(state.sub.chap)) state.sub.chap = "";
+if (!["", "kholle", "erreurs", "theo", "articles"].includes(state.sub.chap)) state.sub.chap = "";
 if (!["vocab", "trous", "pieges", "mun"].includes(state.sub.langues)) state.sub.langues = "vocab";
 const actif = () => { const a = store.get("actif", {}); a[today()] = true; store.set("actif", a); };
 mxInit({ store, esc, today, actif, addErreur: (e) => addErreur(e), title: (...a) => title(...a) });
@@ -1179,6 +1179,44 @@ function chapTheo(m) {
     <div class="fiches ${rev ? "rev" : ""}" style="--c:${chapCouleur(m)}">${body}</div>`;
 }
 
+// ---------- Mes articles dans l'ordre (droit) : tous les articles rangés par texte puis par numéro ----------
+// 4 vues : tout voir, cacher la majeure (on voit l'article), cacher l'article (on voit la majeure),
+// indice seul (situation floue, ordre mélangé). Toucher une ligne la révèle.
+const ART_VUES = [["", "Tout"], ["maj", "Cacher la majeure"], ["ref", "Cacher l'article"], ["ind", "Indice seul"]];
+const artMasque = (x) => x.maj.replace(x.g === "date" ? /^Selon .*?(\)|\d{4})\s*,/ : /^Selon (l'article|les articles) .*?(Constitution|DDHC|CESDH|TFUE|Code [a-zé ]+?)\s*,/, "Selon ……… ,");
+function articlesPage() {
+  if (!state.artData) {
+    if (!state.artLoading) { state.artLoading = true; loadJSON("data/articles-droit.json").then((d) => { state.artData = d; render(); }).catch(() => { state.artLoading = false; }); }
+    return loading("Chargement des articles…");
+  }
+  const A = state.artData, v = store.get("artVue", ""), fch = state.artCh || "", sh = state.artShown || (state.artShown = {});
+  const CHS = [...new Set(A.items.flatMap((x) => x.ch.split(" · ")).filter((c) => c !== "hors cours"))].sort();
+  const ok = (x) => !fch || x.ch.includes(fch);
+  const ligne = (x) => {
+    const i = A.items.indexOf(x), vu = !!sh[i] || !v;
+    const tags = x.ch.split(" · ").map((c) => `<span class="chip2">${esc(c)}</span>`).join("");
+    const ref = v === "ind" && !vu ? `<span class="ref">?</span>` : v === "ref" && !vu ? `<span class="ref">Article ?</span>` : `<span class="ref">${esc(x.ref)}</span>`;
+    const maj = v === "maj" && !vu ? `<p class="t art-cache">Récite la majeure, puis touche pour vérifier.</p>`
+      : v === "ind" && !vu ? `<p class="t art-cache">Trouve l'article et sa majeure, puis touche.</p>`
+      : `<p class="t">${esc(v === "ref" && !vu ? artMasque(x) : x.maj)}</p>`;
+    const ind = x.ind && (v === "ind" || vu) ? `<p class="art-ind">${v === "ind" ? "" : "Quand : "}${esc(x.ind)}</p>` : "";
+    return `<div class="it mj art${vu ? "" : " art-off"}" data-art="${i}"><div class="k">${ref}${tags}</div>${v === "ind" ? ind + maj : maj + ind}</div>`;
+  };
+  let body;
+  if (v === "ind") {
+    if (!state.artOrdre) state.artOrdre = melange(A.items.map((_, i) => i));
+    const L = state.artOrdre.map((i) => A.items[i]).filter(ok);
+    body = `<p class="lead">Les ${L.length} articles et dates mélangés : tu n'as qu'une situation. Retrouve l'article, puis la phrase à écrire en copie.</p>
+      <div class="chips"><button class="chip" data-artmel>Mélanger à nouveau</button></div>` + L.map(ligne).join("");
+  } else body = A.groupes.map((g) => { const L = A.items.filter((x) => x.g === g.id && ok(x)); return L.length ? `<h4 class="gh">${esc(g.h)}</h4>${g.tip && !v ? `<p class="art-tip">${esc(g.tip)}</p>` : ""}${L.map(ligne).join("")}` : ""; }).join("");
+  return `<button class="read-btn ch-back" data-chback>‹ Droit</button><div class="ch-kick" style="--c:${chapCouleur("droit")}">Droit · ${A.items.length} articles et dates</div>
+    <h1 class="ch-t">Mes articles dans l'ordre</h1>
+    <p class="lead">Tous les articles de T1 C1 à T2 C2, rangés par texte puis par numéro, avec la majeure prête à recopier. Les « hors cours » sont du bonus.</p>
+    <div class="chips seg">${ART_VUES.map(([k, t]) => `<button class="chip ${k === v ? "on" : ""}" data-artvue="${k}">${t}</button>`).join("")}</div>
+    <div class="chips"><button class="chip ${fch ? "" : "on"}" data-artch="">Tous</button>${CHS.map((c) => `<button class="chip ${c === fch ? "on" : ""}" data-artch="${esc(c)}">${esc(c)}</button>`).join("")}</div>
+    <div class="fiches arts" style="--c:${chapCouleur("droit")}">${body || `<p class="lead">Rien dans ce chapitre.</p>`}</div>`;
+}
+
 function chapHome() {
   const m = CH_MAT[state.chapMat] ? state.chapMat : "eco", q = norm(state.chapQ || "").trim();
   if (q.length > 1 && !Array.isArray(state.bank)) loadBank();
@@ -1192,7 +1230,8 @@ function chapHome() {
     return `<a href="#" class="ch-card" data-chopen="${m}.${i}" style="--c:${chapCouleur(m)}"><span class="ch-kick">${ch.k}${j === 0 ? " · dernier chapitre" : ""}</span>
       <b>${ch.title}</b><span class="ch-sub">${ch.sub}</span>${qs.length ? `<span class="ch-bar"><i style="width:${p}%"></i></span><small>${su}/${qs.length} questions du colleur sues</small>` : ""}</a>`;
   }).join("");
-  return search + chips + cards + title("Outils") + `<div class="chips wrap">
+  const artCard = m === "droit" ? `<button class="ch-card art-card" data-sub="chap:articles" style="--c:${chapCouleur(m)}"><span class="ch-kick">Tous les chapitres</span><b>Mes articles dans l'ordre</b><span class="ch-sub">Chaque article rangé par numéro, avec sa majeure. Mode test : cacher la majeure, l'article, ou tout sauf un indice.</span></button>` : "";
+  return search + chips + artCard + cards + title("Outils") + `<div class="chips wrap">
     <button class="chip" data-sub="chap:revision">Réviser le cours</button>
     <button class="chip" data-revoir-dues>Cartes dues · ${cartesDues().length}</button>
     <button class="chip" data-sub="chap:kholle">🎤 Mode khôlle</button>
@@ -1210,6 +1249,7 @@ function chapitres() {
   if (s === "revision") return '<button class="read-btn ch-back" data-chback>‹ Chapitres</button>' + fiches();
   if (s === "kholle" || s === "erreurs") return `<button class="read-btn ch-back" data-chback>‹ Chapitres</button>` + (s === "kholle" ? kholle() : erreurs());
   if (s === "theo") return chapTheo(m);
+  if (s === "articles") return articlesPage();
   if (s === "gardees") return gardeesPage();
   if (s === "mun" && state.mun?.[m]) return munPage(m);
   if (state.chapOpen) { const [cm, ci] = state.chapOpen.split("."); return chapPage(cm, +ci); }
@@ -1651,6 +1691,10 @@ $("#view").addEventListener("click", (e) => {
   if ((el = at("data-cmat"))) { state.coursMat = el.dataset.cmat; store.set("coursMat", state.coursMat); state.coursQ = ""; return render(); }
   if (at("data-cth")) { store.set("coursTh", !store.get("coursTh", false)); return keep(); }
   if ((el = at("data-dvue"))) { store.set("droitVue", el.dataset.dvue); state.coursQ = ""; return render(); }
+  if ((el = at("data-artvue"))) { store.set("artVue", el.dataset.artvue); state.artShown = {}; return keep(); }
+  if ((el = at("data-artch"))) { state.artCh = el.dataset.artch; state.artShown = {}; return keep(); }
+  if (at("data-artmel")) { state.artOrdre = null; state.artShown = {}; return keep(); }
+  if ((el = at("data-art")) && store.get("artVue", "")) { state.artShown[el.dataset.art] = !state.artShown[el.dataset.art]; return keep(); }
   if (at("data-crev")) { store.set("coursRev", !store.get("coursRev", false)); return keep(); }
   if ((el = at("data-it")) && el.closest(".fiches.rev") && !t.closest("summary")) { el.classList.toggle("shown"); return; }
   // carnet d'erreurs

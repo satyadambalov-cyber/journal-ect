@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28",
+ "maj": "2026-12-29",
  "droit": [
   {
    "ch": "T1 · C1",
@@ -216,6 +216,15 @@
    "d": "2026-12-27",
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Conseil d'État, 28 décembre 2026",
+   "r": "Le 28/12/2026, le Conseil d'État rejette les recours de l'UNSA contre des décrets de 2025 renforçant les préfets : exemple de contrôle de légalité.",
+   "d": "2026-12-28",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html",
    "auto": true
   }
  ],
@@ -440,6 +449,15 @@
    "d": "2026-12-27",
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Paracétamol made in France, décembre 2026",
+   "r": "UPSA et Opella s'engagent à acheter 5 ans du principe actif fabriqué en France : 80 % du paracétamol vendu en 2028, réponse à la désindustrialisation.",
+   "d": "2026-12-28",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/sante/medicament/info-franceinfo-d-ici-a-2028-80-du-paracetamol-vendu-en-france-contiendra-un-principe-actif-francais_8346338.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
   }
  ],
@@ -699,6 +717,15 @@
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
    "auto": true
+  },
+  {
+   "ch": "C7",
+   "k": "Toyota et Nissan, décembre 2026",
+   "r": "Fin 2026, Toyota et Nissan étudient un partenariat industriel face à la concurrence chinoise : exemple de croissance conjointe.",
+   "d": "2026-12-28",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/face-a-la-concurrence-chinoise-toyota-et-nissan-envisagent-un-rapprochement-selon-la-presse-japonaise_8318040.html#xtor=RSS-3-%5Beconomie%5D",
+   "auto": true
   }
  ],
  "langues": {
@@ -864,6 +891,12 @@
     ],
     "ex": [
      {
+      "r": "In December 2026, Ericsson's boss Per Narvinger urged European telecoms groups to merge to compete with larger rivals such as Starlink.",
+      "d": "2026-12-28",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a"
+     },
+     {
       "r": "Nvidia's board ruled out reinstating Jensen Huang despite strong results.",
       "d": "2026-11-18",
       "src": "BBC",
@@ -874,12 +907,6 @@
       "d": "2026-12-18",
       "src": "BBC",
       "lien": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "r": "UK discount chain Poundland sought protection from creditors while looking for a buyer.",
-      "d": "2026-11-11",
-      "src": "BBC",
-      "lien": "https://www.bbc.co.uk/news/videos/cm4gndjd4nnno?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
@@ -1046,6 +1073,12 @@
     ],
     "ex": [
      {
+      "r": "Trump calificó a la Fed de “enemigo más grande y peligroso” y exigió bajar los tipos, pese a una inflación superior al 2 %.",
+      "d": "2026-12-28",
+      "src": "El País América",
+      "lien": "https://elpais.com/us/2026-12-28/las-actas-de-la-fed-las-ultimas-pistas-del-banco-de-cara-a-un-2027-bajo-la-persistente-presion-de-trump.html"
+     },
+     {
       "r": "En diciembre de 2026, Ottawa aconsejó tener efectivo a mano ante un posible ciberataque contra la banca en línea canadiense.",
       "d": "2026-12-24",
       "src": "BBC Mundo",
@@ -1056,12 +1089,6 @@
       "d": "2026-12-21",
       "src": "El País",
       "lien": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html"
-     },
-     {
-      "r": "España propone a Hernández de Cos para presidir el BCE.",
-      "d": "2026-11-22",
-      "src": "El País",
-      "lien": "https://elpais.com/economia/2026-11-22/tenemos-el-mejor-candidato-asi-lanzo-espana-la-carrera-por-la-presidencia-del-bce.html"
      }
     ]
    },

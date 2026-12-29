@@ -1,293 +1,290 @@
 {
  "quiz_version": 2,
- "date": "2026-12-28",
- "genere_le": "2026-12-28T04:21:36.010Z",
+ "date": "2026-12-29",
+ "genere_le": "2026-12-29T04:21:33.532Z",
  "modele": "abonnement Claude",
  "notion_du_jour": {
-  "titre": "Croissance externe",
-  "matiere": "Management",
-  "definition": "La croissance externe, c'est grandir en achetant ce qui existe déjà : l'entreprise rachète une autre entreprise, fusionne avec elle ou l'absorbe, au lieu de créer elle-même de nouvelles capacités (croissance interne, E. Penrose). Son gros avantage est la rapidité : on récupère d'un coup des clients, des ressources et des compétences. Ses limites : c'est cher, et l'intégration de deux organisations et de deux cultures peut rater. Dans une absorption, la société absorbée disparaît et son patrimoine passe à la société absorbante.",
-  "exemple": "Depuis le 17 décembre 2026, Korean Air a absorbé sa compatriote Asiana : en une opération, elle est entrée dans le top 20 mondial des compagnies (hors low cost) en nombre de sièges, ce qu'une croissance interne aurait mis des années à faire."
+  "titre": "Recours pour excès de pouvoir (REP)",
+  "matiere": "Droit",
+  "definition": "Le recours pour excès de pouvoir, c'est l'action qui permet de demander au juge administratif d'annuler un acte administratif (décret, arrêté) jugé illégal. Il découle de la hiérarchie des normes de Kelsen : un règlement doit respecter les normes qui lui sont supérieures, notamment la loi et la Constitution. Le juge exerce alors un contrôle de légalité. Si l'acte est illégal, il est annulé et disparaît ; sinon, le recours est rejeté et l'acte continue de s'appliquer.",
+  "exemple": "Le 28 décembre 2026, le Conseil d'État a rejeté les recours d'un syndicat de fonctionnaires contre des décrets de juillet 2025 qui étendaient les compétences des préfets : ces décrets restent donc applicables."
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a59",
-    "theme": "Mondialisation et commerce international",
-    "titre": "Équipements de ski : la Chine devient une puissance exportatrice qui inquiète l'Europe",
-    "resume": "Canons à neige, télésièges, skis : en dix ans, la Chine a bâti une industrie exportatrice d'équipements de sports d'hiver. Elle propose des prix qui défient toute concurrence. Les fabricants européens du secteur s'en inquiètent.",
-    "contexte": "C'est un cas concret d'ouverture des échanges : un nouveau producteur à bas prix arrive sur un marché tenu jusque-là par des industriels européens. Ce type de concurrence est une des causes avancées de la désindustrialisation des vieux pays industriels.",
+    "id": "a88",
+    "theme": "Finances publiques et rôle de l'État",
+    "titre": "Paracétamol : 80 % du principe actif sera produit en France d'ici 2028",
+    "resume": "Après des négociations menées sous l'autorité du gouvernement, les laboratoires UPSA et Opella se sont engagés à acheter pendant cinq ans le principe actif du paracétamol fabriqué en France. Le but est de garantir des débouchés à la production nationale. Cette production sera assurée à Roussillon, en Isère, par le fabricant français Seqens. D'ici 2028, 80 % du paracétamol vendu en France devrait contenir un principe actif français.",
+    "contexte": "Pendant des décennies, la production des principes actifs des médicaments a été délocalisée, surtout en Asie : c'est un exemple de désindustrialisation liée à l'ouverture des échanges. Ici, l'État intervient pour relocaliser une production jugée stratégique, au nom de la souveraineté sanitaire. C'est un cas concret de capitalisme mixte où l'État oriente le marché.",
     "notions": [
-     "Ouverture",
      "Désindustrialisation",
-     "Économies d'échelle",
-     "Productivité"
+     "Ouverture",
+     "Libéralisme / interventionnisme",
+     "Capitalisme français : mixte"
     ],
-    "copie": "En QRA sur les transformations du système productif (T1 C2), dans la partie sur les causes de la désindustrialisation : la concurrence de pays à bas coûts fait reculer certaines industries européennes. À nuancer ensuite avec les gains de productivité et le glissement de la demande vers les services.",
-    "auteur": "D. Ricardo (classique) : l'ouverture pousse chaque pays à se spécialiser là où il est le plus efficace, ici la Chine sur des équipements produits en masse à bas prix.",
-    "accroche": "Fin décembre 2026, Le Monde relève qu'en dix ans la Chine est devenue exportatrice de canons à neige, télésièges et skis à des prix défiant toute concurrence.",
+    "copie": "Dans une QRA sur le rôle de l'État dans une économie de marché, c'est l'exemple idéal d'une intervention qui corrige le marché : l'État garantit une demande aux producteurs français. Dans une QRA sur les transformations du système productif, il illustre une tentative de réponse à la désindustrialisation.",
+    "auteur": "Capitalisme français mixte : l'État ne produit pas lui-même mais organise un engagement d'achat entre entreprises privées, ce qui montre une économie de marché encadrée par la puissance publique.",
+    "accroche": "Fin décembre 2026, les laboratoires UPSA et Opella se sont engagés, sous l'égide du gouvernement, à acheter pendant cinq ans du principe actif de paracétamol produit en France, pour qu'en 2028 80 % des boîtes vendues en contiennent.",
     "vocab": [
      [
-      "Ouverture",
-      "part des échanges avec l'étranger (exportations, importations) dans l'économie d'un pays"
+      "Principe actif",
+      "Substance d'un médicament qui produit l'effet thérapeutique."
      ],
      [
-      "Désindustrialisation",
-      "recul de la part de l'industrie dans l'emploi et dans la valeur ajoutée"
+      "Débouché",
+      "Marché sur lequel une entreprise peut vendre sa production."
      ],
      [
-      "Économies d'échelle",
-      "baisse du coût unitaire quand on produit en plus grande quantité"
+      "Relocalisation",
+      "Retour sur le territoire national d'une production auparavant faite à l'étranger."
      ]
     ],
     "niveau": 1,
-    "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
-    "date": "2026-12-27T05:27:48.000Z",
-    "titre_original": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur"
+    "source": "franceinfo",
+    "lien": "https://www.franceinfo.fr/sante/medicament/info-franceinfo-d-ici-a-2028-80-du-paracetamol-vendu-en-france-contiendra-un-principe-actif-francais_8346338.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-28T07:10:18.000Z",
+    "titre_original": "INFO FRANCEINFO. D'ici &#xE0; 2028, 80% du parac&#xE9;tamol vendu en France contiendra un principe actif fran&#xE7;ais"
    }
   ],
   "droit": [
    {
-    "id": "a49",
+    "id": "a37",
     "theme": "Sources et institutions du droit",
-    "titre": "Épargne retraite : les parents d'un enfant handicapé pourront débloquer leur PER",
-    "resume": "Le plan d'épargne retraite (PER) est en principe bloqué jusqu'à la retraite, avec quelques cas de déblocage anticipé. Une loi votée en juin ajoute un nouveau motif : avoir un enfant handicapé. Ce nouveau cas entre en vigueur fin décembre, plusieurs mois après le vote.",
-    "contexte": "L'actu montre qu'une loi ne s'applique pas forcément le jour de son vote : il faut une date d'entrée en vigueur. Elle illustre aussi le principe de l'article 2 du Code civil : la loi nouvelle dispose pour l'avenir, elle n'est pas rétroactive.",
+    "titre": "Pouvoirs des préfets renforcés : le Conseil d'État valide les décrets",
+    "resume": "Le lundi 28 décembre 2026, le Conseil d'État a rejeté les recours déposés par l'UNSA-Fonction publique. Le syndicat contestait des décrets de juillet 2025 qui étendaient les compétences des préfets. Ces décrets restent donc en vigueur.",
+    "contexte": "Un décret est un acte réglementaire pris par le gouvernement : il est placé sous la loi dans la hiérarchie des normes. Quand on le juge illégal, on peut en demander l'annulation par un recours pour excès de pouvoir devant le juge administratif. Cette affaire montre concrètement le contrôle de légalité exercé par la plus haute juridiction administrative.",
     "notions": [
-     "Loi nouvelle et contrat en cours",
-     "Règle de droit",
-     "Sécurité juridique"
+     "Hiérarchie des normes",
+     "Contrôle de légalité",
+     "REP · exception d'illégalité",
+     "Loi ou règlement : qui est compétent ?"
     ],
-    "copie": "En veille juridique sur les sources du droit et la sécurité juridique, ou en cas pratique sur l'application de la loi dans le temps (T1 C3) : exemple récent d'une loi votée puis entrée en vigueur à une date fixée, qui ne vaut que pour l'avenir.",
-    "auteur": "Art. 2 C. civ. : la loi ne dispose que pour l'avenir, elle n'a point d'effet rétroactif ; le nouveau motif de déblocage ne joue qu'à partir de son entrée en vigueur.",
-    "accroche": "Fin décembre 2026 entre en vigueur un nouveau motif de déblocage anticipé du plan d'épargne retraite, introduit par une loi votée en juin, pour les parents d'un enfant handicapé.",
+    "copie": "En veille juridique sur les sources du droit, c'est un exemple d'actualité pour illustrer le contrôle des règlements par le juge administratif. Dans un cas pratique où une entreprise conteste un décret ou un arrêté, il montre la voie du recours pour excès de pouvoir.",
+    "auteur": "Hiérarchie des normes (Kelsen) : chaque norme doit respecter la norme supérieure, d'où le contrôle de légalité des décrets par le Conseil d'État.",
+    "accroche": "Le 28 décembre 2026, le Conseil d'État a rejeté les recours de l'UNSA-Fonction publique contre des décrets de juillet 2025 renforçant les pouvoirs des préfets, rappelant que les règlements restent soumis au contrôle du juge.",
     "vocab": [
      [
-      "Entrée en vigueur",
-      "date à partir de laquelle une règle s'applique"
+      "Décret",
+      "Acte réglementaire pris par le Président de la République ou le Premier ministre."
      ],
      [
-      "Non-rétroactivité",
-      "une loi nouvelle ne revient pas sur les situations passées (art. 2 C. civ.)"
+      "Conseil d'État",
+      "Plus haute juridiction de l'ordre administratif."
      ],
      [
-      "Sécurité juridique",
-      "principe selon lequel chacun doit pouvoir connaître et prévoir les règles qui s'appliquent"
+      "Contrôle de légalité",
+      "Vérification par le juge qu'un règlement respecte les normes supérieures, notamment la loi."
      ]
     ],
     "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
-    "date": "2026-12-27T10:42:57.000Z",
-    "titre_original": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne"
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html",
+    "date": "2026-12-28T20:03:57.000Z",
+    "titre_original": "Renforcement des pouvoirs des préfets : la réforme validée par le Conseil d’Etat"
    }
   ],
   "mgmt": [
    {
-    "id": "a44",
+    "id": "a87",
     "theme": "Stratégie d'entreprise",
-    "titre": "Korean Air absorbe Asiana et entre dans le top 20 mondial",
-    "resume": "Depuis le 17 décembre, Korean Air, compagnie nationale sud-coréenne, a absorbé sa compatriote Asiana. Elle entre ainsi dans le top 20 des compagnies aériennes hors low cost en nombre de sièges. Elle s'appuie sur son hub de Séoul-Incheon, l'un des plus fréquentés au monde.",
-    "contexte": "C'est un exemple pur de croissance externe par absorption : en une opération, l'entreprise change de taille. Le hub de Séoul-Incheon est une ressource tangible difficile à copier, qui renforce son avantage concurrentiel.",
+    "titre": "Toyota et Nissan envisagent un rapprochement face à la Chine",
+    "resume": "Selon la presse japonaise, Toyota et Nissan étudient la possibilité d'un partenariat industriel. L'objectif serait de renforcer leur compétitivité face aux constructeurs chinois. Le projet n'est pas encore confirmé par les deux groupes, mais il intéresse déjà les investisseurs.",
+    "contexte": "Face à des concurrents chinois très agressifs, deux rivaux envisagent de coopérer plutôt que de s'affronter seuls. Un partenariat industriel entre entreprises qui restent indépendantes relève de la croissance conjointe. C'est un cas typique de modalité de croissance choisie pour répondre à une menace de l'environnement.",
     "notions": [
-     "Croissance externe",
-     "Fusion / absorption",
-     "Ressources tangibles",
-     "Avantage concurrentiel"
+     "Croissance conjointe",
+     "Objectifs de la croissance conjointe",
+     "Limites de la croissance conjointe",
+     "Rivalité entre concurrents"
     ],
-    "copie": "En étude de cas, sur une question de modalités de croissance (C7) : constater l'absorption d'Asiana (T), la théoriser avec la croissance externe et ses avantages (A), conclure qu'elle permet un changement de taille rapide (C). Le hub peut servir sur le diagnostic interne (C4).",
-    "auteur": "O. Williamson : la croissance externe permet d'acquérir rapidement des ressources déjà constituées, plutôt que de les développer en interne.",
-    "accroche": "Depuis le 17 décembre 2026, Korean Air a absorbé sa compatriote Asiana et est entrée dans le top 20 des compagnies aériennes hors low cost en nombre de sièges.",
+    "copie": "Dans une étude de cas sur les modalités de croissance (C7), il illustre la croissance conjointe : partager des coûts et des compétences sans fusionner. On peut aussi le relier au diagnostic externe (C3) : la concurrence chinoise est la menace qui justifie le choix.",
+    "auteur": "O. Williamson : la croissance conjointe est une forme hybride entre le marché et l'intégration, qui permet de coopérer tout en limitant les coûts d'une fusion, mais crée un risque de comportements opportunistes entre partenaires.",
+    "accroche": "Fin décembre 2026, Toyota et Nissan étudient, selon la presse japonaise, un partenariat industriel pour mieux résister à la concurrence chinoise, preuve que la croissance conjointe reste une arme face à l'intensification de la rivalité.",
     "vocab": [
      [
-      "Absorption",
-      "opération où une société en intègre une autre, qui disparaît en lui transmettant son patrimoine"
+      "Partenariat industriel",
+      "Accord par lequel des entreprises indépendantes mettent en commun une partie de leur production ou de leur R&D."
      ],
      [
-      "Hub",
-      "aéroport-pivot où une compagnie concentre ses correspondances"
-     ],
-     [
-      "Croissance externe",
-      "croissance par rachat, fusion ou absorption d'autres entreprises"
+      "Compétitivité",
+      "Capacité d'une entreprise à gagner ou conserver des parts de marché face à ses concurrents."
      ]
     ],
     "niveau": 1,
-    "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
-    "date": "2026-12-27T13:00:08.000Z",
-    "titre_original": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen"
+    "source": "franceinfo",
+    "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/face-a-la-concurrence-chinoise-toyota-et-nissan-envisagent-un-rapprochement-selon-la-presse-japonaise_8318040.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-28T07:17:26.000Z",
+    "titre_original": "Face &#xE0; la concurrence chinoise, Toyota et Nissan envisagent un rapprochement, selon la presse japonaise"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "to veto",
+    "mot": "to merge",
     "langue": "en",
-    "traduction": "opposer son veto",
-    "exemple": "Trump chose not to veto the export controls bill."
+    "traduction": "fusionner",
+    "exemple": "European telecoms groups should merge to compete with larger rivals."
    },
    {
-    "mot": "export controls",
+    "mot": "consolidation",
     "langue": "en",
-    "traduction": "contrôles à l'exportation",
-    "exemple": "Export controls limit the sale of AI chips abroad."
+    "traduction": "concentration (d'un secteur)",
+    "exemple": "Ericsson's boss urges consolidation in the face of Starlink."
    },
    {
-    "mot": "bonus",
+    "mot": "sell-off",
     "langue": "en",
-    "traduction": "prime",
-    "exemple": "Top law firms handed their lawyers record bonuses."
+    "traduction": "vente massive (d'actions)",
+    "exemple": "Chinese stock markets were hit by a brutal tech sell-off in 2026."
    },
    {
-    "mot": "downturn",
+    "mot": "short supply",
     "langue": "en",
-    "traduction": "ralentissement, récession",
-    "exemple": "Value stocks are seen as protection against a downturn."
+    "traduction": "pénurie",
+    "exemple": "Councils warn of a chronic short supply of speech and language therapists."
    },
    {
-    "mot": "el préstamo",
+    "mot": "los tipos de interés",
     "langue": "es",
-    "traduction": "le prêt",
-    "exemple": "Colombia tiene que negociar un préstamo con el FMI."
+    "traduction": "les taux d'intérêt",
+    "exemple": "Trump exige que la Reserva Federal reduzca los tipos de interés."
    },
    {
-    "mot": "las medidas fiscales",
+    "mot": "la huelga",
     "langue": "es",
-    "traduction": "les mesures budgétaires",
-    "exemple": "La mejora económica depende de las medidas fiscales."
+    "traduction": "la grève",
+    "exemple": "Miles de docentes madrileños en huelga despiden el año."
    },
    {
-    "mot": "entrar en vigor",
+    "mot": "estar en números rojos",
     "langue": "es",
-    "traduction": "entrer en vigueur",
-    "exemple": "La ley sobre chips entrará en vigor sin la firma de Trump."
+    "traduction": "être dans le rouge, en déficit",
+    "exemple": "Continuar el proyecto pondría en números rojos al campus."
    },
    {
-    "mot": "las remesas",
+    "mot": "la viabilidad",
     "langue": "es",
-    "traduction": "les envois de fonds des émigrés",
-    "exemple": "Somalia recibe remesas de su diáspora."
+    "traduction": "la viabilité",
+    "exemple": "El Servei Català d'Ocupació busca asegurar la viabilidad de la escuela."
    }
   ],
   "trous": {
    "en": {
-    "texte": "Donald Trump said he would not sign the bill that puts tight limits {1} AI chip exports. He {2} called the text 'bad and dangerous' for relations with China. {3}, he will not use his veto, so the bill will become law {4} his signature. Chipmakers fear the new rules {5} hurt their sales. The debate {6} for months in Congress.",
+    "texte": "Ericsson's chief executive, Per Narvinger, has urged European telecoms groups {1} merge. In his view, the sector is too fragmented {2} compete with larger rivals such as Starlink. Over the past decade, European operators {3} struggled to fund new networks, {4} their American competitors have grown much bigger. Consolidation could cut costs and boost investment. {5}, regulators fear that fewer players would mean higher prices for consumers. The debate {6} likely to intensify in 2027.",
     "blancs": [
      {
       "choix": [
-       "at",
-       "on",
-       "of"
+       "for",
+       "to",
+       "at"
       ],
       "bonne": 1,
-      "explication": "On dit « limits on something » : des limites sur quelque chose."
+      "explication": "To urge somebody to do something : « exhorter quelqu'un à faire »."
+     },
+     {
+      "choix": [
+       "to",
+       "for",
+       "so"
+      ],
+      "bonne": 0,
+      "explication": "Too + adjectif + to + verbe : « trop … pour »."
      },
      {
       "choix": [
        "has",
-       "have",
-       "is"
+       "had been",
+       "have"
+      ],
+      "bonne": 2,
+      "explication": "Present perfect avec « over the past decade », et sujet pluriel (operators) donc have."
+     },
+     {
+      "choix": [
+       "despite",
+       "whereas",
+       "because of"
+      ],
+      "bonne": 1,
+      "explication": "Whereas = « alors que » (opposition) suivi d'une proposition ; despite est suivi d'un nom."
+     },
+     {
+      "choix": [
+       "However",
+       "Therefore",
+       "Moreover"
       ],
       "bonne": 0,
-      "explication": "Present perfect au singulier : he has called."
+      "explication": "However = « cependant » : on oppose les avantages et la crainte des régulateurs."
      },
      {
       "choix": [
-       "Because",
-       "So that",
-       "However"
-      ],
-      "bonne": 2,
-      "explication": "Connecteur d'opposition : il critique le texte, pourtant il ne bloque pas."
-     },
-     {
-      "choix": [
-       "unless",
-       "without",
-       "despite of"
-      ],
-      "bonne": 1,
-      "explication": "« without his signature » = sans sa signature ; « despite of » n'existe pas."
-     },
-     {
-      "choix": [
-       "would to",
+       "are",
        "will",
-       "shall to"
-      ],
-      "bonne": 1,
-      "explication": "Futur simple : will + base verbale, sans « to »."
-     },
-     {
-      "choix": [
-       "lasts",
-       "is lasting since",
-       "has lasted"
+       "is"
       ],
       "bonne": 2,
-      "explication": "Action commencée dans le passé et qui dure : present perfect avec « for months »."
+      "explication": "To be likely to : « devrait probablement » ; sujet singulier (the debate) donc is."
      }
     ]
    },
    "es": {
-    "texte": "El exministro de Hacienda Mauricio Cárdenas advierte que 2027 {1} un año duro para Colombia, 'como atravesar el desierto'. {2} él, el país tiene que negociar un préstamo {3} el FMI. La mejora económica de los años siguientes depende {4} la claridad de las medidas fiscales. {5} el Gobierno no actúa pronto, la deuda {6} seguir creciendo.",
+    "texte": "El presidente Donald Trump ha arremetido {1} la Reserva Federal, a la que ha calificado de “enemigo más grande y peligroso” de Estados Unidos. Trump exige que el banco central {2} los tipos de interés. {3} embargo, la inflación permanece {4} encima del objetivo del 2 % anual. Si la Fed bajara los tipos demasiado pronto, los precios {5} subir aún más. Muchos economistas piden que el banco central {6} independiente del poder político.",
     "blancs": [
      {
       "choix": [
-       "fue",
-       "sea",
-       "será"
-      ],
-      "bonne": 2,
-      "explication": "Après « advertir que » affirmatif, indicatif ; ici futur : será."
-     },
-     {
-      "choix": [
-       "Hacia",
-       "Sobre",
-       "Según"
-      ],
-      "bonne": 2,
-      "explication": "« Según él » = selon lui."
-     },
-     {
-      "choix": [
        "a",
-       "en",
-       "con"
-      ],
-      "bonne": 2,
-      "explication": "On négocie « con » quelqu'un."
-     },
-     {
-      "choix": [
-       "en",
-       "de",
-       "por"
+       "contra",
+       "de"
       ],
       "bonne": 1,
-      "explication": "« depender de » : dépendre de."
+      "explication": "Arremeter contra : « s'en prendre à »."
      },
      {
       "choix": [
-       "Si",
-       "Aunque",
-       "Cuando"
+       "reduce",
+       "reduzca",
+       "reducirá"
+      ],
+      "bonne": 1,
+      "explication": "Exigir que + subjonctif présent."
+     },
+     {
+      "choix": [
+       "Sin",
+       "Con",
+       "Por"
       ],
       "bonne": 0,
-      "explication": "Condition : si + présent de l'indicatif."
+      "explication": "Sin embargo = « cependant »."
      },
      {
       "choix": [
-       "pudiera",
-       "podría",
-       "pueda"
+       "sobre",
+       "por",
+       "en"
       ],
       "bonne": 1,
-      "explication": "Conditionnel pour une conséquence possible : podría seguir creciendo."
+      "explication": "Por encima de = « au-dessus de »."
+     },
+     {
+      "choix": [
+       "podrían",
+       "pueden",
+       "podrán"
+      ],
+      "bonne": 0,
+      "explication": "Si + subjonctif imparfait (bajara) entraîne le conditionnel (podrían)."
+     },
+     {
+      "choix": [
+       "es",
+       "está",
+       "sea"
+      ],
+      "bonne": 2,
+      "explication": "Pedir que + subjonctif : sea."
      }
     ]
    }
@@ -295,237 +292,238 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Faux-ami : comment traduire « une prime » versée à un salarié ?",
+    "question": "Faux-ami : que signifie « actually » ?",
     "choix": [
-     "a premium of work",
-     "a reward tax",
-     "a prime",
-     "a bonus"
-    ],
-    "bonne": 3,
-    "explication": "Une prime de salaire = a bonus. « Prime » en anglais veut dire principal ou de premier choix (prime minister)."
-   },
-   {
-    "langue": "en",
-    "question": "Choisis la bonne forme : « The bill will become law ___ his signature. »",
-    "choix": [
-     "unless",
-     "except of",
-     "despite of",
-     "without"
-    ],
-    "bonne": 3,
-    "explication": "« Without » + nom : sans. « Despite of » et « except of » n'existent pas, « unless » introduit une proposition."
-   },
-   {
-    "langue": "en",
-    "question": "Temps : « Value stocks ___ growth stocks by the widest margin in decades this year. »",
-    "choix": [
-     "are beating since",
-     "had beat",
-     "have beaten",
-     "beat since"
-    ],
-    "bonne": 2,
-    "explication": "Période pas terminée (this year) : present perfect, have beaten."
-   },
-   {
-    "langue": "es",
-    "question": "Faux-ami : que veut dire « el préstamo » ?",
-    "choix": [
-     "le presto",
-     "le prestige",
-     "le prêt",
-     "la prestation"
-    ],
-    "bonne": 2,
-    "explication": "Préstamo = prêt (prestar = prêter). Rien à voir avec prestige."
-   },
-   {
-    "langue": "es",
-    "question": "Choisis la bonne forme : « Es importante que el Gobierno ___ medidas claras. »",
-    "choix": [
-     "tomar",
-     "tome",
-     "tomará",
-     "toma"
+     "Actuellement",
+     "En fait",
+     "Activement",
+     "Finalement"
     ],
     "bonne": 1,
-    "explication": "Après « es importante que », subjonctif présent : tome."
+    "explication": "Actually = « en fait, en réalité ». « Actuellement » se dit currently ou at present."
+   },
+   {
+    "langue": "en",
+    "question": "Choisis la bonne préposition : « Inflation has been above target ___ 2021. »",
+    "choix": [
+     "for",
+     "during",
+     "since",
+     "from"
+    ],
+    "bonne": 2,
+    "explication": "Since + point de départ dans le temps (2021) ; for + durée (for three years)."
+   },
+   {
+    "langue": "en",
+    "question": "Choisis la bonne forme : « Prices ___ for three months now. »",
+    "choix": [
+     "are rising",
+     "rose",
+     "rise",
+     "have been rising"
+    ],
+    "bonne": 3,
+    "explication": "Action commencée dans le passé et qui dure encore, avec « for … now » : present perfect continu."
    },
    {
     "langue": "es",
-    "question": "Préposition : « La mejora depende ___ las medidas fiscales. »",
+    "question": "Que signifie le connecteur « sin embargo » ?",
     "choix": [
-     "a",
-     "por",
-     "de",
-     "en"
+     "Par conséquent",
+     "De plus",
+     "Cependant",
+     "Sans embargo"
     ],
     "bonne": 2,
-    "explication": "Depender de, comme en français « dépendre de »."
+    "explication": "Sin embargo = « cependant, pourtant ». Rien à voir avec un embargo."
+   },
+   {
+    "langue": "es",
+    "question": "Choisis le bon verbe : « La inflación ___ por encima del 2 %. »",
+    "choix": [
+     "está",
+     "es",
+     "hay",
+     "tiene"
+    ],
+    "bonne": 0,
+    "explication": "Estar pour une situation, une position : la inflación está por encima del 2 %."
+   },
+   {
+    "langue": "es",
+    "question": "Faux-ami : que signifie « el éxito » ?",
+    "choix": [
+     "La sortie",
+     "L'excès",
+     "La sortie de secours",
+     "Le succès"
+    ],
+    "bonne": 3,
+    "explication": "El éxito = « le succès ». « La sortie » se dit la salida."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Économie (QRA)",
-  "sujet": "En quoi l'ouverture aux échanges transforme-t-elle le système productif français ?",
-  "analyse": "L'ouverture désigne la part des échanges avec le reste du monde dans l'économie ; le système productif est l'ensemble des entreprises et des secteurs qui produisent les biens et services du pays. La tension : l'ouverture met des industries françaises en concurrence avec des pays à bas coûts, mais ce n'est pas le seul moteur de la transformation du système productif.",
-  "problematique": "L'ouverture est-elle la cause principale de la désindustrialisation et de la tertiarisation du système productif français, ou un facteur parmi d'autres ?",
+  "matiere": "Droit (veille juridique)",
+  "sujet": "La liberté d'entreprendre face aux exigences de souveraineté économique de l'État",
+  "analyse": "La liberté d'entreprendre est la liberté de créer une entreprise et d'exercer l'activité économique de son choix ; issue du décret d'Allarde de 1791, elle a valeur constitutionnelle depuis la décision du Conseil constitutionnel de 1982. La souveraineté économique désigne la capacité de l'État à garantir la production nationale de biens stratégiques, comme les médicaments. La tension : l'État veut orienter les choix des entreprises sans porter une atteinte excessive à leur liberté.",
+  "problematique": "Dans quelle mesure l'État peut-il orienter les choix des entreprises au nom de la souveraineté économique sans porter atteinte à leur liberté d'entreprendre ?",
   "parties": [
    {
-    "titre": "I. L'ouverture met l'industrie française sous pression",
+    "titre": "I. Une liberté d'entreprendre solidement protégée",
     "sous": [
-     "A. La concurrence de producteurs à bas coûts qui profitent d'économies d'échelle (ex. l'industrie du ski chinoise)",
-     "B. Une désindustrialisation en partie liée à cette concurrence : recul de l'emploi et de la valeur ajoutée industriels"
+     "A. Une liberté fondamentale à valeur constitutionnelle (décret d'Allarde 1791, CC 1982)",
+     "B. Une liberté qui permet aux entreprises de choisir leurs fournisseurs et leurs lieux de production"
     ]
    },
    {
-    "titre": "II. Mais la transformation vient aussi de facteurs internes",
+    "titre": "II. Une liberté que l'État peut encadrer pour l'intérêt général",
     "sous": [
-     "A. Les gains de productivité dans l'industrie libèrent des emplois qui se déversent vers les services (C. Clark, J. Fourastié)",
-     "B. La demande se déplace vers les services quand le niveau de vie monte (lois d'Engel), alors que ces services gagnent peu en productivité (W. Baumol)"
+     "A. Des limites possibles au nom de l'ordre public de direction et de l'intérêt général",
+     "B. Une intervention qui privilégie la négociation plutôt que la contrainte (engagements d'achat sur le paracétamol)"
     ]
    }
   ],
   "exemples": [
-   "C. Clark (1940) et J. Fourastié : classement en trois secteurs et déversement de l'emploi vers le tertiaire",
-   "Lois d'Engel (1857) : quand le revenu augmente, la part des dépenses alimentaires baisse et celle des services monte",
-   "W. Baumol : maladie des coûts, les services à faible gain de productivité pèsent de plus en plus lourd"
+   "Décret d'Allarde (1791) et décision du Conseil constitutionnel de 1982 : la liberté d'entreprendre a valeur constitutionnelle",
+   "Ordre public de direction : règles impératives fixées par l'État pour orienter l'économie",
+   "Décembre 2026 : UPSA et Opella s'engagent, après négociation avec le gouvernement, à acheter pendant cinq ans du principe actif de paracétamol produit en France"
   ]
  },
  "cas_pratique": {
-  "faits": "Karim est vélociste à Lyon. En septembre, il a vendu à Léa, une étudiante, un vélo électrique à 2 400 €. D'après lui, ils se sont mis d'accord oralement : Léa a payé 600 € comptant et devait verser le reste en trois fois. Elle n'a jamais rien versé d'autre et soutient aujourd'hui que le prix convenu n'était que de 600 €, car le vélo était un modèle d'exposition. Karim n'a fait signer aucun document. Il dispose seulement d'un SMS de Léa : « Ok pour le vélo, je te fais le reste en trois fois. » Il veut l'assigner en paiement.",
-  "question": "Karim peut-il prouver que Léa lui doit encore 1 800 € ?",
-  "qualification": "Karim est commerçant, Léa est une particulière : la vente est un acte mixte. Le vendeur commerçant veut prouver contre la non-commerçante l'existence d'un acte juridique (une vente) d'un montant supérieur à 1 500 €, sans écrit signé, avec un SMS émanant de l'acheteuse.",
-  "probleme": "Comment un commerçant peut-il prouver contre un non-commerçant un acte juridique d'un montant supérieur à 1 500 € dont il n'a pas d'écrit signé ?",
-  "majeure": "Art. 1359 C. civ. : l'acte juridique portant sur plus de 1 500 € se prouve par écrit (acte sous signature privée ou authentique).\nArt. L. 110-3 C. com. : entre commerçants la preuve est libre ; dans un acte mixte, contre le non-commerçant, ce sont les règles civiles qui s'appliquent.\nArt. 1362 C. civ. : le commencement de preuve par écrit, écrit qui émane de celui qui conteste et rend vraisemblable ce qui est allégué, peut être complété par un autre moyen de preuve (témoignage, présomption).",
-  "conclusion": "Karim agit contre une non-commerçante : il doit respecter l'article 1359 et apporter un écrit pour une vente de 2 400 €. Il n'a pas d'écrit signé. Le SMS de Léa émane de celle qui conteste et rend vraisemblable un paiement en plusieurs fois : c'est un commencement de preuve par écrit. Karim devra le compléter par un autre élément (un témoin de la vente, le prix affiché du vélo, ses registres) pour prouver la créance de 1 800 €. Si Léa voulait prouver contre Karim, elle pourrait le faire par tout moyen."
+  "faits": "Léa tient une boutique de fleurs à Nantes. En octobre, elle commande par téléphone à Florabio, grossiste en plantes, un lot de plantes d'intérieur pour 3 000 €. Florabio lui confirme la commande par SMS et Léa répond « OK pour moi, merci ». Les plantes sont livrées et le livreur peut en témoigner. Florabio réclame maintenant le paiement. Léa refuse : elle affirme qu'aucun contrat écrit et signé n'a été établi et que, la somme dépassant 1 500 €, Florabio ne peut rien prouver.",
+  "question": "Florabio peut-il prouver l'existence du contrat avec le SMS et le témoignage du livreur ?",
+  "qualification": "Un contrat de vente de 3 000 € (acte juridique) a été conclu entre deux commerçants, une fleuriste et un grossiste, pour les besoins de leur commerce. Le créancier ne dispose pas d'écrit signé mais d'un SMS et d'un témoignage.",
+  "probleme": "Un acte juridique d'un montant supérieur à 1 500 € conclu entre commerçants peut-il être prouvé par tout moyen ?",
+  "majeure": "Art. 1359 C. civ. : l'acte juridique portant sur une somme supérieure à 1 500 € doit en principe être prouvé par écrit.\nArt. L. 110-3 C. com. : à l'égard des commerçants, les actes de commerce peuvent se prouver par tous moyens.\nArt. 1353 C. civ. : celui qui réclame l'exécution d'une obligation doit la prouver.",
+  "conclusion": "Florabio réclame le paiement : c'est à lui de prouver le contrat. Léa et Florabio sont tous deux commerçants et la vente est un acte de commerce pour chacun d'eux. L'exigence d'un écrit de l'article 1359 est donc écartée au profit de la liberté de la preuve de l'article L. 110-3. Le SMS de confirmation, la réponse de Léa et le témoignage du livreur sont admissibles et seront appréciés par le juge. Léa devra vraisemblablement payer les 3 000 €."
  },
  "maths": [
   {
-   "titre": "Ch5 : formule du crible et lois de Morgan sur ⟦1;60⟧",
-   "niveau": 1,
-   "enonce": "On choisit un entier au hasard dans Ω = ⟦1;60⟧. On note A l'événement « l'entier est pair » et B l'événement « l'entier est multiple de 3 ». 1) Calculer card(Ω). 2) Calculer card(A), card(B) et card(A∩B). 3) Écrire avec A et B l'événement C « l'entier est pair ou multiple de 3 », puis calculer card(C). 4) Écrire de deux façons l'événement D « l'entier n'est ni pair ni multiple de 3 », puis calculer card(D).",
+   "titre": "Ch5 : trois lancers de dé, complémentaire et événements nommés",
+   "niveau": 2,
+   "enonce": "On lance trois fois de suite un dé à 6 faces et on note la suite des résultats. Pour k ∈ ⟦1;3⟧, on note Sₖ l'événement « obtenir un 6 au k-ième lancer ». 1) Décrire Ω et donner card(Ω). 2) Écrire avec les Sₖ l'événement A « obtenir au moins un 6 », puis son contraire Ā à l'aide des lois de Morgan. En déduire card(A). 3) Écrire avec les Sₖ l'événement B « le premier 6 apparaît au 3e lancer » et calculer card(B).",
    "etapes": [
-    "1) Formule : card ⟦p;q⟧ = q − p + 1. Application : card(Ω) = 60 − 1 + 1 = 60.",
-    "2) Les pairs de ⟦1;60⟧ sont 2×1, …, 2×30 donc card(A) = 30. Les multiples de 3 sont 3×1, …, 3×20 donc card(B) = 20. A∩B = « pair et multiple de 3 » = multiples de 6 : 6×1, …, 6×10, donc card(A∩B) = 10.",
-    "3) « ou » se traduit par la réunion : C = A∪B. Formule du crible : card(A∪B) = card(A) + card(B) − card(A∩B). Application : card(C) = 30 + 20 − 10 = 40.",
-    "4) « ni A ni B » = « non A et non B » : D = Ā∩B̄. Loi de Morgan : Ā∩B̄ = complémentaire de (A∪B). Donc D = complémentaire de C.",
-    "Propriété du complémentaire : card(complémentaire de C) = card(Ω) − card(C). Application : card(D) = 60 − 40 = 20."
+    "1) Formule : card(Eⁿ) = card(E)ⁿ. Ici une issue est un triplet ordonné (tirage successif) : Ω = ⟦1;6⟧³, donc card(Ω) = 6³ = 216.",
+    "2) « Au moins un 6 » = un 6 au 1er OU au 2e OU au 3e lancer : A = S₁ ∪ S₂ ∪ S₃.",
+    "Loi de Morgan : le contraire d'une réunion est l'intersection des contraires. Ā = S̄₁ ∩ S̄₂ ∩ S̄₃ = « aucun 6 sur les trois lancers ».",
+    "Ā = ⟦1;5⟧³ donc card(Ā) = 5³ = 125. Formule : card(A) = card(Ω) − card(Ā) = 216 − 125 = 91.",
+    "3) « Le premier 6 au 3e lancer » = pas de 6 au 1er, pas de 6 au 2e, un 6 au 3e : B = S̄₁ ∩ S̄₂ ∩ S₃.",
+    "Formule : card(A×B×C) = card(A)×card(B)×card(C). B = ⟦1;5⟧ × ⟦1;5⟧ × {6}, donc card(B) = 5 × 5 × 1 = 25."
    ],
-   "resultat": "card(Ω) = 60 ; card(A) = 30, card(B) = 20, card(A∩B) = 10 ; card(C) = 40 ; card(D) = 20.",
-   "piege": "Faire card(A∪B) = 30 + 20 = 50 : on compte deux fois les multiples de 6. Le crible enlève card(A∩B)."
+   "resultat": "card(Ω) = 216 ; A = S₁ ∪ S₂ ∪ S₃, Ā = S̄₁ ∩ S̄₂ ∩ S̄₃, card(A) = 91 ; B = S̄₁ ∩ S̄₂ ∩ S₃, card(B) = 25.",
+   "piege": "Écrire Ā = S̄₁ ∪ S̄₂ ∪ S̄₃ : avec Morgan, le contraire d'une réunion devient une INTERSECTION. Et ne pas oublier S̄₁ ∩ S̄₂ dans B : « le premier 6 au 3e lancer » n'est pas juste S₃."
   },
   {
-   "titre": "Ch4 : suite arithmético-géométrique, suite auxiliaire et somme",
-   "niveau": 2,
-   "enonce": "Soit (u_n) définie par u_0 = 5 et, pour tout n ∈ ℕ, u_(n+1) = 3u_n − 4. On pose v_n = u_n − 2. 1) Montrer que (v_n) est géométrique et préciser sa raison et son premier terme. 2) En déduire v_n puis u_n en fonction de n. 3) Calculer S_n = u_0 + u_1 + … + u_n en fonction de n.",
+   "titre": "Ch4 : récurrence sur une somme géométrique",
+   "niveau": 3,
+   "enonce": "Montrer par récurrence que pour tout entier n ≥ 0 : 1 + 3 + 3² + … + 3ⁿ = (3^(n+1) − 1)/2, c'est-à-dire Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2. Vérifier ensuite le résultat avec la formule de la somme géométrique.",
    "etapes": [
-    "1) Propriété : (v_n) est géométrique s'il existe q tel que v_(n+1) = q × v_n pour tout n. Application : v_(n+1) = u_(n+1) − 2 = 3u_n − 4 − 2 = 3u_n − 6 = 3(u_n − 2) = 3v_n. Donc (v_n) est géométrique de raison q = 3, de premier terme v_0 = u_0 − 2 = 5 − 2 = 3.",
-    "2) Formule : v_n = v_0 × q^n. Application : v_n = 3 × 3^n = 3^(n+1). Comme u_n = v_n + 2 : u_n = 3^(n+1) + 2.",
-    "3) Linéarité : S_n = Σ (k=0 à n) u_k = Σ (k=0 à n) v_k + Σ (k=0 à n) 2.",
-    "Somme géométrique : Σ (k=p à n) v_k = v_p × (1 − q^(n−p+1)) / (1 − q). Application avec p = 0, v_0 = 3, q = 3 : Σ v_k = 3 × (1 − 3^(n+1)) / (1 − 3) = 3(3^(n+1) − 1)/2 = (3^(n+2) − 3)/2.",
-    "Somme constante : Σ (k=p à n) a = (n − p + 1) × a. Application avec p = 0, a = 2 : Σ 2 = 2(n + 1).",
-    "Vérification pour n = 0 : S_0 = (9 − 3)/2 + 2 = 5 = u_0. Correct."
+    "On note P(n) : « Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2 ».",
+    "Initialisation (n = 0) : à gauche, Σ (k=0 à 0) 3^k = 3⁰ = 1. À droite, (3¹ − 1)/2 = 2/2 = 1. Donc P(0) est vraie.",
+    "Hérédité : on suppose P(n) vraie pour un n ≥ 0 fixé. Propriété : Σ (k=0 à n+1) 3^k = Σ (k=0 à n) 3^k + 3^(n+1) (on sort le dernier terme). Par hypothèse de récurrence : = (3^(n+1) − 1)/2 + 3^(n+1).",
+    "On met au même dénominateur : = (3^(n+1) − 1 + 2×3^(n+1))/2 = (3×3^(n+1) − 1)/2 = (3^(n+2) − 1)/2. C'est exactement P(n+1).",
+    "Conclusion : P(0) est vraie et P(n) ⇒ P(n+1), donc P(n) est vraie pour tout n ≥ 0.",
+    "Vérification, formule géométrique : Σ (k=p à n) Uₖ = Up × (1 − q^(n−p+1))/(1 − q). Ici Uₖ = 3^k, q = 3, p = 0, U₀ = 1 : 1 × (1 − 3^(n+1))/(1 − 3) = (1 − 3^(n+1))/(−2) = (3^(n+1) − 1)/2."
    ],
-   "resultat": "v_n = 3^(n+1), u_n = 3^(n+1) + 2 et S_n = (3^(n+2) − 3)/2 + 2(n + 1).",
-   "piege": "Oublier qu'il y a n + 1 termes de k = 0 à n : écrire 2n au lieu de 2(n + 1), ou mettre q^n au lieu de q^(n+1) dans la somme géométrique."
+   "resultat": "Pour tout n ≥ 0, Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2.",
+   "piege": "Dans l'hérédité, ne pas tout redévelopper : on isole le DERNIER terme 3^(n+1), on remplace le reste par l'hypothèse de récurrence, puis on regroupe 3^(n+1) + 2×3^(n+1) = 3×3^(n+1) = 3^(n+2). Et le nombre de termes est n+1, pas n."
   }
  ],
  "munitions": [
   {
    "m": "eco",
    "ch": "T1 · C2",
-   "k": "Industrie du ski chinoise, déc. 2026",
-   "r": "En dix ans, la Chine est devenue exportatrice de canons à neige, télésièges et skis à prix cassés : l'ouverture met l'industrie européenne sous pression.",
-   "d": "2026-12-27",
-   "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
+   "k": "Paracétamol made in France, décembre 2026",
+   "r": "UPSA et Opella s'engagent à acheter 5 ans du principe actif fabriqué en France : 80 % du paracétamol vendu en 2028, réponse à la désindustrialisation.",
+   "d": "2026-12-28",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/sante/medicament/info-franceinfo-d-ici-a-2028-80-du-paracetamol-vendu-en-france-contiendra-un-principe-actif-francais_8346338.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
   },
   {
    "m": "droit",
-   "ch": "T1 · C3",
-   "k": "Déblocage du PER, fin 2026",
-   "r": "Un nouveau cas de déblocage du PER, voté en juin, n'entre en vigueur que fin décembre 2026 : la loi ne dispose que pour l'avenir (art. 2 C. civ.).",
-   "d": "2026-12-27",
+   "ch": "T1 · C2",
+   "k": "Conseil d'État, 28 décembre 2026",
+   "r": "Le 28/12/2026, le Conseil d'État rejette les recours de l'UNSA contre des décrets de 2025 renforçant les préfets : exemple de contrôle de légalité.",
+   "d": "2026-12-28",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html",
    "auto": true
   },
   {
    "m": "mgmt",
    "ch": "C7",
-   "k": "Korean Air absorbe Asiana",
-   "r": "Depuis le 17 décembre 2026, Korean Air a absorbé Asiana et entre dans le top 20 mondial hors low cost : croissance externe par absorption.",
-   "d": "2026-12-27",
-   "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
+   "k": "Toyota et Nissan, décembre 2026",
+   "r": "Fin 2026, Toyota et Nissan étudient un partenariat industriel face à la concurrence chinoise : exemple de croissance conjointe.",
+   "d": "2026-12-28",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/face-a-la-concurrence-chinoise-toyota-et-nissan-envisagent-un-rapprochement-selon-la-presse-japonaise_8318040.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
   }
  ],
  "munitions_langues": [
   {
    "langue": "en",
-   "theme": "Work & jobs",
-   "r": "Top US litigation boutiques pay associates $320,000 bonuses, with senior salaries rising up to $455,000 in 2027.",
-   "d": "2026-12-27",
+   "theme": "Business & corporate governance",
+   "r": "In December 2026, Ericsson's boss Per Narvinger urged European telecoms groups to merge to compete with larger rivals such as Starlink.",
+   "d": "2026-12-28",
    "src": "Financial Times",
-   "lien": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1"
+   "lien": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a"
   },
   {
    "langue": "es",
-   "theme": "Economía y crisis",
-   "r": "Según el exministro Mauricio Cárdenas, Colombia tendrá que negociar un préstamo con el FMI en 2027.",
-   "d": "2026-12-27",
+   "theme": "Banca y finanzas",
+   "r": "Trump calificó a la Fed de “enemigo más grande y peligroso” y exigió bajar los tipos, pese a una inflación superior al 2 %.",
+   "d": "2026-12-28",
    "src": "El País América",
-   "lien": "https://elpais.com/america-colombia/2026-12-27/mauricio-cardenas-colombia-tiene-que-negociar-un-prestamo-con-el-fmi.html"
+   "lien": "https://elpais.com/us/2026-12-28/las-actas-de-la-fed-las-ultimas-pistas-del-banco-de-cara-a-un-2027-bajo-la-persistente-presion-de-trump.html"
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "id": "a59",
-   "question": "Les fabricants chinois d'équipements de ski produisent en très grandes quantités et vendent à des prix qui défient toute concurrence. Quelle notion du cours explique qu'un gros volume de production permette de baisser les prix ?",
+   "id": "a88",
+   "question": "Le gouvernement a obtenu que UPSA et Opella achètent pendant cinq ans du principe actif de paracétamol produit en France. Quelle notion du cours décrit le mieux cette situation ?",
    "choix": [
-    "Les lois d'Engel",
-    "Le coût d'opportunité",
-    "La maladie des coûts",
-    "Les économies d'échelle"
+    "La main invisible d'A. Smith",
+    "Un capitalisme mixte où l'État oriente le marché",
+    "La maladie des coûts de Baumol",
+    "La neutralité de la monnaie"
    ],
-   "bonne": 3,
-   "explication": "Quand on produit plus, les coûts fixes sont répartis sur plus d'unités et le coût unitaire baisse : ce sont les économies d'échelle. La maladie des coûts (Baumol) concerne les services à faibles gains de productivité.",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html"
+   "bonne": 1,
+   "explication": "L'État ne produit pas lui-même mais intervient pour orienter les choix d'entreprises privées : c'est le capitalisme mixte à la française. La main invisible suppose au contraire que le marché s'autorégule sans intervention.",
+   "lien": "https://www.franceinfo.fr/sante/medicament/info-franceinfo-d-ici-a-2028-80-du-paracetamol-vendu-en-france-contiendra-un-principe-actif-francais_8346338.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "droit",
-   "id": "a49",
-   "question": "Un nouveau motif de déblocage du PER, voté en juin, n'entre en vigueur que fin décembre. Quel principe de l'article 2 du Code civil s'applique à cette loi nouvelle ?",
+   "id": "a37",
+   "question": "Le Conseil d'État a été saisi d'une demande d'annulation de décrets étendant les compétences des préfets. Comment s'appelle ce recours ?",
    "choix": [
-    "La loi ne dispose que pour l'avenir, elle n'a point d'effet rétroactif",
-    "Les traités ont une autorité supérieure à celle des lois",
-    "Les lois spéciales dérogent aux lois générales",
-    "La loi pénale plus douce s'applique immédiatement"
+    "La question prioritaire de constitutionnalité",
+    "Le pourvoi en cassation",
+    "Le recours pour excès de pouvoir",
+    "L'appel"
    ],
-   "bonne": 0,
-   "explication": "L'article 2 du Code civil pose la non-rétroactivité : la loi nouvelle vaut pour l'avenir, à partir de son entrée en vigueur. Les autres choix sont d'autres règles (specialia generalibus, art. 112-1 C. pén., art. 55 Constitution).",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html"
+   "bonne": 2,
+   "explication": "Le recours pour excès de pouvoir permet de demander au juge administratif l'annulation d'un acte administratif illégal, comme un décret. La QPC vise une loi, pas un décret.",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html"
   },
   {
    "matiere": "mgmt",
-   "id": "a44",
-   "question": "Korean Air a absorbé sa compatriote Asiana. De quelle modalité de croissance s'agit-il ?",
+   "id": "a87",
+   "question": "Toyota et Nissan envisagent un partenariat industriel tout en restant deux groupes indépendants. De quelle modalité de croissance s'agit-il ?",
    "choix": [
-    "Une croissance interne",
-    "Une croissance conjointe",
-    "Une croissance externe",
-    "Un recentrage"
+    "La croissance interne",
+    "La croissance externe par fusion",
+    "La diversification conglomérale",
+    "La croissance conjointe"
    ],
-   "bonne": 2,
-   "explication": "Absorber une entreprise existante, c'est grandir par croissance externe. La croissance interne consiste à développer ses propres capacités, la croissance conjointe à s'allier sans fusionner.",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html"
+   "bonne": 3,
+   "explication": "La croissance conjointe repose sur une coopération entre entreprises qui gardent leur indépendance juridique. Une fusion (croissance externe) ferait disparaître au moins une des deux entités.",
+   "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/face-a-la-concurrence-chinoise-toyota-et-nissan-envisagent-un-rapprochement-selon-la-presse-japonaise_8318040.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ]
 }

@@ -624,3 +624,13 @@ main { padding-inline:var(--gutter); max-width:720px }
 .tdb-stats b { display: block; font: 700 24px/1.1 var(--serif); letter-spacing: -.03em; } .tdb-stats span { font-size: 12px; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { .tdb-bar i { transition: none; } }
 .dispo button { white-space: nowrap; }
+
+/* Mes articles dans l'ordre (droit) */
+.ch-card.art-card { width: 100%; text-align: left; border-top: 0; border-right: 0; border-bottom: 0; font: inherit; cursor: pointer; }
+.arts .art { cursor: default; }
+.arts .art-off { cursor: pointer; }
+.arts .art .k { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
+.arts .art-cache { color: var(--muted); font-style: italic; }
+.arts .art-ind { font-size: 14px; color: var(--muted); margin: 4px 0 0; }
+.arts .art-off .art-ind { font-size: 16px; color: var(--ink); font-style: normal; }
+.arts .art-tip { font-size: 13.5px; color: var(--muted); margin: -4px 0 10px; }

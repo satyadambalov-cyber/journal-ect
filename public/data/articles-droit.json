@@ -1,0 +1,657 @@
+{
+ "maj": "2026-12-29",
+ "groupes": [
+  {
+   "id": "const",
+   "h": "Constitution de 1958",
+   "tip": "Astuce : 34-37-38 = qui fait la règle (loi, règlement, ordonnance). 52-54-55 = les traités, dans l'ordre de leur vie (signé, contrôlé, appliqué). 61 / 61-1 = contrôle de la loi avant / après."
+  },
+  {
+   "id": "ddhc",
+   "h": "DDHC de 1789",
+   "tip": ""
+  },
+  {
+   "id": "cesdh",
+   "h": "CESDH",
+   "tip": ""
+  },
+  {
+   "id": "tfue",
+   "h": "TFUE",
+   "tip": "Astuce : 101 = L. 420-1 (ententes), 102 = L. 420-2 (abus). Même ordre en droit UE et en droit français."
+  },
+  {
+   "id": "civ",
+   "h": "Code civil",
+   "tip": "Astuce : toute la preuve tient entre 1353 et 1369. 1353 qui prouve, 1354 présomptions, 1358 preuve libre, 1359 écrit au-delà de 1 500 €, 1360-1362 les portes de sortie, 1363 pas de titre à soi-même, 1365-1367 l'écrit et la signature, 1369 l'acte authentique."
+  },
+  {
+   "id": "com",
+   "h": "Code de commerce",
+   "tip": "Astuce : L. 110 = l'acte de commerce (1 liste, 3 preuve libre, 4 prescription 5 ans). L. 121 = qui est commerçant. L. 123 = ses obligations. L. 420-1 à 420-4 = entente, abus, nullité, exemption."
+  },
+  {
+   "id": "trav",
+   "h": "Code du travail",
+   "tip": ""
+  },
+  {
+   "id": "pen",
+   "h": "Code pénal",
+   "tip": ""
+  },
+  {
+   "id": "cpc",
+   "h": "Code de procédure civile",
+   "tip": ""
+  },
+  {
+   "id": "date",
+   "h": "Les dates (lois, arrêts, décisions)",
+   "tip": "Dans l'ordre chronologique."
+  }
+ ],
+ "items": [
+  {
+   "g": "const",
+   "n": "21",
+   "ref": "Art. 21 Const.",
+   "maj": "Selon l'article 21 de la Constitution, le Premier ministre exerce le pouvoir réglementaire.",
+   "ind": "Qui, au sommet de l'exécutif, peut signer un décret d'application tout seul ?",
+   "ch": "T1 C2"
+  },
+  {
+   "g": "const",
+   "n": "34",
+   "ref": "Art. 34 Const.",
+   "maj": "Selon l'article 34 de la Constitution, la loi fixe les règles dans les matières qu'il énumère, notamment le droit du travail, les obligations civiles et commerciales et les impôts.",
+   "ind": "Une règle sur le Code du travail : c'est au Parlement de la voter, pas au gouvernement. Où c'est écrit ?",
+   "ch": "T1 C2"
+  },
+  {
+   "g": "const",
+   "n": "37",
+   "ref": "Art. 37 Const.",
+   "maj": "Selon l'article 37 de la Constitution, les matières autres que celles du domaine de la loi ont un caractère réglementaire.",
+   "ind": "Une matière qui n'est dans aucune liste : qui s'en occupe par défaut ?",
+   "ch": "T1 C2"
+  },
+  {
+   "g": "const",
+   "n": "38",
+   "ref": "Art. 38 Const.",
+   "maj": "Selon l'article 38 de la Constitution, le Gouvernement habilité par le Parlement peut prendre des ordonnances, qui ont valeur législative une fois ratifiées.",
+   "ind": "Le gouvernement veut aller vite et légiférer à la place du Parlement, avec son accord.",
+   "ch": "T1 C2"
+  },
+  {
+   "g": "const",
+   "n": "52",
+   "ref": "Art. 52 Const.",
+   "maj": "Selon l'article 52 de la Constitution, le Président de la République négocie et ratifie les traités.",
+   "ind": "Qui a la main pour signer un accord avec un autre pays ?",
+   "ch": "T1 C2"
+  },
+  {
+   "g": "const",
+   "n": "54",
+   "ref": "Art. 54 Const.",
+   "maj": "Selon l'article 54 de la Constitution, un engagement international contraire à la Constitution ne peut être ratifié qu'après révision de celle-ci.",
+   "ind": "Un accord international pose problème avec notre texte suprême : on fait quoi avant de s'engager ?",
+   "ch": "T1 C2"
+  },
+  {
+   "g": "const",
+   "n": "55",
+   "ref": "Art. 55 Const.",
+   "maj": "Selon l'article 55 de la Constitution, les traités régulièrement ratifiés ont, dès leur publication, une autorité supérieure à celle des lois, sous réserve de réciprocité.",
+   "ind": "Une loi française votée hier contredit un accord européen : laquelle gagne ?",
+   "ch": "T1 C2"
+  },
+  {
+   "g": "const",
+   "n": "61",
+   "ref": "Art. 61 Const.",
+   "maj": "Selon l'article 61 de la Constitution, le Conseil constitutionnel peut contrôler la conformité d'une loi à la Constitution avant sa promulgation.",
+   "ind": "Les députés de l'opposition veulent bloquer une loi juste votée, avant qu'elle entre en vigueur.",
+   "ch": "T1 C2"
+  },
+  {
+   "g": "const",
+   "n": "61-1",
+   "ref": "Art. 61-1 Const.",
+   "maj": "Selon l'article 61-1 de la Constitution, à l'occasion d'un procès, un justiciable peut soutenir qu'une loi en vigueur porte atteinte aux droits et libertés que la Constitution garantit (QPC).",
+   "ind": "En plein procès, ton avocat dit : « cette loi viole mes libertés ».",
+   "ch": "T1 C2"
+  },
+  {
+   "g": "ddhc",
+   "n": "4",
+   "ref": "Art. 4 DDHC",
+   "maj": "Selon l'article 4 de la DDHC, la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui, ses bornes ne pouvant être fixées que par la loi.",
+   "ind": "Ta liberté s'arrête où commence celle des autres. Texte de la Révolution.",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "cesdh",
+   "n": "8",
+   "ref": "Art. 8 CESDH",
+   "maj": "Selon l'article 8 de la CESDH, toute personne a droit au respect de sa vie privée, y compris sur son lieu de travail.",
+   "ind": "Un salarié filmé en permanence saisit la Cour de Strasbourg.",
+   "ch": "T1 C1"
+  },
+  {
+   "g": "cesdh",
+   "n": "35",
+   "ref": "Art. 35 CESDH",
+   "maj": "Selon l'article 35 de la CESDH, la Cour ne peut être saisie qu'après épuisement des voies de recours internes, dans les 4 mois de la décision définitive.",
+   "ind": "Avant de filer à Strasbourg, il faut avoir tout tenté en France, et pas traîner.",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "tfue",
+   "n": "26 et 49",
+   "ref": "Art. 26 et 49 TFUE",
+   "maj": "Selon les articles 26 et 49 du TFUE, le marché intérieur garantit la libre circulation et la liberté d'établissement dans toute l'UE.",
+   "ind": "Un boulanger français veut ouvrir une boutique à Madrid, rien ne doit l'en empêcher.",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "tfue",
+   "n": "101",
+   "ref": "Art. 101 TFUE",
+   "maj": "Selon l'article 101 du TFUE, sont interdits les accords entre entreprises qui ont pour objet ou pour effet de fausser la concurrence.",
+   "ind": "Trois géants européens se mettent d'accord en secret sur leurs prix (version UE).",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "tfue",
+   "n": "102",
+   "ref": "Art. 102 TFUE",
+   "maj": "Selon l'article 102 du TFUE, est interdit l'abus de position dominante d'une ou plusieurs entreprises.",
+   "ind": "Le leader européen écrase ses rivaux en profitant de sa taille (version UE).",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "tfue",
+   "n": "288",
+   "ref": "Art. 288 TFUE",
+   "maj": "Selon l'article 288 du TFUE, le règlement est directement applicable, alors que la directive impose un résultat que l'État doit transposer.",
+   "ind": "Un texte de Bruxelles s'applique tel quel ; un autre doit d'abord passer par une loi française.",
+   "ch": "T1 C2"
+  },
+  {
+   "g": "civ",
+   "n": "2",
+   "ref": "Art. 2 C. civ.",
+   "maj": "Selon l'article 2 du Code civil, « la loi ne dispose que pour l'avenir ; elle n'a point d'effet rétroactif ».",
+   "ind": "Une loi sort aujourd'hui : s'applique-t-elle à ce qui s'est passé l'an dernier ?",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "civ",
+   "n": "9",
+   "ref": "Art. 9 C. civ.",
+   "maj": "Selon l'article 9 du Code civil, « chacun a droit au respect de sa vie privée ».",
+   "ind": "Un magazine publie des photos de toi en vacances sans ton accord.",
+   "ch": "T1 C1 · T2 C1"
+  },
+  {
+   "g": "civ",
+   "n": "544",
+   "ref": "Art. 544 C. civ.",
+   "maj": "Selon l'article 544 du Code civil, la propriété est le droit de jouir et disposer des choses de la manière la plus absolue (usus, fructus, abusus).",
+   "ind": "C'est ta voiture : tu l'utilises, tu la loues, tu peux même la détruire.",
+   "ch": "T1 C1"
+  },
+  {
+   "g": "civ",
+   "n": "1240",
+   "ref": "Art. 1240 C. civ.",
+   "maj": "Selon l'article 1240 du Code civil, tout fait fautif qui cause un dommage à autrui oblige son auteur à le réparer.",
+   "ind": "Un concurrent copie ton emballage et te fait perdre des clients.",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "civ",
+   "n": "1353",
+   "ref": "Art. 1353 C. civ.",
+   "maj": "Selon l'article 1353 du Code civil, celui qui réclame l'exécution d'une obligation doit la prouver, et celui qui se prétend libéré doit prouver le paiement.",
+   "ind": "Ton client dit qu'il t'a déjà payé. Qui doit le montrer ?",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "civ",
+   "n": "1354",
+   "ref": "Art. 1354 C. civ.",
+   "maj": "Selon l'article 1354 du Code civil, la présomption légale peut être simple, mixte ou irréfragable.",
+   "ind": "Le juge part d'un fait connu pour en déduire un autre, parfois sans retour possible.",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "civ",
+   "n": "1356",
+   "ref": "Art. 1356 C. civ.",
+   "maj": "Selon l'article 1356 du Code civil, les parties peuvent aménager la charge de la preuve par contrat.",
+   "ind": "Dans le contrat, les parties ont prévu elles-mêmes qui devra apporter la preuve.",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "civ",
+   "n": "1358",
+   "ref": "Art. 1358 C. civ.",
+   "maj": "Selon l'article 1358 du Code civil, hors les cas où la loi en dispose autrement, la preuve peut être apportée par tout moyen.",
+   "ind": "Le principe de base : pour prouver un fait, tous les moyens sont bons.",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "civ",
+   "n": "1359",
+   "ref": "Art. 1359 C. civ.",
+   "maj": "Selon l'article 1359 du Code civil, l'acte juridique portant sur plus de 1 500 € doit être prouvé par écrit.",
+   "ind": "Tu as prêté 3 000 € à un pote sans rien signer.",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "civ",
+   "n": "1360",
+   "ref": "Art. 1360 C. civ.",
+   "maj": "Selon l'article 1360 du Code civil, l'écrit n'est pas exigé en cas d'impossibilité matérielle ou morale, d'usage, ou de perte par force majeure.",
+   "ind": "Tu as prêté de l'argent à ta mère, tu n'allais pas lui faire signer un papier.",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "civ",
+   "n": "1361",
+   "ref": "Art. 1361 C. civ.",
+   "maj": "Selon l'article 1361 du Code civil, l'écrit peut être suppléé par l'aveu judiciaire, le serment décisoire ou un commencement de preuve par écrit corroboré.",
+   "ind": "Pas d'écrit, mais l'adversaire avoue devant le juge.",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "civ",
+   "n": "1362",
+   "ref": "Art. 1362 C. civ.",
+   "maj": "Selon l'article 1362 du Code civil, le commencement de preuve par écrit est un écrit de l'adversaire qui rend vraisemblable ce qui est allégué.",
+   "ind": "Un SMS de l'adversaire rend ton histoire crédible, sans tout prouver.",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "civ",
+   "n": "1363",
+   "ref": "Art. 1363 C. civ.",
+   "maj": "Selon l'article 1363 du Code civil, « nul ne peut se constituer de titre à soi-même ».",
+   "ind": "Tu as rédigé toi-même un reçu pour prouver qu'on te doit de l'argent.",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "civ",
+   "n": "1365",
+   "ref": "Art. 1365 C. civ.",
+   "maj": "Selon l'article 1365 du Code civil, l'écrit vaut quel que soit son support.",
+   "ind": "Papier, PDF, mail : peu importe le support.",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "civ",
+   "n": "1367",
+   "ref": "Art. 1367 C. civ.",
+   "maj": "Selon l'article 1367 du Code civil, la signature, même électronique, est nécessaire à la perfection de l'acte sous signature privée.",
+   "ind": "Un contrat imprimé mais jamais signé.",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "civ",
+   "n": "1369",
+   "ref": "Art. 1369 C. civ.",
+   "maj": "Selon l'article 1369 du Code civil, l'acte authentique est celui reçu par un officier public compétent, avec les solennités requises.",
+   "ind": "L'acte passé chez le notaire.",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "civ",
+   "n": "1832",
+   "ref": "Art. 1832 C. civ.",
+   "maj": "Selon l'article 1832 du Code civil, la société est instituée par une ou plusieurs personnes qui affectent des apports à une entreprise commune pour partager les bénéfices et contribuer aux pertes.",
+   "ind": "Trois potes mettent de l'argent en commun pour monter un projet et se partager les gains.",
+   "ch": "T2 C2"
+  },
+  {
+   "g": "civ",
+   "n": "1842",
+   "ref": "Art. 1842 C. civ.",
+   "maj": "Selon l'article 1842 du Code civil, la société jouit de la personnalité morale à compter de son immatriculation.",
+   "ind": "La société existe enfin comme une personne à part entière. À partir de quand ?",
+   "ch": "T1 C1"
+  },
+  {
+   "g": "civ",
+   "n": "2274",
+   "ref": "Art. 2274 C. civ.",
+   "maj": "Selon l'article 2274 du Code civil, la bonne foi est toujours présumée.",
+   "ind": "On te soupçonne d'avoir agi en sachant que c'était louche. Qui doit le prouver ?",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "com",
+   "n": "L. 110-1",
+   "ref": "Art. L. 110-1 C. com.",
+   "maj": "Selon l'article L. 110-1 du Code de commerce, sont actes de commerce par nature notamment l'achat de biens pour les revendre ; d'autres le sont par la forme ou par accessoire.",
+   "ind": "Acheter des baskets pour les revendre : quelle nature a cet acte ?",
+   "ch": "T2 C2"
+  },
+  {
+   "g": "com",
+   "n": "L. 110-3",
+   "ref": "Art. L. 110-3 C. com.",
+   "maj": "Selon l'article L. 110-3 du Code de commerce, à l'égard des commerçants, les actes de commerce peuvent se prouver par tous moyens.",
+   "ind": "Deux grossistes se disputent un contrat de 20 000 € conclu par mail.",
+   "ch": "T1 C3 · T2 C2"
+  },
+  {
+   "g": "com",
+   "n": "L. 110-4",
+   "ref": "Art. L. 110-4 C. com.",
+   "maj": "Selon l'article L. 110-4 du Code de commerce, les obligations nées entre commerçants se prescrivent par 5 ans.",
+   "ind": "Un fournisseur réclame une facture d'il y a six ans à un autre commerçant.",
+   "ch": "T2 C2"
+  },
+  {
+   "g": "com",
+   "n": "L. 121-1",
+   "ref": "Art. L. 121-1 C. com.",
+   "maj": "Selon l'article L. 121-1 du Code de commerce, sont commerçants ceux qui exercent des actes de commerce et en font leur profession habituelle ; la jurisprudence exige aussi l'indépendance.",
+   "ind": "Il achète et revend des sneakers tous les week-ends. Statut ?",
+   "ch": "T2 C2"
+  },
+  {
+   "g": "com",
+   "n": "L. 121-2",
+   "ref": "Art. L. 121-2 C. com.",
+   "maj": "Selon l'article L. 121-2 du Code de commerce, le mineur émancipé peut être commerçant sur autorisation du juge des tutelles.",
+   "ind": "Un ado de 17 ans veut ouvrir sa boutique.",
+   "ch": "T2 C2"
+  },
+  {
+   "g": "com",
+   "n": "L. 123-1",
+   "ref": "Art. L. 123-1 C. com.",
+   "maj": "Selon l'article L. 123-1 du Code de commerce, le commerçant doit s'immatriculer au registre du commerce et des sociétés.",
+   "ind": "Il vend depuis un an mais ne s'est jamais inscrit nulle part.",
+   "ch": "T2 C2"
+  },
+  {
+   "g": "com",
+   "n": "L. 123-12",
+   "ref": "Art. L. 123-12 C. com.",
+   "maj": "Selon l'article L. 123-12 du Code de commerce, le commerçant doit tenir une comptabilité et établir des comptes annuels.",
+   "ind": "Le commerçant doit tenir ses comptes.",
+   "ch": "T2 C2"
+  },
+  {
+   "g": "com",
+   "n": "L. 123-22",
+   "ref": "Art. L. 123-22 C. com.",
+   "maj": "Selon l'article L. 123-22 du Code de commerce, les documents comptables sont tenus en français, en euros, et conservés 10 ans.",
+   "ind": "Combien de temps garder ses factures, et en quelle langue ?",
+   "ch": "T2 C2"
+  },
+  {
+   "g": "com",
+   "n": "L. 145-1",
+   "ref": "Art. L. 145-1 C. com.",
+   "maj": "Selon les articles L. 145-1 et suivants du Code de commerce, le bail commercial dure au moins 9 ans et le refus de renouvellement oblige le bailleur à verser une indemnité d'éviction.",
+   "ind": "Le propriétaire veut virer le commerçant de son local au bout de 9 ans.",
+   "ch": "T2 C2"
+  },
+  {
+   "g": "com",
+   "n": "L. 210-1",
+   "ref": "Art. L. 210-1 C. com.",
+   "maj": "Selon l'article L. 210-1 du Code de commerce, les SNC, SCS, SARL et sociétés par actions sont commerciales par leur forme, quel que soit leur objet.",
+   "ind": "Une SARL qui fait de l'agriculture est-elle commerciale ?",
+   "ch": "T2 C2"
+  },
+  {
+   "g": "com",
+   "n": "L. 410-2",
+   "ref": "Art. L. 410-2 C. com.",
+   "maj": "Selon l'article L. 410-2 du Code de commerce, les prix sont librement déterminés par le jeu de la concurrence.",
+   "ind": "Un commerçant fixe le prix de son café comme il veut.",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "com",
+   "n": "L. 420-1",
+   "ref": "Art. L. 420-1 C. com.",
+   "maj": "Selon l'article L. 420-1 du Code de commerce, sont prohibées les ententes qui ont pour objet ou pour effet de fausser le jeu de la concurrence.",
+   "ind": "Trois boulangeries d'une même ville augmentent leurs prix le même jour.",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "com",
+   "n": "L. 420-2",
+   "ref": "Art. L. 420-2 C. com.",
+   "maj": "Selon l'article L. 420-2 du Code de commerce, est prohibée l'exploitation abusive d'une position dominante.",
+   "ind": "Le seul salon du secteur refuse un stand à un concurrent de sa filiale.",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "com",
+   "n": "L. 420-3",
+   "ref": "Art. L. 420-3 C. com.",
+   "maj": "Selon l'article L. 420-3 du Code de commerce, est nul tout engagement ou clause se rapportant à une pratique anticoncurrentielle.",
+   "ind": "La clause anti-concurrence du contrat tombe : quelle sanction civile ?",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "com",
+   "n": "L. 420-4",
+   "ref": "Art. L. 420-4 C. com.",
+   "maj": "Selon l'article L. 420-4 du Code de commerce, une entente est exemptée si elle assure un progrès économique, réserve aux utilisateurs une part équitable du profit et n'élimine pas la concurrence.",
+   "ind": "« Notre accord fait baisser les prix et crée des emplois ! » Peut-on y échapper ?",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "com",
+   "n": "L. 442-4",
+   "ref": "Art. L. 442-4 C. com.",
+   "maj": "Selon l'article L. 442-4 du Code de commerce, les pratiques restrictives de concurrence sont punies d'une amende civile pouvant atteindre 5 M€ ou 5 % du chiffre d'affaires en France.",
+   "ind": "Un distributeur impose des conditions abusives à ses fournisseurs : combien ça coûte ?",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "com",
+   "n": "L. 464-2, IV",
+   "ref": "Art. L. 464-2, IV C. com.",
+   "maj": "Selon l'article L. 464-2, IV du Code de commerce, l'entreprise qui dénonce en premier une entente peut être exonérée de sanction (clémence).",
+   "ind": "Le premier à balancer l'entente échappe à l'amende.",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "com",
+   "n": "L. 526-22",
+   "ref": "Art. L. 526-22 C. com.",
+   "maj": "Selon l'article L. 526-22 du Code de commerce, issu de la loi du 14 février 2022, seul le patrimoine professionnel de l'entrepreneur individuel répond de ses dettes professionnelles.",
+   "ind": "L'article du Code de commerce né de la réforme de l'entrepreneur individuel.",
+   "ch": "hors cours"
+  },
+  {
+   "g": "com",
+   "n": "L. 721-3",
+   "ref": "Art. L. 721-3 C. com.",
+   "maj": "Selon l'article L. 721-3 du Code de commerce, le tribunal de commerce connaît des litiges entre commerçants.",
+   "ind": "Quel tribunal juge une dispute entre deux commerçants ?",
+   "ch": "T2 C2"
+  },
+  {
+   "g": "trav",
+   "n": "L. 1121-1",
+   "ref": "Art. L. 1121-1 C. trav.",
+   "maj": "Selon l'article L. 1121-1 du Code du travail, nul ne peut restreindre les droits et libertés des salariés si ce n'est pas justifié par la nature de la tâche et proportionné au but recherché.",
+   "ind": "L'employeur pose un GPS sur la voiture de service, actif même le week-end.",
+   "ch": "hors cours"
+  },
+  {
+   "g": "pen",
+   "n": "112-1",
+   "ref": "Art. 112-1 C. pén.",
+   "maj": "Selon l'article 112-1 du Code pénal, la loi pénale plus douce s'applique aux infractions commises avant son entrée en vigueur et pas encore définitivement jugées.",
+   "ind": "La peine baisse pendant ton procès : tu en profites ?",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "pen",
+   "n": "223-1-1",
+   "ref": "Art. 223-1-1 C. pén.",
+   "maj": "Selon l'article 223-1-1 du Code pénal, diffuser des informations permettant de localiser une personne pour l'exposer à un risque est puni de 3 ans et 45 000 €.",
+   "ind": "Quelqu'un poste l'adresse d'une commerçante sur les réseaux pour qu'on aille la harceler.",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "cpc",
+   "n": "9",
+   "ref": "Art. 9 CPC",
+   "maj": "Selon l'article 9 du Code de procédure civile, chaque partie doit prouver les faits nécessaires au succès de sa prétention.",
+   "ind": "En procès, chacun doit prouver ce qu'il avance.",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "cpc",
+   "n": "15-16",
+   "ref": "Art. 15-16 CPC",
+   "maj": "Selon les articles 15 et 16 du Code de procédure civile, le juge doit faire respecter le principe du contradictoire.",
+   "ind": "Un avocat sort une pièce surprise le jour de l'audience.",
+   "ch": "hors cours"
+  },
+  {
+   "g": "cpc",
+   "n": "31",
+   "ref": "Art. 31 CPC",
+   "maj": "Selon l'article 31 du Code de procédure civile, l'action est ouverte à tous ceux qui ont un intérêt légitime au succès ou au rejet d'une prétention.",
+   "ind": "Pour agir en justice, il faut y avoir un intérêt.",
+   "ch": "T1 C3"
+  },
+  {
+   "g": "cpc",
+   "n": "48",
+   "ref": "Art. 48 CPC",
+   "maj": "Selon l'article 48 du Code de procédure civile, une clause attributive de compétence n'est valable qu'entre commerçants et si elle est très apparente.",
+   "ind": "Clause dans un contrat : « en cas de litige, tribunal de Lyon ». Valable entre qui ?",
+   "ch": "T2 C2"
+  },
+  {
+   "g": "cpc",
+   "n": "538",
+   "ref": "Art. 538 CPC",
+   "maj": "Selon l'article 538 du Code de procédure civile, le délai d'appel est d'un mois à compter de la notification du jugement.",
+   "ind": "Combien de temps pour faire appel d'un jugement civil ?",
+   "ch": "hors cours"
+  },
+  {
+   "g": "date",
+   "n": "2-17 mars 1791",
+   "ref": "2-17 mars 1791",
+   "maj": "Selon le décret d'Allarde des 2 et 17 mars 1791, toute personne est libre d'exercer le commerce ou la profession de son choix.",
+   "ind": "Le texte révolutionnaire qui ouvre tous les métiers à tous.",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "date",
+   "n": "1975",
+   "ref": "1975",
+   "maj": "Selon l'arrêt Jacques Vabre (Cass., ch. mixte, 24 mai 1975), le juge judiciaire écarte une loi contraire à un traité, même postérieure.",
+   "ind": "La Cour de cassation écarte une loi française au profit d'un traité (une histoire de café).",
+   "ch": "T1 C2"
+  },
+  {
+   "g": "date",
+   "n": "16 janv. 1982",
+   "ref": "16 janv. 1982",
+   "maj": "Selon le Conseil constitutionnel (16 janvier 1982), la liberté d'entreprendre a valeur constitutionnelle (décision Nationalisations).",
+   "ind": "Mitterrand nationalise : la liberté d'entreprendre devient constitutionnelle.",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "date",
+   "n": "1989",
+   "ref": "1989",
+   "maj": "Selon l'arrêt Nicolo (CE, 20 octobre 1989), le juge administratif écarte lui aussi une loi contraire à un traité, même postérieure.",
+   "ind": "Le Conseil d'État finit par faire pareil que la Cour de cassation sur les traités.",
+   "ch": "T1 C2"
+  },
+  {
+   "g": "date",
+   "n": "17 avr. 1991",
+   "ref": "17 avr. 1991",
+   "maj": "Selon la Cour de cassation (Cass. soc., 17 avril 1991), un fait de la vie privée ne peut justifier un licenciement, sauf trouble caractérisé dans l'entreprise.",
+   "ind": "Licencié pour un fait de sa vie perso : possible ?",
+   "ch": "hors cours"
+  },
+  {
+   "g": "date",
+   "n": "26 janv. 1999",
+   "ref": "26 janv. 1999",
+   "maj": "Selon la Cour de cassation (Cass. com., 26 janvier 1999), le parasitisme consiste à profiter sans frais des efforts d'autrui.",
+   "ind": "Un concurrent profite sans frais de tes efforts : comment ça s'appelle ?",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "date",
+   "n": "23 juil. 2008",
+   "ref": "23 juil. 2008",
+   "maj": "Selon la révision constitutionnelle du 23 juillet 2008, tout justiciable peut poser une QPC (art. 61-1).",
+   "ind": "La grosse révision qui permet aux justiciables de contester une loi.",
+   "ch": "T1 C2"
+  },
+  {
+   "g": "date",
+   "n": "6 août 2015",
+   "ref": "6 août 2015",
+   "maj": "Selon la loi Macron du 6 août 2015, la résidence principale de l'entrepreneur individuel est insaisissable de plein droit par ses créanciers professionnels.",
+   "ind": "La loi qui met la maison de l'entrepreneur à l'abri.",
+   "ch": "T2 C2"
+  },
+  {
+   "g": "date",
+   "n": "24 août 2021",
+   "ref": "24 août 2021",
+   "maj": "Selon la loi du 24 août 2021, la mise en danger d'autrui par diffusion d'informations personnelles est un délit (art. 223-1-1 C. pén.).",
+   "ind": "La loi qui crée le délit de mise en danger par diffusion d'infos perso.",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "date",
+   "n": "22 déc. 2021",
+   "ref": "22 déc. 2021",
+   "maj": "Selon la loi du 22 décembre 2021, les litiges entre artisans relèvent du tribunal de commerce depuis 2022.",
+   "ind": "Deux plombiers se disputent : quel tribunal, depuis peu ?",
+   "ch": "T2 C2"
+  },
+  {
+   "g": "date",
+   "n": "14 févr. 2022",
+   "ref": "14 févr. 2022",
+   "maj": "Selon la loi du 14 février 2022, les patrimoines personnel et professionnel de l'entrepreneur individuel sont séparés de plein droit ; aucune nouvelle EIRL ne peut être créée.",
+   "ind": "Le patrimoine perso de l'entrepreneur individuel est protégé d'office.",
+   "ch": "T1 C1 · T2 C2"
+  },
+  {
+   "g": "date",
+   "n": "19 oct. 2022",
+   "ref": "19 oct. 2022",
+   "maj": "Selon le règlement (UE) 2022/2065 (DSA), les plateformes doivent retirer les contenus illicites, sous peine d'amende jusqu'à 6 % du CA mondial.",
+   "ind": "Le texte européen qui oblige les plateformes à modérer.",
+   "ch": "T2 C1"
+  },
+  {
+   "g": "date",
+   "n": "20 nov. 2023",
+   "ref": "20 nov. 2023",
+   "maj": "Selon la loi du 20 novembre 2023, des tribunaux des activités économiques sont expérimentés depuis 2025.",
+   "ind": "Le tribunal de commerce change de nom dans certaines villes, à l'essai.",
+   "ch": "T2 C2"
+  }
+ ]
+}

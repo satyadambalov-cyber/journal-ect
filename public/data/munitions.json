@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29",
+ "maj": "2026-12-30",
  "droit": [
   {
    "ch": "T1 · C1",
@@ -225,6 +225,15 @@
    "d": "2026-12-28",
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Conseil de la simplification",
+   "r": "Dès janvier 2027, un conseil présidé par V. Louwagie évaluera l'impact des futurs textes législatifs et réglementaires (art. 34 et 37) sur les entreprises.",
+   "d": "2026-12-29",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/29/le-conseil-de-la-simplification-pour-les-entreprises-sera-instaure-en-janvier-avec-pour-mission-d-evaluer-l-impact-technique-administratif-ou-financier-des-futurs-textes-reglementaires-et-lois_6826230_3234.html",
    "auto": true
   }
  ],
@@ -458,6 +467,15 @@
    "d": "2026-12-28",
    "src": "franceinfo",
    "lien": "https://www.franceinfo.fr/sante/medicament/info-franceinfo-d-ici-a-2028-80-du-paracetamol-vendu-en-france-contiendra-un-principe-actif-francais_8346338.html#xtor=RSS-3-%5Beconomie%5D",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C3",
+   "k": "Recul du chèque, 2026",
+   "r": "L'État supprime peu à peu le chèque, dont chaque titre encaissé lui coûte 2,50 € : la monnaie scripturale se dématérialise, ses fonctions restent.",
+   "d": "2026-12-29",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/moyens-de-paiement-les-francais-utilisent-ils-encore-les-cheques_8349062.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
   }
  ],
@@ -726,6 +744,15 @@
    "src": "franceinfo",
    "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/face-a-la-concurrence-chinoise-toyota-et-nissan-envisagent-un-rapprochement-selon-la-presse-japonaise_8318040.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
+  },
+  {
+   "ch": "C7",
+   "k": "M&A mondiales 2026",
+   "r": "En 2026, les fusions-acquisitions mondiales dépassent 5 000 Md$, portées par l'IA : la croissance externe sert à acquérir vite des compétences.",
+   "d": "2026-12-29",
+   "src": "Financial Times",
+   "lien": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1",
+   "auto": true
   }
  ],
  "langues": {
@@ -891,6 +918,12 @@
     ],
     "ex": [
      {
+      "r": "In 2026, AI-driven megadeals pushed global M&A above $5tn, the second-biggest year on record for dealmaking.",
+      "d": "2026-12-29",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1"
+     },
+     {
       "r": "In December 2026, Ericsson's boss Per Narvinger urged European telecoms groups to merge to compete with larger rivals such as Starlink.",
       "d": "2026-12-28",
       "src": "Financial Times",
@@ -901,12 +934,6 @@
       "d": "2026-11-18",
       "src": "BBC",
       "lien": "https://www.bbc.co.uk/news/articles/cm2kl50vkwkdo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "r": "Amazon and Walmart are pouring billions into faster delivery.",
-      "d": "2026-12-18",
-      "src": "BBC",
-      "lien": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
@@ -1163,6 +1190,12 @@
     ],
     "ex": [
      {
+      "r": "El nuevo Congreso de EE UU cita a Zuckerberg, Musk, Altman, Amodei y Pichai para debatir la seguridad de la IA.",
+      "d": "2026-12-29",
+      "src": "El País",
+      "lien": "https://elpais.com/us/2026-12-29/el-nuevo-congreso-de-ee-uu-cita-a-zuckerberg-musk-altman-amodei-y-pichai-para-abordar-la-seguridad-de-la-ia.html"
+     },
+     {
       "r": "En diciembre de 2026, China advirtió de un caos económico mundial por la ley estadounidense que restringe el acceso a los chips.",
       "d": "2026-12-26",
       "src": "BBC Mundo",
@@ -1173,12 +1206,6 @@
       "d": "2026-11-16",
       "src": "El País América",
       "lien": "https://elpais.com/us/2026-11-16/el-bid-calcula-que-latinoamerica-crecera-un-51-mas-en-la-decada-si-logra-subirse-a-la-ola-de-la-ia.html"
-     },
-     {
-      "r": "La caída de Microsoft muestra una economía demasiado dependiente de pocos actores.",
-      "d": "2026-11-13",
-      "src": "El País América",
-      "lien": "https://elpais.com/opinion/2026-11-13/demasiado-vulnerables.html"
      }
     ]
    }

@@ -1,290 +1,292 @@
 {
  "quiz_version": 2,
- "date": "2026-12-29",
- "genere_le": "2026-12-29T04:21:33.532Z",
+ "date": "2026-12-30",
+ "genere_le": "2026-12-30T04:21:14.443Z",
  "modele": "abonnement Claude",
  "notion_du_jour": {
-  "titre": "Recours pour excès de pouvoir (REP)",
-  "matiere": "Droit",
-  "definition": "Le recours pour excès de pouvoir, c'est l'action qui permet de demander au juge administratif d'annuler un acte administratif (décret, arrêté) jugé illégal. Il découle de la hiérarchie des normes de Kelsen : un règlement doit respecter les normes qui lui sont supérieures, notamment la loi et la Constitution. Le juge exerce alors un contrôle de légalité. Si l'acte est illégal, il est annulé et disparaît ; sinon, le recours est rejeté et l'acte continue de s'appliquer.",
-  "exemple": "Le 28 décembre 2026, le Conseil d'État a rejeté les recours d'un syndicat de fonctionnaires contre des décrets de juillet 2025 qui étendaient les compétences des préfets : ces décrets restent donc applicables."
+  "titre": "Croissance externe",
+  "matiere": "Management",
+  "definition": "La croissance externe, c'est quand une entreprise grandit en achetant ou en prenant le contrôle d'autres entreprises (fusion, absorption, prise de participation) au lieu de tout construire elle-même. Elle s'oppose à la croissance interne, où l'entreprise développe ses propres ressources (E. Penrose). Son gros avantage est la rapidité : on récupère d'un coup des ressources, des compétences, des clients et des parts de marché. Ses limites : le prix d'achat élevé, le risque d'échec de l'intégration (cultures différentes) et l'endettement.",
+  "exemple": "En 2026, la course à l'intelligence artificielle a poussé les fusions-acquisitions mondiales au-dessus de 5 000 milliards de dollars : les entreprises rachètent des compétences en IA plutôt que de les développer seules."
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a88",
-    "theme": "Finances publiques et rôle de l'État",
-    "titre": "Paracétamol : 80 % du principe actif sera produit en France d'ici 2028",
-    "resume": "Après des négociations menées sous l'autorité du gouvernement, les laboratoires UPSA et Opella se sont engagés à acheter pendant cinq ans le principe actif du paracétamol fabriqué en France. Le but est de garantir des débouchés à la production nationale. Cette production sera assurée à Roussillon, en Isère, par le fabricant français Seqens. D'ici 2028, 80 % du paracétamol vendu en France devrait contenir un principe actif français.",
-    "contexte": "Pendant des décennies, la production des principes actifs des médicaments a été délocalisée, surtout en Asie : c'est un exemple de désindustrialisation liée à l'ouverture des échanges. Ici, l'État intervient pour relocaliser une production jugée stratégique, au nom de la souveraineté sanitaire. C'est un cas concret de capitalisme mixte où l'État oriente le marché.",
+    "id": "a30",
+    "theme": "Inflation et monnaie",
+    "titre": "Le chèque, un moyen de paiement que l'État abandonne peu à peu",
+    "resume": "Les Français utilisent de moins en moins le chèque, et l'État supprime progressivement ce moyen de paiement. Selon l'article, chaque chèque encaissé coûte 2,50 euros à l'État. Le chéquier pourrait donc vivre ses dernières années, au profit d'autres instruments de paiement.",
+    "contexte": "Le chèque n'est pas de la monnaie en lui-même : c'est un instrument qui fait circuler la monnaie scripturale, c'est-à-dire les dépôts sur les comptes bancaires. Son recul illustre la dématérialisation des formes de la monnaie, un thème classique du chapitre sur les relations entre agents.",
     "notions": [
-     "Désindustrialisation",
-     "Ouverture",
-     "Libéralisme / interventionnisme",
-     "Capitalisme français : mixte"
+     "Monnaie",
+     "Formes et cryptos",
+     "Monnaie : créance et dette"
     ],
-    "copie": "Dans une QRA sur le rôle de l'État dans une économie de marché, c'est l'exemple idéal d'une intervention qui corrige le marché : l'État garantit une demande aux producteurs français. Dans une QRA sur les transformations du système productif, il illustre une tentative de réponse à la désindustrialisation.",
-    "auteur": "Capitalisme français mixte : l'État ne produit pas lui-même mais organise un engagement d'achat entre entreprises privées, ce qui montre une économie de marché encadrée par la puissance publique.",
-    "accroche": "Fin décembre 2026, les laboratoires UPSA et Opella se sont engagés, sous l'égide du gouvernement, à acheter pendant cinq ans du principe actif de paracétamol produit en France, pour qu'en 2028 80 % des boîtes vendues en contiennent.",
+    "copie": "En QRA sur la monnaie, dans la partie sur les formes de la monnaie : on passe de la monnaie fiduciaire (billets) et scripturale circulant par chèque à des paiements dématérialisés. Utile aussi pour rappeler que la monnaie scripturale est une créance sur la banque.",
+    "auteur": "Aristote : les trois fonctions de la monnaie (unité de compte, intermédiaire des échanges, réserve de valeur) restent les mêmes, seul l'instrument de paiement change.",
+    "accroche": "En décembre 2026, l'État continue de supprimer progressivement le chèque, dont chaque titre encaissé lui coûte 2,50 euros : la monnaie change de forme, pas de fonctions.",
     "vocab": [
      [
-      "Principe actif",
-      "Substance d'un médicament qui produit l'effet thérapeutique."
+      "Monnaie scripturale",
+      "Monnaie inscrite sur les comptes bancaires (dépôts à vue), qui circule par chèque, carte ou virement."
      ],
      [
-      "Débouché",
-      "Marché sur lequel une entreprise peut vendre sa production."
+      "Instrument de paiement",
+      "Moyen qui permet de faire circuler la monnaie (chèque, carte, virement) sans être lui-même de la monnaie."
      ],
      [
-      "Relocalisation",
-      "Retour sur le territoire national d'une production auparavant faite à l'étranger."
+      "Dématérialisation",
+      "Passage de supports physiques (pièces, billets, papier) à des écritures électroniques."
      ]
     ],
     "niveau": 1,
     "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/sante/medicament/info-franceinfo-d-ici-a-2028-80-du-paracetamol-vendu-en-france-contiendra-un-principe-actif-francais_8346338.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-12-28T07:10:18.000Z",
-    "titre_original": "INFO FRANCEINFO. D'ici &#xE0; 2028, 80% du parac&#xE9;tamol vendu en France contiendra un principe actif fran&#xE7;ais"
+    "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/moyens-de-paiement-les-francais-utilisent-ils-encore-les-cheques_8349062.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-29T22:09:14.000Z",
+    "titre_original": "Moyens de paiement : les Fran&#xE7;ais utilisent-ils encore les ch&#xE8;ques ?"
    }
   ],
   "droit": [
    {
-    "id": "a37",
+    "id": "a92",
     "theme": "Sources et institutions du droit",
-    "titre": "Pouvoirs des préfets renforcés : le Conseil d'État valide les décrets",
-    "resume": "Le lundi 28 décembre 2026, le Conseil d'État a rejeté les recours déposés par l'UNSA-Fonction publique. Le syndicat contestait des décrets de juillet 2025 qui étendaient les compétences des préfets. Ces décrets restent donc en vigueur.",
-    "contexte": "Un décret est un acte réglementaire pris par le gouvernement : il est placé sous la loi dans la hiérarchie des normes. Quand on le juge illégal, on peut en demander l'annulation par un recours pour excès de pouvoir devant le juge administratif. Cette affaire montre concrètement le contrôle de légalité exercé par la plus haute juridiction administrative.",
+    "titre": "Un conseil de la simplification pour évaluer l'impact des futurs textes sur les entreprises",
+    "resume": "Un conseil de la simplification pour les entreprises sera instauré en janvier. Sa mission : évaluer l'impact « technique, administratif ou financier » des futurs textes législatifs et réglementaires. Il sera présidé par l'ancienne ministre du commerce Véronique Louwagie et comptera parmi ses membres le président du Medef, Patrick Martin.",
+    "contexte": "Les entreprises subissent une inflation de normes, lois comme règlements, qui pèse sur leur activité. Ce conseil vise à mieux mesurer ce coût avant l'adoption des textes, ce qui renvoie à la sécurité juridique et à la distinction entre loi et règlement.",
     "notions": [
      "Hiérarchie des normes",
-     "Contrôle de légalité",
-     "REP · exception d'illégalité",
-     "Loi ou règlement : qui est compétent ?"
+     "Loi ou règlement : qui est compétent ?",
+     "Sécurité juridique"
     ],
-    "copie": "En veille juridique sur les sources du droit, c'est un exemple d'actualité pour illustrer le contrôle des règlements par le juge administratif. Dans un cas pratique où une entreprise conteste un décret ou un arrêté, il montre la voie du recours pour excès de pouvoir.",
-    "auteur": "Hiérarchie des normes (Kelsen) : chaque norme doit respecter la norme supérieure, d'où le contrôle de légalité des décrets par le Conseil d'État.",
-    "accroche": "Le 28 décembre 2026, le Conseil d'État a rejeté les recours de l'UNSA-Fonction publique contre des décrets de juillet 2025 renforçant les pouvoirs des préfets, rappelant que les règlements restent soumis au contrôle du juge.",
+    "copie": "En veille juridique sur les sources du droit ou sur la liberté d'entreprendre : exemple d'un dispositif qui cherche à limiter l'excès de normes qui freine les entreprises. À placer dans une partie sur les limites que le droit impose à l'activité économique.",
+    "auteur": "Articles 34 et 37 de la Constitution : la loi fixe les règles dans les domaines énumérés par l'article 34, tout le reste relève du règlement ; le conseil examinera les deux types de textes.",
+    "accroche": "En janvier 2027, un conseil de la simplification présidé par Véronique Louwagie évaluera l'impact des futurs textes législatifs et réglementaires sur les entreprises.",
     "vocab": [
      [
-      "Décret",
-      "Acte réglementaire pris par le Président de la République ou le Premier ministre."
+      "Texte législatif",
+      "Loi votée par le Parlement, dans les domaines de l'article 34 de la Constitution."
      ],
      [
-      "Conseil d'État",
-      "Plus haute juridiction de l'ordre administratif."
+      "Texte réglementaire",
+      "Décret ou arrêté pris par le pouvoir exécutif (article 37 de la Constitution)."
      ],
      [
-      "Contrôle de légalité",
-      "Vérification par le juge qu'un règlement respecte les normes supérieures, notamment la loi."
+      "Sécurité juridique",
+      "Principe selon lequel le droit doit être clair, stable et prévisible pour ceux qui doivent l'appliquer."
      ]
     ],
-    "niveau": 2,
+    "niveau": 1,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html",
-    "date": "2026-12-28T20:03:57.000Z",
-    "titre_original": "Renforcement des pouvoirs des préfets : la réforme validée par le Conseil d’Etat"
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/29/le-conseil-de-la-simplification-pour-les-entreprises-sera-instaure-en-janvier-avec-pour-mission-d-evaluer-l-impact-technique-administratif-ou-financier-des-futurs-textes-reglementaires-et-lois_6826230_3234.html",
+    "date": "2026-12-29T09:16:43.000Z",
+    "titre_original": "Le conseil de la simplification pour les entreprises sera instauré en janvier, avec pour mission d’évaluer l’impact « technique, administratif ou financier » des futurs textes législatifs et réglementaires"
    }
   ],
   "mgmt": [
    {
-    "id": "a87",
+    "id": "a74",
     "theme": "Stratégie d'entreprise",
-    "titre": "Toyota et Nissan envisagent un rapprochement face à la Chine",
-    "resume": "Selon la presse japonaise, Toyota et Nissan étudient la possibilité d'un partenariat industriel. L'objectif serait de renforcer leur compétitivité face aux constructeurs chinois. Le projet n'est pas encore confirmé par les deux groupes, mais il intéresse déjà les investisseurs.",
-    "contexte": "Face à des concurrents chinois très agressifs, deux rivaux envisagent de coopérer plutôt que de s'affronter seuls. Un partenariat industriel entre entreprises qui restent indépendantes relève de la croissance conjointe. C'est un cas typique de modalité de croissance choisie pour répondre à une menace de l'environnement.",
+    "titre": "L'IA pousse les fusions-acquisitions mondiales au-dessus de 5 000 milliards de dollars",
+    "resume": "En 2026, le montant mondial des fusions-acquisitions a dépassé 5 000 milliards de dollars. Selon le Financial Times, c'est la deuxième plus grosse année jamais enregistrée. La course pour ajouter des capacités en intelligence artificielle explique une bonne partie de ces méga-opérations.",
+    "contexte": "Racheter une entreprise permet d'obtenir tout de suite des ressources et des compétences rares, comme l'expertise en IA, qu'il faudrait des années à construire en interne. C'est l'illustration parfaite du choix entre croissance interne et croissance externe.",
     "notions": [
-     "Croissance conjointe",
-     "Objectifs de la croissance conjointe",
-     "Limites de la croissance conjointe",
-     "Rivalité entre concurrents"
+     "Croissance externe",
+     "Avantages de la croissance externe",
+     "Compétences distinctives",
+     "Fusion / absorption"
     ],
-    "copie": "Dans une étude de cas sur les modalités de croissance (C7), il illustre la croissance conjointe : partager des coûts et des compétences sans fusionner. On peut aussi le relier au diagnostic externe (C3) : la concurrence chinoise est la menace qui justifie le choix.",
-    "auteur": "O. Williamson : la croissance conjointe est une forme hybride entre le marché et l'intégration, qui permet de coopérer tout en limitant les coûts d'une fusion, mais crée un risque de comportements opportunistes entre partenaires.",
-    "accroche": "Fin décembre 2026, Toyota et Nissan étudient, selon la presse japonaise, un partenariat industriel pour mieux résister à la concurrence chinoise, preuve que la croissance conjointe reste une arme face à l'intensification de la rivalité.",
+    "copie": "En étude de cas, quand on demande d'analyser une modalité de croissance : la croissance externe permet d'acquérir rapidement des compétences (ici en IA). Théorisation, puis application au cas, puis conclusion sur les limites (coût, intégration).",
+    "auteur": "O. Williamson : la croissance externe permet d'internaliser rapidement des ressources que l'on ne pourrait obtenir sur le marché qu'avec des coûts de transaction élevés.",
+    "accroche": "En 2026, portées par la course à l'intelligence artificielle, les fusions-acquisitions mondiales ont dépassé 5 000 milliards de dollars, deuxième meilleure année de l'histoire.",
     "vocab": [
      [
-      "Partenariat industriel",
-      "Accord par lequel des entreprises indépendantes mettent en commun une partie de leur production ou de leur R&D."
+      "Fusion-acquisition",
+      "Opération par laquelle une entreprise rachète ou s'unit à une autre (en anglais M&A)."
      ],
      [
-      "Compétitivité",
-      "Capacité d'une entreprise à gagner ou conserver des parts de marché face à ses concurrents."
+      "Méga-opération",
+      "Rachat d'un montant exceptionnellement élevé, souvent plusieurs milliards."
+     ],
+     [
+      "Intégration",
+      "Phase où l'entreprise rachetée est fondue dans l'organisation de l'acheteur, souvent la plus risquée."
      ]
     ],
-    "niveau": 1,
-    "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/face-a-la-concurrence-chinoise-toyota-et-nissan-envisagent-un-rapprochement-selon-la-presse-japonaise_8318040.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-12-28T07:17:26.000Z",
-    "titre_original": "Face &#xE0; la concurrence chinoise, Toyota et Nissan envisagent un rapprochement, selon la presse japonaise"
+    "niveau": 2,
+    "source": "Financial Times",
+    "lien": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1",
+    "date": "2026-12-29T14:00:02.000Z",
+    "titre_original": "AI-driven megadeals push global M&A above $5tn"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "to merge",
+    "mot": "dealmaking",
     "langue": "en",
-    "traduction": "fusionner",
-    "exemple": "European telecoms groups should merge to compete with larger rivals."
+    "traduction": "les fusions-acquisitions, la conclusion d'opérations",
+    "exemple": "AI helped lift dealmaking to its second-biggest year on record."
    },
    {
-    "mot": "consolidation",
+    "mot": "breach",
     "langue": "en",
-    "traduction": "concentration (d'un secteur)",
-    "exemple": "Ericsson's boss urges consolidation in the face of Starlink."
+    "traduction": "une faille, une violation (de sécurité)",
+    "exemple": "The breach adds to a wave of cyber-attacks linked to AI."
    },
    {
-    "mot": "sell-off",
+    "mot": "to testify",
     "langue": "en",
-    "traduction": "vente massive (d'actions)",
-    "exemple": "Chinese stock markets were hit by a brutal tech sell-off in 2026."
+    "traduction": "témoigner (devant une commission)",
+    "exemple": "Tech CEOs will testify before Congress on AI safety."
    },
    {
-    "mot": "short supply",
+    "mot": "listing",
     "langue": "en",
-    "traduction": "pénurie",
-    "exemple": "Councils warn of a chronic short supply of speech and language therapists."
+    "traduction": "une introduction en Bourse",
+    "exemple": "Tokyo suffered its worst year for listings in over a decade."
    },
    {
-    "mot": "los tipos de interés",
+    "mot": "la evasión impositiva",
     "langue": "es",
-    "traduction": "les taux d'intérêt",
-    "exemple": "Trump exige que la Reserva Federal reduzca los tipos de interés."
+    "traduction": "l'évasion fiscale",
+    "exemple": "El exjefe de Gabinete es investigado por presunta evasión impositiva."
    },
    {
-    "mot": "la huelga",
+    "mot": "comparecer",
     "langue": "es",
-    "traduction": "la grève",
-    "exemple": "Miles de docentes madrileños en huelga despiden el año."
+    "traduction": "comparaître, se présenter (devant une autorité)",
+    "exemple": "Los gigantes de la IA comparecerán ante los congresistas."
    },
    {
-    "mot": "estar en números rojos",
+    "mot": "la fiscalía",
     "langue": "es",
-    "traduction": "être dans le rouge, en déficit",
-    "exemple": "Continuar el proyecto pondría en números rojos al campus."
+    "traduction": "le ministère public, le parquet",
+    "exemple": "Holmes acusa a la Fiscalía de haber ocultado archivos."
    },
    {
-    "mot": "la viabilidad",
+    "mot": "suplantar",
     "langue": "es",
-    "traduction": "la viabilité",
-    "exemple": "El Servei Català d'Ocupació busca asegurar la viabilidad de la escuela."
+    "traduction": "remplacer, supplanter",
+    "exemple": "Según Wang, la tecnología terminará por suplantar a los humanos."
    }
   ],
   "trous": {
    "en": {
-    "texte": "Ericsson's chief executive, Per Narvinger, has urged European telecoms groups {1} merge. In his view, the sector is too fragmented {2} compete with larger rivals such as Starlink. Over the past decade, European operators {3} struggled to fund new networks, {4} their American competitors have grown much bigger. Consolidation could cut costs and boost investment. {5}, regulators fear that fewer players would mean higher prices for consumers. The debate {6} likely to intensify in 2027.",
+    "texte": "Global mergers and acquisitions climbed {1} $5tn in 2026, making it the second-biggest year {2} record. Companies {3} to add artificial intelligence capabilities, {4} buying start-ups is faster than building teams. {5}, critics warn that such megadeals may reduce competition. Regulators {6} watch the sector closely next year.",
     "blancs": [
      {
       "choix": [
-       "for",
-       "to",
+       "above",
+       "over of",
+       "upper"
+      ],
+      "bonne": 0,
+      "explication": "« climb above » = dépasser un seuil."
+     },
+     {
+      "choix": [
+       "in",
+       "on",
        "at"
       ],
       "bonne": 1,
-      "explication": "To urge somebody to do something : « exhorter quelqu'un à faire »."
+      "explication": "Expression figée : « on record » (jamais enregistré)."
      },
      {
       "choix": [
-       "to",
-       "for",
-       "so"
+       "rushed",
+       "have rush",
+       "rushing"
       ],
       "bonne": 0,
-      "explication": "Too + adjectif + to + verbe : « trop … pour »."
+      "explication": "Prétérit, action terminée en 2026."
      },
      {
       "choix": [
-       "has",
-       "had been",
-       "have"
-      ],
-      "bonne": 2,
-      "explication": "Present perfect avec « over the past decade », et sujet pluriel (operators) donc have."
-     },
-     {
-      "choix": [
-       "despite",
-       "whereas",
-       "because of"
+       "although",
+       "because",
+       "despite"
       ],
       "bonne": 1,
-      "explication": "Whereas = « alors que » (opposition) suivi d'une proposition ; despite est suivi d'un nom."
+      "explication": "Lien de cause : c'est plus rapide, donc ils achètent."
      },
      {
       "choix": [
-       "However",
+       "Moreover",
        "Therefore",
-       "Moreover"
-      ],
-      "bonne": 0,
-      "explication": "However = « cependant » : on oppose les avantages et la crainte des régulateurs."
-     },
-     {
-      "choix": [
-       "are",
-       "will",
-       "is"
+       "However"
       ],
       "bonne": 2,
-      "explication": "To be likely to : « devrait probablement » ; sujet singulier (the debate) donc is."
+      "explication": "Opposition avec ce qui précède : « However » = cependant."
+     },
+     {
+      "choix": [
+       "will",
+       "are going",
+       "would to"
+      ],
+      "bonne": 0,
+      "explication": "Futur simple : will + base verbale."
      }
     ]
    },
    "es": {
-    "texte": "El presidente Donald Trump ha arremetido {1} la Reserva Federal, a la que ha calificado de “enemigo más grande y peligroso” de Estados Unidos. Trump exige que el banco central {2} los tipos de interés. {3} embargo, la inflación permanece {4} encima del objetivo del 2 % anual. Si la Fed bajara los tipos demasiado pronto, los precios {5} subir aún más. Muchos economistas piden que el banco central {6} independiente del poder político.",
+    "texte": "El nuevo Congreso de EE UU {1} citado a los jefes de las grandes empresas de inteligencia artificial. Los directivos {2} ante los congresistas {3} debatir los límites de esta tecnología. {4} algunos defienden la autorregulación, otros piden nuevas normas. El debate {5} el 9 de febrero y podría cambiar las reglas {6} sector.",
     "blancs": [
      {
       "choix": [
-       "a",
-       "contra",
-       "de"
-      ],
-      "bonne": 1,
-      "explication": "Arremeter contra : « s'en prendre à »."
-     },
-     {
-      "choix": [
-       "reduce",
-       "reduzca",
-       "reducirá"
-      ],
-      "bonne": 1,
-      "explication": "Exigir que + subjonctif présent."
-     },
-     {
-      "choix": [
-       "Sin",
-       "Con",
-       "Por"
-      ],
-      "bonne": 0,
-      "explication": "Sin embargo = « cependant »."
-     },
-     {
-      "choix": [
-       "sobre",
-       "por",
-       "en"
-      ],
-      "bonne": 1,
-      "explication": "Por encima de = « au-dessus de »."
-     },
-     {
-      "choix": [
-       "podrían",
-       "pueden",
-       "podrán"
-      ],
-      "bonne": 0,
-      "explication": "Si + subjonctif imparfait (bajara) entraîne le conditionnel (podrían)."
-     },
-     {
-      "choix": [
-       "es",
+       "ha",
        "está",
-       "sea"
+       "es"
       ],
-      "bonne": 2,
-      "explication": "Pedir que + subjonctif : sea."
+      "bonne": 0,
+      "explication": "Pretérito perfecto : haber + participio (ha citado)."
+     },
+     {
+      "choix": [
+       "comparecerán",
+       "comparecen ayer",
+       "comparecido"
+      ],
+      "bonne": 0,
+      "explication": "Futur : l'audition n'a pas encore eu lieu."
+     },
+     {
+      "choix": [
+       "por",
+       "para",
+       "a fin"
+      ],
+      "bonne": 1,
+      "explication": "« para » + infinitif exprime le but."
+     },
+     {
+      "choix": [
+       "Mientras",
+       "Porque",
+       "Sin embargo"
+      ],
+      "bonne": 0,
+      "explication": "« Mientras » = tandis que, pour opposer deux positions."
+     },
+     {
+      "choix": [
+       "tendrá lugar",
+       "tiene sitio",
+       "hará lugar"
+      ],
+      "bonne": 0,
+      "explication": "« tener lugar » = avoir lieu."
+     },
+     {
+      "choix": [
+       "del",
+       "de el",
+       "al"
+      ],
+      "bonne": 0,
+      "explication": "Contraction obligatoire : de + el = del."
      }
     ]
    }
@@ -292,175 +294,173 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Faux-ami : que signifie « actually » ?",
+    "question": "Faux-ami : comment traduire « actuellement » ?",
     "choix": [
-     "Actuellement",
-     "En fait",
-     "Activement",
-     "Finalement"
+     "actually",
+     "currently",
+     "eventually",
+     "presently ago"
     ],
     "bonne": 1,
-    "explication": "Actually = « en fait, en réalité ». « Actuellement » se dit currently ou at present."
+    "explication": "« Actually » veut dire « en fait ». Actuellement = currently (ou at present)."
    },
    {
     "langue": "en",
-    "question": "Choisis la bonne préposition : « Inflation has been above target ___ 2021. »",
+    "question": "Choisis la bonne forme : « Deals ___ since January. »",
     "choix": [
+     "increase",
+     "increased",
+     "have increased",
+     "are increase"
+    ],
+    "bonne": 2,
+    "explication": "« since » + action qui dure jusqu'à maintenant = present perfect."
+   },
+   {
+    "langue": "en",
+    "question": "Quelle préposition ? « They are worried ___ AI safety. »",
+    "choix": [
+     "of",
+     "about",
      "for",
-     "during",
-     "since",
-     "from"
+     "on"
     ],
-    "bonne": 2,
-    "explication": "Since + point de départ dans le temps (2021) ; for + durée (for three years)."
-   },
-   {
-    "langue": "en",
-    "question": "Choisis la bonne forme : « Prices ___ for three months now. »",
-    "choix": [
-     "are rising",
-     "rose",
-     "rise",
-     "have been rising"
-    ],
-    "bonne": 3,
-    "explication": "Action commencée dans le passé et qui dure encore, avec « for … now » : present perfect continu."
+    "bonne": 1,
+    "explication": "On dit « worried about something »."
    },
    {
     "langue": "es",
-    "question": "Que signifie le connecteur « sin embargo » ?",
+    "question": "Faux-ami : que signifie « la carpeta » ?",
     "choix": [
-     "Par conséquent",
-     "De plus",
-     "Cependant",
-     "Sans embargo"
+     "le tapis",
+     "la carpe",
+     "le dossier, la chemise",
+     "la carte"
     ],
     "bonne": 2,
-    "explication": "Sin embargo = « cependant, pourtant ». Rien à voir avec un embargo."
+    "explication": "« La carpeta » = le dossier. Le tapis se dit « la alfombra »."
    },
    {
     "langue": "es",
-    "question": "Choisis le bon verbe : « La inflación ___ por encima del 2 %. »",
+    "question": "Choisis : « Es necesario que el Gobierno ___ medidas. »",
     "choix": [
-     "está",
+     "toma",
+     "tome",
+     "tomará",
+     "tomar"
+    ],
+    "bonne": 1,
+    "explication": "« Es necesario que » déclenche le subjonctif présent : tome."
+   },
+   {
+    "langue": "es",
+    "question": "Ser ou estar ? « Los mercados ___ preocupados por la IA. »",
+    "choix": [
+     "son",
+     "están",
      "es",
-     "hay",
-     "tiene"
+     "estan"
     ],
-    "bonne": 0,
-    "explication": "Estar pour une situation, une position : la inflación está por encima del 2 %."
-   },
-   {
-    "langue": "es",
-    "question": "Faux-ami : que signifie « el éxito » ?",
-    "choix": [
-     "La sortie",
-     "L'excès",
-     "La sortie de secours",
-     "Le succès"
-    ],
-    "bonne": 3,
-    "explication": "El éxito = « le succès ». « La sortie » se dit la salida."
+    "bonne": 1,
+    "explication": "État passager : estar. Et l'accent est obligatoire : están."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Droit (veille juridique)",
-  "sujet": "La liberté d'entreprendre face aux exigences de souveraineté économique de l'État",
-  "analyse": "La liberté d'entreprendre est la liberté de créer une entreprise et d'exercer l'activité économique de son choix ; issue du décret d'Allarde de 1791, elle a valeur constitutionnelle depuis la décision du Conseil constitutionnel de 1982. La souveraineté économique désigne la capacité de l'État à garantir la production nationale de biens stratégiques, comme les médicaments. La tension : l'État veut orienter les choix des entreprises sans porter une atteinte excessive à leur liberté.",
-  "problematique": "Dans quelle mesure l'État peut-il orienter les choix des entreprises au nom de la souveraineté économique sans porter atteinte à leur liberté d'entreprendre ?",
+  "matiere": "Économie (QRA)",
+  "sujet": "Les formes de la monnaie ont-elles changé ses fonctions ?",
+  "analyse": "La monnaie est un actif accepté par tous pour régler les échanges ; ses formes sont ses supports (pièces, billets, monnaie scripturale circulant par chèque ou carte, et aujourd'hui paiements dématérialisés). Ses fonctions, depuis Aristote, sont l'unité de compte, l'intermédiaire des échanges et la réserve de valeur. La tension : les supports changent très vite (recul du chèque), mais est-ce que le rôle de la monnaie change pour autant ?",
+  "problematique": "La dématérialisation de la monnaie transforme-t-elle son rôle dans l'économie ou seulement la manière dont elle circule ?",
   "parties": [
    {
-    "titre": "I. Une liberté d'entreprendre solidement protégée",
+    "titre": "I. Des formes qui se dématérialisent, des fonctions qui restent les mêmes",
     "sous": [
-     "A. Une liberté fondamentale à valeur constitutionnelle (décret d'Allarde 1791, CC 1982)",
-     "B. Une liberté qui permet aux entreprises de choisir leurs fournisseurs et leurs lieux de production"
+     "A. De la monnaie fiduciaire à la monnaie scripturale : la monnaie devient une créance sur la banque (recul du chèque)",
+     "B. Les trois fonctions d'Aristote restent assurées quel que soit le support"
     ]
    },
    {
-    "titre": "II. Une liberté que l'État peut encadrer pour l'intérêt général",
+    "titre": "II. Mais de nouvelles formes questionnent la confiance et le rôle de la monnaie",
     "sous": [
-     "A. Des limites possibles au nom de l'ordre public de direction et de l'intérêt général",
-     "B. Une intervention qui privilégie la négociation plutôt que la contrainte (engagements d'achat sur le paracétamol)"
+     "A. Les monnaies privées et les cryptos ne remplissent qu'imparfaitement les trois fonctions",
+     "B. Un rôle qui dépend toujours de la confiance : demande de monnaie (Keynes) et débat sur sa neutralité (Friedman contre Keynes)"
     ]
    }
   ],
   "exemples": [
-   "Décret d'Allarde (1791) et décision du Conseil constitutionnel de 1982 : la liberté d'entreprendre a valeur constitutionnelle",
-   "Ordre public de direction : règles impératives fixées par l'État pour orienter l'économie",
-   "Décembre 2026 : UPSA et Opella s'engagent, après négociation avec le gouvernement, à acheter pendant cinq ans du principe actif de paracétamol produit en France"
+   "Aristote : les trois fonctions de la monnaie",
+   "J. M. Keynes : demande de monnaie pour motifs de transaction, de précaution et de spéculation",
+   "Le chèque en recul en 2026 : chaque titre encaissé coûte 2,50 euros à l'État"
   ]
  },
  "cas_pratique": {
-  "faits": "Léa tient une boutique de fleurs à Nantes. En octobre, elle commande par téléphone à Florabio, grossiste en plantes, un lot de plantes d'intérieur pour 3 000 €. Florabio lui confirme la commande par SMS et Léa répond « OK pour moi, merci ». Les plantes sont livrées et le livreur peut en témoigner. Florabio réclame maintenant le paiement. Léa refuse : elle affirme qu'aucun contrat écrit et signé n'a été établi et que, la somme dépassant 1 500 €, Florabio ne peut rien prouver.",
-  "question": "Florabio peut-il prouver l'existence du contrat avec le SMS et le témoignage du livreur ?",
-  "qualification": "Un contrat de vente de 3 000 € (acte juridique) a été conclu entre deux commerçants, une fleuriste et un grossiste, pour les besoins de leur commerce. Le créancier ne dispose pas d'écrit signé mais d'un SMS et d'un témoignage.",
-  "probleme": "Un acte juridique d'un montant supérieur à 1 500 € conclu entre commerçants peut-il être prouvé par tout moyen ?",
-  "majeure": "Art. 1359 C. civ. : l'acte juridique portant sur une somme supérieure à 1 500 € doit en principe être prouvé par écrit.\nArt. L. 110-3 C. com. : à l'égard des commerçants, les actes de commerce peuvent se prouver par tous moyens.\nArt. 1353 C. civ. : celui qui réclame l'exécution d'une obligation doit la prouver.",
-  "conclusion": "Florabio réclame le paiement : c'est à lui de prouver le contrat. Léa et Florabio sont tous deux commerçants et la vente est un acte de commerce pour chacun d'eux. L'exigence d'un écrit de l'article 1359 est donc écartée au profit de la liberté de la preuve de l'article L. 110-3. Le SMS de confirmation, la réponse de Léa et le témoignage du livreur sont admissibles et seront appréciés par le juge. Léa devra vraisemblablement payer les 3 000 €."
+  "faits": "Depuis deux ans, Karim achète des smartphones reconditionnés à des grossistes pour les revendre sur Internet. Il réalise une vingtaine de ventes par mois, en son nom et pour son propre compte, et en tire l'essentiel de ses revenus. Il ne s'est jamais immatriculé au registre du commerce et des sociétés. Le mois dernier, il a acheté une camionnette pour livrer ses clients plus vite. Le vendeur de la camionnette, un garage, soutient que cet achat est un acte de commerce. Karim répond qu'il n'est pas commerçant puisqu'il n'est pas immatriculé, et que l'achat d'un véhicule est un acte civil.",
+  "question": "Karim a-t-il la qualité de commerçant et l'achat de la camionnette est-il un acte de commerce ?",
+  "qualification": "Une personne physique achète régulièrement des biens meubles pour les revendre, de façon indépendante et comme activité principale, sans être immatriculée ; elle achète un bien pour les besoins de cette activité.",
+  "probleme": "Une personne qui accomplit habituellement des achats pour revendre, sans immatriculation, a-t-elle la qualité de commerçant, et un acte civil accompli pour les besoins de son activité devient-il commercial ?",
+  "majeure": "Art. L. 121-1 C. com. : est commerçant celui qui accomplit des actes de commerce et en fait sa profession habituelle (à titre indépendant, en son nom).\nArt. L. 110-1 C. com. : l'achat de biens meubles pour les revendre est un acte de commerce par nature.\nThéorie de l'accessoire : un acte civil accompli par un commerçant pour les besoins de son commerce devient un acte de commerce par accessoire. Celui qui remplit les conditions sans être immatriculé est commerçant de fait.",
+  "conclusion": "Karim achète des smartphones pour les revendre : ce sont des actes de commerce par nature (art. L. 110-1). Il le fait vingt fois par mois depuis deux ans, en son nom et comme source principale de revenus : c'est sa profession habituelle (art. L. 121-1). Il est donc commerçant, même sans immatriculation : il est commerçant de fait, soumis aux obligations des commerçants sans pouvoir s'en prévaloir. L'achat de la camionnette, acte civil par nature, est fait pour les besoins de son commerce : c'est un acte de commerce par accessoire. Le garage a raison."
  },
  "maths": [
   {
-   "titre": "Ch5 : trois lancers de dé, complémentaire et événements nommés",
+   "titre": "Ch5 : codes à 4 chiffres et formule du crible",
    "niveau": 2,
-   "enonce": "On lance trois fois de suite un dé à 6 faces et on note la suite des résultats. Pour k ∈ ⟦1;3⟧, on note Sₖ l'événement « obtenir un 6 au k-ième lancer ». 1) Décrire Ω et donner card(Ω). 2) Écrire avec les Sₖ l'événement A « obtenir au moins un 6 », puis son contraire Ā à l'aide des lois de Morgan. En déduire card(A). 3) Écrire avec les Sₖ l'événement B « le premier 6 apparaît au 3e lancer » et calculer card(B).",
+   "enonce": "1) Un code de cadenas est une suite de 4 chiffres pris dans ⟦0;9⟧ (répétitions autorisées). Combien y a-t-il de codes ? Combien ne contiennent aucun 0 ? Combien contiennent au moins un 0 ?\n2) On note A l'ensemble des entiers de ⟦1;100⟧ divisibles par 2 et B ceux divisibles par 3. Calculer card(A ∪ B).",
    "etapes": [
-    "1) Formule : card(Eⁿ) = card(E)ⁿ. Ici une issue est un triplet ordonné (tirage successif) : Ω = ⟦1;6⟧³, donc card(Ω) = 6³ = 216.",
-    "2) « Au moins un 6 » = un 6 au 1er OU au 2e OU au 3e lancer : A = S₁ ∪ S₂ ∪ S₃.",
-    "Loi de Morgan : le contraire d'une réunion est l'intersection des contraires. Ā = S̄₁ ∩ S̄₂ ∩ S̄₃ = « aucun 6 sur les trois lancers ».",
-    "Ā = ⟦1;5⟧³ donc card(Ā) = 5³ = 125. Formule : card(A) = card(Ω) − card(Ā) = 216 − 125 = 91.",
-    "3) « Le premier 6 au 3e lancer » = pas de 6 au 1er, pas de 6 au 2e, un 6 au 3e : B = S̄₁ ∩ S̄₂ ∩ S₃.",
-    "Formule : card(A×B×C) = card(A)×card(B)×card(C). B = ⟦1;5⟧ × ⟦1;5⟧ × {6}, donc card(B) = 5 × 5 × 1 = 25."
+    "Formule : card ⟦p;q⟧ = q − p + 1. Application : card ⟦0;9⟧ = 9 − 0 + 1 = 10.",
+    "Formule : card(Eⁿ) = (card E)ⁿ, car un code est un élément de E⁴ (4-uplet, l'ordre compte). Application : nombre de codes = 10⁴ = 10 000.",
+    "Sans 0 : on prend E' = ⟦1;9⟧, card E' = 9 − 1 + 1 = 9, donc 9⁴ = 6 561 codes.",
+    "Propriété du complémentaire : card(Ā) = card(Ω) − card(A). Application : « au moins un 0 » est le contraire de « aucun 0 », donc 10 000 − 6 561 = 3 439 codes.",
+    "Formule du crible : card(A ∪ B) = card(A) + card(B) − card(A ∩ B). Application : card(A) = 50 (2, 4, …, 100), card(B) = 33 (3, 6, …, 99), A ∩ B = multiples de 6 : card = 16 (6, …, 96). Donc card(A ∪ B) = 50 + 33 − 16 = 67."
    ],
-   "resultat": "card(Ω) = 216 ; A = S₁ ∪ S₂ ∪ S₃, Ā = S̄₁ ∩ S̄₂ ∩ S̄₃, card(A) = 91 ; B = S̄₁ ∩ S̄₂ ∩ S₃, card(B) = 25.",
-   "piege": "Écrire Ā = S̄₁ ∪ S̄₂ ∪ S̄₃ : avec Morgan, le contraire d'une réunion devient une INTERSECTION. Et ne pas oublier S̄₁ ∩ S̄₂ dans B : « le premier 6 au 3e lancer » n'est pas juste S₃."
+   "resultat": "10 000 codes ; 6 561 sans 0 ; 3 439 avec au moins un 0 ; card(A ∪ B) = 67.",
+   "piege": "Compter « au moins un 0 » directement (en ajoutant 0 en 1re position, en 2e…) compte plusieurs fois les codes avec deux 0 : passe par le complémentaire. Et dans le crible, n'oublie pas de retirer card(A ∩ B)."
   },
   {
-   "titre": "Ch4 : récurrence sur une somme géométrique",
+   "titre": "Ch4 : suite auxiliaire géométrique et somme",
    "niveau": 3,
-   "enonce": "Montrer par récurrence que pour tout entier n ≥ 0 : 1 + 3 + 3² + … + 3ⁿ = (3^(n+1) − 1)/2, c'est-à-dire Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2. Vérifier ensuite le résultat avec la formule de la somme géométrique.",
+   "enonce": "Soit (uₙ) définie par u₀ = 5 et, pour tout n ∈ ℕ, uₙ₊₁ = 3uₙ − 4. On pose vₙ = uₙ − 2.\n1) Montrer que (vₙ) est géométrique, préciser sa raison et son premier terme.\n2) En déduire vₙ puis uₙ en fonction de n.\n3) Calculer Sₙ = v₀ + v₁ + … + vₙ.",
    "etapes": [
-    "On note P(n) : « Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2 ».",
-    "Initialisation (n = 0) : à gauche, Σ (k=0 à 0) 3^k = 3⁰ = 1. À droite, (3¹ − 1)/2 = 2/2 = 1. Donc P(0) est vraie.",
-    "Hérédité : on suppose P(n) vraie pour un n ≥ 0 fixé. Propriété : Σ (k=0 à n+1) 3^k = Σ (k=0 à n) 3^k + 3^(n+1) (on sort le dernier terme). Par hypothèse de récurrence : = (3^(n+1) − 1)/2 + 3^(n+1).",
-    "On met au même dénominateur : = (3^(n+1) − 1 + 2×3^(n+1))/2 = (3×3^(n+1) − 1)/2 = (3^(n+2) − 1)/2. C'est exactement P(n+1).",
-    "Conclusion : P(0) est vraie et P(n) ⇒ P(n+1), donc P(n) est vraie pour tout n ≥ 0.",
-    "Vérification, formule géométrique : Σ (k=p à n) Uₖ = Up × (1 − q^(n−p+1))/(1 − q). Ici Uₖ = 3^k, q = 3, p = 0, U₀ = 1 : 1 × (1 − 3^(n+1))/(1 − 3) = (1 − 3^(n+1))/(−2) = (3^(n+1) − 1)/2."
+    "Propriété : (vₙ) est géométrique si vₙ₊₁ = q × vₙ pour tout n, avec q constant. Application : vₙ₊₁ = uₙ₊₁ − 2 = 3uₙ − 4 − 2 = 3uₙ − 6 = 3(uₙ − 2) = 3vₙ.",
+    "Donc (vₙ) est géométrique de raison q = 3 et de premier terme v₀ = u₀ − 2 = 5 − 2 = 3.",
+    "Formule : vₙ = v₀ × qⁿ. Application : vₙ = 3 × 3ⁿ = 3ⁿ⁺¹. Comme uₙ = vₙ + 2 : uₙ = 3ⁿ⁺¹ + 2 (vérif : u₀ = 3 + 2 = 5).",
+    "Formule (somme géométrique de p à n) : Σ vₖ = vₚ × (1 − q^(n−p+1)) / (1 − q). Application avec p = 0, vₚ = 3, q = 3 : Sₙ = 3 × (1 − 3ⁿ⁺¹) / (1 − 3) = 3(3ⁿ⁺¹ − 1)/2.",
+    "Vérification pour n = 1 : S₁ = v₀ + v₁ = 3 + 9 = 12 et 3(3² − 1)/2 = 3 × 8/2 = 12."
    ],
-   "resultat": "Pour tout n ≥ 0, Σ (k=0 à n) 3^k = (3^(n+1) − 1)/2.",
-   "piege": "Dans l'hérédité, ne pas tout redévelopper : on isole le DERNIER terme 3^(n+1), on remplace le reste par l'hypothèse de récurrence, puis on regroupe 3^(n+1) + 2×3^(n+1) = 3×3^(n+1) = 3^(n+2). Et le nombre de termes est n+1, pas n."
+   "resultat": "(vₙ) géométrique de raison 3, v₀ = 3 ; vₙ = 3ⁿ⁺¹, uₙ = 3ⁿ⁺¹ + 2 ; Sₙ = 3(3ⁿ⁺¹ − 1)/2.",
+   "piege": "Ne pas calculer vₙ₊₁/vₙ si vₙ peut s'annuler : écris vₙ₊₁ = 3vₙ. Et compter les termes : de 0 à n il y en a n − 0 + 1 = n + 1, d'où l'exposant n + 1."
   }
  ],
  "munitions": [
   {
    "m": "eco",
-   "ch": "T1 · C2",
-   "k": "Paracétamol made in France, décembre 2026",
-   "r": "UPSA et Opella s'engagent à acheter 5 ans du principe actif fabriqué en France : 80 % du paracétamol vendu en 2028, réponse à la désindustrialisation.",
-   "d": "2026-12-28",
+   "ch": "T1 · C3",
+   "k": "Recul du chèque, 2026",
+   "r": "L'État supprime peu à peu le chèque, dont chaque titre encaissé lui coûte 2,50 € : la monnaie scripturale se dématérialise, ses fonctions restent.",
+   "d": "2026-12-29",
    "src": "franceinfo",
-   "lien": "https://www.franceinfo.fr/sante/medicament/info-franceinfo-d-ici-a-2028-80-du-paracetamol-vendu-en-france-contiendra-un-principe-actif-francais_8346338.html#xtor=RSS-3-%5Beconomie%5D",
+   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/moyens-de-paiement-les-francais-utilisent-ils-encore-les-cheques_8349062.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
   },
   {
    "m": "droit",
    "ch": "T1 · C2",
-   "k": "Conseil d'État, 28 décembre 2026",
-   "r": "Le 28/12/2026, le Conseil d'État rejette les recours de l'UNSA contre des décrets de 2025 renforçant les préfets : exemple de contrôle de légalité.",
-   "d": "2026-12-28",
+   "k": "Conseil de la simplification",
+   "r": "Dès janvier 2027, un conseil présidé par V. Louwagie évaluera l'impact des futurs textes législatifs et réglementaires (art. 34 et 37) sur les entreprises.",
+   "d": "2026-12-29",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/29/le-conseil-de-la-simplification-pour-les-entreprises-sera-instaure-en-janvier-avec-pour-mission-d-evaluer-l-impact-technique-administratif-ou-financier-des-futurs-textes-reglementaires-et-lois_6826230_3234.html",
    "auto": true
   },
   {
    "m": "mgmt",
    "ch": "C7",
-   "k": "Toyota et Nissan, décembre 2026",
-   "r": "Fin 2026, Toyota et Nissan étudient un partenariat industriel face à la concurrence chinoise : exemple de croissance conjointe.",
-   "d": "2026-12-28",
-   "src": "franceinfo",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/face-a-la-concurrence-chinoise-toyota-et-nissan-envisagent-un-rapprochement-selon-la-presse-japonaise_8318040.html#xtor=RSS-3-%5Beconomie%5D",
+   "k": "M&A mondiales 2026",
+   "r": "En 2026, les fusions-acquisitions mondiales dépassent 5 000 Md$, portées par l'IA : la croissance externe sert à acquérir vite des compétences.",
+   "d": "2026-12-29",
+   "src": "Financial Times",
+   "lien": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1",
    "auto": true
   }
  ],
@@ -468,62 +468,62 @@
   {
    "langue": "en",
    "theme": "Business & corporate governance",
-   "r": "In December 2026, Ericsson's boss Per Narvinger urged European telecoms groups to merge to compete with larger rivals such as Starlink.",
-   "d": "2026-12-28",
+   "r": "In 2026, AI-driven megadeals pushed global M&A above $5tn, the second-biggest year on record for dealmaking.",
+   "d": "2026-12-29",
    "src": "Financial Times",
-   "lien": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a"
+   "lien": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1"
   },
   {
    "langue": "es",
-   "theme": "Banca y finanzas",
-   "r": "Trump calificó a la Fed de “enemigo más grande y peligroso” y exigió bajar los tipos, pese a una inflación superior al 2 %.",
-   "d": "2026-12-28",
-   "src": "El País América",
-   "lien": "https://elpais.com/us/2026-12-28/las-actas-de-la-fed-las-ultimas-pistas-del-banco-de-cara-a-un-2027-bajo-la-persistente-presion-de-trump.html"
+   "theme": "Tecnología e IA",
+   "r": "El nuevo Congreso de EE UU cita a Zuckerberg, Musk, Altman, Amodei y Pichai para debatir la seguridad de la IA.",
+   "d": "2026-12-29",
+   "src": "El País",
+   "lien": "https://elpais.com/us/2026-12-29/el-nuevo-congreso-de-ee-uu-cita-a-zuckerberg-musk-altman-amodei-y-pichai-para-abordar-la-seguridad-de-la-ia.html"
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "id": "a88",
-   "question": "Le gouvernement a obtenu que UPSA et Opella achètent pendant cinq ans du principe actif de paracétamol produit en France. Quelle notion du cours décrit le mieux cette situation ?",
+   "id": "a30",
+   "question": "L'État supprime peu à peu le chèque. Que fait circuler un chèque ?",
    "choix": [
-    "La main invisible d'A. Smith",
-    "Un capitalisme mixte où l'État oriente le marché",
-    "La maladie des coûts de Baumol",
-    "La neutralité de la monnaie"
+    "De la monnaie fiduciaire",
+    "De la monnaie scripturale",
+    "De la monnaie métallique",
+    "Une cryptomonnaie"
    ],
    "bonne": 1,
-   "explication": "L'État ne produit pas lui-même mais intervient pour orienter les choix d'entreprises privées : c'est le capitalisme mixte à la française. La main invisible suppose au contraire que le marché s'autorégule sans intervention.",
-   "lien": "https://www.franceinfo.fr/sante/medicament/info-franceinfo-d-ici-a-2028-80-du-paracetamol-vendu-en-france-contiendra-un-principe-actif-francais_8346338.html#xtor=RSS-3-%5Beconomie%5D"
+   "explication": "Le chèque n'est pas de la monnaie : c'est un instrument de paiement qui fait passer de la monnaie scripturale (dépôts bancaires) d'un compte à un autre. Son recul change le support, pas les fonctions d'Aristote.",
+   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/moyens-de-paiement-les-francais-utilisent-ils-encore-les-cheques_8349062.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "droit",
-   "id": "a37",
-   "question": "Le Conseil d'État a été saisi d'une demande d'annulation de décrets étendant les compétences des préfets. Comment s'appelle ce recours ?",
+   "id": "a92",
+   "question": "Le nouveau conseil évaluera les futurs textes « législatifs et réglementaires ». Quel article de la Constitution donne au règlement tout ce qui n'est pas réservé à la loi ?",
    "choix": [
-    "La question prioritaire de constitutionnalité",
-    "Le pourvoi en cassation",
-    "Le recours pour excès de pouvoir",
-    "L'appel"
+    "Article 34",
+    "Article 37",
+    "Article 55",
+    "Article 61-1"
    ],
-   "bonne": 2,
-   "explication": "Le recours pour excès de pouvoir permet de demander au juge administratif l'annulation d'un acte administratif illégal, comme un décret. La QPC vise une loi, pas un décret.",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html"
+   "bonne": 1,
+   "explication": "L'article 34 énumère le domaine de la loi ; l'article 37 donne au règlement toutes les autres matières. L'article 55 concerne les traités et le 61-1 la QPC.",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/29/le-conseil-de-la-simplification-pour-les-entreprises-sera-instaure-en-janvier-avec-pour-mission-d-evaluer-l-impact-technique-administratif-ou-financier-des-futurs-textes-reglementaires-et-lois_6826230_3234.html"
   },
   {
    "matiere": "mgmt",
-   "id": "a87",
-   "question": "Toyota et Nissan envisagent un partenariat industriel tout en restant deux groupes indépendants. De quelle modalité de croissance s'agit-il ?",
+   "id": "a74",
+   "question": "Les fusions-acquisitions dépassent 5 000 Md$ en 2026 pour ajouter des capacités en IA. Quel est le principal avantage de cette modalité de croissance ?",
    "choix": [
-    "La croissance interne",
-    "La croissance externe par fusion",
-    "La diversification conglomérale",
-    "La croissance conjointe"
+    "Elle ne coûte rien",
+    "Elle évite tout problème d'intégration",
+    "Elle permet d'acquérir rapidement des ressources et compétences",
+    "Elle relève de la croissance interne"
    ],
-   "bonne": 3,
-   "explication": "La croissance conjointe repose sur une coopération entre entreprises qui gardent leur indépendance juridique. Une fusion (croissance externe) ferait disparaître au moins une des deux entités.",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/face-a-la-concurrence-chinoise-toyota-et-nissan-envisagent-un-rapprochement-selon-la-presse-japonaise_8318040.html#xtor=RSS-3-%5Beconomie%5D"
+   "bonne": 2,
+   "explication": "La croissance externe (rachat, fusion) permet d'obtenir vite des compétences qu'il faudrait des années à construire en interne. Ses limites : le coût élevé et les difficultés d'intégration.",
+   "lien": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1"
   }
  ]
 }

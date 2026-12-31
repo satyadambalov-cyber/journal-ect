@@ -1,292 +1,292 @@
 {
  "quiz_version": 2,
- "date": "2026-12-30",
- "genere_le": "2026-12-30T04:21:14.443Z",
+ "date": "2026-12-31",
+ "genere_le": "2026-12-31T04:21:25.969Z",
  "modele": "abonnement Claude",
  "notion_du_jour": {
-  "titre": "Croissance externe",
-  "matiere": "Management",
-  "definition": "La croissance externe, c'est quand une entreprise grandit en achetant ou en prenant le contrôle d'autres entreprises (fusion, absorption, prise de participation) au lieu de tout construire elle-même. Elle s'oppose à la croissance interne, où l'entreprise développe ses propres ressources (E. Penrose). Son gros avantage est la rapidité : on récupère d'un coup des ressources, des compétences, des clients et des parts de marché. Ses limites : le prix d'achat élevé, le risque d'échec de l'intégration (cultures différentes) et l'endettement.",
-  "exemple": "En 2026, la course à l'intelligence artificielle a poussé les fusions-acquisitions mondiales au-dessus de 5 000 milliards de dollars : les entreprises rachètent des compétences en IA plutôt que de les développer seules."
+  "titre": "Théorie du cycle de vie (F. Modigliani)",
+  "matiere": "Économie",
+  "definition": "Pour Franco Modigliani, un ménage ne décide pas son épargne en fonction de son seul revenu du moment, mais de tout le revenu qu'il attend sur sa vie. Il cherche à lisser sa consommation : il s'endette quand il est jeune (revenu faible), épargne pendant sa vie active (revenu élevé), puis désépargne à la retraite (il consomme son patrimoine). L'épargne a donc une forme de « bosse » selon l'âge. C'est une critique de la loi psychologique fondamentale de Keynes, où l'épargne dépend du revenu courant.",
+  "exemple": "Un jeune actif emprunte pour s'installer, épargne entre 35 et 60 ans, puis vit en partie sur son épargne une fois retraité. Si des retraités aisés continuent d'accumuler (comme le dit une chronique du Monde du jour), c'est une limite de la théorie : motif de transmission aux enfants."
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a30",
-    "theme": "Inflation et monnaie",
-    "titre": "Le chèque, un moyen de paiement que l'État abandonne peu à peu",
-    "resume": "Les Français utilisent de moins en moins le chèque, et l'État supprime progressivement ce moyen de paiement. Selon l'article, chaque chèque encaissé coûte 2,50 euros à l'État. Le chéquier pourrait donc vivre ses dernières années, au profit d'autres instruments de paiement.",
-    "contexte": "Le chèque n'est pas de la monnaie en lui-même : c'est un instrument qui fait circuler la monnaie scripturale, c'est-à-dire les dépôts sur les comptes bancaires. Son recul illustre la dématérialisation des formes de la monnaie, un thème classique du chapitre sur les relations entre agents.",
+    "id": "a82",
+    "theme": "Finances publiques et rôle de l'État",
+    "titre": "Les retraités aisés continuent d'épargner : l'État veut faire circuler le patrimoine vers les jeunes",
+    "resume": "Dans une chronique au Monde, l'économiste Pierre-Cyrille Hautcœur constate que les ménages aisés continuent d'accumuler du patrimoine après leur retraite. Il analyse le choix du gouvernement d'autoriser un don de liquidités jusqu'à 100 000 euros sans taxation. L'objectif affiché est d'aider les jeunes ménages, notamment à accéder à des logements plus grands.",
+    "contexte": "Le patrimoine est très concentré chez les plus âgés, alors que les jeunes en ont besoin pour se loger et investir. La question touche directement l'épargne, sa répartition entre générations et le rôle de l'État (fiscalité incitative).",
     "notions": [
-     "Monnaie",
-     "Formes et cryptos",
-     "Monnaie : créance et dette"
+     "Épargne",
+     "Cycle de vie (F. Modigliani)",
+     "Épargne : vertu ou vice ?",
+     "Revenu disponible"
     ],
-    "copie": "En QRA sur la monnaie, dans la partie sur les formes de la monnaie : on passe de la monnaie fiduciaire (billets) et scripturale circulant par chèque à des paiements dématérialisés. Utile aussi pour rappeler que la monnaie scripturale est une créance sur la banque.",
-    "auteur": "Aristote : les trois fonctions de la monnaie (unité de compte, intermédiaire des échanges, réserve de valeur) restent les mêmes, seul l'instrument de paiement change.",
-    "accroche": "En décembre 2026, l'État continue de supprimer progressivement le chèque, dont chaque titre encaissé lui coûte 2,50 euros : la monnaie change de forme, pas de fonctions.",
+    "copie": "En QRA sur l'épargne des ménages : en partie critique de la théorie du cycle de vie (les plus riches ne désépargnent pas à la retraite). Aussi en partie « rôle de l'État » : la fiscalité peut orienter l'épargne vers ceux qui consomment ou investissent.",
+    "auteur": "F. Modigliani (cycle de vie) : la théorie prévoit une désépargne à la retraite, or les ménages aisés continuent d'accumuler, ce qui montre une limite (motif de transmission).",
+    "accroche": "Fin décembre 2026, le gouvernement autorise un don de liquidités jusqu'à 100 000 euros sans taxation pour faire passer le patrimoine des ménages aisés vers les jeunes.",
     "vocab": [
      [
-      "Monnaie scripturale",
-      "Monnaie inscrite sur les comptes bancaires (dépôts à vue), qui circule par chèque, carte ou virement."
+      "Patrimoine",
+      "Stock de biens et d'actifs financiers possédés par un agent à un moment donné (≠ revenu, qui est un flux)."
      ],
      [
-      "Instrument de paiement",
-      "Moyen qui permet de faire circuler la monnaie (chèque, carte, virement) sans être lui-même de la monnaie."
+      "Désépargne",
+      "Situation où un ménage consomme plus que son revenu en puisant dans son épargne passée."
      ],
      [
-      "Dématérialisation",
-      "Passage de supports physiques (pièces, billets, papier) à des écritures électroniques."
+      "Transmission",
+      "Passage du patrimoine d'une génération à l'autre (don ou héritage)."
      ]
     ],
-    "niveau": 1,
-    "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/moyens-de-paiement-les-francais-utilisent-ils-encore-les-cheques_8349062.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-12-29T22:09:14.000Z",
-    "titre_original": "Moyens de paiement : les Fran&#xE7;ais utilisent-ils encore les ch&#xE8;ques ?"
+    "niveau": 2,
+    "source": "Le Monde",
+    "lien": "https://www.lemonde.fr/idees/article/2026/12/30/les-menages-aises-continuent-d-accumuler-du-patrimoine-apres-leur-retraite_6826578_3232.html",
+    "date": "2026-12-30T11:00:04.000Z",
+    "titre_original": "« Les ménages aisés continuent d’accumuler du patrimoine après leur retraite »"
    }
   ],
   "droit": [
    {
-    "id": "a92",
+    "id": "a45",
     "theme": "Sources et institutions du droit",
-    "titre": "Un conseil de la simplification pour évaluer l'impact des futurs textes sur les entreprises",
-    "resume": "Un conseil de la simplification pour les entreprises sera instauré en janvier. Sa mission : évaluer l'impact « technique, administratif ou financier » des futurs textes législatifs et réglementaires. Il sera présidé par l'ancienne ministre du commerce Véronique Louwagie et comptera parmi ses membres le président du Medef, Patrick Martin.",
-    "contexte": "Les entreprises subissent une inflation de normes, lois comme règlements, qui pèse sur leur activité. Ce conseil vise à mieux mesurer ce coût avant l'adoption des textes, ce qui renvoie à la sécurité juridique et à la distinction entre loi et règlement.",
+    "titre": "Le Conseil constitutionnel valide le budget 2027 mais censure la « taxe lapin »",
+    "resume": "Le Conseil constitutionnel a validé l'essentiel du budget de l'État et de la Sécurité sociale pour 2027. Il a en revanche censuré la « taxe lapin », qui devait faire payer les Français pour les rendez-vous médicaux injustement manqués. Cette disposition ne pourra donc pas entrer en vigueur.",
+    "contexte": "C'est un exemple concret de contrôle de constitutionnalité : même votée par le Parlement, une loi doit respecter la Constitution et le bloc de constitutionnalité. Une disposition censurée disparaît du texte avant sa promulgation.",
     "notions": [
-     "Hiérarchie des normes",
-     "Loi ou règlement : qui est compétent ?",
-     "Sécurité juridique"
+     "Contrôle de constitutionnalité",
+     "Hiérarchie des normes (Kelsen)",
+     "Bloc de constitutionnalité"
     ],
-    "copie": "En veille juridique sur les sources du droit ou sur la liberté d'entreprendre : exemple d'un dispositif qui cherche à limiter l'excès de normes qui freine les entreprises. À placer dans une partie sur les limites que le droit impose à l'activité économique.",
-    "auteur": "Articles 34 et 37 de la Constitution : la loi fixe les règles dans les domaines énumérés par l'article 34, tout le reste relève du règlement ; le conseil examinera les deux types de textes.",
-    "accroche": "En janvier 2027, un conseil de la simplification présidé par Véronique Louwagie évaluera l'impact des futurs textes législatifs et réglementaires sur les entreprises.",
+    "copie": "En veille juridique ou en majeure de cas pratique sur les sources du droit : illustration du contrôle a priori d'une loi avant sa promulgation (art. 61 de la Constitution) et de la hiérarchie des normes, où la loi est soumise à la Constitution.",
+    "auteur": "Art. 61 de la Constitution : le Conseil constitutionnel peut contrôler une loi avant sa promulgation ; une disposition déclarée contraire à la Constitution ne peut pas être promulguée.",
+    "accroche": "Fin décembre 2026, le Conseil constitutionnel valide l'essentiel du budget 2027 mais censure la « taxe lapin » sur les rendez-vous médicaux non honorés.",
     "vocab": [
      [
-      "Texte législatif",
-      "Loi votée par le Parlement, dans les domaines de l'article 34 de la Constitution."
+      "Censure",
+      "Décision du Conseil constitutionnel qui déclare une disposition contraire à la Constitution : elle ne peut pas être appliquée."
      ],
      [
-      "Texte réglementaire",
-      "Décret ou arrêté pris par le pouvoir exécutif (article 37 de la Constitution)."
+      "Promulgation",
+      "Acte par lequel le président de la République rend une loi exécutoire."
      ],
      [
-      "Sécurité juridique",
-      "Principe selon lequel le droit doit être clair, stable et prévisible pour ceux qui doivent l'appliquer."
+      "Contrôle a priori",
+      "Contrôle d'une loi avant son entrée en vigueur (art. 61), par opposition à la QPC, a posteriori (art. 61-1)."
      ]
     ],
     "niveau": 1,
-    "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/29/le-conseil-de-la-simplification-pour-les-entreprises-sera-instaure-en-janvier-avec-pour-mission-d-evaluer-l-impact-technique-administratif-ou-financier-des-futurs-textes-reglementaires-et-lois_6826230_3234.html",
-    "date": "2026-12-29T09:16:43.000Z",
-    "titre_original": "Le conseil de la simplification pour les entreprises sera instauré en janvier, avec pour mission d’évaluer l’impact « technique, administratif ou financier » des futurs textes législatifs et réglementaires"
+    "source": "franceinfo",
+    "lien": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2026-12-30T19:23:18.000Z",
+    "titre_original": "Le Conseil constitutionnel valide l'essentiel du budget de l'Etat et de la S&#xE9;cu pour 2027, mais censure la taxe sur les rendez-vous m&#xE9;dicaux non honor&#xE9;s"
    }
   ],
   "mgmt": [
    {
     "id": "a74",
-    "theme": "Stratégie d'entreprise",
-    "titre": "L'IA pousse les fusions-acquisitions mondiales au-dessus de 5 000 milliards de dollars",
-    "resume": "En 2026, le montant mondial des fusions-acquisitions a dépassé 5 000 milliards de dollars. Selon le Financial Times, c'est la deuxième plus grosse année jamais enregistrée. La course pour ajouter des capacités en intelligence artificielle explique une bonne partie de ces méga-opérations.",
-    "contexte": "Racheter une entreprise permet d'obtenir tout de suite des ressources et des compétences rares, comme l'expertise en IA, qu'il faudrait des années à construire en interne. C'est l'illustration parfaite du choix entre croissance interne et croissance externe.",
+    "theme": "Gouvernance et parties prenantes",
+    "titre": "Kering : le DG filmé en traitant ses gros clients de « vaches » à lait, la famille Pinault le maintient",
+    "resume": "Dans une vidéo d'une réunion interne publiée sur Instagram par un ancien responsable du groupe, Luca de Meo, directeur général de Kering (Gucci, Saint Laurent, Balenciaga), compare ses clients importants à des « vaches » à lait et les qualifie de « fous ». Il s'est excusé, disant être « allé trop loin ». La famille Pinault, qui contrôle le groupe, lui renouvelle sa confiance.",
+    "contexte": "Le scandale touche à la fois les clients, les salariés et les actionnaires : l'action a chuté de 4 % selon franceinfo. C'est un cas parfait sur la relation entre l'actionnaire de contrôle et le dirigeant, et sur l'image auprès des parties prenantes.",
     "notions": [
-     "Croissance externe",
-     "Avantages de la croissance externe",
-     "Compétences distinctives",
-     "Fusion / absorption"
+     "Gouvernance",
+     "Théorie de l'agence (Jensen et Meckling)",
+     "Partie prenante (R. E. Freeman)"
     ],
-    "copie": "En étude de cas, quand on demande d'analyser une modalité de croissance : la croissance externe permet d'acquérir rapidement des compétences (ici en IA). Théorisation, puis application au cas, puis conclusion sur les limites (coût, intégration).",
-    "auteur": "O. Williamson : la croissance externe permet d'internaliser rapidement des ressources que l'on ne pourrait obtenir sur le marché qu'avec des coûts de transaction élevés.",
-    "accroche": "En 2026, portées par la course à l'intelligence artificielle, les fusions-acquisitions mondiales ont dépassé 5 000 milliards de dollars, deuxième meilleure année de l'histoire.",
+    "copie": "En étude de cas, dans une question sur la gouvernance : l'actionnaire (principal) délègue la gestion au dirigeant (agent) et garde le pouvoir de le maintenir ou de le révoquer. À mobiliser aussi sur les parties prenantes : clients et salariés sont touchés par les propos.",
+    "auteur": "Jensen et Meckling (1976), théorie de l'agence : la famille Pinault (principal) choisit de maintenir son dirigeant (agent) malgré un comportement qui nuit à l'image du groupe.",
+    "accroche": "Fin décembre 2026, le directeur général de Kering, Luca de Meo, filmé en train de traiter ses gros clients de « vaches » à lait, conserve la confiance de la famille Pinault.",
     "vocab": [
      [
-      "Fusion-acquisition",
-      "Opération par laquelle une entreprise rachète ou s'unit à une autre (en anglais M&A)."
+      "Actionnaire de contrôle",
+      "Actionnaire qui détient assez de droits de vote pour décider des orientations et du choix des dirigeants."
      ],
      [
-      "Méga-opération",
-      "Rachat d'un montant exceptionnellement élevé, souvent plusieurs milliards."
+      "Relation d'agence",
+      "Contrat par lequel un principal (actionnaire) confie la gestion à un agent (dirigeant)."
      ],
      [
-      "Intégration",
-      "Phase où l'entreprise rachetée est fondue dans l'organisation de l'acheteur, souvent la plus risquée."
+      "Partie prenante",
+      "Acteur qui influence l'entreprise ou est affecté par ses décisions (Freeman, 1984)."
      ]
     ],
     "niveau": 2,
-    "source": "Financial Times",
-    "lien": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1",
-    "date": "2026-12-29T14:00:02.000Z",
-    "titre_original": "AI-driven megadeals push global M&A above $5tn"
+    "source": "Le Monde",
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
+    "date": "2026-12-30T14:22:34.000Z",
+    "titre_original": "Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "dealmaking",
+    "mot": "cyber-attack",
     "langue": "en",
-    "traduction": "les fusions-acquisitions, la conclusion d'opérations",
-    "exemple": "AI helped lift dealmaking to its second-biggest year on record."
+    "traduction": "cyberattaque",
+    "exemple": "The cyber-attack forced the retailer to shut down its website."
    },
    {
-    "mot": "breach",
+    "mot": "energy security",
     "langue": "en",
-    "traduction": "une faille, une violation (de sécurité)",
-    "exemple": "The breach adds to a wave of cyber-attacks linked to AI."
+    "traduction": "sécurité énergétique",
+    "exemple": "Questions are being raised about Britain's energy security."
    },
    {
-    "mot": "to testify",
+    "mot": "borrowing costs",
     "langue": "en",
-    "traduction": "témoigner (devant une commission)",
-    "exemple": "Tech CEOs will testify before Congress on AI safety."
+    "traduction": "coûts d'emprunt",
+    "exemple": "Investors worry about high borrowing costs."
    },
    {
-    "mot": "listing",
+    "mot": "to apologise",
     "langue": "en",
-    "traduction": "une introduction en Bourse",
-    "exemple": "Tokyo suffered its worst year for listings in over a decade."
+    "traduction": "s'excuser",
+    "exemple": "The CEO apologised after his comments leaked."
    },
    {
-    "mot": "la evasión impositiva",
+    "mot": "la deforestación",
     "langue": "es",
-    "traduction": "l'évasion fiscale",
-    "exemple": "El exjefe de Gabinete es investigado por presunta evasión impositiva."
+    "traduction": "la déforestation",
+    "exemple": "La ministra redujo la deforestación a mínimos históricos."
    },
    {
-    "mot": "comparecer",
+    "mot": "el cargo",
     "langue": "es",
-    "traduction": "comparaître, se présenter (devant une autorité)",
-    "exemple": "Los gigantes de la IA comparecerán ante los congresistas."
+    "traduction": "le poste, la fonction",
+    "exemple": "Los ecologistas querían que continuara en el cargo."
    },
    {
-    "mot": "la fiscalía",
+    "mot": "demandar",
     "langue": "es",
-    "traduction": "le ministère public, le parquet",
-    "exemple": "Holmes acusa a la Fiscalía de haber ocultado archivos."
+    "traduction": "poursuivre en justice (faux-ami : pas « demander »)",
+    "exemple": "El Gobierno federal demanda a California."
    },
    {
-    "mot": "suplantar",
+    "mot": "la precariedad",
     "langue": "es",
-    "traduction": "remplacer, supplanter",
-    "exemple": "Según Wang, la tecnología terminará por suplantar a los humanos."
+    "traduction": "la précarité",
+    "exemple": "Los periodistas trabajan en un entorno de precariedad."
    }
   ],
   "trous": {
    "en": {
-    "texte": "Global mergers and acquisitions climbed {1} $5tn in 2026, making it the second-biggest year {2} record. Companies {3} to add artificial intelligence capabilities, {4} buying start-ups is faster than building teams. {5}, critics warn that such megadeals may reduce competition. Regulators {6} watch the sector closely next year.",
+    "texte": "Australian supermarket giant Woolworths says a cyber-attack {1} it $647m. The retailer shut down its website earlier this month {2} hackers gained access to its systems. Such attacks are becoming {3} common, and companies are urged to invest {4} security. Customers were unable to order online for several days, {5} sales fell. Managers now have to rebuild trust, {6} is often harder than fixing the technology.",
     "blancs": [
      {
       "choix": [
-       "above",
-       "over of",
-       "upper"
+       "cost",
+       "costed",
+       "has costing"
       ],
       "bonne": 0,
-      "explication": "« climb above » = dépasser un seuil."
+      "explication": "« cost » est irrégulier : cost / cost / cost."
      },
      {
       "choix": [
-       "in",
+       "during",
+       "after",
+       "since then"
+      ],
+      "bonne": 1,
+      "explication": "« after » + proposition : après que les pirates ont eu accès."
+     },
+     {
+      "choix": [
+       "more and more",
+       "most and most",
+       "much and much"
+      ],
+      "bonne": 0,
+      "explication": "« more and more » = de plus en plus."
+     },
+     {
+      "choix": [
        "on",
+       "in",
        "at"
       ],
       "bonne": 1,
-      "explication": "Expression figée : « on record » (jamais enregistré)."
+      "explication": "On dit « invest in something »."
      },
      {
       "choix": [
-       "rushed",
-       "have rush",
-       "rushing"
+       "so",
+       "although",
+       "unless"
       ],
       "bonne": 0,
-      "explication": "Prétérit, action terminée en 2026."
+      "explication": "« so » exprime la conséquence : donc les ventes ont baissé."
      },
      {
       "choix": [
-       "although",
-       "because",
-       "despite"
-      ],
-      "bonne": 1,
-      "explication": "Lien de cause : c'est plus rapide, donc ils achètent."
-     },
-     {
-      "choix": [
-       "Moreover",
-       "Therefore",
-       "However"
+       "that",
+       "what",
+       "which"
       ],
       "bonne": 2,
-      "explication": "Opposition avec ce qui précède : « However » = cependant."
-     },
-     {
-      "choix": [
-       "will",
-       "are going",
-       "would to"
-      ],
-      "bonne": 0,
-      "explication": "Futur simple : will + base verbale."
+      "explication": "Après une virgule, le relatif qui reprend toute la proposition est « which »."
      }
     ]
    },
    "es": {
-    "texte": "El nuevo Congreso de EE UU {1} citado a los jefes de las grandes empresas de inteligencia artificial. Los directivos {2} ante los congresistas {3} debatir los límites de esta tecnología. {4} algunos defienden la autorregulación, otros piden nuevas normas. El debate {5} el 9 de febrero y podría cambiar las reglas {6} sector.",
+    "texte": "Lula ha dejado {1} del futuro Gobierno a Marina Silva, la ministra que redujo la deforestación a mínimos históricos. El movimiento ecologista llevaba semanas {2} para que continuara en el cargo. {3} embargo, su salida evidencia las diferencias con el modelo desarrollista {4} propone el PT. Muchos temen que la protección de la Amazonía {5} un segundo plano. {6} ahora, el presidente no ha nombrado a su sucesor.",
     "blancs": [
      {
       "choix": [
-       "ha",
-       "está",
-       "es"
+       "fuera",
+       "afuera de",
+       "por fuera"
       ],
       "bonne": 0,
-      "explication": "Pretérito perfecto : haber + participio (ha citado)."
+      "explication": "« dejar fuera a alguien » = écarter quelqu'un."
      },
      {
       "choix": [
-       "comparecerán",
-       "comparecen ayer",
-       "comparecido"
-      ],
-      "bonne": 0,
-      "explication": "Futur : l'audition n'a pas encore eu lieu."
-     },
-     {
-      "choix": [
-       "por",
-       "para",
-       "a fin"
+       "presionar",
+       "presionando",
+       "presionado"
       ],
       "bonne": 1,
-      "explication": "« para » + infinitif exprime le but."
+      "explication": "« llevar + durée + gérondif » = faire quelque chose depuis."
      },
      {
       "choix": [
-       "Mientras",
-       "Porque",
-       "Sin embargo"
+       "Sin",
+       "Con",
+       "Por"
       ],
       "bonne": 0,
-      "explication": "« Mientras » = tandis que, pour opposer deux positions."
+      "explication": "« Sin embargo » = cependant."
      },
      {
       "choix": [
-       "tendrá lugar",
-       "tiene sitio",
-       "hará lugar"
+       "quien",
+       "que",
+       "cuyo"
       ],
-      "bonne": 0,
-      "explication": "« tener lugar » = avoir lieu."
+      "bonne": 1,
+      "explication": "Relatif simple pour une chose (el modelo) : « que »."
      },
      {
       "choix": [
-       "del",
-       "de el",
-       "al"
+       "pasa a",
+       "pase a",
+       "pasará a"
+      ],
+      "bonne": 1,
+      "explication": "Après « temer que », subjonctif présent : « pase »."
+     },
+     {
+      "choix": [
+       "Hasta",
+       "Desde",
+       "Para"
       ],
       "bonne": 0,
-      "explication": "Contraction obligatoire : de + el = del."
+      "explication": "« Hasta ahora » = jusqu'à présent."
      }
     ]
    }
@@ -294,236 +294,235 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Faux-ami : comment traduire « actuellement » ?",
+    "question": "Traduire « Le gouvernement a annoncé hier une hausse des prix ».",
     "choix": [
-     "actually",
-     "currently",
-     "eventually",
-     "presently ago"
+     "The government has announced yesterday a rise in prices.",
+     "The government announced a rise in prices yesterday.",
+     "The government was announcing yesterday a price rise.",
+     "The government has announce a rise of prices yesterday."
     ],
     "bonne": 1,
-    "explication": "« Actually » veut dire « en fait ». Actuellement = currently (ou at present)."
+    "explication": "Avec un repère passé daté (yesterday), on emploie le prétérit, jamais le present perfect."
    },
    {
     "langue": "en",
-    "question": "Choisis la bonne forme : « Deals ___ since January. »",
+    "question": "« actually » signifie :",
     "choix": [
-     "increase",
-     "increased",
-     "have increased",
-     "are increase"
+     "actuellement",
+     "en fait",
+     "activement",
+     "récemment"
     ],
-    "bonne": 2,
-    "explication": "« since » + action qui dure jusqu'à maintenant = present perfect."
+    "bonne": 1,
+    "explication": "Faux-ami : « actually » = en fait. « Actuellement » se dit « currently » ou « at present »."
    },
    {
     "langue": "en",
-    "question": "Quelle préposition ? « They are worried ___ AI safety. »",
+    "question": "Choisir la bonne forme : « Prices have risen ___ 70% in a year. »",
     "choix": [
      "of",
-     "about",
-     "for",
-     "on"
+     "by",
+     "from",
+     "with"
     ],
     "bonne": 1,
-    "explication": "On dit « worried about something »."
+    "explication": "Pour l'ampleur d'une variation : « rise by X% »."
    },
    {
     "langue": "es",
-    "question": "Faux-ami : que signifie « la carpeta » ?",
+    "question": "« Le gouvernement poursuit la Californie en justice » :",
     "choix": [
-     "le tapis",
-     "la carpe",
-     "le dossier, la chemise",
-     "la carte"
+     "El Gobierno pide a California.",
+     "El Gobierno demanda a California.",
+     "El Gobierno pregunta a California.",
+     "El Gobierno persigue a California en justicia."
     ],
-    "bonne": 2,
-    "explication": "« La carpeta » = le dossier. Le tapis se dit « la alfombra »."
+    "bonne": 1,
+    "explication": "« demandar » = poursuivre en justice. « Demander » = pedir (une chose) ou preguntar (une question)."
    },
    {
     "langue": "es",
-    "question": "Choisis : « Es necesario que el Gobierno ___ medidas. »",
+    "question": "Choisir la bonne forme : « Es necesario que el Gobierno ___ medidas. »",
     "choix": [
      "toma",
-     "tome",
      "tomará",
-     "tomar"
+     "tome",
+     "tomaba"
     ],
-    "bonne": 1,
-    "explication": "« Es necesario que » déclenche le subjonctif présent : tome."
+    "bonne": 2,
+    "explication": "« Es necesario que » exige le subjonctif : « tome »."
    },
    {
     "langue": "es",
-    "question": "Ser ou estar ? « Los mercados ___ preocupados por la IA. »",
+    "question": "« Depuis trois ans, l'inflation augmente » :",
     "choix": [
-     "son",
-     "están",
-     "es",
-     "estan"
+     "Desde tres años, la inflación aumenta.",
+     "Hace tres años que la inflación aumenta.",
+     "Por tres años, la inflación aumenta.",
+     "Durante tres años, la inflación aumenta."
     ],
     "bonne": 1,
-    "explication": "État passager : estar. Et l'accent est obligatoire : están."
+    "explication": "Durée qui continue : « hace + durée + que » (ou « desde hace tres años »), jamais « desde tres años »."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Économie (QRA)",
-  "sujet": "Les formes de la monnaie ont-elles changé ses fonctions ?",
-  "analyse": "La monnaie est un actif accepté par tous pour régler les échanges ; ses formes sont ses supports (pièces, billets, monnaie scripturale circulant par chèque ou carte, et aujourd'hui paiements dématérialisés). Ses fonctions, depuis Aristote, sont l'unité de compte, l'intermédiaire des échanges et la réserve de valeur. La tension : les supports changent très vite (recul du chèque), mais est-ce que le rôle de la monnaie change pour autant ?",
-  "problematique": "La dématérialisation de la monnaie transforme-t-elle son rôle dans l'économie ou seulement la manière dont elle circule ?",
+  "matiere": "Droit (veille juridique)",
+  "sujet": "Le contrôle de constitutionnalité protège-t-il efficacement les libertés face au législateur ?",
+  "analyse": "Le contrôle de constitutionnalité est la vérification, par le Conseil constitutionnel, qu'une loi respecte la Constitution et le bloc de constitutionnalité (qui contient des libertés comme la liberté d'entreprendre ou le respect de la vie privée). La tension : la loi, votée par les représentants élus, est l'expression de la volonté générale, mais elle peut porter atteinte aux libertés des personnes et des entreprises.",
+  "problematique": "Dans quelle mesure le contrôle de constitutionnalité permet-il de soumettre la loi au respect des libertés, sans pour autant empêcher le législateur d'agir ?",
   "parties": [
    {
-    "titre": "I. Des formes qui se dématérialisent, des fonctions qui restent les mêmes",
+    "titre": "I. Un contrôle qui soumet la loi au respect des libertés",
     "sous": [
-     "A. De la monnaie fiduciaire à la monnaie scripturale : la monnaie devient une créance sur la banque (recul du chèque)",
-     "B. Les trois fonctions d'Aristote restent assurées quel que soit le support"
+     "A. Un contrôle a priori avant la promulgation (art. 61) : ex. censure de la « taxe lapin » dans le budget 2027",
+     "B. Un contrôle a posteriori ouvert aux justiciables, dont les entreprises, par la QPC (art. 61-1, révision du 23 juillet 2008)"
     ]
    },
    {
-    "titre": "II. Mais de nouvelles formes questionnent la confiance et le rôle de la monnaie",
+    "titre": "II. Une protection réelle mais limitée",
     "sous": [
-     "A. Les monnaies privées et les cryptos ne remplissent qu'imparfaitement les trois fonctions",
-     "B. Un rôle qui dépend toujours de la confiance : demande de monnaie (Keynes) et débat sur sa neutralité (Friedman contre Keynes)"
+     "A. Un contrôle qui suppose une saisine : une loi non déférée et jamais contestée par QPC reste appliquée",
+     "B. Le Conseil constitutionnel concilie les libertés avec l'intérêt général : il valide l'essentiel des textes et ne censure que certaines dispositions"
     ]
    }
   ],
   "exemples": [
-   "Aristote : les trois fonctions de la monnaie",
-   "J. M. Keynes : demande de monnaie pour motifs de transaction, de précaution et de spéculation",
-   "Le chèque en recul en 2026 : chaque titre encaissé coûte 2,50 euros à l'État"
+   "Art. 61 et 61-1 de la Constitution (contrôle a priori et QPC, révision du 23 juillet 2008)",
+   "Décision de décembre 2026 : budget de l'État et de la Sécu pour 2027 validé pour l'essentiel, « taxe lapin » censurée",
+   "Hiérarchie des normes de Kelsen : la loi est soumise à la Constitution"
   ]
  },
  "cas_pratique": {
-  "faits": "Depuis deux ans, Karim achète des smartphones reconditionnés à des grossistes pour les revendre sur Internet. Il réalise une vingtaine de ventes par mois, en son nom et pour son propre compte, et en tire l'essentiel de ses revenus. Il ne s'est jamais immatriculé au registre du commerce et des sociétés. Le mois dernier, il a acheté une camionnette pour livrer ses clients plus vite. Le vendeur de la camionnette, un garage, soutient que cet achat est un acte de commerce. Karim répond qu'il n'est pas commerçant puisqu'il n'est pas immatriculé, et que l'achat d'un véhicule est un acte civil.",
-  "question": "Karim a-t-il la qualité de commerçant et l'achat de la camionnette est-il un acte de commerce ?",
-  "qualification": "Une personne physique achète régulièrement des biens meubles pour les revendre, de façon indépendante et comme activité principale, sans être immatriculée ; elle achète un bien pour les besoins de cette activité.",
-  "probleme": "Une personne qui accomplit habituellement des achats pour revendre, sans immatriculation, a-t-elle la qualité de commerçant, et un acte civil accompli pour les besoins de son activité devient-il commercial ?",
-  "majeure": "Art. L. 121-1 C. com. : est commerçant celui qui accomplit des actes de commerce et en fait sa profession habituelle (à titre indépendant, en son nom).\nArt. L. 110-1 C. com. : l'achat de biens meubles pour les revendre est un acte de commerce par nature.\nThéorie de l'accessoire : un acte civil accompli par un commerçant pour les besoins de son commerce devient un acte de commerce par accessoire. Celui qui remplit les conditions sans être immatriculé est commerçant de fait.",
-  "conclusion": "Karim achète des smartphones pour les revendre : ce sont des actes de commerce par nature (art. L. 110-1). Il le fait vingt fois par mois depuis deux ans, en son nom et comme source principale de revenus : c'est sa profession habituelle (art. L. 121-1). Il est donc commerçant, même sans immatriculation : il est commerçant de fait, soumis aux obligations des commerçants sans pouvoir s'en prévaloir. L'achat de la camionnette, acte civil par nature, est fait pour les besoins de son commerce : c'est un acte de commerce par accessoire. Le garage a raison."
+  "faits": "Lina achète chaque semaine des vêtements vintage dans des vide-greniers et les revend sur son site internet. Elle en tire l'essentiel de ses revenus depuis deux ans, sans s'être immatriculée. En octobre, elle achète une camionnette d'occasion à un garagiste pour transporter son stock. La camionnette tombe en panne et un litige naît avec le garagiste. L'avocat de Lina soutient qu'elle n'est pas commerçante puisqu'elle n'est pas immatriculée, et que l'achat de la camionnette, qu'elle ne compte pas revendre, ne peut pas être un acte de commerce.",
+  "question": "L'achat de la camionnette par Lina est-il un acte de commerce ?",
+  "qualification": "Une personne non immatriculée achète régulièrement des biens meubles pour les revendre et en tire l'essentiel de ses revenus. Elle acquiert ensuite un véhicule utilitaire, destiné non à la revente mais aux besoins de son activité.",
+  "probleme": "Un acte civil par nature, accompli par une personne qui fait de l'achat pour revendre sa profession habituelle, peut-il devenir un acte de commerce ?",
+  "majeure": "Art. L. 110-1 C. com. : tout achat de biens meubles pour les revendre est un acte de commerce par nature.\nArt. L. 121-1 C. com. : est commerçant celui qui exerce des actes de commerce et en fait sa profession habituelle ; l'immatriculation n'est pas une condition (sinon : commerçant de fait).\nThéorie de l'accessoire : un acte civil accompli par un commerçant pour les besoins de son commerce devient commercial (acte de commerce par accessoire).",
+  "conclusion": "Lina achète des vêtements pour les revendre : ce sont des actes de commerce par nature (L. 110-1). Elle le fait chaque semaine depuis deux ans et en tire l'essentiel de ses revenus : c'est sa profession habituelle, elle est donc commerçante (L. 121-1), même non immatriculée (commerçante de fait). L'achat de la camionnette, civil par nature puisqu'elle ne la revend pas, est fait pour les besoins de son commerce : c'est un acte de commerce par accessoire. L'argument de son avocat ne tient pas : le litige relève des règles commerciales."
  },
  "maths": [
   {
-   "titre": "Ch5 : codes à 4 chiffres et formule du crible",
+   "titre": "Ch5 : trois lancers de dé, traduire en événements et compter",
    "niveau": 2,
-   "enonce": "1) Un code de cadenas est une suite de 4 chiffres pris dans ⟦0;9⟧ (répétitions autorisées). Combien y a-t-il de codes ? Combien ne contiennent aucun 0 ? Combien contiennent au moins un 0 ?\n2) On note A l'ensemble des entiers de ⟦1;100⟧ divisibles par 2 et B ceux divisibles par 3. Calculer card(A ∪ B).",
+   "enonce": "On lance trois fois de suite un dé à 6 faces et on note la suite des résultats. Pour i ∈ {1, 2, 3}, on note Aᵢ l'événement « obtenir 6 au i-ème lancer ».\n1) Décrire Ω et calculer card(Ω).\n2) Écrire à l'aide des Aᵢ l'événement N « n'obtenir aucun 6 », puis calculer card(N).\n3) En déduire le nombre de résultats contenant au moins un 6.\n4) Écrire l'événement P « le premier 6 apparaît au 3e lancer » et calculer card(P).\n5) Calculer card(A₁ ∪ A₂).",
    "etapes": [
-    "Formule : card ⟦p;q⟧ = q − p + 1. Application : card ⟦0;9⟧ = 9 − 0 + 1 = 10.",
-    "Formule : card(Eⁿ) = (card E)ⁿ, car un code est un élément de E⁴ (4-uplet, l'ordre compte). Application : nombre de codes = 10⁴ = 10 000.",
-    "Sans 0 : on prend E' = ⟦1;9⟧, card E' = 9 − 1 + 1 = 9, donc 9⁴ = 6 561 codes.",
-    "Propriété du complémentaire : card(Ā) = card(Ω) − card(A). Application : « au moins un 0 » est le contraire de « aucun 0 », donc 10 000 − 6 561 = 3 439 codes.",
-    "Formule du crible : card(A ∪ B) = card(A) + card(B) − card(A ∩ B). Application : card(A) = 50 (2, 4, …, 100), card(B) = 33 (3, 6, …, 99), A ∩ B = multiples de 6 : card = 16 (6, …, 96). Donc card(A ∪ B) = 50 + 33 − 16 = 67."
+    "1) Le résultat est un triplet (l'ordre compte, tirage successif) : Ω = ⟦1;6⟧³. Formule : card(Eⁿ) = (card E)ⁿ avec card ⟦p;q⟧ = q − p + 1. Application : card ⟦1;6⟧ = 6 − 1 + 1 = 6, donc card(Ω) = 6³ = 216.",
+    "2) « Aucun 6 » = pas de 6 au 1er ET pas au 2e ET pas au 3e : N = Ā₁ ∩ Ā₂ ∩ Ā₃. Formule : card(E × F × G) = card E × card F × card G. Application : à chaque lancer, 5 valeurs possibles (⟦1;5⟧), donc card(N) = 5 × 5 × 5 = 125.",
+    "3) « Au moins un 6 » est le complémentaire de N (loi de Morgan : le contraire de A₁ ∪ A₂ ∪ A₃ est Ā₁ ∩ Ā₂ ∩ Ā₃). Formule : card(N̄) = card(Ω) − card(N). Application : 216 − 125 = 91.",
+    "4) P = Ā₁ ∩ Ā₂ ∩ A₃ (pas de 6, pas de 6, puis 6). Application : card(P) = 5 × 5 × 1 = 25.",
+    "5) Formule du crible : card(A₁ ∪ A₂) = card(A₁) + card(A₂) − card(A₁ ∩ A₂). Application : card(A₁) = 1 × 6 × 6 = 36, de même card(A₂) = 36, et card(A₁ ∩ A₂) = 1 × 1 × 6 = 6. Donc card(A₁ ∪ A₂) = 36 + 36 − 6 = 66."
    ],
-   "resultat": "10 000 codes ; 6 561 sans 0 ; 3 439 avec au moins un 0 ; card(A ∪ B) = 67.",
-   "piege": "Compter « au moins un 0 » directement (en ajoutant 0 en 1re position, en 2e…) compte plusieurs fois les codes avec deux 0 : passe par le complémentaire. Et dans le crible, n'oublie pas de retirer card(A ∩ B)."
+   "resultat": "card(Ω) = 216 ; card(N) = 125 ; au moins un 6 : 91 ; card(P) = 25 ; card(A₁ ∪ A₂) = 66.",
+   "piege": "Écrire P = A₃ tout court : « le PREMIER 6 au 3e lancer » impose aussi Ā₁ et Ā₂. Et au 5), oublier de retirer card(A₁ ∩ A₂) : on compte deux fois les résultats avec 6 aux deux premiers lancers."
   },
   {
-   "titre": "Ch4 : suite auxiliaire géométrique et somme",
-   "niveau": 3,
-   "enonce": "Soit (uₙ) définie par u₀ = 5 et, pour tout n ∈ ℕ, uₙ₊₁ = 3uₙ − 4. On pose vₙ = uₙ − 2.\n1) Montrer que (vₙ) est géométrique, préciser sa raison et son premier terme.\n2) En déduire vₙ puis uₙ en fonction de n.\n3) Calculer Sₙ = v₀ + v₁ + … + vₙ.",
+   "titre": "Ch4 : montrer qu'une suite est arithmétique puis géométrique, et sommer",
+   "niveau": 2,
+   "enonce": "Pour tout n ∈ ℕ, on pose uₙ = 3n − 2.\n1) Montrer que (uₙ) est arithmétique et donner sa raison et u₀.\n2) Calculer S = u₂ + u₃ + … + u₁₀.\n3) Pour tout n ∈ ℕ, on pose vₙ = 2^(uₙ). Montrer que (vₙ) est géométrique, puis calculer T = v₀ + v₁ + … + vₙ en fonction de n.",
    "etapes": [
-    "Propriété : (vₙ) est géométrique si vₙ₊₁ = q × vₙ pour tout n, avec q constant. Application : vₙ₊₁ = uₙ₊₁ − 2 = 3uₙ − 4 − 2 = 3uₙ − 6 = 3(uₙ − 2) = 3vₙ.",
-    "Donc (vₙ) est géométrique de raison q = 3 et de premier terme v₀ = u₀ − 2 = 5 − 2 = 3.",
-    "Formule : vₙ = v₀ × qⁿ. Application : vₙ = 3 × 3ⁿ = 3ⁿ⁺¹. Comme uₙ = vₙ + 2 : uₙ = 3ⁿ⁺¹ + 2 (vérif : u₀ = 3 + 2 = 5).",
-    "Formule (somme géométrique de p à n) : Σ vₖ = vₚ × (1 − q^(n−p+1)) / (1 − q). Application avec p = 0, vₚ = 3, q = 3 : Sₙ = 3 × (1 − 3ⁿ⁺¹) / (1 − 3) = 3(3ⁿ⁺¹ − 1)/2.",
-    "Vérification pour n = 1 : S₁ = v₀ + v₁ = 3 + 9 = 12 et 3(3² − 1)/2 = 3 × 8/2 = 12."
+    "1) Propriété : (uₙ) est arithmétique si u(n+1) − u(n) est une constante (indépendante de n). Application : u(n+1) − uₙ = 3(n+1) − 2 − (3n − 2) = 3n + 3 − 2 − 3n + 2 = 3. Constante, donc (uₙ) est arithmétique de raison r = 3, et u₀ = 3 × 0 − 2 = −2.",
+    "2) Formule (somme arithmétique) : Σ_{k=p}^{n} uₖ = (uₚ + uₙ) × (n − p + 1) / 2. Application avec p = 2 et n = 10 : u₂ = 4, u₁₀ = 28, nombre de termes 10 − 2 + 1 = 9, donc S = (4 + 28) × 9 / 2 = 32 × 9 / 2 = 144.",
+    "3) Propriété : (vₙ) est géométrique si v(n+1) / vₙ est une constante (avec vₙ ≠ 0). Application : v(n+1) / vₙ = 2^(3n+1) / 2^(3n−2) = 2^(3n+1−3n+2) = 2³ = 8. Constante, donc (vₙ) est géométrique de raison q = 8, et v₀ = 2^(−2) = 1/4.",
+    "4) Formule (somme géométrique, q ≠ 1) : Σ_{k=p}^{n} vₖ = vₚ × (1 − q^(n−p+1)) / (1 − q). Application avec p = 0 : T = (1/4) × (1 − 8^(n+1)) / (1 − 8) = (1/4) × (8^(n+1) − 1) / 7 = (8^(n+1) − 1) / 28."
    ],
-   "resultat": "(vₙ) géométrique de raison 3, v₀ = 3 ; vₙ = 3ⁿ⁺¹, uₙ = 3ⁿ⁺¹ + 2 ; Sₙ = 3(3ⁿ⁺¹ − 1)/2.",
-   "piege": "Ne pas calculer vₙ₊₁/vₙ si vₙ peut s'annuler : écris vₙ₊₁ = 3vₙ. Et compter les termes : de 0 à n il y en a n − 0 + 1 = n + 1, d'où l'exposant n + 1."
+   "resultat": "(uₙ) arithmétique de raison 3, u₀ = −2 ; S = 144 ; (vₙ) géométrique de raison 8, v₀ = 1/4 ; T = (8^(n+1) − 1) / 28.",
+   "piege": "Compter 10 − 2 = 8 termes au lieu de 10 − 2 + 1 = 9. Et en 1), oublier les parenthèses dans − (3n − 2) : on trouve alors un résultat qui dépend de n alors que la suite est bien arithmétique."
   }
  ],
  "munitions": [
   {
    "m": "eco",
-   "ch": "T1 · C3",
-   "k": "Recul du chèque, 2026",
-   "r": "L'État supprime peu à peu le chèque, dont chaque titre encaissé lui coûte 2,50 € : la monnaie scripturale se dématérialise, ses fonctions restent.",
-   "d": "2026-12-29",
-   "src": "franceinfo",
-   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/moyens-de-paiement-les-francais-utilisent-ils-encore-les-cheques_8349062.html#xtor=RSS-3-%5Beconomie%5D",
+   "ch": "T2 · C1",
+   "k": "Don de 100 000 € sans taxation (2026)",
+   "r": "Fin 2026, l'État autorise un don de liquidités jusqu'à 100 000 € sans taxation : les retraités aisés épargnent encore, limite du cycle de vie (Modigliani).",
+   "d": "2026-12-30",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/30/les-menages-aises-continuent-d-accumuler-du-patrimoine-apres-leur-retraite_6826578_3232.html",
    "auto": true
   },
   {
    "m": "droit",
    "ch": "T1 · C2",
-   "k": "Conseil de la simplification",
-   "r": "Dès janvier 2027, un conseil présidé par V. Louwagie évaluera l'impact des futurs textes législatifs et réglementaires (art. 34 et 37) sur les entreprises.",
-   "d": "2026-12-29",
-   "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/29/le-conseil-de-la-simplification-pour-les-entreprises-sera-instaure-en-janvier-avec-pour-mission-d-evaluer-l-impact-technique-administratif-ou-financier-des-futurs-textes-reglementaires-et-lois_6826230_3234.html",
+   "k": "Budget 2027 et « taxe lapin »",
+   "r": "En décembre 2026, le Conseil constitutionnel valide l'essentiel du budget 2027 mais censure la « taxe lapin » : contrôle de constitutionnalité.",
+   "d": "2026-12-30",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
   },
   {
    "m": "mgmt",
-   "ch": "C7",
-   "k": "M&A mondiales 2026",
-   "r": "En 2026, les fusions-acquisitions mondiales dépassent 5 000 Md$, portées par l'IA : la croissance externe sert à acquérir vite des compétences.",
-   "d": "2026-12-29",
-   "src": "Financial Times",
-   "lien": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1",
+   "ch": "C2",
+   "k": "Kering, Luca de Meo, décembre 2026",
+   "r": "Filmé traitant ses gros clients de « vaches » à lait, le DG de Kering garde la confiance de la famille Pinault : relation d'agence (Jensen et Meckling).",
+   "d": "2026-12-30",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
    "auto": true
   }
  ],
  "munitions_langues": [
   {
    "langue": "en",
-   "theme": "Business & corporate governance",
-   "r": "In 2026, AI-driven megadeals pushed global M&A above $5tn, the second-biggest year on record for dealmaking.",
-   "d": "2026-12-29",
-   "src": "Financial Times",
-   "lien": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1"
+   "theme": "Tech & AI",
+   "r": "Australian supermarket giant Woolworths said a cyber-attack, which forced it to shut down its website, cost it $647m.",
+   "d": "2026-12-31",
+   "src": "BBC",
+   "lien": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
   },
   {
    "langue": "es",
-   "theme": "Tecnología e IA",
-   "r": "El nuevo Congreso de EE UU cita a Zuckerberg, Musk, Altman, Amodei y Pichai para debatir la seguridad de la IA.",
-   "d": "2026-12-29",
-   "src": "El País",
-   "lien": "https://elpais.com/us/2026-12-29/el-nuevo-congreso-de-ee-uu-cita-a-zuckerberg-musk-altman-amodei-y-pichai-para-abordar-la-seguridad-de-la-ia.html"
+   "theme": "Trabajo y política",
+   "r": "Lula dejó fuera de su futuro Gobierno a Marina Silva, la ministra que redujo la deforestación a mínimos históricos.",
+   "d": "2026-12-31",
+   "src": "El País América",
+   "lien": "https://elpais.com/america/2026-12-31/lula-deja-fuera-del-futuro-gobierno-a-marina-silva-la-ministra-que-redujo-la-deforestacion-a-minimos-historicos.html"
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "id": "a30",
-   "question": "L'État supprime peu à peu le chèque. Que fait circuler un chèque ?",
+   "id": "a82",
+   "question": "Selon une chronique du Monde, les ménages aisés continuent d'accumuler du patrimoine après leur retraite. Quelle théorie cette observation remet-elle en cause ?",
    "choix": [
-    "De la monnaie fiduciaire",
-    "De la monnaie scripturale",
-    "De la monnaie métallique",
-    "Une cryptomonnaie"
+    "Le revenu permanent de M. Friedman",
+    "La loi psychologique fondamentale de J. M. Keynes",
+    "Le cycle de vie de F. Modigliani",
+    "La main invisible d'A. Smith"
    ],
-   "bonne": 1,
-   "explication": "Le chèque n'est pas de la monnaie : c'est un instrument de paiement qui fait passer de la monnaie scripturale (dépôts bancaires) d'un compte à un autre. Son recul change le support, pas les fonctions d'Aristote.",
-   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/moyens-de-paiement-les-francais-utilisent-ils-encore-les-cheques_8349062.html#xtor=RSS-3-%5Beconomie%5D"
+   "bonne": 2,
+   "explication": "Pour Modigliani, on épargne pendant la vie active puis on désépargne à la retraite. Des retraités qui continuent d'accumuler contredisent cette prévision, souvent par motif de transmission.",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/30/les-menages-aises-continuent-d-accumuler-du-patrimoine-apres-leur-retraite_6826578_3232.html"
   },
   {
    "matiere": "droit",
-   "id": "a92",
-   "question": "Le nouveau conseil évaluera les futurs textes « législatifs et réglementaires ». Quel article de la Constitution donne au règlement tout ce qui n'est pas réservé à la loi ?",
+   "id": "a45",
+   "question": "En censurant la « taxe lapin » prévue dans le budget 2027, le Conseil constitutionnel a exercé :",
    "choix": [
-    "Article 34",
-    "Article 37",
-    "Article 55",
-    "Article 61-1"
+    "un contrôle de conventionnalité",
+    "un contrôle de constitutionnalité",
+    "un contrôle de légalité",
+    "un recours pour excès de pouvoir"
    ],
    "bonne": 1,
-   "explication": "L'article 34 énumère le domaine de la loi ; l'article 37 donne au règlement toutes les autres matières. L'article 55 concerne les traités et le 61-1 la QPC.",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/29/le-conseil-de-la-simplification-pour-les-entreprises-sera-instaure-en-janvier-avec-pour-mission-d-evaluer-l-impact-technique-administratif-ou-financier-des-futurs-textes-reglementaires-et-lois_6826230_3234.html"
+   "explication": "Le Conseil constitutionnel vérifie la conformité d'une loi à la Constitution : c'est le contrôle de constitutionnalité. Le contrôle de conventionnalité (loi / traité) relève des juges ordinaires, le contrôle de légalité vise les règlements.",
+   "lien": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "mgmt",
    "id": "a74",
-   "question": "Les fusions-acquisitions dépassent 5 000 Md$ en 2026 pour ajouter des capacités en IA. Quel est le principal avantage de cette modalité de croissance ?",
+   "question": "La famille Pinault, actionnaire de contrôle de Kering, renouvelle sa confiance à son DG après le scandale. Quel cadre théorique décrit le mieux cette relation ?",
    "choix": [
-    "Elle ne coûte rien",
-    "Elle évite tout problème d'intégration",
-    "Elle permet d'acquérir rapidement des ressources et compétences",
-    "Elle relève de la croissance interne"
+    "Les 5 forces de Porter",
+    "La théorie de l'agence de Jensen et Meckling",
+    "La matrice BCG",
+    "La matrice d'Ansoff"
    ],
-   "bonne": 2,
-   "explication": "La croissance externe (rachat, fusion) permet d'obtenir vite des compétences qu'il faudrait des années à construire en interne. Ses limites : le coût élevé et les difficultés d'intégration.",
-   "lien": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1"
+   "bonne": 1,
+   "explication": "L'actionnaire (principal) confie la gestion au dirigeant (agent) et peut le maintenir ou le révoquer. C'est le cœur de la théorie de l'agence (1976), outil de la gouvernance.",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html"
   }
  ]
 }

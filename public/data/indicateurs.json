@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T11:28:01.036Z",
+ "maj": "2027-01-01T04:18:34.029Z",
  "indicateurs": [
   {
    "id": "pib",
@@ -164,10 +164,10 @@
     "Commerce international",
     "Compétitivité"
    ],
-   "valeur": 1.0597,
-   "periode": "2026-12-30",
-   "precedent": 1.0662,
-   "periode_prec": "2026-12-29"
+   "valeur": 1.0585,
+   "periode": "2026-12-31",
+   "precedent": 1.0597,
+   "periode_prec": "2026-12-30"
   }
  ]
 }

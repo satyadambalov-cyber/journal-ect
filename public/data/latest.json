@@ -1,292 +1,293 @@
 {
  "quiz_version": 2,
- "date": "2026-12-31",
- "genere_le": "2026-12-31T04:21:25.969Z",
+ "date": "2027-01-01",
+ "genere_le": "2027-01-01T04:21:13.128Z",
  "modele": "abonnement Claude",
  "notion_du_jour": {
-  "titre": "Théorie du cycle de vie (F. Modigliani)",
-  "matiere": "Économie",
-  "definition": "Pour Franco Modigliani, un ménage ne décide pas son épargne en fonction de son seul revenu du moment, mais de tout le revenu qu'il attend sur sa vie. Il cherche à lisser sa consommation : il s'endette quand il est jeune (revenu faible), épargne pendant sa vie active (revenu élevé), puis désépargne à la retraite (il consomme son patrimoine). L'épargne a donc une forme de « bosse » selon l'âge. C'est une critique de la loi psychologique fondamentale de Keynes, où l'épargne dépend du revenu courant.",
-  "exemple": "Un jeune actif emprunte pour s'installer, épargne entre 35 et 60 ans, puis vit en partie sur son épargne une fois retraité. Si des retraités aisés continuent d'accumuler (comme le dit une chronique du Monde du jour), c'est une limite de la théorie : motif de transmission aux enfants."
+  "titre": "Diversification liée (concentrique)",
+  "matiere": "Management",
+  "definition": "La diversification, selon I. Ansoff, consiste pour une entreprise à proposer de nouveaux produits sur de nouveaux marchés, donc à entrer dans un nouveau domaine d'activité stratégique (DAS). Elle est dite liée (ou concentrique) quand le nouveau métier garde un lien avec l'ancien : mêmes clients, même circuit de distribution, même savoir-faire ou même technologie. Ce lien permet de créer des synergies (2 + 2 = 5) et de réduire le risque par rapport à une diversification conglomérale, sans lien. Elle peut se faire par croissance interne ou par croissance externe (rachat).",
+  "exemple": "LDC, leader français de la volaille, prend le contrôle d'HappyVore, spécialiste des aliments à base de protéines végétales : le groupe reste dans l'alimentaire et les protéines (mêmes clients de la grande distribution), mais entre sur un nouveau marché, celui des produits végétariens."
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a82",
-    "theme": "Finances publiques et rôle de l'État",
-    "titre": "Les retraités aisés continuent d'épargner : l'État veut faire circuler le patrimoine vers les jeunes",
-    "resume": "Dans une chronique au Monde, l'économiste Pierre-Cyrille Hautcœur constate que les ménages aisés continuent d'accumuler du patrimoine après leur retraite. Il analyse le choix du gouvernement d'autoriser un don de liquidités jusqu'à 100 000 euros sans taxation. L'objectif affiché est d'aider les jeunes ménages, notamment à accéder à des logements plus grands.",
-    "contexte": "Le patrimoine est très concentré chez les plus âgés, alors que les jeunes en ont besoin pour se loger et investir. La question touche directement l'épargne, sa répartition entre générations et le rôle de l'État (fiscalité incitative).",
+    "id": "a64",
+    "theme": "Croissance et conjoncture",
+    "titre": "France : la désindustrialisation a repris, la réindustrialisation jugée « irréaliste »",
+    "resume": "Dans une série consacrée à « la peur du déclassement français », Le Monde explique que la désindustrialisation de la France, qui s'était arrêtée pendant une décennie, a repris depuis trois ans. L'objectif affiché de réindustrialisation est qualifié d'« irréaliste ». Le phénomène est aussi observé ailleurs en Europe.",
+    "contexte": "La part de l'industrie dans l'emploi et la valeur ajoutée est au cœur du chapitre sur les transformations du système productif. Cette actu permet d'opposer la lecture « naturelle » de la tertiarisation (Clark, Fourastié) à une lecture plus inquiète, liée à l'ouverture et à la concurrence internationale.",
     "notions": [
-     "Épargne",
-     "Cycle de vie (F. Modigliani)",
-     "Épargne : vertu ou vice ?",
-     "Revenu disponible"
+     "Désindustrialisation",
+     "Tertiarisation",
+     "Secteur / branche",
+     "Ouverture"
     ],
-    "copie": "En QRA sur l'épargne des ménages : en partie critique de la théorie du cycle de vie (les plus riches ne désépargnent pas à la retraite). Aussi en partie « rôle de l'État » : la fiscalité peut orienter l'épargne vers ceux qui consomment ou investissent.",
-    "auteur": "F. Modigliani (cycle de vie) : la théorie prévoit une désépargne à la retraite, or les ménages aisés continuent d'accumuler, ce qui montre une limite (motif de transmission).",
-    "accroche": "Fin décembre 2026, le gouvernement autorise un don de liquidités jusqu'à 100 000 euros sans taxation pour faire passer le patrimoine des ménages aisés vers les jeunes.",
+    "copie": "En QRA sur les transformations du système productif : en I, la désindustrialisation comme étape normale de l'évolution des secteurs (Clark, Fourastié, gains de productivité) ; en II, ses limites quand elle traduit une perte de compétitivité face à l'ouverture. L'actu sert d'exemple daté en accroche ou en fin de partie.",
+    "auteur": "C. Clark (1940) et J. Fourastié : le déversement de l'emploi du primaire vers le secondaire puis le tertiaire explique une partie de la baisse du poids de l'industrie.",
+    "accroche": "Fin 2026, Le Monde constate que la désindustrialisation française, stoppée pendant une décennie, a repris depuis trois ans, au point de juger « irréaliste » l'objectif de réindustrialisation.",
     "vocab": [
      [
-      "Patrimoine",
-      "Stock de biens et d'actifs financiers possédés par un agent à un moment donné (≠ revenu, qui est un flux)."
+      "Désindustrialisation",
+      "Baisse de la part de l'industrie dans l'emploi et la valeur ajoutée d'un pays."
      ],
      [
-      "Désépargne",
-      "Situation où un ménage consomme plus que son revenu en puisant dans son épargne passée."
+      "Tertiarisation",
+      "Hausse du poids des services (secteur tertiaire) dans l'emploi et la production."
      ],
      [
-      "Transmission",
-      "Passage du patrimoine d'une génération à l'autre (don ou héritage)."
+      "Secteur",
+      "Ensemble des entreprises qui ont la même activité principale."
      ]
     ],
     "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/idees/article/2026/12/30/les-menages-aises-continuent-d-accumuler-du-patrimoine-apres-leur-retraite_6826578_3232.html",
-    "date": "2026-12-30T11:00:04.000Z",
-    "titre_original": "« Les ménages aisés continuent d’accumuler du patrimoine après leur retraite »"
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html",
+    "date": "2026-12-31T13:00:05.000Z",
+    "titre_original": "La France à l’heure du déclassement : l’objectif « irréaliste » de la réindustrialisation"
    }
   ],
   "droit": [
    {
-    "id": "a45",
+    "id": "a56",
     "theme": "Sources et institutions du droit",
-    "titre": "Le Conseil constitutionnel valide le budget 2027 mais censure la « taxe lapin »",
-    "resume": "Le Conseil constitutionnel a validé l'essentiel du budget de l'État et de la Sécurité sociale pour 2027. Il a en revanche censuré la « taxe lapin », qui devait faire payer les Français pour les rendez-vous médicaux injustement manqués. Cette disposition ne pourra donc pas entrer en vigueur.",
-    "contexte": "C'est un exemple concret de contrôle de constitutionnalité : même votée par le Parlement, une loi doit respecter la Constitution et le bloc de constitutionnalité. Une disposition censurée disparaît du texte avant sa promulgation.",
+    "titre": "Ce qui change au 1er janvier 2027 : nouvelles règles sur les loyers, le gaz et le fisc",
+    "resume": "Le 1er janvier apporte une série de changements pour le budget des Français : gel des APL, hausse du prix du gaz et du passe Navigo. La définition des impayés de loyer se durcit. Bercy ouvre une cellule de régularisation fiscale et certains soins médicaux seront moins remboursés.",
+    "contexte": "Chaque 1er janvier, de nombreuses règles entrent en vigueur en même temps. La question juridique classique est alors de savoir à quelles situations elles s'appliquent, notamment aux contrats déjà signés comme les baux : c'est l'application de la loi dans le temps.",
     "notions": [
-     "Contrôle de constitutionnalité",
-     "Hiérarchie des normes (Kelsen)",
-     "Bloc de constitutionnalité"
+     "Application de la loi dans le temps",
+     "Contrat à exécution successive",
+     "Sécurité juridique"
     ],
-    "copie": "En veille juridique ou en majeure de cas pratique sur les sources du droit : illustration du contrôle a priori d'une loi avant sa promulgation (art. 61 de la Constitution) et de la hiérarchie des normes, où la loi est soumise à la Constitution.",
-    "auteur": "Art. 61 de la Constitution : le Conseil constitutionnel peut contrôler une loi avant sa promulgation ; une disposition déclarée contraire à la Constitution ne peut pas être promulguée.",
-    "accroche": "Fin décembre 2026, le Conseil constitutionnel valide l'essentiel du budget 2027 mais censure la « taxe lapin » sur les rendez-vous médicaux non honorés.",
+    "copie": "En veille juridique ou en cas pratique sur les sources du droit et le fonctionnement de la justice : l'entrée en vigueur au 1er janvier illustre le principe de non-rétroactivité (art. 2 C. civ.) et la survie de la loi ancienne pour les contrats en cours, au nom de la sécurité juridique.",
+    "auteur": "Art. 2 C. civ. : la loi ne dispose que pour l'avenir et n'a point d'effet rétroactif ; un bail déjà conclu reste en principe soumis à la loi en vigueur lors de sa conclusion.",
+    "accroche": "Le 1er janvier 2027, de nouvelles règles entrent en vigueur, dont une définition plus stricte des impayés de loyer : reste à savoir si elles s'appliquent aux baux déjà signés.",
     "vocab": [
      [
-      "Censure",
-      "Décision du Conseil constitutionnel qui déclare une disposition contraire à la Constitution : elle ne peut pas être appliquée."
+      "Entrée en vigueur",
+      "Date à partir de laquelle une règle de droit devient obligatoire."
      ],
      [
-      "Promulgation",
-      "Acte par lequel le président de la République rend une loi exécutoire."
+      "Non-rétroactivité",
+      "Une loi nouvelle ne s'applique pas aux situations passées (art. 2 C. civ.)."
      ],
      [
-      "Contrôle a priori",
-      "Contrôle d'une loi avant son entrée en vigueur (art. 61), par opposition à la QPC, a posteriori (art. 61-1)."
-     ]
-    ],
-    "niveau": 1,
-    "source": "franceinfo",
-    "lien": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-%5Beconomie%5D",
-    "date": "2026-12-30T19:23:18.000Z",
-    "titre_original": "Le Conseil constitutionnel valide l'essentiel du budget de l'Etat et de la S&#xE9;cu pour 2027, mais censure la taxe sur les rendez-vous m&#xE9;dicaux non honor&#xE9;s"
-   }
-  ],
-  "mgmt": [
-   {
-    "id": "a74",
-    "theme": "Gouvernance et parties prenantes",
-    "titre": "Kering : le DG filmé en traitant ses gros clients de « vaches » à lait, la famille Pinault le maintient",
-    "resume": "Dans une vidéo d'une réunion interne publiée sur Instagram par un ancien responsable du groupe, Luca de Meo, directeur général de Kering (Gucci, Saint Laurent, Balenciaga), compare ses clients importants à des « vaches » à lait et les qualifie de « fous ». Il s'est excusé, disant être « allé trop loin ». La famille Pinault, qui contrôle le groupe, lui renouvelle sa confiance.",
-    "contexte": "Le scandale touche à la fois les clients, les salariés et les actionnaires : l'action a chuté de 4 % selon franceinfo. C'est un cas parfait sur la relation entre l'actionnaire de contrôle et le dirigeant, et sur l'image auprès des parties prenantes.",
-    "notions": [
-     "Gouvernance",
-     "Théorie de l'agence (Jensen et Meckling)",
-     "Partie prenante (R. E. Freeman)"
-    ],
-    "copie": "En étude de cas, dans une question sur la gouvernance : l'actionnaire (principal) délègue la gestion au dirigeant (agent) et garde le pouvoir de le maintenir ou de le révoquer. À mobiliser aussi sur les parties prenantes : clients et salariés sont touchés par les propos.",
-    "auteur": "Jensen et Meckling (1976), théorie de l'agence : la famille Pinault (principal) choisit de maintenir son dirigeant (agent) malgré un comportement qui nuit à l'image du groupe.",
-    "accroche": "Fin décembre 2026, le directeur général de Kering, Luca de Meo, filmé en train de traiter ses gros clients de « vaches » à lait, conserve la confiance de la famille Pinault.",
-    "vocab": [
-     [
-      "Actionnaire de contrôle",
-      "Actionnaire qui détient assez de droits de vote pour décider des orientations et du choix des dirigeants."
-     ],
-     [
-      "Relation d'agence",
-      "Contrat par lequel un principal (actionnaire) confie la gestion à un agent (dirigeant)."
-     ],
-     [
-      "Partie prenante",
-      "Acteur qui influence l'entreprise ou est affecté par ses décisions (Freeman, 1984)."
+      "Contrat à exécution successive",
+      "Contrat dont les obligations s'exécutent dans la durée, comme un bail."
      ]
     ],
     "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
-    "date": "2026-12-30T14:22:34.000Z",
-    "titre_original": "Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance"
+    "lien": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
+    "date": "2026-12-31T15:00:00.000Z",
+    "titre_original": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite..."
+   }
+  ],
+  "mgmt": [
+   {
+    "id": "a48",
+    "theme": "Stratégie d'entreprise",
+    "titre": "LDC, leader de la volaille, prend le contrôle d'HappyVore (protéines végétales)",
+    "resume": "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC, leader français de la volaille. La présidence d'HappyVore reste assurée par Guillaume Dubois, cofondateur de la marque de produits végétariens.",
+    "contexte": "Un groupe de viande qui rachète une marque végétarienne : c'est un cas d'école de diversification liée par croissance externe. Garder le fondateur à la tête de la cible montre aussi la volonté de conserver ses compétences.",
+    "notions": [
+     "Diversification liée",
+     "Croissance externe",
+     "Synergie",
+     "Compétences"
+    ],
+    "copie": "En étude de cas, pour identifier et justifier le choix stratégique d'un groupe : stratégie globale de diversification liée (Ansoff), réalisée par croissance externe (Williamson : rapidité, accès immédiat à un savoir-faire). Méthode TAC : théorie, application à LDC/HappyVore, conclusion sur l'intérêt et les limites.",
+    "auteur": "O. Williamson : la croissance externe permet d'acquérir d'un coup des ressources et des compétences qu'il serait long et coûteux de développer en interne.",
+    "accroche": "Fin 2026, LDC, leader français de la volaille, a pris le contrôle d'HappyVore, spécialiste des protéines végétales, en conservant son cofondateur à la présidence.",
+    "vocab": [
+     [
+      "Croissance externe",
+      "Croissance par rachat ou prise de contrôle d'entreprises existantes."
+     ],
+     [
+      "Diversification liée",
+      "Entrée dans un nouveau DAS qui garde un lien (clients, savoir-faire) avec le métier d'origine."
+     ],
+     [
+      "Prise de contrôle",
+      "Acquisition d'assez de parts pour diriger une entreprise."
+     ]
+    ],
+    "niveau": 1,
+    "source": "Le Monde",
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html",
+    "date": "2026-12-31T15:53:04.000Z",
+    "titre_original": "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "cyber-attack",
+    "mot": "price cap",
     "langue": "en",
-    "traduction": "cyberattaque",
-    "exemple": "The cyber-attack forced the retailer to shut down its website."
+    "traduction": "plafonnement des prix",
+    "exemple": "The energy price cap sets the maximum amount suppliers can charge households."
    },
    {
-    "mot": "energy security",
+    "mot": "one-off payment",
     "langue": "en",
-    "traduction": "sécurité énergétique",
-    "exemple": "Questions are being raised about Britain's energy security."
+    "traduction": "paiement ponctuel / unique",
+    "exemple": "Millions of households will receive a one-off payment of £100."
    },
    {
-    "mot": "borrowing costs",
+    "mot": "tariff",
     "langue": "en",
-    "traduction": "coûts d'emprunt",
-    "exemple": "Investors worry about high borrowing costs."
+    "traduction": "droit de douane",
+    "exemple": "The US has raised tariffs on cars imported from Canada."
    },
    {
-    "mot": "to apologise",
+    "mot": "affordability crisis",
     "langue": "en",
-    "traduction": "s'excuser",
-    "exemple": "The CEO apologised after his comments leaked."
+    "traduction": "crise du pouvoir d'achat",
+    "exemple": "Higher import taxes could worsen the affordability crisis."
    },
    {
-    "mot": "la deforestación",
+    "mot": "la tasa de desempleo",
     "langue": "es",
-    "traduction": "la déforestation",
-    "exemple": "La ministra redujo la deforestación a mínimos históricos."
+    "traduction": "le taux de chômage",
+    "exemple": "La tasa de desempleo en Colombia subió al 8,2 % en noviembre."
    },
    {
-    "mot": "el cargo",
+    "mot": "depreciarse",
     "langue": "es",
-    "traduction": "le poste, la fonction",
-    "exemple": "Los ecologistas querían que continuara en el cargo."
+    "traduction": "se déprécier",
+    "exemple": "La moneda boliviana fue la que más se depreció en el mundo en 2026."
    },
    {
-    "mot": "demandar",
+    "mot": "los aranceles",
     "langue": "es",
-    "traduction": "poursuivre en justice (faux-ami : pas « demander »)",
-    "exemple": "El Gobierno federal demanda a California."
+    "traduction": "les droits de douane",
+    "exemple": "Chile critica los aranceles de Estados Unidos sobre el cobre."
    },
    {
-    "mot": "la precariedad",
+    "mot": "la vivienda",
     "langue": "es",
-    "traduction": "la précarité",
-    "exemple": "Los periodistas trabajan en un entorno de precariedad."
+    "traduction": "le logement",
+    "exemple": "La vivienda es una de las grandes preocupaciones de los españoles."
    }
   ],
   "trous": {
    "en": {
-    "texte": "Australian supermarket giant Woolworths says a cyber-attack {1} it $647m. The retailer shut down its website earlier this month {2} hackers gained access to its systems. Such attacks are becoming {3} common, and companies are urged to invest {4} security. Customers were unable to order online for several days, {5} sales fell. Managers now have to rebuild trust, {6} is often harder than fixing the technology.",
+    "texte": "Energy bills {1} for millions of households in Britain as a new price cap kicks in on New Year's Day. Costs are going up {2} 26%, {3} more than 20 million households will receive a one-off £100 payment. Many families are worried {4} their expenditure, and experts have {5} advice on how to keep a lid on bills. The rise comes {6} a cold and stormy start to the year.",
     "blancs": [
      {
       "choix": [
-       "cost",
-       "costed",
-       "has costing"
+       "rise",
+       "raise",
+       "rose"
       ],
       "bonne": 0,
-      "explication": "« cost » est irrégulier : cost / cost / cost."
+      "explication": "« To rise » (intransitif) = augmenter tout seul ; « to raise » demande un complément. Présent ici."
+     },
+     {
+      "choix": [
+       "of",
+       "by",
+       "to"
+      ],
+      "bonne": 1,
+      "explication": "« Go up by 26% » = augmenter DE 26 % (l'écart)."
+     },
+     {
+      "choix": [
+       "but",
+       "so",
+       "because"
+      ],
+      "bonne": 0,
+      "explication": "Opposition entre la hausse et l'aide : « but »."
+     },
+     {
+      "choix": [
+       "of",
+       "for",
+       "about"
+      ],
+      "bonne": 2,
+      "explication": "« To be worried about something » = s'inquiéter de quelque chose."
+     },
+     {
+      "choix": [
+       "shared",
+       "share",
+       "sharing"
+      ],
+      "bonne": 0,
+      "explication": "Present perfect : have + participe passé (« shared »)."
      },
      {
       "choix": [
        "during",
-       "after",
-       "since then"
+       "amid",
+       "since"
       ],
       "bonne": 1,
-      "explication": "« after » + proposition : après que les pirates ont eu accès."
-     },
-     {
-      "choix": [
-       "more and more",
-       "most and most",
-       "much and much"
-      ],
-      "bonne": 0,
-      "explication": "« more and more » = de plus en plus."
-     },
-     {
-      "choix": [
-       "on",
-       "in",
-       "at"
-      ],
-      "bonne": 1,
-      "explication": "On dit « invest in something »."
-     },
-     {
-      "choix": [
-       "so",
-       "although",
-       "unless"
-      ],
-      "bonne": 0,
-      "explication": "« so » exprime la conséquence : donc les ventes ont baissé."
-     },
-     {
-      "choix": [
-       "that",
-       "what",
-       "which"
-      ],
-      "bonne": 2,
-      "explication": "Après une virgule, le relatif qui reprend toute la proposition est « which »."
+      "explication": "« Amid » = au milieu de, dans un contexte de."
      }
     ]
    },
    "es": {
-    "texte": "Lula ha dejado {1} del futuro Gobierno a Marina Silva, la ministra que redujo la deforestación a mínimos históricos. El movimiento ecologista llevaba semanas {2} para que continuara en el cargo. {3} embargo, su salida evidencia las diferencias con el modelo desarrollista {4} propone el PT. Muchos temen que la protección de la Amazonía {5} un segundo plano. {6} ahora, el presidente no ha nombrado a su sucesor.",
+    "texte": "El desempleo en Colombia {1} al 8,2 % en noviembre. Hace un año, la tasa de desocupación {2} del 7 %. Las mujeres concentran más de la mitad {3} alza, lo que muestra que el mercado laboral sigue siendo desigual. {4} el Gobierno intenta reaccionar, muchos expertos piensan que {5} medidas más fuertes para que {6} empleo de calidad.",
     "blancs": [
      {
       "choix": [
-       "fuera",
-       "afuera de",
-       "por fuera"
+       "aumenta",
+       "aumentó",
+       "aumentaba"
       ],
       "bonne": 0,
-      "explication": "« dejar fuera a alguien » = écarter quelqu'un."
+      "explication": "Présent de narration du titre : « aumenta a 8,2 % » ; on garde le présent pour un fait d'actualité."
      },
      {
       "choix": [
-       "presionar",
-       "presionando",
-       "presionado"
-      ],
-      "bonne": 1,
-      "explication": "« llevar + durée + gérondif » = faire quelque chose depuis."
-     },
-     {
-      "choix": [
-       "Sin",
-       "Con",
-       "Por"
+       "era",
+       "fue",
+       "será"
       ],
       "bonne": 0,
-      "explication": "« Sin embargo » = cependant."
+      "explication": "Imparfait pour une situation passée qui dure (description) : « era del 7 % »."
      },
      {
       "choix": [
-       "quien",
-       "que",
-       "cuyo"
+       "de la",
+       "del",
+       "al"
       ],
       "bonne": 1,
-      "explication": "Relatif simple pour une chose (el modelo) : « que »."
+      "explication": "« El alza » : nom féminin mais article « el » devant a tonique ; de + el = « del »."
      },
      {
       "choix": [
-       "pasa a",
-       "pase a",
-       "pasará a"
-      ],
-      "bonne": 1,
-      "explication": "Après « temer que », subjonctif présent : « pase »."
-     },
-     {
-      "choix": [
-       "Hasta",
-       "Desde",
-       "Para"
+       "Aunque",
+       "Porque",
+       "Pues"
       ],
       "bonne": 0,
-      "explication": "« Hasta ahora » = jusqu'à présent."
+      "explication": "« Aunque » = bien que / même si : concession."
+     },
+     {
+      "choix": [
+       "hacen falta",
+       "hace falta",
+       "hacer falta"
+      ],
+      "bonne": 0,
+      "explication": "« Hacer falta » s'accorde avec le sujet pluriel « medidas » : « hacen falta »."
+     },
+     {
+      "choix": [
+       "se crea",
+       "se cree",
+       "se creara"
+      ],
+      "bonne": 1,
+      "explication": "« Para que » + subjonctif présent : « se cree »."
      }
     ]
    }
@@ -294,235 +295,235 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Traduire « Le gouvernement a annoncé hier une hausse des prix ».",
+    "question": "Choisis la bonne forme : « Prices ___ by 26% since last year. »",
     "choix": [
-     "The government has announced yesterday a rise in prices.",
-     "The government announced a rise in prices yesterday.",
-     "The government was announcing yesterday a price rise.",
-     "The government has announce a rise of prices yesterday."
+     "rose",
+     "have risen",
+     "have raised",
+     "are rising since"
     ],
     "bonne": 1,
-    "explication": "Avec un repère passé daté (yesterday), on emploie le prétérit, jamais le present perfect."
+    "explication": "« Since » + bilan jusqu'à maintenant = present perfect, et « rise » (intransitif), pas « raise »."
    },
    {
     "langue": "en",
-    "question": "« actually » signifie :",
+    "question": "Faux-ami : « a tariff » dans un article sur le commerce signifie…",
     "choix": [
-     "actuellement",
-     "en fait",
-     "activement",
-     "récemment"
+     "un tarif d'abonnement",
+     "un droit de douane",
+     "une facture",
+     "une taxe foncière"
     ],
     "bonne": 1,
-    "explication": "Faux-ami : « actually » = en fait. « Actuellement » se dit « currently » ou « at present »."
+    "explication": "En contexte commercial, « tariff » = droit de douane sur les importations."
    },
    {
     "langue": "en",
-    "question": "Choisir la bonne forme : « Prices have risen ___ 70% in a year. »",
+    "question": "Complète : « Firms must warn customers ___ a renewal payment is due. »",
     "choix": [
-     "of",
-     "by",
-     "from",
-     "with"
+     "when",
+     "during",
+     "while that",
+     "if that"
     ],
-    "bonne": 1,
-    "explication": "Pour l'ampleur d'une variation : « rise by X% »."
+    "bonne": 0,
+    "explication": "« When » introduit une subordonnée de temps ; « during » est suivi d'un nom, jamais d'une proposition."
    },
    {
     "langue": "es",
-    "question": "« Le gouvernement poursuit la Californie en justice » :",
+    "question": "Choisis la bonne forme : « El Gobierno quiere que la economía ___. »",
     "choix": [
-     "El Gobierno pide a California.",
-     "El Gobierno demanda a California.",
-     "El Gobierno pregunta a California.",
-     "El Gobierno persigue a California en justicia."
+     "crece",
+     "crezca",
+     "crecerá",
+     "crecer"
     ],
     "bonne": 1,
-    "explication": "« demandar » = poursuivre en justice. « Demander » = pedir (une chose) ou preguntar (une question)."
+    "explication": "Verbe de volonté (querer que) + subjonctif : « crezca »."
    },
    {
     "langue": "es",
-    "question": "Choisir la bonne forme : « Es necesario que el Gobierno ___ medidas. »",
+    "question": "Faux-ami : « el éxito » signifie…",
     "choix": [
-     "toma",
-     "tomará",
-     "tome",
-     "tomaba"
+     "la sortie",
+     "le succès",
+     "l'excès",
+     "l'exil"
     ],
-    "bonne": 2,
-    "explication": "« Es necesario que » exige le subjonctif : « tome »."
+    "bonne": 1,
+    "explication": "« Éxito » = succès ; la sortie se dit « la salida »."
    },
    {
     "langue": "es",
-    "question": "« Depuis trois ans, l'inflation augmente » :",
+    "question": "Complète : « La tasa de paro pasó ___ 7 % ___ 8,2 %. »",
     "choix": [
-     "Desde tres años, la inflación aumenta.",
-     "Hace tres años que la inflación aumenta.",
-     "Por tres años, la inflación aumenta.",
-     "Durante tres años, la inflación aumenta."
+     "de / a",
+     "del / al",
+     "por / para",
+     "en / a"
     ],
     "bonne": 1,
-    "explication": "Durée qui continue : « hace + durée + que » (ou « desde hace tres años »), jamais « desde tres años »."
+    "explication": "Devant un pourcentage on met l'article : « del 7 % al 8,2 % »."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Droit (veille juridique)",
-  "sujet": "Le contrôle de constitutionnalité protège-t-il efficacement les libertés face au législateur ?",
-  "analyse": "Le contrôle de constitutionnalité est la vérification, par le Conseil constitutionnel, qu'une loi respecte la Constitution et le bloc de constitutionnalité (qui contient des libertés comme la liberté d'entreprendre ou le respect de la vie privée). La tension : la loi, votée par les représentants élus, est l'expression de la volonté générale, mais elle peut porter atteinte aux libertés des personnes et des entreprises.",
-  "problematique": "Dans quelle mesure le contrôle de constitutionnalité permet-il de soumettre la loi au respect des libertés, sans pour autant empêcher le législateur d'agir ?",
+  "matiere": "Économie (QRA)",
+  "sujet": "La désindustrialisation est-elle une évolution normale de l'économie française ?",
+  "analyse": "La désindustrialisation désigne la baisse de la part de l'industrie dans l'emploi et la valeur ajoutée. Elle peut être vue comme une étape naturelle de la tertiarisation, portée par les gains de productivité et l'évolution des besoins, ou comme le signe d'une perte de compétitivité face à l'ouverture, comme le suggère sa reprise en France depuis trois ans.",
+  "problematique": "Le recul de l'industrie en France relève-t-il d'une transformation logique du système productif ou d'un affaiblissement qui menace la création de richesse ?",
   "parties": [
    {
-    "titre": "I. Un contrôle qui soumet la loi au respect des libertés",
+    "titre": "I. Une évolution en partie normale du système productif",
     "sous": [
-     "A. Un contrôle a priori avant la promulgation (art. 61) : ex. censure de la « taxe lapin » dans le budget 2027",
-     "B. Un contrôle a posteriori ouvert aux justiciables, dont les entreprises, par la QPC (art. 61-1, révision du 23 juillet 2008)"
+     "A. Le déversement de l'emploi vers le tertiaire (C. Clark, J. Fourastié) grâce aux gains de productivité industriels",
+     "B. L'évolution de la demande : lois d'Engel, hausse de la part des services dans la consommation quand le niveau de vie augmente"
     ]
    },
    {
-    "titre": "II. Une protection réelle mais limitée",
+    "titre": "II. Mais une désindustrialisation qui révèle aussi des fragilités",
     "sous": [
-     "A. Un contrôle qui suppose une saisine : une loi non déférée et jamais contestée par QPC reste appliquée",
-     "B. Le Conseil constitutionnel concilie les libertés avec l'intérêt général : il valide l'essentiel des textes et ne censure que certaines dispositions"
+     "A. L'ouverture et la concurrence internationale font disparaître des capacités de production (reprise depuis trois ans)",
+     "B. Des services moins productifs (maladie des coûts de W. Baumol) : un risque pour la croissance de la valeur ajoutée et du PIB"
     ]
    }
   ],
   "exemples": [
-   "Art. 61 et 61-1 de la Constitution (contrôle a priori et QPC, révision du 23 juillet 2008)",
-   "Décision de décembre 2026 : budget de l'État et de la Sécu pour 2027 validé pour l'essentiel, « taxe lapin » censurée",
-   "Hiérarchie des normes de Kelsen : la loi est soumise à la Constitution"
+   "C. Clark (1940) et J. Fourastié : secteurs primaire, secondaire, tertiaire et déversement",
+   "E. Engel (1857) : la part des dépenses alimentaires baisse quand le revenu augmente, celle des services monte",
+   "W. Baumol : maladie des coûts dans les services à faibles gains de productivité"
   ]
  },
  "cas_pratique": {
-  "faits": "Lina achète chaque semaine des vêtements vintage dans des vide-greniers et les revend sur son site internet. Elle en tire l'essentiel de ses revenus depuis deux ans, sans s'être immatriculée. En octobre, elle achète une camionnette d'occasion à un garagiste pour transporter son stock. La camionnette tombe en panne et un litige naît avec le garagiste. L'avocat de Lina soutient qu'elle n'est pas commerçante puisqu'elle n'est pas immatriculée, et que l'achat de la camionnette, qu'elle ne compte pas revendre, ne peut pas être un acte de commerce.",
-  "question": "L'achat de la camionnette par Lina est-il un acte de commerce ?",
-  "qualification": "Une personne non immatriculée achète régulièrement des biens meubles pour les revendre et en tire l'essentiel de ses revenus. Elle acquiert ensuite un véhicule utilitaire, destiné non à la revente mais aux besoins de son activité.",
-  "probleme": "Un acte civil par nature, accompli par une personne qui fait de l'achat pour revendre sa profession habituelle, peut-il devenir un acte de commerce ?",
-  "majeure": "Art. L. 110-1 C. com. : tout achat de biens meubles pour les revendre est un acte de commerce par nature.\nArt. L. 121-1 C. com. : est commerçant celui qui exerce des actes de commerce et en fait sa profession habituelle ; l'immatriculation n'est pas une condition (sinon : commerçant de fait).\nThéorie de l'accessoire : un acte civil accompli par un commerçant pour les besoins de son commerce devient commercial (acte de commerce par accessoire).",
-  "conclusion": "Lina achète des vêtements pour les revendre : ce sont des actes de commerce par nature (L. 110-1). Elle le fait chaque semaine depuis deux ans et en tire l'essentiel de ses revenus : c'est sa profession habituelle, elle est donc commerçante (L. 121-1), même non immatriculée (commerçante de fait). L'achat de la camionnette, civil par nature puisqu'elle ne la revend pas, est fait pour les besoins de son commerce : c'est un acte de commerce par accessoire. L'argument de son avocat ne tient pas : le litige relève des règles commerciales."
+  "faits": "En mars 2025, la SARL Bâtiplus a signé avec la société Logiclean un contrat de maintenance de ses locaux pour cinq ans, payé chaque mois. Le contrat prévoit une pénalité de 500 € par jour de retard d'intervention. Une loi nouvelle, entrée en vigueur le 1er janvier 2027, plafonne ce type de pénalités à 100 € par jour ; elle ne dit rien des contrats déjà conclus. En janvier 2027, Logiclean intervient avec dix jours de retard. Bâtiplus réclame 5 000 €. Logiclean répond qu'elle ne doit que 1 000 €, puisque la loi nouvelle s'applique désormais.",
+  "question": "Logiclean peut-elle invoquer la loi nouvelle pour limiter la pénalité ?",
+  "qualification": "Un contrat à exécution successive a été conclu entre deux sociétés avant l'entrée en vigueur d'une loi nouvelle qui modifie les effets de ce type de contrat ; l'inexécution survient après cette entrée en vigueur et la loi ne prévoit pas de disposition transitoire.",
+  "probleme": "Une loi nouvelle s'applique-t-elle aux effets futurs d'un contrat à exécution successive conclu avant son entrée en vigueur, en l'absence de disposition expresse ?",
+  "majeure": "Art. 2 C. civ. : la loi ne dispose que pour l'avenir, elle n'a point d'effet rétroactif.\nLes contrats en cours restent régis par la loi en vigueur au jour de leur conclusion (survie de la loi ancienne), au nom de la sécurité juridique, sauf si la loi nouvelle prévoit expressément le contraire ou en cas de motif impérieux d'intérêt général.",
+  "conclusion": "Le contrat a été conclu en mars 2025, sous l'empire de la loi ancienne, et la loi nouvelle ne prévoit rien pour les contrats en cours. Le contrat reste donc soumis à la loi ancienne, même pour le retard de janvier 2027. La clause de 500 € par jour s'applique : Logiclean doit 5 000 € à Bâtiplus et ne peut pas invoquer le plafond de 100 € par jour."
  },
  "maths": [
   {
-   "titre": "Ch5 : trois lancers de dé, traduire en événements et compter",
+   "titre": "Ch5 : quatre lancers de pièce, nommer les événements et compter",
    "niveau": 2,
-   "enonce": "On lance trois fois de suite un dé à 6 faces et on note la suite des résultats. Pour i ∈ {1, 2, 3}, on note Aᵢ l'événement « obtenir 6 au i-ème lancer ».\n1) Décrire Ω et calculer card(Ω).\n2) Écrire à l'aide des Aᵢ l'événement N « n'obtenir aucun 6 », puis calculer card(N).\n3) En déduire le nombre de résultats contenant au moins un 6.\n4) Écrire l'événement P « le premier 6 apparaît au 3e lancer » et calculer card(P).\n5) Calculer card(A₁ ∪ A₂).",
+   "enonce": "On lance 4 fois une pièce. Pour i ∈ ⟦1;4⟧, on note Pᵢ l'événement « on obtient pile au i-ème lancer ». 1) Décrire Ω et calculer card(Ω). 2) Écrire avec les Pᵢ l'événement A « on obtient face aux quatre lancers », puis B « au moins un pile », et calculer card(B). 3) Écrire l'événement C « le premier pile apparaît au 3e lancer » et calculer card(C). 4) On note D « pile au 1er lancer » et E « pile au 4e lancer ». Calculer card(D ∪ E).",
    "etapes": [
-    "1) Le résultat est un triplet (l'ordre compte, tirage successif) : Ω = ⟦1;6⟧³. Formule : card(Eⁿ) = (card E)ⁿ avec card ⟦p;q⟧ = q − p + 1. Application : card ⟦1;6⟧ = 6 − 1 + 1 = 6, donc card(Ω) = 6³ = 216.",
-    "2) « Aucun 6 » = pas de 6 au 1er ET pas au 2e ET pas au 3e : N = Ā₁ ∩ Ā₂ ∩ Ā₃. Formule : card(E × F × G) = card E × card F × card G. Application : à chaque lancer, 5 valeurs possibles (⟦1;5⟧), donc card(N) = 5 × 5 × 5 = 125.",
-    "3) « Au moins un 6 » est le complémentaire de N (loi de Morgan : le contraire de A₁ ∪ A₂ ∪ A₃ est Ā₁ ∩ Ā₂ ∩ Ā₃). Formule : card(N̄) = card(Ω) − card(N). Application : 216 − 125 = 91.",
-    "4) P = Ā₁ ∩ Ā₂ ∩ A₃ (pas de 6, pas de 6, puis 6). Application : card(P) = 5 × 5 × 1 = 25.",
-    "5) Formule du crible : card(A₁ ∪ A₂) = card(A₁) + card(A₂) − card(A₁ ∩ A₂). Application : card(A₁) = 1 × 6 × 6 = 36, de même card(A₂) = 36, et card(A₁ ∩ A₂) = 1 × 1 × 6 = 6. Donc card(A₁ ∪ A₂) = 36 + 36 − 6 = 66."
+    "1) Propriété : si Ω = Eⁿ alors card(Ω) = (card E)ⁿ. Ici Ω = {P, F}⁴ (4-uplets de résultats), donc card(Ω) = 2⁴ = 16.",
+    "2) A = P̄₁ ∩ P̄₂ ∩ P̄₃ ∩ P̄₄ (face partout : un seul 4-uplet, card(A) = 1). « Au moins un pile » est le contraire de « aucun pile » : B = Ā = P₁ ∪ P₂ ∪ P₃ ∪ P₄. Propriété : card(Ā) = card(Ω) − card(A), donc card(B) = 16 − 1 = 15.",
+    "3) « Premier pile au 3e lancer » = face, face, pile, puis n'importe quoi : C = P̄₁ ∩ P̄₂ ∩ P₃. Les 3 premiers résultats sont imposés, le 4e est libre (2 choix) : card(C) = 1 × 1 × 1 × 2 = 2.",
+    "4) Formule du crible : card(D ∪ E) = card(D) + card(E) − card(D ∩ E). D : 1er imposé, 3 libres, card(D) = 2³ = 8 ; de même card(E) = 8 ; D ∩ E : 1er et 4e imposés, card(D ∩ E) = 2² = 4. Donc card(D ∪ E) = 8 + 8 − 4 = 12."
    ],
-   "resultat": "card(Ω) = 216 ; card(N) = 125 ; au moins un 6 : 91 ; card(P) = 25 ; card(A₁ ∪ A₂) = 66.",
-   "piege": "Écrire P = A₃ tout court : « le PREMIER 6 au 3e lancer » impose aussi Ā₁ et Ā₂. Et au 5), oublier de retirer card(A₁ ∩ A₂) : on compte deux fois les résultats avec 6 aux deux premiers lancers."
+   "resultat": "card(Ω) = 16 ; card(B) = 15 ; C = P̄₁ ∩ P̄₂ ∩ P₃ et card(C) = 2 ; card(D ∪ E) = 12.",
+   "piege": "Écrire C = P₃ tout court (on oublie que les deux premiers doivent être face), ou additionner card(D) + card(E) = 16 sans retirer l'intersection comptée deux fois."
   },
   {
-   "titre": "Ch4 : montrer qu'une suite est arithmétique puis géométrique, et sommer",
+   "titre": "Ch4 : récurrence sur une somme d'impairs",
    "niveau": 2,
-   "enonce": "Pour tout n ∈ ℕ, on pose uₙ = 3n − 2.\n1) Montrer que (uₙ) est arithmétique et donner sa raison et u₀.\n2) Calculer S = u₂ + u₃ + … + u₁₀.\n3) Pour tout n ∈ ℕ, on pose vₙ = 2^(uₙ). Montrer que (vₙ) est géométrique, puis calculer T = v₀ + v₁ + … + vₙ en fonction de n.",
+   "enonce": "Montrer par récurrence que pour tout n ≥ 1 : Σ_{k=1}^{n} (2k − 1) = n². Puis retrouver ce résultat sans récurrence avec la formule de la somme d'une suite arithmétique.",
    "etapes": [
-    "1) Propriété : (uₙ) est arithmétique si u(n+1) − u(n) est une constante (indépendante de n). Application : u(n+1) − uₙ = 3(n+1) − 2 − (3n − 2) = 3n + 3 − 2 − 3n + 2 = 3. Constante, donc (uₙ) est arithmétique de raison r = 3, et u₀ = 3 × 0 − 2 = −2.",
-    "2) Formule (somme arithmétique) : Σ_{k=p}^{n} uₖ = (uₚ + uₙ) × (n − p + 1) / 2. Application avec p = 2 et n = 10 : u₂ = 4, u₁₀ = 28, nombre de termes 10 − 2 + 1 = 9, donc S = (4 + 28) × 9 / 2 = 32 × 9 / 2 = 144.",
-    "3) Propriété : (vₙ) est géométrique si v(n+1) / vₙ est une constante (avec vₙ ≠ 0). Application : v(n+1) / vₙ = 2^(3n+1) / 2^(3n−2) = 2^(3n+1−3n+2) = 2³ = 8. Constante, donc (vₙ) est géométrique de raison q = 8, et v₀ = 2^(−2) = 1/4.",
-    "4) Formule (somme géométrique, q ≠ 1) : Σ_{k=p}^{n} vₖ = vₚ × (1 − q^(n−p+1)) / (1 − q). Application avec p = 0 : T = (1/4) × (1 − 8^(n+1)) / (1 − 8) = (1/4) × (8^(n+1) − 1) / 7 = (8^(n+1) − 1) / 28."
+    "On pose P(n) : « Σ_{k=1}^{n} (2k − 1) = n² ». Initialisation (n = 1) : Σ_{k=1}^{1} (2k − 1) = 2×1 − 1 = 1 et 1² = 1, donc P(1) est vraie.",
+    "Hérédité : on suppose P(n) vraie pour un n ≥ 1 fixé. Cible à écrire : Σ_{k=1}^{n+1} (2k − 1) = (n+1)².",
+    "Propriété : Σ_{k=1}^{n+1} uₖ = Σ_{k=1}^{n} uₖ + u_{n+1}. Ici : Σ_{k=1}^{n+1} (2k − 1) = n² + (2(n+1) − 1) = n² + 2n + 1 (hypothèse de récurrence + remplacement de k par n+1, avec les parenthèses).",
+    "Or (n+1)² = n² + 2n + 1 : c'est exactement la cible, donc P(n+1) est vraie. Conclusion : P(1) vraie et P héréditaire, donc P(n) vraie pour tout n ≥ 1.",
+    "Sans récurrence. Formule : somme arithmétique = (premier terme + dernier terme) × (nombre de termes) / 2, avec nombre de termes = n − p + 1. Application : premier terme 2×1 − 1 = 1, dernier 2n − 1, nombre de termes n − 1 + 1 = n : (1 + 2n − 1) × n / 2 = 2n × n / 2 = n²."
    ],
-   "resultat": "(uₙ) arithmétique de raison 3, u₀ = −2 ; S = 144 ; (vₙ) géométrique de raison 8, v₀ = 1/4 ; T = (8^(n+1) − 1) / 28.",
-   "piege": "Compter 10 − 2 = 8 termes au lieu de 10 − 2 + 1 = 9. Et en 1), oublier les parenthèses dans − (3n − 2) : on trouve alors un résultat qui dépend de n alors que la suite est bien arithmétique."
+   "resultat": "Σ_{k=1}^{n} (2k − 1) = n² pour tout n ≥ 1.",
+   "piege": "Écrire 2n + 1 − 1 au lieu de 2(n+1) − 1 = 2n + 1 en remplaçant k par n+1 (parenthèses oubliées), ou développer (n+1)² en n² + 1 sans le 2n."
   }
  ],
  "munitions": [
   {
    "m": "eco",
-   "ch": "T2 · C1",
-   "k": "Don de 100 000 € sans taxation (2026)",
-   "r": "Fin 2026, l'État autorise un don de liquidités jusqu'à 100 000 € sans taxation : les retraités aisés épargnent encore, limite du cycle de vie (Modigliani).",
-   "d": "2026-12-30",
+   "ch": "T1 · C2",
+   "k": "Désindustrialisation en France, 2026",
+   "r": "Fin 2026, la désindustrialisation française, stoppée pendant dix ans, a repris depuis trois ans : la tertiarisation n'est pas qu'une évolution heureuse.",
+   "d": "2026-12-31",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/30/les-menages-aises-continuent-d-accumuler-du-patrimoine-apres-leur-retraite_6826578_3232.html",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html",
    "auto": true
   },
   {
    "m": "droit",
-   "ch": "T1 · C2",
-   "k": "Budget 2027 et « taxe lapin »",
-   "r": "En décembre 2026, le Conseil constitutionnel valide l'essentiel du budget 2027 mais censure la « taxe lapin » : contrôle de constitutionnalité.",
-   "d": "2026-12-30",
-   "src": "franceinfo",
-   "lien": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-%5Beconomie%5D",
+   "ch": "T1 · C3",
+   "k": "Réformes du 1er janvier 2027",
+   "r": "Le 1er janvier 2027, la définition des impayés de loyer se durcit : selon l'art. 2 C. civ., la loi nouvelle ne dispose que pour l'avenir.",
+   "d": "2026-12-31",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
    "auto": true
   },
   {
    "m": "mgmt",
-   "ch": "C2",
-   "k": "Kering, Luca de Meo, décembre 2026",
-   "r": "Filmé traitant ses gros clients de « vaches » à lait, le DG de Kering garde la confiance de la famille Pinault : relation d'agence (Jensen et Meckling).",
-   "d": "2026-12-30",
+   "ch": "C7",
+   "k": "LDC prend le contrôle d'HappyVore",
+   "r": "LDC, leader français de la volaille, prend le contrôle d'HappyVore (protéines végétales) : croissance externe au service d'une diversification liée.",
+   "d": "2026-12-31",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html",
    "auto": true
   }
  ],
  "munitions_langues": [
   {
    "langue": "en",
-   "theme": "Tech & AI",
-   "r": "Australian supermarket giant Woolworths said a cyber-attack, which forced it to shut down its website, cost it $647m.",
-   "d": "2026-12-31",
+   "theme": "Economy & cost of living",
+   "r": "On 1 January 2027, UK energy bills rose by 26% under the new price cap, while over 20 million households got a one-off £100 payment.",
+   "d": "2027-01-01",
    "src": "BBC",
-   "lien": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+   "lien": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
   },
   {
    "langue": "es",
    "theme": "Trabajo y política",
-   "r": "Lula dejó fuera de su futuro Gobierno a Marina Silva, la ministra que redujo la deforestación a mínimos históricos.",
+   "r": "En noviembre, el desempleo en Colombia subió al 8,2 %, frente al 7 % un año antes, y las mujeres concentran más de la mitad del alza.",
    "d": "2026-12-31",
    "src": "El País América",
-   "lien": "https://elpais.com/america/2026-12-31/lula-deja-fuera-del-futuro-gobierno-a-marina-silva-la-ministra-que-redujo-la-deforestacion-a-minimos-historicos.html"
+   "lien": "https://elpais.com/america-colombia/2026-12-31/el-desempleo-en-colombia-aumenta-a-82-en-noviembre.html"
   }
  ],
  "quiz": [
   {
    "matiere": "eco",
-   "id": "a82",
-   "question": "Selon une chronique du Monde, les ménages aisés continuent d'accumuler du patrimoine après leur retraite. Quelle théorie cette observation remet-elle en cause ?",
+   "question": "Le Monde note que la désindustrialisation française a repris depuis trois ans. Quelle analyse de cours présente ce recul de l'industrie comme une étape normale du développement ?",
    "choix": [
-    "Le revenu permanent de M. Friedman",
-    "La loi psychologique fondamentale de J. M. Keynes",
-    "Le cycle de vie de F. Modigliani",
-    "La main invisible d'A. Smith"
+    "Le déversement de l'emploi entre secteurs (C. Clark, J. Fourastié)",
+    "La maladie des coûts (W. Baumol)",
+    "La main invisible (A. Smith)",
+    "La neutralité de la monnaie (M. Friedman)"
    ],
-   "bonne": 2,
-   "explication": "Pour Modigliani, on épargne pendant la vie active puis on désépargne à la retraite. Des retraités qui continuent d'accumuler contredisent cette prévision, souvent par motif de transmission.",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/30/les-menages-aises-continuent-d-accumuler-du-patrimoine-apres-leur-retraite_6826578_3232.html"
+   "bonne": 0,
+   "explication": "Pour Clark et Fourastié, les gains de productivité font passer l'emploi du primaire au secondaire puis au tertiaire : la baisse du poids de l'industrie est alors logique. Baumol, lui, souligne plutôt le problème des services peu productifs.",
+   "id": "a64",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html"
   },
   {
    "matiere": "droit",
-   "id": "a45",
-   "question": "En censurant la « taxe lapin » prévue dans le budget 2027, le Conseil constitutionnel a exercé :",
+   "question": "La définition des impayés de loyer se durcit au 1er janvier 2027. Sans disposition contraire, que devient un bail conclu en 2025 ?",
    "choix": [
-    "un contrôle de conventionnalité",
-    "un contrôle de constitutionnalité",
-    "un contrôle de légalité",
-    "un recours pour excès de pouvoir"
+    "Il reste en principe soumis à la loi en vigueur lors de sa conclusion",
+    "Il est automatiquement annulé",
+    "Il est soumis à la loi nouvelle depuis 2025, par rétroactivité",
+    "Il faut saisir la CEDH pour savoir quelle loi s'applique"
    ],
-   "bonne": 1,
-   "explication": "Le Conseil constitutionnel vérifie la conformité d'une loi à la Constitution : c'est le contrôle de constitutionnalité. Le contrôle de conventionnalité (loi / traité) relève des juges ordinaires, le contrôle de légalité vise les règlements.",
-   "lien": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-%5Beconomie%5D"
+   "bonne": 0,
+   "explication": "Art. 2 C. civ. : la loi ne dispose que pour l'avenir, elle n'est pas rétroactive. Pour les contrats en cours, la loi ancienne survit en principe, au nom de la sécurité juridique.",
+   "id": "a56",
+   "lien": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html"
   },
   {
    "matiere": "mgmt",
-   "id": "a74",
-   "question": "La famille Pinault, actionnaire de contrôle de Kering, renouvelle sa confiance à son DG après le scandale. Quel cadre théorique décrit le mieux cette relation ?",
+   "question": "LDC, leader de la volaille, prend le contrôle d'HappyVore, spécialiste des protéines végétales. Comment qualifier cette opération ?",
    "choix": [
-    "Les 5 forces de Porter",
-    "La théorie de l'agence de Jensen et Meckling",
-    "La matrice BCG",
-    "La matrice d'Ansoff"
+    "Une diversification liée réalisée par croissance externe",
+    "Une pénétration de marché par croissance interne",
+    "Un recentrage sur le métier de base",
+    "Une croissance conjointe (alliance sans prise de contrôle)"
    ],
-   "bonne": 1,
-   "explication": "L'actionnaire (principal) confie la gestion au dirigeant (agent) et peut le maintenir ou le révoquer. C'est le cœur de la théorie de l'agence (1976), outil de la gouvernance.",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html"
+   "bonne": 0,
+   "explication": "LDC entre sur un nouveau marché (produits végétariens) proche de son métier alimentaire : diversification liée (Ansoff). Il rachète une entreprise existante : croissance externe, qui permet d'acquérir vite des compétences (Williamson).",
+   "id": "a48",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html"
   }
  ]
 }

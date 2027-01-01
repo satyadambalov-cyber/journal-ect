@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31",
+ "maj": "2027-01-01",
  "droit": [
   {
    "ch": "T1 · C1",
@@ -243,6 +243,15 @@
    "d": "2026-12-30",
    "src": "franceinfo",
    "lien": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-%5Beconomie%5D",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C3",
+   "k": "Réformes du 1er janvier 2027",
+   "r": "Le 1er janvier 2027, la définition des impayés de loyer se durcit : selon l'art. 2 C. civ., la loi nouvelle ne dispose que pour l'avenir.",
+   "d": "2026-12-31",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
    "auto": true
   }
  ],
@@ -494,6 +503,15 @@
    "d": "2026-12-30",
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/idees/article/2026/12/30/les-menages-aises-continuent-d-accumuler-du-patrimoine-apres-leur-retraite_6826578_3232.html",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Désindustrialisation en France, 2026",
+   "r": "Fin 2026, la désindustrialisation française, stoppée pendant dix ans, a repris depuis trois ans : la tertiarisation n'est pas qu'une évolution heureuse.",
+   "d": "2026-12-31",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html",
    "auto": true
   }
  ],
@@ -780,6 +798,15 @@
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
    "auto": true
+  },
+  {
+   "ch": "C7",
+   "k": "LDC prend le contrôle d'HappyVore",
+   "r": "LDC, leader français de la volaille, prend le contrôle d'HappyVore (protéines végétales) : croissance externe au service d'une diversification liée.",
+   "d": "2026-12-31",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html",
+   "auto": true
   }
  ],
  "langues": {
@@ -810,6 +837,12 @@
     ],
     "ex": [
      {
+      "r": "On 1 January 2027, UK energy bills rose by 26% under the new price cap, while over 20 million households got a one-off £100 payment.",
+      "d": "2027-01-01",
+      "src": "BBC",
+      "lien": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+     },
+     {
       "r": "Global real house prices suffered their longest losing streak since 2008, as higher interest rates strained household budgets.",
       "d": "2026-12-26",
       "src": "Financial Times",
@@ -820,12 +853,6 @@
       "d": "2026-12-24",
       "src": "Financial Times",
       "lien": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1"
-     },
-     {
-      "r": "While most things are getting more expensive, TV prices are beating inflation, making televisions better value for consumers.",
-      "d": "2026-12-23",
-      "src": "BBC",
-      "lien": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
@@ -1172,6 +1199,12 @@
     ],
     "ex": [
      {
+      "r": "En noviembre, el desempleo en Colombia subió al 8,2 %, frente al 7 % un año antes, y las mujeres concentran más de la mitad del alza.",
+      "d": "2026-12-31",
+      "src": "El País América",
+      "lien": "https://elpais.com/america-colombia/2026-12-31/el-desempleo-en-colombia-aumenta-a-82-en-noviembre.html"
+     },
+     {
       "r": "Lula dejó fuera de su futuro Gobierno a Marina Silva, la ministra que redujo la deforestación a mínimos históricos.",
       "d": "2026-12-31",
       "src": "El País América",
@@ -1182,12 +1215,6 @@
       "d": "2026-12-22",
       "src": "El País",
       "lien": "https://elpais.com/espana/catalunya/2026-12-22/largas-colas-en-la-segunda-jornada-de-huelga-en-el-prat-he-venido-con-mas-de-cinco-horas-de-antelacion.html"
-     },
-     {
-      "r": "El Gobierno renuncia por ahora al registro horario antes de las elecciones.",
-      "d": "2026-11-18",
-      "src": "El País",
-      "lien": "https://elpais.com/economia/2026-11-18/el-gobierno-entierra-el-registro-horario-pese-a-las-promesas-de-aprobarlo-antes-de-las-elecciones.html"
      }
     ]
    },

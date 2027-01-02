@@ -1191,10 +1191,11 @@ function articlesPage() {
   }
   const A = state.artData, v = store.get("artVue", ""), fch = state.artCh || "", sh = state.artShown || (state.artShown = {});
   const CHS = [...new Set(A.items.flatMap((x) => x.ch.split(" · ")).filter((c) => c !== "hors cours"))].sort();
-  const ok = (x) => !fch || x.ch.includes(fch);
+  const ok = (x) => !fch || (fch === "★" ? x.star : x.ch.includes(fch));
+  const nStar = A.items.filter((x) => x.star).length;
   const ligne = (x) => {
     const i = A.items.indexOf(x), vu = !!sh[i] || !v;
-    const tags = x.ch.split(" · ").map((c) => `<span class="chip2">${esc(c)}</span>`).join("");
+    const tags = (x.star ? `<span class="art-star" title="Tombe souvent">★</span>` : "") + x.ch.split(" · ").map((c) => `<span class="chip2">${esc(c)}</span>`).join("");
     const ref = v === "ind" && !vu ? `<span class="ref">?</span>` : v === "ref" && !vu ? `<span class="ref">Article ?</span>` : `<span class="ref">${esc(x.ref)}</span>`;
     const maj = v === "maj" && !vu ? `<p class="t art-cache">Récite la majeure, puis touche pour vérifier.</p>`
       : v === "ind" && !vu ? `<p class="t art-cache">Trouve l'article et sa majeure, puis touche.</p>`
@@ -1206,14 +1207,14 @@ function articlesPage() {
   if (v === "ind") {
     if (!state.artOrdre) state.artOrdre = melange(A.items.map((_, i) => i));
     const L = state.artOrdre.map((i) => A.items[i]).filter(ok);
-    body = `<p class="lead">Les ${L.length} articles et dates mélangés : tu n'as qu'une situation. Retrouve l'article, puis la phrase à écrire en copie.</p>
+    body = `<p class="lead">${fch === "★" ? `Tes ${L.length} essentiels mélangés` : `Les ${L.length} articles et dates mélangés`} : tu n'as qu'une situation. Retrouve l'article, puis la phrase à écrire en copie.</p>
       <div class="chips"><button class="chip" data-artmel>Mélanger à nouveau</button></div>` + L.map(ligne).join("");
   } else body = A.groupes.map((g) => { const L = A.items.filter((x) => x.g === g.id && ok(x)); return L.length ? `<h4 class="gh">${esc(g.h)}</h4>${g.tip && !v ? `<p class="art-tip">${esc(g.tip)}</p>` : ""}${L.map(ligne).join("")}` : ""; }).join("");
   return `<button class="read-btn ch-back" data-chback>‹ Droit</button><div class="ch-kick" style="--c:${chapCouleur("droit")}">Droit · ${A.items.length} articles et dates</div>
     <h1 class="ch-t">Mes articles dans l'ordre</h1>
-    <p class="lead">Tous les articles de T1 C1 à T2 C2, rangés par texte puis par numéro, avec la majeure prête à recopier. Les « hors cours » sont du bonus.</p>
+    <p class="lead">Tous les articles de T1 C1 à T2 C2, rangés par texte puis par numéro, avec la majeure prête à recopier. ★ = ceux qui tombent le plus dans les cas : « Mes essentiels » n'affiche qu'eux. Les « hors cours » sont du bonus.</p>
     <div class="chips seg">${ART_VUES.map(([k, t]) => `<button class="chip ${k === v ? "on" : ""}" data-artvue="${k}">${t}</button>`).join("")}</div>
-    <div class="chips"><button class="chip ${fch ? "" : "on"}" data-artch="">Tous</button>${CHS.map((c) => `<button class="chip ${c === fch ? "on" : ""}" data-artch="${esc(c)}">${esc(c)}</button>`).join("")}</div>
+    <div class="chips"><button class="chip ${fch === "★" ? "on" : ""}" data-artch="★">★ Mes essentiels · ${nStar}</button><button class="chip ${fch ? "" : "on"}" data-artch="">Tous</button>${CHS.map((c) => `<button class="chip ${c === fch ? "on" : ""}" data-artch="${esc(c)}">${esc(c)}</button>`).join("")}</div>
     <div class="fiches arts" style="--c:${chapCouleur("droit")}">${body || `<p class="lead">Rien dans ce chapitre.</p>`}</div>`;
 }
 

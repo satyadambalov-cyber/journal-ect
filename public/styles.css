@@ -633,4 +633,5 @@ main { padding-inline:var(--gutter); max-width:720px }
 .arts .art-cache { color: var(--muted); font-style: italic; }
 .arts .art-ind { font-size: 14px; color: var(--muted); margin: 4px 0 0; }
 .arts .art-off .art-ind { font-size: 16px; color: var(--ink); font-style: normal; }
+.arts .art-star { color: #c9a227; font-weight: 700; }
 .arts .art-tip { font-size: 13.5px; color: var(--muted); margin: -4px 0 10px; }

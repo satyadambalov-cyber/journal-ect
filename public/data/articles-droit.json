@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29",
+ "maj": "2027-01-02",
  "groupes": [
   {
    "id": "const",
@@ -123,7 +123,8 @@
    "ref": "Art. 61-1 Const.",
    "maj": "Selon l'article 61-1 de la Constitution, à l'occasion d'un procès, un justiciable peut soutenir qu'une loi en vigueur porte atteinte aux droits et libertés que la Constitution garantit (QPC).",
    "ind": "En plein procès, ton avocat dit : « cette loi viole mes libertés ».",
-   "ch": "T1 C2"
+   "ch": "T1 C2",
+   "star": true
   },
   {
    "g": "ddhc",
@@ -131,7 +132,8 @@
    "ref": "Art. 4 DDHC",
    "maj": "Selon l'article 4 de la DDHC, la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui, ses bornes ne pouvant être fixées que par la loi.",
    "ind": "Ta liberté s'arrête où commence celle des autres. Texte de la Révolution.",
-   "ch": "T2 C1"
+   "ch": "T2 C1",
+   "star": true
   },
   {
    "g": "cesdh",
@@ -139,7 +141,8 @@
    "ref": "Art. 8 CESDH",
    "maj": "Selon l'article 8 de la CESDH, toute personne a droit au respect de sa vie privée, y compris sur son lieu de travail.",
    "ind": "Un salarié filmé en permanence saisit la Cour de Strasbourg.",
-   "ch": "T1 C1"
+   "ch": "T1 C1",
+   "star": true
   },
   {
    "g": "cesdh",
@@ -147,7 +150,8 @@
    "ref": "Art. 35 CESDH",
    "maj": "Selon l'article 35 de la CESDH, la Cour ne peut être saisie qu'après épuisement des voies de recours internes, dans les 4 mois de la décision définitive.",
    "ind": "Avant de filer à Strasbourg, il faut avoir tout tenté en France, et pas traîner.",
-   "ch": "T1 C3"
+   "ch": "T1 C3",
+   "star": true
   },
   {
    "g": "tfue",
@@ -163,7 +167,8 @@
    "ref": "Art. 101 TFUE",
    "maj": "Selon l'article 101 du TFUE, sont interdits les accords entre entreprises qui ont pour objet ou pour effet de fausser la concurrence.",
    "ind": "Trois géants européens se mettent d'accord en secret sur leurs prix (version UE).",
-   "ch": "T2 C1"
+   "ch": "T2 C1",
+   "star": true
   },
   {
    "g": "tfue",
@@ -171,7 +176,8 @@
    "ref": "Art. 102 TFUE",
    "maj": "Selon l'article 102 du TFUE, est interdit l'abus de position dominante d'une ou plusieurs entreprises.",
    "ind": "Le leader européen écrase ses rivaux en profitant de sa taille (version UE).",
-   "ch": "T2 C1"
+   "ch": "T2 C1",
+   "star": true
   },
   {
    "g": "tfue",
@@ -187,7 +193,8 @@
    "ref": "Art. 2 C. civ.",
    "maj": "Selon l'article 2 du Code civil, « la loi ne dispose que pour l'avenir ; elle n'a point d'effet rétroactif ».",
    "ind": "Une loi sort aujourd'hui : s'applique-t-elle à ce qui s'est passé l'an dernier ?",
-   "ch": "T1 C3"
+   "ch": "T1 C3",
+   "star": true
   },
   {
    "g": "civ",
@@ -195,7 +202,8 @@
    "ref": "Art. 9 C. civ.",
    "maj": "Selon l'article 9 du Code civil, « chacun a droit au respect de sa vie privée ».",
    "ind": "Un magazine publie des photos de toi en vacances sans ton accord.",
-   "ch": "T1 C1 · T2 C1"
+   "ch": "T1 C1 · T2 C1",
+   "star": true
   },
   {
    "g": "civ",
@@ -203,7 +211,8 @@
    "ref": "Art. 544 C. civ.",
    "maj": "Selon l'article 544 du Code civil, la propriété est le droit de jouir et disposer des choses de la manière la plus absolue (usus, fructus, abusus).",
    "ind": "C'est ta voiture : tu l'utilises, tu la loues, tu peux même la détruire.",
-   "ch": "T1 C1"
+   "ch": "T1 C1",
+   "star": true
   },
   {
    "g": "civ",
@@ -211,7 +220,8 @@
    "ref": "Art. 1240 C. civ.",
    "maj": "Selon l'article 1240 du Code civil, tout fait fautif qui cause un dommage à autrui oblige son auteur à le réparer.",
    "ind": "Un concurrent copie ton emballage et te fait perdre des clients.",
-   "ch": "T2 C1"
+   "ch": "T2 C1",
+   "star": true
   },
   {
    "g": "civ",
@@ -219,7 +229,8 @@
    "ref": "Art. 1353 C. civ.",
    "maj": "Selon l'article 1353 du Code civil, celui qui réclame l'exécution d'une obligation doit la prouver, et celui qui se prétend libéré doit prouver le paiement.",
    "ind": "Ton client dit qu'il t'a déjà payé. Qui doit le montrer ?",
-   "ch": "T1 C3"
+   "ch": "T1 C3",
+   "star": true
   },
   {
    "g": "civ",
@@ -235,7 +246,8 @@
    "ref": "Art. 1356 C. civ.",
    "maj": "Selon l'article 1356 du Code civil, les parties peuvent aménager la charge de la preuve par contrat.",
    "ind": "Dans le contrat, les parties ont prévu elles-mêmes qui devra apporter la preuve.",
-   "ch": "T1 C3"
+   "ch": "T1 C3",
+   "star": true
   },
   {
    "g": "civ",
@@ -243,7 +255,8 @@
    "ref": "Art. 1358 C. civ.",
    "maj": "Selon l'article 1358 du Code civil, hors les cas où la loi en dispose autrement, la preuve peut être apportée par tout moyen.",
    "ind": "Le principe de base : pour prouver un fait, tous les moyens sont bons.",
-   "ch": "T1 C3"
+   "ch": "T1 C3",
+   "star": true
   },
   {
    "g": "civ",
@@ -251,7 +264,8 @@
    "ref": "Art. 1359 C. civ.",
    "maj": "Selon l'article 1359 du Code civil, l'acte juridique portant sur plus de 1 500 € doit être prouvé par écrit.",
    "ind": "Tu as prêté 3 000 € à un pote sans rien signer.",
-   "ch": "T1 C3"
+   "ch": "T1 C3",
+   "star": true
   },
   {
    "g": "civ",
@@ -259,7 +273,8 @@
    "ref": "Art. 1360 C. civ.",
    "maj": "Selon l'article 1360 du Code civil, l'écrit n'est pas exigé en cas d'impossibilité matérielle ou morale, d'usage, ou de perte par force majeure.",
    "ind": "Tu as prêté de l'argent à ta mère, tu n'allais pas lui faire signer un papier.",
-   "ch": "T1 C3"
+   "ch": "T1 C3",
+   "star": true
   },
   {
    "g": "civ",
@@ -267,7 +282,8 @@
    "ref": "Art. 1361 C. civ.",
    "maj": "Selon l'article 1361 du Code civil, l'écrit peut être suppléé par l'aveu judiciaire, le serment décisoire ou un commencement de preuve par écrit corroboré.",
    "ind": "Pas d'écrit, mais l'adversaire avoue devant le juge.",
-   "ch": "T1 C3"
+   "ch": "T1 C3",
+   "star": true
   },
   {
    "g": "civ",
@@ -275,7 +291,8 @@
    "ref": "Art. 1362 C. civ.",
    "maj": "Selon l'article 1362 du Code civil, le commencement de preuve par écrit est un écrit de l'adversaire qui rend vraisemblable ce qui est allégué.",
    "ind": "Un SMS de l'adversaire rend ton histoire crédible, sans tout prouver.",
-   "ch": "T1 C3"
+   "ch": "T1 C3",
+   "star": true
   },
   {
    "g": "civ",
@@ -283,7 +300,8 @@
    "ref": "Art. 1363 C. civ.",
    "maj": "Selon l'article 1363 du Code civil, « nul ne peut se constituer de titre à soi-même ».",
    "ind": "Tu as rédigé toi-même un reçu pour prouver qu'on te doit de l'argent.",
-   "ch": "T1 C3"
+   "ch": "T1 C3",
+   "star": true
   },
   {
    "g": "civ",
@@ -339,7 +357,8 @@
    "ref": "Art. L. 110-1 C. com.",
    "maj": "Selon l'article L. 110-1 du Code de commerce, sont actes de commerce par nature notamment l'achat de biens pour les revendre ; d'autres le sont par la forme ou par accessoire.",
    "ind": "Acheter des baskets pour les revendre : quelle nature a cet acte ?",
-   "ch": "T2 C2"
+   "ch": "T2 C2",
+   "star": true
   },
   {
    "g": "com",
@@ -347,7 +366,8 @@
    "ref": "Art. L. 110-3 C. com.",
    "maj": "Selon l'article L. 110-3 du Code de commerce, à l'égard des commerçants, les actes de commerce peuvent se prouver par tous moyens.",
    "ind": "Deux grossistes se disputent un contrat de 20 000 € conclu par mail.",
-   "ch": "T1 C3 · T2 C2"
+   "ch": "T1 C3 · T2 C2",
+   "star": true
   },
   {
    "g": "com",
@@ -355,7 +375,8 @@
    "ref": "Art. L. 110-4 C. com.",
    "maj": "Selon l'article L. 110-4 du Code de commerce, les obligations nées entre commerçants se prescrivent par 5 ans.",
    "ind": "Un fournisseur réclame une facture d'il y a six ans à un autre commerçant.",
-   "ch": "T2 C2"
+   "ch": "T2 C2",
+   "star": true
   },
   {
    "g": "com",
@@ -363,7 +384,8 @@
    "ref": "Art. L. 121-1 C. com.",
    "maj": "Selon l'article L. 121-1 du Code de commerce, sont commerçants ceux qui exercent des actes de commerce et en font leur profession habituelle ; la jurisprudence exige aussi l'indépendance.",
    "ind": "Il achète et revend des sneakers tous les week-ends. Statut ?",
-   "ch": "T2 C2"
+   "ch": "T2 C2",
+   "star": true
   },
   {
    "g": "com",
@@ -371,7 +393,8 @@
    "ref": "Art. L. 121-2 C. com.",
    "maj": "Selon l'article L. 121-2 du Code de commerce, le mineur émancipé peut être commerçant sur autorisation du juge des tutelles.",
    "ind": "Un ado de 17 ans veut ouvrir sa boutique.",
-   "ch": "T2 C2"
+   "ch": "T2 C2",
+   "star": true
   },
   {
    "g": "com",
@@ -419,7 +442,8 @@
    "ref": "Art. L. 410-2 C. com.",
    "maj": "Selon l'article L. 410-2 du Code de commerce, les prix sont librement déterminés par le jeu de la concurrence.",
    "ind": "Un commerçant fixe le prix de son café comme il veut.",
-   "ch": "T2 C1"
+   "ch": "T2 C1",
+   "star": true
   },
   {
    "g": "com",
@@ -427,7 +451,8 @@
    "ref": "Art. L. 420-1 C. com.",
    "maj": "Selon l'article L. 420-1 du Code de commerce, sont prohibées les ententes qui ont pour objet ou pour effet de fausser le jeu de la concurrence.",
    "ind": "Trois boulangeries d'une même ville augmentent leurs prix le même jour.",
-   "ch": "T2 C1"
+   "ch": "T2 C1",
+   "star": true
   },
   {
    "g": "com",
@@ -435,7 +460,8 @@
    "ref": "Art. L. 420-2 C. com.",
    "maj": "Selon l'article L. 420-2 du Code de commerce, est prohibée l'exploitation abusive d'une position dominante.",
    "ind": "Le seul salon du secteur refuse un stand à un concurrent de sa filiale.",
-   "ch": "T2 C1"
+   "ch": "T2 C1",
+   "star": true
   },
   {
    "g": "com",
@@ -443,7 +469,8 @@
    "ref": "Art. L. 420-3 C. com.",
    "maj": "Selon l'article L. 420-3 du Code de commerce, est nul tout engagement ou clause se rapportant à une pratique anticoncurrentielle.",
    "ind": "La clause anti-concurrence du contrat tombe : quelle sanction civile ?",
-   "ch": "T2 C1"
+   "ch": "T2 C1",
+   "star": true
   },
   {
    "g": "com",
@@ -451,7 +478,8 @@
    "ref": "Art. L. 420-4 C. com.",
    "maj": "Selon l'article L. 420-4 du Code de commerce, une entente est exemptée si elle assure un progrès économique, réserve aux utilisateurs une part équitable du profit et n'élimine pas la concurrence.",
    "ind": "« Notre accord fait baisser les prix et crée des emplois ! » Peut-on y échapper ?",
-   "ch": "T2 C1"
+   "ch": "T2 C1",
+   "star": true
   },
   {
    "g": "com",
@@ -467,7 +495,8 @@
    "ref": "Art. L. 464-2, IV C. com.",
    "maj": "Selon l'article L. 464-2, IV du Code de commerce, l'entreprise qui dénonce en premier une entente peut être exonérée de sanction (clémence).",
    "ind": "Le premier à balancer l'entente échappe à l'amende.",
-   "ch": "T2 C1"
+   "ch": "T2 C1",
+   "star": true
   },
   {
    "g": "com",
@@ -491,7 +520,8 @@
    "ref": "Art. L. 1121-1 C. trav.",
    "maj": "Selon l'article L. 1121-1 du Code du travail, nul ne peut restreindre les droits et libertés des salariés si ce n'est pas justifié par la nature de la tâche et proportionné au but recherché.",
    "ind": "L'employeur pose un GPS sur la voiture de service, actif même le week-end.",
-   "ch": "hors cours"
+   "ch": "hors cours",
+   "star": true
   },
   {
    "g": "pen",
@@ -499,7 +529,8 @@
    "ref": "Art. 112-1 C. pén.",
    "maj": "Selon l'article 112-1 du Code pénal, la loi pénale plus douce s'applique aux infractions commises avant son entrée en vigueur et pas encore définitivement jugées.",
    "ind": "La peine baisse pendant ton procès : tu en profites ?",
-   "ch": "T1 C3"
+   "ch": "T1 C3",
+   "star": true
   },
   {
    "g": "pen",
@@ -515,7 +546,8 @@
    "ref": "Art. 9 CPC",
    "maj": "Selon l'article 9 du Code de procédure civile, chaque partie doit prouver les faits nécessaires au succès de sa prétention.",
    "ind": "En procès, chacun doit prouver ce qu'il avance.",
-   "ch": "T1 C3"
+   "ch": "T1 C3",
+   "star": true
   },
   {
    "g": "cpc",
@@ -531,7 +563,8 @@
    "ref": "Art. 31 CPC",
    "maj": "Selon l'article 31 du Code de procédure civile, l'action est ouverte à tous ceux qui ont un intérêt légitime au succès ou au rejet d'une prétention.",
    "ind": "Pour agir en justice, il faut y avoir un intérêt.",
-   "ch": "T1 C3"
+   "ch": "T1 C3",
+   "star": true
   },
   {
    "g": "cpc",
@@ -539,7 +572,8 @@
    "ref": "Art. 48 CPC",
    "maj": "Selon l'article 48 du Code de procédure civile, une clause attributive de compétence n'est valable qu'entre commerçants et si elle est très apparente.",
    "ind": "Clause dans un contrat : « en cas de litige, tribunal de Lyon ». Valable entre qui ?",
-   "ch": "T2 C2"
+   "ch": "T2 C2",
+   "star": true
   },
   {
    "g": "cpc",
@@ -555,7 +589,8 @@
    "ref": "2-17 mars 1791",
    "maj": "Selon le décret d'Allarde des 2 et 17 mars 1791, toute personne est libre d'exercer le commerce ou la profession de son choix.",
    "ind": "Le texte révolutionnaire qui ouvre tous les métiers à tous.",
-   "ch": "T2 C1"
+   "ch": "T2 C1",
+   "star": true
   },
   {
    "g": "date",
@@ -635,7 +670,8 @@
    "ref": "14 févr. 2022",
    "maj": "Selon la loi du 14 février 2022, les patrimoines personnel et professionnel de l'entrepreneur individuel sont séparés de plein droit ; aucune nouvelle EIRL ne peut être créée.",
    "ind": "Le patrimoine perso de l'entrepreneur individuel est protégé d'office.",
-   "ch": "T1 C1 · T2 C2"
+   "ch": "T1 C1 · T2 C2",
+   "star": true
   },
   {
    "g": "date",

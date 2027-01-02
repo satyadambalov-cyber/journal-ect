@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01",
+ "maj": "2027-01-02",
  "droit": [
   {
    "ch": "T1 · C1",
@@ -156,15 +156,6 @@
    "auto": true
   },
   {
-   "ch": "T1 · C2",
-   "k": "Budget 2027 devant le Conseil constitutionnel",
-   "r": "À peine adopté, le budget 2027 est déféré au Conseil constitutionnel, qui pourrait censurer des mesures rétroactives : contrôle a priori (art. 61).",
-   "d": "2026-12-21",
-   "src": "franceinfo",
-   "lien": "https://www.franceinfo.fr/economie/budget/pourquoi-plusieurs-mesures-du-budget-2027-risquent-d-etre-retoquees_8338586.html#xtor=RSS-3-%5Beconomie%5D",
-   "auto": true
-  },
-  {
    "ch": "T2 · C1",
    "k": "Brompton copié en ligne",
    "r": "Les vélos pliants Brompton sont de plus en plus copiés et vendus en ligne : l'imitation est une limite à la liberté de concurrencer.",
@@ -252,6 +243,15 @@
    "d": "2026-12-31",
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
+   "auto": true
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Indemnités de rupture, budget 2027",
+   "r": "Le budget 2027 taxe rétroactivement les indemnités de rupture de 40 000 personnes : la non-rétroactivité (art. 2 C. civ.) n'a qu'une valeur législative.",
+   "d": "2026-12-31",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/budget/le-premier-ministre-demande-a-l-administration-fiscale-de-la-bienveillance-pour-les-contribuables-concernes-par-la-taxation-retroactive-des-indemnites-de-licenciement_8351564.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
   }
  ],
@@ -513,6 +513,15 @@
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html",
    "auto": true
+  },
+  {
+   "ch": "T1 · C2",
+   "k": "Mutuelles, janvier 2027",
+   "r": "En 2027, 1,5 Md€ de soins passent de la Sécu aux mutuelles, qui montent de 7 % : des Français renoncent, même un bien essentiel réagit au prix.",
+   "d": "2027-01-01",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/sante/je-m-auto-assure-c-est-a-ma-charge-de-plus-en-plus-de-francais-sans-mutuelle_8352872.html#xtor=RSS-3-%5Beconomie%5D",
+   "auto": true
   }
  ],
  "mgmt": [
@@ -738,15 +747,6 @@
   },
   {
    "ch": "C7",
-   "k": "Renault et Stellantis, électrique",
-   "r": "En retard sur l'électrique, Renault et Stellantis multiplient les partenariats avec Google, Qualcomm ou CATL : croissance conjointe pour combler un manque.",
-   "d": "2026-12-24",
-   "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
-   "auto": true
-  },
-  {
-   "ch": "C7",
    "k": "Amazon et l'agent IA Instinct",
    "r": "Fin 2026, Amazon s'associe à l'agent IA Instinct et discute avec Meta et OpenAI : croissance conjointe pour accéder à l'IA malgré le risque publicitaire.",
    "d": "2026-12-25",
@@ -806,6 +806,15 @@
    "d": "2026-12-31",
    "src": "Le Monde",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html",
+   "auto": true
+  },
+  {
+   "ch": "C7",
+   "k": "Constructeurs chinois en Europe, 2027",
+   "r": "Face aux quotas d'importation, les constructeurs chinois accélèrent leurs implantations d'usines en Europe en 2027 : internationalisation par implantation.",
+   "d": "2027-01-01",
+   "src": "Le Monde",
+   "lien": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
    "auto": true
   }
  ],
@@ -1017,6 +1026,12 @@
     ],
     "ex": [
      {
+      "r": "An FT poll finds economists expect big economies to withstand AI jobs disruption in 2027, though younger workers remain vulnerable.",
+      "d": "2027-01-01",
+      "src": "Financial Times",
+      "lien": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1"
+     },
+     {
       "r": "Top US litigation boutiques pay associates $320,000 bonuses, with senior salaries rising up to $455,000 in 2027.",
       "d": "2026-12-27",
       "src": "Financial Times",
@@ -1027,12 +1042,6 @@
       "d": "2026-11-15",
       "src": "Financial Times",
       "lien": "https://www.ft.com/content/44c1fdc6-bc51-46e5-8a7c-c10096a25496?syn-25a6b1a6=1"
-     },
-     {
-      "r": "UK: a report wants to get a million young people out of inactivity and back to work.",
-      "d": "2026-11-17",
-      "src": "franceinfo",
-      "lien": "https://www.franceinfo.fr/monde/royaume-uni/les-entreprises-doivent-accorder-la-priorite-aux-jeunes-le-royaume-uni-veut-remettre-au-travail-un-million-de-jeunes-sans-emploi_8286671.html#xtor=RSS-3-%5Beconomie%5D"
      }
     ]
    }

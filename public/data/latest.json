@@ -1,266 +1,267 @@
 {
  "quiz_version": 2,
- "date": "2027-01-01",
- "genere_le": "2027-01-01T04:21:13.128Z",
+ "date": "2027-01-02",
+ "genere_le": "2027-01-02T04:22:24.572Z",
  "modele": "abonnement Claude",
  "notion_du_jour": {
-  "titre": "Diversification liée (concentrique)",
-  "matiere": "Management",
-  "definition": "La diversification, selon I. Ansoff, consiste pour une entreprise à proposer de nouveaux produits sur de nouveaux marchés, donc à entrer dans un nouveau domaine d'activité stratégique (DAS). Elle est dite liée (ou concentrique) quand le nouveau métier garde un lien avec l'ancien : mêmes clients, même circuit de distribution, même savoir-faire ou même technologie. Ce lien permet de créer des synergies (2 + 2 = 5) et de réduire le risque par rapport à une diversification conglomérale, sans lien. Elle peut se faire par croissance interne ou par croissance externe (rachat).",
-  "exemple": "LDC, leader français de la volaille, prend le contrôle d'HappyVore, spécialiste des aliments à base de protéines végétales : le groupe reste dans l'alimentaire et les protéines (mêmes clients de la grande distribution), mais entre sur un nouveau marché, celui des produits végétariens."
+  "titre": "Élasticité-prix de la demande",
+  "matiere": "Économie",
+  "definition": "L'élasticité-prix de la demande mesure la sensibilité de la quantité demandée d'un bien à une variation de son prix. Elle se calcule en divisant la variation en % de la quantité demandée par la variation en % du prix. Elle est en général négative (quand le prix monte, on achète moins). Si sa valeur absolue est supérieure à 1, la demande est élastique (très sensible au prix) ; si elle est inférieure à 1, la demande est inélastique (peu sensible, souvent pour les biens de première nécessité).",
+  "exemple": "Si le prix d'une mutuelle augmente de 7 % et que le nombre d'assurés baisse de 3,5 %, l'élasticité-prix vaut −3,5 / 7 = −0,5 : la demande est inélastique, car la santé reste un besoin essentiel, mais certains ménages renoncent quand même."
  },
  "rubriques": {
   "eco": [
    {
-    "id": "a64",
-    "theme": "Croissance et conjoncture",
-    "titre": "France : la désindustrialisation a repris, la réindustrialisation jugée « irréaliste »",
-    "resume": "Dans une série consacrée à « la peur du déclassement français », Le Monde explique que la désindustrialisation de la France, qui s'était arrêtée pendant une décennie, a repris depuis trois ans. L'objectif affiché de réindustrialisation est qualifié d'« irréaliste ». Le phénomène est aussi observé ailleurs en Europe.",
-    "contexte": "La part de l'industrie dans l'emploi et la valeur ajoutée est au cœur du chapitre sur les transformations du système productif. Cette actu permet d'opposer la lecture « naturelle » de la tertiarisation (Clark, Fourastié) à une lecture plus inquiète, liée à l'ouverture et à la concurrence internationale.",
+    "id": "a22",
+    "theme": "Finances publiques et rôle de l'État",
+    "titre": "De plus en plus de Français renoncent à leur mutuelle",
+    "resume": "En 2027, 1,5 milliard d'euros de prises en charge passent de la Sécurité sociale aux complémentaires santé. En conséquence, les mutuelles vont augmenter leurs tarifs de 7 % en moyenne. Face à l'explosion des prix ces dernières années, de plus en plus de Français réduisent leur couverture ou se passent totalement de mutuelle.",
+    "contexte": "C'est un cas concret de transfert entre l'État social (les administrations publiques) et des organismes privés : ce que la Sécu ne rembourse plus est payé par les mutuelles, donc par les ménages. Cela touche directement le revenu disponible et le pouvoir d'achat, et montre que même un besoin essentiel réagit au prix.",
     "notions": [
-     "Désindustrialisation",
-     "Tertiarisation",
-     "Secteur / branche",
-     "Ouverture"
+     "Élasticités",
+     "Revenu disponible",
+     "Opérations de répartition",
+     "Niveau de vie, pouvoir d'achat"
     ],
-    "copie": "En QRA sur les transformations du système productif : en I, la désindustrialisation comme étape normale de l'évolution des secteurs (Clark, Fourastié, gains de productivité) ; en II, ses limites quand elle traduit une perte de compétitivité face à l'ouverture. L'actu sert d'exemple daté en accroche ou en fin de partie.",
-    "auteur": "C. Clark (1940) et J. Fourastié : le déversement de l'emploi du primaire vers le secondaire puis le tertiaire explique une partie de la baisse du poids de l'industrie.",
-    "accroche": "Fin 2026, Le Monde constate que la désindustrialisation française, stoppée pendant une décennie, a repris depuis trois ans, au point de juger « irréaliste » l'objectif de réindustrialisation.",
+    "copie": "Dans une QRA sur le rôle de l'État ou les relations entre agents (T1 · C3), c'est un exemple de baisse des prestations sociales qui se reporte sur les dépenses des ménages. Dans une QRA sur la demande (T1 · C2), il illustre une demande inélastique mais pas nulle : une hausse de prix fait quand même renoncer une partie des ménages.",
+    "auteur": "Lois d'Engel (E. Engel, 1857) : les dépenses de santé font partie des dépenses qui pèsent plus lourd quand le budget est serré, d'où les arbitrages des ménages modestes.",
+    "accroche": "Au 1er janvier 2027, 1,5 milliard d'euros de prises en charge sont transférés de la Sécurité sociale aux mutuelles, qui augmentent leurs tarifs de 7 % en moyenne.",
     "vocab": [
      [
-      "Désindustrialisation",
-      "Baisse de la part de l'industrie dans l'emploi et la valeur ajoutée d'un pays."
+      "Complémentaire santé (mutuelle)",
+      "Assurance privée qui rembourse la part des soins non prise en charge par la Sécurité sociale"
      ],
      [
-      "Tertiarisation",
-      "Hausse du poids des services (secteur tertiaire) dans l'emploi et la production."
+      "Prestations sociales",
+      "Revenus versés par les administrations (remboursements, allocations) dans le cadre de la redistribution"
      ],
      [
-      "Secteur",
-      "Ensemble des entreprises qui ont la même activité principale."
+      "Élasticité-prix",
+      "Variation en % de la quantité demandée / variation en % du prix"
      ]
     ],
-    "niveau": 2,
-    "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html",
-    "date": "2026-12-31T13:00:05.000Z",
-    "titre_original": "La France à l’heure du déclassement : l’objectif « irréaliste » de la réindustrialisation"
+    "niveau": 1,
+    "source": "franceinfo",
+    "lien": "https://www.franceinfo.fr/sante/je-m-auto-assure-c-est-a-ma-charge-de-plus-en-plus-de-francais-sans-mutuelle_8352872.html#xtor=RSS-3-%5Beconomie%5D",
+    "date": "2027-01-01T21:35:00.000Z",
+    "titre_original": "\"Je m'auto-assure, c'est &#xE0; ma charge\" : de plus en plus de Fran&#xE7;ais sans mutuelle"
    }
   ],
   "droit": [
    {
-    "id": "a56",
+    "id": "a84",
     "theme": "Sources et institutions du droit",
-    "titre": "Ce qui change au 1er janvier 2027 : nouvelles règles sur les loyers, le gaz et le fisc",
-    "resume": "Le 1er janvier apporte une série de changements pour le budget des Français : gel des APL, hausse du prix du gaz et du passe Navigo. La définition des impayés de loyer se durcit. Bercy ouvre une cellule de régularisation fiscale et certains soins médicaux seront moins remboursés.",
-    "contexte": "Chaque 1er janvier, de nombreuses règles entrent en vigueur en même temps. La question juridique classique est alors de savoir à quelles situations elles s'appliquent, notamment aux contrats déjà signés comme les baux : c'est l'application de la loi dans le temps.",
+    "titre": "Indemnités de rupture : une taxation rétroactive, et la « bienveillance » demandée au fisc",
+    "resume": "Le budget 2027 prévoit un surplus d'impôt appliqué rétroactivement aux indemnités de licenciement ou de rupture conventionnelle. Le 31 décembre, Matignon a annoncé que les contribuables en difficulté financière pourront étaler le paiement de ce surplus. Sébastien Lecornu demande à l'administration fiscale de faire « preuve de bienveillance ».",
+    "contexte": "Une loi qui s'applique à des sommes déjà perçues heurte le principe de non-rétroactivité et la sécurité juridique : le contribuable ne pouvait pas prévoir l'impôt au moment de sa décision. Mais l'article 2 du Code civil n'a qu'une valeur législative : il lie le juge, pas le législateur, sauf en matière pénale.",
     "notions": [
-     "Application de la loi dans le temps",
-     "Contrat à exécution successive",
-     "Sécurité juridique"
+     "Sécurité juridique",
+     "Hiérarchie des normes (Kelsen)",
+     "Loi nouvelle (art. 2 C. civ.)",
+     "Contrôle de constitutionnalité"
     ],
-    "copie": "En veille juridique ou en cas pratique sur les sources du droit et le fonctionnement de la justice : l'entrée en vigueur au 1er janvier illustre le principe de non-rétroactivité (art. 2 C. civ.) et la survie de la loi ancienne pour les contrats en cours, au nom de la sécurité juridique.",
-    "auteur": "Art. 2 C. civ. : la loi ne dispose que pour l'avenir et n'a point d'effet rétroactif ; un bail déjà conclu reste en principe soumis à la loi en vigueur lors de sa conclusion.",
-    "accroche": "Le 1er janvier 2027, de nouvelles règles entrent en vigueur, dont une définition plus stricte des impayés de loyer : reste à savoir si elles s'appliquent aux baux déjà signés.",
+    "copie": "En veille juridique sur les sources du droit : exemple parfait pour montrer que la non-rétroactivité est un principe fort mais limité (valeur législative de l'art. 2). En partie 2, on oppose les garde-fous : la loi pénale plus sévère ne peut jamais rétroagir, et le Conseil constitutionnel exige un motif d'intérêt général suffisant pour une loi fiscale rétroactive.",
+    "auteur": "Art. 2 C. civ. : « La loi ne dispose que pour l'avenir ; elle n'a point d'effet rétroactif » ; comme c'est une loi, une autre loi peut y déroger, d'où la question de la sécurité juridique.",
+    "accroche": "Le 31 décembre 2026, Matignon a demandé au fisc de la « bienveillance » envers les contribuables touchés par la taxation rétroactive de leurs indemnités de rupture, prévue par le budget 2027.",
     "vocab": [
      [
-      "Entrée en vigueur",
-      "Date à partir de laquelle une règle de droit devient obligatoire."
+      "Rétroactivité",
+      "Application d'une loi nouvelle à des situations nées avant son entrée en vigueur"
      ],
      [
-      "Non-rétroactivité",
-      "Une loi nouvelle ne s'applique pas aux situations passées (art. 2 C. civ.)."
+      "Sécurité juridique",
+      "Exigence que le droit soit clair, stable et prévisible pour ceux qui y sont soumis"
      ],
      [
-      "Contrat à exécution successive",
-      "Contrat dont les obligations s'exécutent dans la durée, comme un bail."
+      "Rupture conventionnelle",
+      "Fin d'un CDI décidée d'un commun accord entre l'employeur et le salarié"
      ]
     ],
     "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
-    "date": "2026-12-31T15:00:00.000Z",
-    "titre_original": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite..."
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+    "date": "2026-12-31T18:01:20.000Z",
+    "titre_original": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »"
    }
   ],
   "mgmt": [
    {
-    "id": "a48",
+    "id": "a55",
     "theme": "Stratégie d'entreprise",
-    "titre": "LDC, leader de la volaille, prend le contrôle d'HappyVore (protéines végétales)",
-    "resume": "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC, leader français de la volaille. La présidence d'HappyVore reste assurée par Guillaume Dubois, cofondateur de la marque de produits végétariens.",
-    "contexte": "Un groupe de viande qui rachète une marque végétarienne : c'est un cas d'école de diversification liée par croissance externe. Garder le fondateur à la tête de la cible montre aussi la volonté de conserver ses compétences.",
+    "titre": "Voitures électriques : Tesla et les marques chinoises gagnent la France",
+    "resume": "En 2026, le marché automobile français a basculé vers l'électrique : près d'un modèle vendu sur deux est désormais électrique. Tesla et les marques chinoises en ont le plus profité. Face aux quotas d'importation sur leurs voitures hybrides, les constructeurs chinois vont accélérer en 2027 l'implantation d'usines en Europe.",
+    "contexte": "C'est un cas d'école de contournement d'une barrière à l'entrée : quand l'exportation est freinée par des quotas, l'entreprise produit directement sur le marché visé. Pour les constructeurs européens, c'est la menace des nouveaux entrants qui devient très concrète.",
     "notions": [
-     "Diversification liée",
-     "Croissance externe",
-     "Synergie",
-     "Compétences"
+     "Internationalisation",
+     "Formes d'internationalisation",
+     "Nouveaux entrants",
+     "Barrières à l'entrée"
     ],
-    "copie": "En étude de cas, pour identifier et justifier le choix stratégique d'un groupe : stratégie globale de diversification liée (Ansoff), réalisée par croissance externe (Williamson : rapidité, accès immédiat à un savoir-faire). Méthode TAC : théorie, application à LDC/HappyVore, conclusion sur l'intérêt et les limites.",
-    "auteur": "O. Williamson : la croissance externe permet d'acquérir d'un coup des ressources et des compétences qu'il serait long et coûteux de développer en interne.",
-    "accroche": "Fin 2026, LDC, leader français de la volaille, a pris le contrôle d'HappyVore, spécialiste des protéines végétales, en conservant son cofondateur à la présidence.",
+    "copie": "En étude de cas, dans la question sur les modalités de croissance (C7) : les constructeurs chinois passent de l'exportation à l'implantation d'usines, une forme d'internationalisation plus engageante mais qui contourne les quotas. Dans un diagnostic externe (C3) d'un constructeur européen, c'est une menace liée aux nouveaux entrants.",
+    "auteur": "M. Porter (1979), 5 forces : la menace des nouveaux entrants dépend des barrières à l'entrée ; les quotas en sont une, que l'implantation locale permet de contourner.",
+    "accroche": "En 2026, près d'une voiture vendue sur deux en France était électrique, et les constructeurs chinois prévoient d'accélérer leurs implantations d'usines en Europe en 2027 pour contourner les quotas d'importation.",
     "vocab": [
      [
-      "Croissance externe",
-      "Croissance par rachat ou prise de contrôle d'entreprises existantes."
+      "Quota d'importation",
+      "Limite maximale de quantités d'un produit étranger autorisées à entrer sur un territoire"
      ],
      [
-      "Diversification liée",
-      "Entrée dans un nouveau DAS qui garde un lien (clients, savoir-faire) avec le métier d'origine."
+      "Implantation",
+      "Forme d'internationalisation où l'entreprise produit elle-même à l'étranger (usine, filiale)"
      ],
      [
-      "Prise de contrôle",
-      "Acquisition d'assez de parts pour diriger une entreprise."
+      "Nouvel entrant",
+      "Entreprise qui arrive sur un marché et menace la part des entreprises déjà installées"
      ]
     ],
-    "niveau": 1,
+    "niveau": 2,
     "source": "Le Monde",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html",
-    "date": "2026-12-31T15:53:04.000Z",
-    "titre_original": "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC"
+    "lien": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
+    "date": "2027-01-01T11:45:00.000Z",
+    "titre_original": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques"
    }
   ]
  },
  "langues": {
   "vocab": [
    {
-    "mot": "price cap",
+    "mot": "disruption",
     "langue": "en",
-    "traduction": "plafonnement des prix",
-    "exemple": "The energy price cap sets the maximum amount suppliers can charge households."
+    "traduction": "bouleversement, perturbation",
+    "exemple": "Economists expect big economies to withstand AI jobs disruption in 2027."
    },
    {
-    "mot": "one-off payment",
+    "mot": "to withstand",
     "langue": "en",
-    "traduction": "paiement ponctuel / unique",
-    "exemple": "Millions of households will receive a one-off payment of £100."
+    "traduction": "résister à, supporter",
+    "exemple": "The labour market may withstand the shock better than feared."
    },
    {
-    "mot": "tariff",
+    "mot": "unemployment",
     "langue": "en",
-    "traduction": "droit de douane",
-    "exemple": "The US has raised tariffs on cars imported from Canada."
+    "traduction": "chômage",
+    "exemple": "Unemployment among Swiss bankers has hit a record high."
    },
    {
-    "mot": "affordability crisis",
+    "mot": "pullback",
     "langue": "en",
-    "traduction": "crise du pouvoir d'achat",
-    "exemple": "Higher import taxes could worsen the affordability crisis."
+    "traduction": "repli, recul",
+    "exemple": "A pullback in AI investment poses a risk to global growth."
    },
    {
-    "mot": "la tasa de desempleo",
+    "mot": "el desempleo",
     "langue": "es",
-    "traduction": "le taux de chômage",
-    "exemple": "La tasa de desempleo en Colombia subió al 8,2 % en noviembre."
-   },
-   {
-    "mot": "depreciarse",
-    "langue": "es",
-    "traduction": "se déprécier",
-    "exemple": "La moneda boliviana fue la que más se depreció en el mundo en 2026."
+    "traduction": "le chômage",
+    "exemple": "El desempleo en Colombia aumentó al 8,2 % en noviembre."
    },
    {
     "mot": "los aranceles",
     "langue": "es",
     "traduction": "les droits de douane",
-    "exemple": "Chile critica los aranceles de Estados Unidos sobre el cobre."
+    "exemple": "Trump anunció un alza de los aranceles a los vehículos de Canadá."
    },
    {
-    "mot": "la vivienda",
+    "mot": "la tasa de desocupación",
     "langue": "es",
-    "traduction": "le logement",
-    "exemple": "La vivienda es una de las grandes preocupaciones de los españoles."
+    "traduction": "le taux de chômage",
+    "exemple": "La tasa de desocupación era del 7 % un año atrás."
+   },
+   {
+    "mot": "el alza",
+    "langue": "es",
+    "traduction": "la hausse",
+    "exemple": "Las mujeres concentran más de la mitad del alza del paro."
    }
   ],
   "trous": {
    "en": {
-    "texte": "Energy bills {1} for millions of households in Britain as a new price cap kicks in on New Year's Day. Costs are going up {2} 26%, {3} more than 20 million households will receive a one-off £100 payment. Many families are worried {4} their expenditure, and experts have {5} advice on how to keep a lid on bills. The rise comes {6} a cold and stormy start to the year.",
+    "texte": "According to an FT poll, big economies are set {1} withstand the disruption caused by AI in 2027. However, economists believe that younger workers are more {2} than others. They also warn that a pullback {3} AI investment could {4} global growth. In Switzerland, unemployment among bankers has {5} a record high, {6} the collapse of Credit Suisse and the adoption of AI.",
     "blancs": [
      {
       "choix": [
-       "rise",
-       "raise",
-       "rose"
-      ],
-      "bonne": 0,
-      "explication": "« To rise » (intransitif) = augmenter tout seul ; « to raise » demande un complément. Présent ici."
-     },
-     {
-      "choix": [
-       "of",
-       "by",
-       "to"
-      ],
-      "bonne": 1,
-      "explication": "« Go up by 26% » = augmenter DE 26 % (l'écart)."
-     },
-     {
-      "choix": [
-       "but",
-       "so",
-       "because"
-      ],
-      "bonne": 0,
-      "explication": "Opposition entre la hausse et l'aide : « but »."
-     },
-     {
-      "choix": [
-       "of",
+       "to",
        "for",
-       "about"
+       "of"
+      ],
+      "bonne": 0,
+      "explication": "« be set to + verbe » = être en passe de, devoir."
+     },
+     {
+      "choix": [
+       "vulnerability",
+       "vulnerably",
+       "vulnerable"
       ],
       "bonne": 2,
-      "explication": "« To be worried about something » = s'inquiéter de quelque chose."
+      "explication": "Après « more … than », il faut un adjectif : vulnerable."
      },
      {
       "choix": [
-       "shared",
-       "share",
-       "sharing"
+       "on",
+       "at",
+       "in"
       ],
-      "bonne": 0,
-      "explication": "Present perfect : have + participe passé (« shared »)."
+      "bonne": 2,
+      "explication": "On dit « a pullback in investment » : un repli DE l'investissement."
      },
      {
       "choix": [
-       "during",
-       "amid",
-       "since"
+       "threatens",
+       "threaten",
+       "threatened"
       ],
       "bonne": 1,
-      "explication": "« Amid » = au milieu de, dans un contexte de."
+      "explication": "Après un modal (could), verbe à la base verbale sans -s."
+     },
+     {
+      "choix": [
+       "hit",
+       "hitted",
+       "hits"
+      ],
+      "bonne": 0,
+      "explication": "Present perfect : has + participe passé ; hit est irrégulier (hit-hit-hit)."
+     },
+     {
+      "choix": [
+       "following",
+       "despite",
+       "although"
+      ],
+      "bonne": 0,
+      "explication": "« following » = à la suite de ; despite et although indiquent une opposition, illogique ici."
      }
     ]
    },
    "es": {
-    "texte": "El desempleo en Colombia {1} al 8,2 % en noviembre. Hace un año, la tasa de desocupación {2} del 7 %. Las mujeres concentran más de la mitad {3} alza, lo que muestra que el mercado laboral sigue siendo desigual. {4} el Gobierno intenta reaccionar, muchos expertos piensan que {5} medidas más fuertes para que {6} empleo de calidad.",
+    "texte": "El desempleo en Colombia {1} al 8,2 % en noviembre. Un año atrás, la tasa de desocupación {2} del 7 %. Las mujeres concentran más de la mitad {3} alza, lo que muestra que el mercado laboral sigue siendo desigual. {4} el Gobierno promete crear empleo, muchos jóvenes {5} buscando trabajo sin éxito, {6} se quejan de la precariedad.",
     "blancs": [
      {
       "choix": [
-       "aumenta",
        "aumentó",
-       "aumentaba"
+       "aumentaba",
+       "aumentará"
       ],
       "bonne": 0,
-      "explication": "Présent de narration du titre : « aumenta a 8,2 % » ; on garde le présent pour un fait d'actualité."
+      "explication": "Fait ponctuel et daté (en noviembre) : pretérito indefinido."
      },
      {
       "choix": [
        "era",
        "fue",
-       "será"
+       "estaba"
       ],
       "bonne": 0,
-      "explication": "Imparfait pour une situation passée qui dure (description) : « era del 7 % »."
+      "explication": "Description d'un état passé : imparfait de ser (era)."
      },
      {
       "choix": [
        "de la",
        "del",
-       "al"
+       "de lo"
       ],
       "bonne": 1,
-      "explication": "« El alza » : nom féminin mais article « el » devant a tonique ; de + el = « del »."
+      "explication": "« el alza » : nom féminin mais article el devant a tonique, donc de + el = del."
      },
      {
       "choix": [
@@ -269,25 +270,25 @@
        "Pues"
       ],
       "bonne": 0,
-      "explication": "« Aunque » = bien que / même si : concession."
+      "explication": "Aunque = bien que : opposition entre la promesse et la réalité."
      },
      {
       "choix": [
-       "hacen falta",
-       "hace falta",
-       "hacer falta"
-      ],
-      "bonne": 0,
-      "explication": "« Hacer falta » s'accorde avec le sujet pluriel « medidas » : « hacen falta »."
-     },
-     {
-      "choix": [
-       "se crea",
-       "se cree",
-       "se creara"
+       "sigan",
+       "siguen",
+       "seguían"
       ],
       "bonne": 1,
-      "explication": "« Para que » + subjonctif présent : « se cree »."
+      "explication": "Fait réel et actuel : présent de l'indicatif (seguir + gérondif = continuer à)."
+     },
+     {
+      "choix": [
+       "pero",
+       "y",
+       "sino"
+      ],
+      "bonne": 1,
+      "explication": "Addition de deux idées de même sens : y."
      }
     ]
    }
@@ -295,188 +296,189 @@
   "pieges": [
    {
     "langue": "en",
-    "question": "Choisis la bonne forme : « Prices ___ by 26% since last year. »",
+    "question": "Faux-ami : « actually » signifie…",
     "choix": [
-     "rose",
-     "have risen",
-     "have raised",
-     "are rising since"
+     "actuellement",
+     "en fait, en réalité",
+     "activement",
+     "exactement"
     ],
     "bonne": 1,
-    "explication": "« Since » + bilan jusqu'à maintenant = present perfect, et « rise » (intransitif), pas « raise »."
+    "explication": "Actually = en fait. « Actuellement » se dit currently ou at present."
    },
    {
     "langue": "en",
-    "question": "Faux-ami : « a tariff » dans un article sur le commerce signifie…",
+    "question": "Choisir la bonne forme : « Unemployment ___ risen since last year. »",
     "choix": [
-     "un tarif d'abonnement",
-     "un droit de douane",
-     "une facture",
-     "une taxe foncière"
+     "have",
+     "has",
+     "is",
+     "was"
     ],
     "bonne": 1,
-    "explication": "En contexte commercial, « tariff » = droit de douane sur les importations."
+    "explication": "Unemployment est indénombrable, donc singulier ; « since » impose le present perfect : has risen."
    },
    {
     "langue": "en",
-    "question": "Complète : « Firms must warn customers ___ a renewal payment is due. »",
+    "question": "Quelle préposition ? « Economists are worried ___ the impact of AI. »",
     "choix": [
-     "when",
-     "during",
-     "while that",
-     "if that"
+     "about",
+     "of",
+     "on",
+     "for"
     ],
     "bonne": 0,
-    "explication": "« When » introduit une subordonnée de temps ; « during » est suivi d'un nom, jamais d'une proposition."
+    "explication": "On dit « worried about something »."
    },
    {
     "langue": "es",
-    "question": "Choisis la bonne forme : « El Gobierno quiere que la economía ___. »",
+    "question": "Faux-ami : « la carpeta » signifie…",
     "choix": [
-     "crece",
-     "crezca",
-     "crecerá",
-     "crecer"
+     "la carpette",
+     "la chemise, le dossier",
+     "la carpe",
+     "la moquette"
     ],
     "bonne": 1,
-    "explication": "Verbe de volonté (querer que) + subjonctif : « crezca »."
+    "explication": "La carpeta = le classeur, la chemise cartonnée. La moquette se dit la moqueta."
    },
    {
     "langue": "es",
-    "question": "Faux-ami : « el éxito » signifie…",
+    "question": "Choisir la bonne forme : « Es necesario que el Gobierno ___ medidas. »",
     "choix": [
-     "la sortie",
-     "le succès",
-     "l'excès",
-     "l'exil"
+     "toma",
+     "tomará",
+     "tome",
+     "tomaba"
     ],
-    "bonne": 1,
-    "explication": "« Éxito » = succès ; la sortie se dit « la salida »."
+    "bonne": 2,
+    "explication": "Après « es necesario que », subjonctif présent : tome."
    },
    {
     "langue": "es",
-    "question": "Complète : « La tasa de paro pasó ___ 7 % ___ 8,2 %. »",
+    "question": "Ser ou estar ? « La economía ___ en crisis. »",
     "choix": [
-     "de / a",
-     "del / al",
-     "por / para",
-     "en / a"
+     "está",
+     "es",
+     "son",
+     "hay"
     ],
-    "bonne": 1,
-    "explication": "Devant un pourcentage on met l'article : « del 7 % al 8,2 % »."
+    "bonne": 0,
+    "explication": "« Estar en crisis » : situation, état passager, donc estar."
    }
   ],
   "traduction": []
  },
  "plan": {
-  "matiere": "Économie (QRA)",
-  "sujet": "La désindustrialisation est-elle une évolution normale de l'économie française ?",
-  "analyse": "La désindustrialisation désigne la baisse de la part de l'industrie dans l'emploi et la valeur ajoutée. Elle peut être vue comme une étape naturelle de la tertiarisation, portée par les gains de productivité et l'évolution des besoins, ou comme le signe d'une perte de compétitivité face à l'ouverture, comme le suggère sa reprise en France depuis trois ans.",
-  "problematique": "Le recul de l'industrie en France relève-t-il d'une transformation logique du système productif ou d'un affaiblissement qui menace la création de richesse ?",
+  "matiere": "Droit (veille juridique)",
+  "sujet": "La non-rétroactivité de la loi protège-t-elle suffisamment la sécurité juridique des acteurs économiques ?",
+  "analyse": "La non-rétroactivité signifie qu'une loi nouvelle ne s'applique pas aux situations nées avant son entrée en vigueur (art. 2 C. civ.). La sécurité juridique exige que particuliers et entreprises puissent prévoir les règles qui s'appliquent à leurs décisions. Tension : le principe est affirmé, mais sa simple valeur législative permet au législateur d'y déroger, comme avec la taxation rétroactive des indemnités de rupture prévue par le budget 2027.",
+  "problematique": "Dans quelle mesure le principe de non-rétroactivité garantit-il aux acteurs économiques un droit prévisible, alors que le législateur peut parfois l'écarter ?",
   "parties": [
    {
-    "titre": "I. Une évolution en partie normale du système productif",
+    "titre": "I. Un principe protecteur de la sécurité juridique",
     "sous": [
-     "A. Le déversement de l'emploi vers le tertiaire (C. Clark, J. Fourastié) grâce aux gains de productivité industriels",
-     "B. L'évolution de la demande : lois d'Engel, hausse de la part des services dans la consommation quand le niveau de vie augmente"
+     "A. La loi ne dispose que pour l'avenir (art. 2 C. civ.), ce qui rend le droit prévisible",
+     "B. Une protection renforcée en matière pénale : la loi plus sévère ne rétroagit jamais, la loi plus douce s'applique tout de suite (art. 112-1 C. pén.)"
     ]
    },
    {
-    "titre": "II. Mais une désindustrialisation qui révèle aussi des fragilités",
+    "titre": "II. Une protection limitée, qui dépend du législateur et du juge",
     "sous": [
-     "A. L'ouverture et la concurrence internationale font disparaître des capacités de production (reprise depuis trois ans)",
-     "B. Des services moins productifs (maladie des coûts de W. Baumol) : un risque pour la croissance de la valeur ajoutée et du PIB"
+     "A. Une simple valeur législative : une loi peut y déroger, par exemple en matière fiscale (budget 2027 et indemnités de rupture)",
+     "B. Des garde-fous : le contrôle du Conseil constitutionnel, qui exige un motif d'intérêt général suffisant, et les mesures d'atténuation (étalement de l'impôt)"
     ]
    }
   ],
   "exemples": [
-   "C. Clark (1940) et J. Fourastié : secteurs primaire, secondaire, tertiaire et déversement",
-   "E. Engel (1857) : la part des dépenses alimentaires baisse quand le revenu augmente, celle des services monte",
-   "W. Baumol : maladie des coûts dans les services à faibles gains de productivité"
+   "Art. 2 C. civ. : « La loi ne dispose que pour l'avenir ; elle n'a point d'effet rétroactif »",
+   "Art. 112-1 C. pén. : rétroactivité in mitius de la loi pénale plus douce",
+   "Budget 2027 : taxation rétroactive des indemnités de rupture, environ 40 000 personnes concernées, paiement étalé possible (annonce de Matignon du 31/12/2026)"
   ]
  },
  "cas_pratique": {
-  "faits": "En mars 2025, la SARL Bâtiplus a signé avec la société Logiclean un contrat de maintenance de ses locaux pour cinq ans, payé chaque mois. Le contrat prévoit une pénalité de 500 € par jour de retard d'intervention. Une loi nouvelle, entrée en vigueur le 1er janvier 2027, plafonne ce type de pénalités à 100 € par jour ; elle ne dit rien des contrats déjà conclus. En janvier 2027, Logiclean intervient avec dix jours de retard. Bâtiplus réclame 5 000 €. Logiclean répond qu'elle ne doit que 1 000 €, puisque la loi nouvelle s'applique désormais.",
-  "question": "Logiclean peut-elle invoquer la loi nouvelle pour limiter la pénalité ?",
-  "qualification": "Un contrat à exécution successive a été conclu entre deux sociétés avant l'entrée en vigueur d'une loi nouvelle qui modifie les effets de ce type de contrat ; l'inexécution survient après cette entrée en vigueur et la loi ne prévoit pas de disposition transitoire.",
-  "probleme": "Une loi nouvelle s'applique-t-elle aux effets futurs d'un contrat à exécution successive conclu avant son entrée en vigueur, en l'absence de disposition expresse ?",
-  "majeure": "Art. 2 C. civ. : la loi ne dispose que pour l'avenir, elle n'a point d'effet rétroactif.\nLes contrats en cours restent régis par la loi en vigueur au jour de leur conclusion (survie de la loi ancienne), au nom de la sécurité juridique, sauf si la loi nouvelle prévoit expressément le contraire ou en cas de motif impérieux d'intérêt général.",
-  "conclusion": "Le contrat a été conclu en mars 2025, sous l'empire de la loi ancienne, et la loi nouvelle ne prévoit rien pour les contrats en cours. Le contrat reste donc soumis à la loi ancienne, même pour le retard de janvier 2027. La clause de 500 € par jour s'applique : Logiclean doit 5 000 € à Bâtiplus et ne peut pas invoquer le plafond de 100 € par jour."
+  "faits": "Inès, 24 ans, est salariée à mi-temps dans une agence de voyage. Depuis deux ans, elle achète chaque semaine des baskets rares dans des magasins et sur des sites de déstockage, puis les revend plus cher sur une application de vente en ligne, sous son propre nom et avec son propre argent. Cette activité lui rapporte désormais plus que son salaire. Un fournisseur avec qui elle est en litige soutient qu'elle est commerçante. Inès répond qu'elle est « juste une salariée qui fait un peu de revente à côté ».",
+  "question": "Inès a-t-elle la qualité de commerçante ?",
+  "qualification": "Une personne physique, salariée à temps partiel, achète régulièrement des biens meubles dans le but de les revendre avec un bénéfice, en son nom et pour son propre compte, depuis deux ans, et en tire un revenu supérieur à son salaire.",
+  "probleme": "Une personne qui accomplit de façon régulière et indépendante des achats de biens meubles pour les revendre, en parallèle d'un emploi salarié, a-t-elle la qualité de commerçant ?",
+  "majeure": "Art. L. 121-1 C. com. : sont commerçants ceux qui exercent des actes de commerce et en font leur profession habituelle.\nArt. L. 110-1 C. com. : la loi répute acte de commerce tout achat de biens meubles pour les revendre.\nJurisprudence : le commerçant doit agir de façon indépendante, en son nom et pour son propre compte.",
+  "conclusion": "Inès achète des baskets pour les revendre : ce sont des actes de commerce par nature (L. 110-1). Elle le fait chaque semaine depuis deux ans et en tire son principal revenu : c'est une profession habituelle, même si elle a aussi un emploi salarié. Enfin, elle agit en son nom et avec son argent, donc de façon indépendante. Inès a donc la qualité de commerçante : elle est soumise aux obligations du commerçant, et le litige avec son fournisseur relève des règles commerciales (liberté de la preuve entre commerçants, art. L. 110-3 C. com.)."
  },
  "maths": [
   {
-   "titre": "Ch5 : quatre lancers de pièce, nommer les événements et compter",
+   "titre": "Ch5 : trois lancers de dé, événements et cardinaux",
    "niveau": 2,
-   "enonce": "On lance 4 fois une pièce. Pour i ∈ ⟦1;4⟧, on note Pᵢ l'événement « on obtient pile au i-ème lancer ». 1) Décrire Ω et calculer card(Ω). 2) Écrire avec les Pᵢ l'événement A « on obtient face aux quatre lancers », puis B « au moins un pile », et calculer card(B). 3) Écrire l'événement C « le premier pile apparaît au 3e lancer » et calculer card(C). 4) On note D « pile au 1er lancer » et E « pile au 4e lancer ». Calculer card(D ∪ E).",
+   "enonce": "On lance 3 fois un dé équilibré à 6 faces et on note les résultats dans l'ordre. Pour i ∈ ⟦1;3⟧, on note Sᵢ l'événement « on obtient 6 au i-ème lancer ». 1) Décrire Ω et calculer card(Ω). 2) Écrire avec les Sᵢ l'événement A « aucun 6 », puis B « au moins un 6 ». Calculer card(A) et card(B). 3) Écrire l'événement C « le premier 6 apparaît au 3e lancer » et calculer card(C). 4) Calculer card(S₁ ∪ S₃).",
    "etapes": [
-    "1) Propriété : si Ω = Eⁿ alors card(Ω) = (card E)ⁿ. Ici Ω = {P, F}⁴ (4-uplets de résultats), donc card(Ω) = 2⁴ = 16.",
-    "2) A = P̄₁ ∩ P̄₂ ∩ P̄₃ ∩ P̄₄ (face partout : un seul 4-uplet, card(A) = 1). « Au moins un pile » est le contraire de « aucun pile » : B = Ā = P₁ ∪ P₂ ∪ P₃ ∪ P₄. Propriété : card(Ā) = card(Ω) − card(A), donc card(B) = 16 − 1 = 15.",
-    "3) « Premier pile au 3e lancer » = face, face, pile, puis n'importe quoi : C = P̄₁ ∩ P̄₂ ∩ P₃. Les 3 premiers résultats sont imposés, le 4e est libre (2 choix) : card(C) = 1 × 1 × 1 × 2 = 2.",
-    "4) Formule du crible : card(D ∪ E) = card(D) + card(E) − card(D ∩ E). D : 1er imposé, 3 libres, card(D) = 2³ = 8 ; de même card(E) = 8 ; D ∩ E : 1er et 4e imposés, card(D ∩ E) = 2² = 4. Donc card(D ∪ E) = 8 + 8 − 4 = 12."
+    "1) Propriété : si Ω = Eⁿ, alors card(Ω) = (card E)ⁿ. Ici Ω = ⟦1;6⟧³ (triplets ordonnés, tirages successifs), et card ⟦1;6⟧ = 6 − 1 + 1 = 6, donc card(Ω) = 6³ = 216.",
+    "2) « Aucun 6 » = pas de 6 au 1er ET pas au 2e ET pas au 3e : A = S̄₁ ∩ S̄₂ ∩ S̄₃. Avec card(E₁ × E₂ × E₃) = card E₁ × card E₂ × card E₃ : A = ⟦1;5⟧³, donc card(A) = 5³ = 125.",
+    "« Au moins un 6 » est le contraire de « aucun 6 » : B = S₁ ∪ S₂ ∪ S₃ = Ā (lois de Morgan). Propriété : card(Ā) = card(Ω) − card(A). Ici card(B) = 216 − 125 = 91.",
+    "3) Premier 6 au 3e lancer = pas de 6 au 1er, pas de 6 au 2e, 6 au 3e : C = S̄₁ ∩ S̄₂ ∩ S₃. Avec le produit cartésien : card(C) = 5 × 5 × 1 = 25.",
+    "4) Formule du crible : card(E ∪ F) = card(E) + card(F) − card(E ∩ F). card(S₁) = 1 × 6 × 6 = 36, card(S₃) = 6 × 6 × 1 = 36, card(S₁ ∩ S₃) = 1 × 6 × 1 = 6. Donc card(S₁ ∪ S₃) = 36 + 36 − 6 = 66."
    ],
-   "resultat": "card(Ω) = 16 ; card(B) = 15 ; C = P̄₁ ∩ P̄₂ ∩ P₃ et card(C) = 2 ; card(D ∪ E) = 12.",
-   "piege": "Écrire C = P₃ tout court (on oublie que les deux premiers doivent être face), ou additionner card(D) + card(E) = 16 sans retirer l'intersection comptée deux fois."
+   "resultat": "card(Ω) = 216 ; A = S̄₁∩S̄₂∩S̄₃, card(A) = 125 ; B = S₁∪S₂∪S₃, card(B) = 91 ; C = S̄₁∩S̄₂∩S₃, card(C) = 25 ; card(S₁∪S₃) = 66.",
+   "piege": "Calculer « au moins un 6 » directement en additionnant 3 × 36 = 108 : on compte plusieurs fois les triplets avec deux ou trois 6. Passe par le contraire (ou par le crible)."
   },
   {
-   "titre": "Ch4 : récurrence sur une somme d'impairs",
+   "titre": "Ch4 : récurrence sur une somme, vérifiée par la formule",
    "niveau": 2,
-   "enonce": "Montrer par récurrence que pour tout n ≥ 1 : Σ_{k=1}^{n} (2k − 1) = n². Puis retrouver ce résultat sans récurrence avec la formule de la somme d'une suite arithmétique.",
+   "enonce": "Pour tout entier n ≥ 1, on pose Sₙ = Σ_{k=1}^{n} (4k − 1). 1) Calculer S₁ et S₂. 2) Démontrer par récurrence que pour tout n ≥ 1, Sₙ = n(2n + 1). 3) Retrouver ce résultat avec la formule de la somme des termes d'une suite arithmétique.",
    "etapes": [
-    "On pose P(n) : « Σ_{k=1}^{n} (2k − 1) = n² ». Initialisation (n = 1) : Σ_{k=1}^{1} (2k − 1) = 2×1 − 1 = 1 et 1² = 1, donc P(1) est vraie.",
-    "Hérédité : on suppose P(n) vraie pour un n ≥ 1 fixé. Cible à écrire : Σ_{k=1}^{n+1} (2k − 1) = (n+1)².",
-    "Propriété : Σ_{k=1}^{n+1} uₖ = Σ_{k=1}^{n} uₖ + u_{n+1}. Ici : Σ_{k=1}^{n+1} (2k − 1) = n² + (2(n+1) − 1) = n² + 2n + 1 (hypothèse de récurrence + remplacement de k par n+1, avec les parenthèses).",
-    "Or (n+1)² = n² + 2n + 1 : c'est exactement la cible, donc P(n+1) est vraie. Conclusion : P(1) vraie et P héréditaire, donc P(n) vraie pour tout n ≥ 1.",
-    "Sans récurrence. Formule : somme arithmétique = (premier terme + dernier terme) × (nombre de termes) / 2, avec nombre de termes = n − p + 1. Application : premier terme 2×1 − 1 = 1, dernier 2n − 1, nombre de termes n − 1 + 1 = n : (1 + 2n − 1) × n / 2 = 2n × n / 2 = n²."
+    "1) S₁ = 4×1 − 1 = 3 ; S₂ = (4×1 − 1) + (4×2 − 1) = 3 + 7 = 10. Vérification : 1×(2×1+1) = 3 et 2×(2×2+1) = 10.",
+    "2) On note P(n) : « Sₙ = n(2n + 1) ». Initialisation : S₁ = 3 et 1×(2×1 + 1) = 3, donc P(1) est vraie.",
+    "Hérédité : soit n ≥ 1 tel que P(n) soit vraie. Cible : S_{n+1} = (n+1)(2(n+1) + 1) = (n+1)(2n+3). Propriété : S_{n+1} = Sₙ + (dernier terme pour k = n+1). Ici S_{n+1} = n(2n+1) + (4(n+1) − 1) = 2n² + n + 4n + 3 = 2n² + 5n + 3.",
+    "On développe la cible : (n+1)(2n+3) = 2n² + 3n + 2n + 3 = 2n² + 5n + 3. Les deux sont égaux, donc P(n+1) est vraie. Conclusion : par récurrence, pour tout n ≥ 1, Sₙ = n(2n+1).",
+    "3) Formule : Σ_{k=p}^{n} uₖ = (u_p + uₙ) × (n − p + 1) / 2 pour une suite arithmétique. Ici uₖ = 4k − 1 est arithmétique de raison 4, p = 1, u₁ = 3, uₙ = 4n − 1 : Sₙ = (3 + 4n − 1) × (n − 1 + 1) / 2 = (4n + 2) × n / 2 = n(2n + 1)."
    ],
-   "resultat": "Σ_{k=1}^{n} (2k − 1) = n² pour tout n ≥ 1.",
-   "piege": "Écrire 2n + 1 − 1 au lieu de 2(n+1) − 1 = 2n + 1 en remplaçant k par n+1 (parenthèses oubliées), ou développer (n+1)² en n² + 1 sans le 2n."
+   "resultat": "S₁ = 3, S₂ = 10 et pour tout n ≥ 1, Sₙ = n(2n + 1).",
+   "piege": "Oublier les parenthèses en remplaçant k par n+1 : le terme ajouté est 4(n+1) − 1 = 4n + 3, pas 4n + 1 − 1. Et écris la cible P(n+1) AVANT de calculer."
   }
  ],
  "munitions": [
   {
    "m": "eco",
    "ch": "T1 · C2",
-   "k": "Désindustrialisation en France, 2026",
-   "r": "Fin 2026, la désindustrialisation française, stoppée pendant dix ans, a repris depuis trois ans : la tertiarisation n'est pas qu'une évolution heureuse.",
-   "d": "2026-12-31",
-   "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html",
+   "k": "Mutuelles, janvier 2027",
+   "r": "En 2027, 1,5 Md€ de soins passent de la Sécu aux mutuelles, qui montent de 7 % : des Français renoncent, même un bien essentiel réagit au prix.",
+   "d": "2027-01-01",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/sante/je-m-auto-assure-c-est-a-ma-charge-de-plus-en-plus-de-francais-sans-mutuelle_8352872.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
   },
   {
    "m": "droit",
-   "ch": "T1 · C3",
-   "k": "Réformes du 1er janvier 2027",
-   "r": "Le 1er janvier 2027, la définition des impayés de loyer se durcit : selon l'art. 2 C. civ., la loi nouvelle ne dispose que pour l'avenir.",
+   "ch": "T1 · C2",
+   "k": "Indemnités de rupture, budget 2027",
+   "r": "Le budget 2027 taxe rétroactivement les indemnités de rupture de 40 000 personnes : la non-rétroactivité (art. 2 C. civ.) n'a qu'une valeur législative.",
    "d": "2026-12-31",
-   "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
+   "src": "franceinfo",
+   "lien": "https://www.franceinfo.fr/economie/budget/le-premier-ministre-demande-a-l-administration-fiscale-de-la-bienveillance-pour-les-contribuables-concernes-par-la-taxation-retroactive-des-indemnites-de-licenciement_8351564.html#xtor=RSS-3-%5Beconomie%5D",
    "auto": true
   },
   {
    "m": "mgmt",
    "ch": "C7",
-   "k": "LDC prend le contrôle d'HappyVore",
-   "r": "LDC, leader français de la volaille, prend le contrôle d'HappyVore (protéines végétales) : croissance externe au service d'une diversification liée.",
-   "d": "2026-12-31",
+   "k": "Constructeurs chinois en Europe, 2027",
+   "r": "Face aux quotas d'importation, les constructeurs chinois accélèrent leurs implantations d'usines en Europe en 2027 : internationalisation par implantation.",
+   "d": "2027-01-01",
    "src": "Le Monde",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html",
+   "lien": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
    "auto": true
   }
  ],
  "munitions_langues": [
   {
    "langue": "en",
-   "theme": "Economy & cost of living",
-   "r": "On 1 January 2027, UK energy bills rose by 26% under the new price cap, while over 20 million households got a one-off £100 payment.",
+   "theme": "Work & jobs",
+   "r": "An FT poll finds economists expect big economies to withstand AI jobs disruption in 2027, though younger workers remain vulnerable.",
    "d": "2027-01-01",
-   "src": "BBC",
-   "lien": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+   "src": "Financial Times",
+   "lien": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1"
   },
   {
    "langue": "es",
    "theme": "Trabajo y política",
-   "r": "En noviembre, el desempleo en Colombia subió al 8,2 %, frente al 7 % un año antes, y las mujeres concentran más de la mitad del alza.",
+   "r": "El desempleo en Colombia subió al 8,2 % en noviembre, frente al 7 % un año antes; las mujeres concentran más de la mitad del alza.",
    "d": "2026-12-31",
    "src": "El País América",
    "lien": "https://elpais.com/america-colombia/2026-12-31/el-desempleo-en-colombia-aumenta-a-82-en-noviembre.html"
@@ -485,45 +487,45 @@
  "quiz": [
   {
    "matiere": "eco",
-   "question": "Le Monde note que la désindustrialisation française a repris depuis trois ans. Quelle analyse de cours présente ce recul de l'industrie comme une étape normale du développement ?",
+   "id": "a22",
+   "question": "Les mutuelles augmentent leurs tarifs de 7 % en 2027 et certains Français renoncent à leur couverture. Quelle notion décrit cette réaction de la quantité demandée au prix ?",
    "choix": [
-    "Le déversement de l'emploi entre secteurs (C. Clark, J. Fourastié)",
-    "La maladie des coûts (W. Baumol)",
-    "La main invisible (A. Smith)",
-    "La neutralité de la monnaie (M. Friedman)"
+    "La neutralité de la monnaie",
+    "Le coût d'opportunité du producteur",
+    "L'élasticité-prix de la demande",
+    "La maladie des coûts (W. Baumol)"
    ],
-   "bonne": 0,
-   "explication": "Pour Clark et Fourastié, les gains de productivité font passer l'emploi du primaire au secondaire puis au tertiaire : la baisse du poids de l'industrie est alors logique. Baumol, lui, souligne plutôt le problème des services peu productifs.",
-   "id": "a64",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html"
+   "bonne": 2,
+   "explication": "L'élasticité-prix mesure de combien (en %) la quantité demandée varie quand le prix varie de 1 %. Ici, la demande baisse un peu malgré le caractère essentiel de la santé : elle est inélastique, mais pas nulle.",
+   "lien": "https://www.franceinfo.fr/sante/je-m-auto-assure-c-est-a-ma-charge-de-plus-en-plus-de-francais-sans-mutuelle_8352872.html#xtor=RSS-3-%5Beconomie%5D"
   },
   {
    "matiere": "droit",
-   "question": "La définition des impayés de loyer se durcit au 1er janvier 2027. Sans disposition contraire, que devient un bail conclu en 2025 ?",
+   "id": "a84",
+   "question": "Le budget 2027 taxe rétroactivement des indemnités de rupture déjà perçues. Pourquoi le législateur peut-il, en principe, écarter l'article 2 du Code civil ?",
    "choix": [
-    "Il reste en principe soumis à la loi en vigueur lors de sa conclusion",
-    "Il est automatiquement annulé",
-    "Il est soumis à la loi nouvelle depuis 2025, par rétroactivité",
-    "Il faut saisir la CEDH pour savoir quelle loi s'applique"
+    "Parce que le Code civil ne s'applique pas aux entreprises",
+    "Parce que la non-rétroactivité posée par l'art. 2 C. civ. n'a qu'une valeur législative",
+    "Parce qu'une loi fiscale est un règlement au sens de l'art. 37 de la Constitution",
+    "Parce que la rétroactivité est toujours interdite, sauf en matière pénale"
    ],
-   "bonne": 0,
-   "explication": "Art. 2 C. civ. : la loi ne dispose que pour l'avenir, elle n'est pas rétroactive. Pour les contrats en cours, la loi ancienne survit en principe, au nom de la sécurité juridique.",
-   "id": "a56",
-   "lien": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html"
+   "bonne": 1,
+   "explication": "L'art. 2 C. civ. est une loi : une autre loi peut donc y déroger, et il s'impose surtout au juge. C'est l'inverse en matière pénale, où la loi plus sévère ne peut jamais rétroagir. Le Conseil constitutionnel contrôle toutefois ces lois au nom de la sécurité juridique.",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html"
   },
   {
    "matiere": "mgmt",
-   "question": "LDC, leader de la volaille, prend le contrôle d'HappyVore, spécialiste des protéines végétales. Comment qualifier cette opération ?",
+   "id": "a55",
+   "question": "Face aux quotas d'importation sur leurs hybrides, les constructeurs chinois vont implanter des usines en Europe. Selon M. Porter, que font-ils vis-à-vis des constructeurs européens ?",
    "choix": [
-    "Une diversification liée réalisée par croissance externe",
-    "Une pénétration de marché par croissance interne",
-    "Un recentrage sur le métier de base",
-    "Une croissance conjointe (alliance sans prise de contrôle)"
+    "Ils augmentent le pouvoir de négociation des fournisseurs",
+    "Ils contournent une barrière à l'entrée, ce qui renforce la menace des nouveaux entrants",
+    "Ils créent un produit de substitution",
+    "Ils adoptent une stratégie de recentrage"
    ],
-   "bonne": 0,
-   "explication": "LDC entre sur un nouveau marché (produits végétariens) proche de son métier alimentaire : diversification liée (Ansoff). Il rachète une entreprise existante : croissance externe, qui permet d'acquérir vite des compétences (Williamson).",
-   "id": "a48",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html"
+   "bonne": 1,
+   "explication": "Les quotas sont une barrière à l'entrée qui freine l'exportation. En produisant sur place, les constructeurs chinois la contournent : la menace des nouveaux entrants, une des 5 forces de Porter, grandit pour les constructeurs européens.",
+   "lien": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html"
   }
  ]
 }
